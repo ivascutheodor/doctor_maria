@@ -33,7 +33,7 @@ Screen, and to work offline.
   *control* waiting at a time (a case missed earlier coming back). Patients not seen keep waiting.
 - **Jurnal**: one book per chapter with the counter *corecte din prima / deblocate*
   (e.g. `7/20`) and the progress of the current pack of 10. A finished pack unlocks the next.
-- **Bănuți** (10 first try, 5 on the retry, 3 with Muffy's help) and **inimioare**
+- **Bănuți** (10 first try, 5 on the retry, nothing once Muffy has shown the answer) and **inimioare**
   (from controls). No answer ever takes anything away.
 - **Saved progress** in the iPad's storage; **offline** after the first visit.
 

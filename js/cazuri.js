@@ -286,7 +286,9 @@ export function cheamaInca(capId = null, loc = "clinica") {
 
 // ---------- results and rewards ----------
 
-export const RECOMPENSE = { prima: 10, aDoua: 5, cuAjutor: 3, controlBanuti: 5, controlRatat: 2 };
+// Theo 2026-12-21: bănuți only when Maria finds the answer herself.
+// Once Muffy has shown the answer ("cuAjutor") the case pays nothing.
+export const RECOMPENSE = { prima: 10, aDoua: 5, cuAjutor: 0, controlBanuti: 5, controlRatat: 2, controlCuAjutor: 0 };
 
 // rezultat: "prima" (right on the first try), "aDoua" (right on the retry) or "cuAjutor"
 export function inregistreaza(p, rezultat, eControl) {
@@ -302,7 +304,7 @@ export function inregistreaza(p, rezultat, eControl) {
       castig.inimioare = 1;
     } else {
       c.control = { scadent: plusZile(zi, 3), facut: false };
-      castig.banuti = RECOMPENSE.controlRatat;
+      castig.banuti = rezultat === "aDoua" ? RECOMPENSE.controlRatat : RECOMPENSE.controlCuAjutor;
     }
   } else {
     if (c.prima === undefined) c.prima = rezultat === "prima";
