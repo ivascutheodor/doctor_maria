@@ -21,33 +21,29 @@
    "subtema": "Alcătuirea sistemului digestiv",
    "tip": "simplu",
    "dificultate": 1,
-   "format": "pune_in_ordine",
+   "format": "consultatie_rapida",
    "pacient": "Sofia, 8 ani",
-   "plangere": "„Am înghițit un sâmbure de cireașă acum o zi și mama zice că «iese singur». Dar pe unde trece?”",
+   "plangere": "„Am înghițit un sâmbure de cireașă și mi-e frică să nu-mi rămână în burtă.”",
    "indicii": [
     {
-     "unealta": "lupa",
-     "text": "Sofia nu are nicio durere; abdomenul e moale."
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Afli că sâmburele a fost înghițit întreg, fără să se înece."
+     "unealta": "stetoscop",
+     "text": "Respirația Sofiei e liniștită, fără zgomote; a înghițit sâmburele întreg, fără să se înece."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Organe: 1 – stomacul; 2 – esofagul; 3 – intestinul gros; 4 – faringele; 5 – intestinul subțire. Prin ce organe trece sâmburele Sofiei, în ordine, după cavitatea bucală?",
+   "enunt": "Sâmburele nu se digeră, deci va ieși singur. Pe unde trece el, după gură?",
    "variante": {
-    "A": "4 – 2 – 5 – 1 – 3",
-    "B": "2 – 4 – 1 – 5 – 3",
-    "C": "4 – 1 – 2 – 5 – 3",
-    "D": "4 – 2 – 1 – 3 – 5",
-    "E": "4 – 2 – 1 – 5 – 3"
+    "A": "faringe, esofag, intestin subțire, stomac, intestin gros",
+    "B": "esofag, faringe, stomac, intestin subțire, intestin gros",
+    "C": "faringe, stomac, esofag, intestin subțire, intestin gros",
+    "D": "faringe, esofag, stomac, intestin gros, intestin subțire",
+    "E": "faringe, esofag, stomac, intestin subțire, intestin gros"
    },
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Sâmburele nu se digeră, deci parcurge tot tubul digestiv: faringe, esofag, stomac, intestinul subțire (duoden, jejun, ileon) și intestinul gros (cec, colon, rect), apoi iese.",
+   "explicatie_muffy": "Sâmburele parcurge tot tubul digestiv: faringe, esofag, stomac, intestinul subțire (duoden, jejun, ileon) și intestinul gros (cec, colon, rect), apoi iese.",
    "pagina": 74,
    "pachet": 2
   },
@@ -56,9 +52,9 @@
    "subtema": "Alcătuirea sistemului digestiv",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "muffy_a_gresit",
+   "format": "dosarul_pacientului",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Am arsuri sub coaste după masă de două luni. La endoscopie mi-au luat o probă de țesut chiar de după stomac.”",
+   "plangere": "„Am arsuri sub coaste după masă de două luni. La endoscopie mi-au luat o probă chiar de după stomac.”",
    "indicii": [
     {
      "unealta": "intrebare",
@@ -67,12 +63,54 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy îl liniștește: „Proba s-a luat din duoden, care face parte din intestinul gros, lângă cec.” Ce îi spui CORECT lui Tudor despre locul de unde s-a luat proba?",
+   "enunt": "Ce este adevărat despre locul de unde s-a luat proba lui Tudor?",
    "afirmatii": {
     "1": "duodenul este prima porțiune a intestinului subțire",
-    "2": "duodenul face parte din intestinul gros",
-    "3": "după duoden urmează jejunul și ileonul",
-    "4": "duodenul se află lângă cec, în intestinul gros"
+    "2": "după duoden urmează jejunul și ileonul",
+    "3": "cecul este prima porțiune a intestinului gros, departe de locul probei",
+    "4": "duodenul face parte din intestinul gros"
+   },
+   "afirmatii_corecte": [
+    1,
+    2,
+    3
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "A"
+   ],
+   "explicatie_muffy": "Duodenul este prima porțiune a intestinului subțire, chiar după stomac; urmează jejunul și ileonul. Cecul este prima porțiune a intestinului gros.",
+   "pagina": 74,
+   "pachet": 3
+  },
+  {
+   "id": "bio06-003",
+   "subtema": "Alcătuirea sistemului digestiv",
+   "tip": "grupat",
+   "dificultate": 2,
+   "format": "laboratorul",
+   "pacient": "Monica, 34 de ani, contabilă",
+   "plangere": "„Mă doare în partea dreaptă, sub coaste, după mâncăruri grase.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Ecografie: ficat, vezică biliară, pancreas, splină și rinichi cu aspect normal."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce este adevărat despre organele care o ajută pe Monica să digere grăsimile?",
+   "afirmatii": {
+    "1": "ficatul este o glandă anexă a tubului digestiv și produce bila",
+    "2": "vezica biliară produce bila",
+    "3": "pancreasul este o glandă anexă a tubului digestiv",
+    "4": "splina este o glandă anexă a tubului digestiv"
    },
    "afirmatii_corecte": [
     1,
@@ -88,50 +126,6 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Duodenul este prima porțiune a intestinului subțire, chiar după stomac; urmează jejunul și ileonul. Cecul este prima porțiune a intestinului gros, deci e departe de locul probei.",
-   "pagina": 74,
-   "pachet": 3
-  },
-  {
-   "id": "bio06-003",
-   "subtema": "Alcătuirea sistemului digestiv",
-   "tip": "grupat",
-   "dificultate": 2,
-   "format": "dosarul_pacientului",
-   "pacient": "Monica",
-   "plangere": "„Mă doare în partea dreaptă, sub coaste, după mâncăruri grase. Mi s-a făcut o ecografie.”",
-   "indicii": [
-    {
-     "unealta": "analize",
-     "text": "Ecografie: ficat normal, vezică biliară normală, pancreas normal, splină normală, rinichi normali."
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Monica spune că durerea apare la o oră după cartofi prăjiți sau friptură."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Monica vrea să știe care dintre organele de pe buletin au legătură cu digestia grăsimilor. Ce afirmații sunt corecte?",
-   "afirmatii": {
-    "1": "vezica biliară produce bila",
-    "2": "splina este o glandă anexă a tubului digestiv",
-    "3": "rinichii secretă enzime digestive",
-    "4": "ficatul este o glandă anexă a tubului digestiv și produce bila"
-   },
-   "afirmatii_corecte": [
-    4
-   ],
-   "variante": {
-    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
-    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
-    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
-    "D": "dacă numai soluția 4 este corectă",
-    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
-   },
-   "corecte": [
-    "D"
-   ],
    "explicatie_muffy": "Glandele anexe ale tubului digestiv sunt glandele salivare, ficatul și pancreasul. Vezica biliară doar depozitează bila făcută de ficat; splina și rinichii nu sunt glande digestive.",
    "pagina": 75,
    "pachet": 3
@@ -141,31 +135,27 @@
    "subtema": "Alcătuirea sistemului digestiv",
    "tip": "simplu",
    "dificultate": 1,
-   "format": "intrebarea_pacientului",
+   "format": "consultatie_rapida",
    "pacient": "Fratele",
    "plangere": "„Am râs cu gura plină la masă și mi-a ieșit supa pe nas. M-a usturat tot nasul.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "În narine sunt urme de supă; mucoasa nazală e ușor roșie."
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Afli că supa a ieșit pe nas în timp ce încerca să înghită și să râdă deodată."
+     "text": "Nările sunt ușor iritate; în gât nu e nimic blocat."
     }
    ],
    "investigatii": null,
    "document": null,
    "enunt": "Prin ce segment, comun căilor digestivă și respiratorie, a ajuns supa Fratelui spre nas?",
    "variante": {
-    "A": "faringele",
-    "B": "esofagul",
-    "C": "laringele",
-    "D": "traheea",
-    "E": "stomacul"
+    "A": "esofagul",
+    "B": "stomacul",
+    "C": "traheea",
+    "D": "faringele",
+    "E": "laringele"
    },
    "corecte": [
-    "A"
+    "D"
    ],
    "explicatie_muffy": "Faringele are trei etaje (nazo-, oro- și laringofaringe) și e comun aerului și alimentelor. Când râzi cu gura plină, mâncarea poate urca în nazofaringe.",
    "pagina": 74,
@@ -176,22 +166,22 @@
    "subtema": "Digestia bucală",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "consultatie_rapida",
-   "pacient": "Bunicul Petre, 75 de ani",
+   "format": "dosarul_pacientului",
+   "pacient": "Domnul Petre, 75 de ani, pensionar",
    "plangere": "„Mi-au căzut dinții din spate și de atunci mâncarea nu mai are gust ca înainte, iar burta mă doare după masă.”",
    "indicii": [
     {
-     "unealta": "lupa",
-     "text": "Lipsesc molarii; bucățile de mâncare sunt înghițite mari, aproape întregi."
+     "unealta": "intrebare",
+     "text": "Domnul Petre spune că înghite bucățile aproape întregi."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce a pierdut bunicul Petre pentru că nu mai poate mesteca bine?",
+   "enunt": "Ce a pierdut domnul Petre pentru că nu mai poate mesteca bine?",
    "afirmatii": {
-    "1": "absorbția lipidelor, care are loc în gură",
+    "1": "absorbția lipidelor, care se face în gură",
     "2": "fragmentarea alimentelor, care mărește suprafața pe care lucrează enzimele",
-    "3": "digestia celulozei, care începe prin mestecare",
+    "3": "digestia celulozei, care începe în gură",
     "4": "o parte din contactul cu receptorii gustativi și eliberarea substanțelor odorante"
    },
    "afirmatii_corecte": [
@@ -217,63 +207,55 @@
    "subtema": "Digestia bucală",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
+   "format": "dosarul_pacientului",
    "pacient": "Mama",
    "plangere": "„Mestec gumă toată ziua la birou și uneori îmi mușc obrazul fără să-mi dau seama.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Mama spune că, dacă se concentrează, își poate opri mestecatul oricând."
-    },
-    {
-     "unealta": "lupa",
-     "text": "Pe mucoasa obrazului se vede o mică rană de mușcătură."
+     "text": "Mama spune că se oprește imediat ce se gândește la asta."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce explică faptul că Mama mestecă fără să se gândească, dar se poate și opri voit?",
+   "enunt": "Ce explică faptul că Mama mestecă fără să se gândească, dar se poate și opri când vrea?",
    "variante": {
-    "A": "masticația nu depinde de sistemul nervos",
-    "B": "masticația e un act exclusiv voluntar, comandat din cerebel",
+    "A": "masticația nu are niciun centru nervos",
+    "B": "masticația e doar voluntară, comandată de scoarță",
     "C": "masticația e un reflex involuntar coordonat din trunchiul cerebral, care poate fi și controlat voluntar",
-    "D": "masticația e un reflex cu centrul în măduva sacrală",
-    "E": "masticația e exclusiv involuntară și nu poate fi oprită"
+    "D": "masticația e controlată numai de măduva spinării",
+    "E": "masticația e un reflex condiționat, învățat"
    },
    "corecte": [
     "C"
    ],
    "explicatie_muffy": "Mestecatul e un reflex involuntar coordonat de centri din trunchiul cerebral, dar îl putem controla și voluntar.",
    "pagina": 75,
-   "pachet": 3
+   "pachet": 2
   },
   {
    "id": "bio06-007",
    "subtema": "Digestia bucală",
    "tip": "simplu",
    "dificultate": 3,
-   "format": "dosarul_pacientului",
+   "format": "laboratorul",
    "pacient": "Domnul Vasile, 58 de ani, șofer de autobuz",
    "plangere": "„Mi se usucă gura toată ziua. Trebuie să beau apă la fiecare stație ca să pot vorbi cu călătorii.”",
    "indicii": [
     {
-     "unealta": "lupa",
-     "text": "Mucoasa bucală e uscată, limba lipicioasă."
-    },
-    {
      "unealta": "analize",
-     "text": "Salivă: volum 400 mL/zi; apă 99,5%; amilază prezentă; mucină prezentă; lizozim prezent; K+ peste nivelul din plasmă."
+     "text": "Analiza salivei: volum 400 mL/zi; apă 99,5%; K+ mai mare decât în plasmă."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce valoare din analiza domnului Vasile iese din ce e normal după manual?",
+   "enunt": "Ce valoare din analiza salivei domnului Vasile este anormală?",
    "variante": {
     "A": "volumul de 400 mL/zi",
-    "B": "prezența amilazei",
-    "C": "procentul de apă de 99,5%",
-    "D": "prezența lizozimului",
-    "E": "concentrația K+ mai mare decât în plasmă"
+    "B": "K+ mai mare decât în plasmă",
+    "C": "apa de 99,5%",
+    "D": "toate valorile sunt anormale",
+    "E": "nicio valoare nu e anormală"
    },
    "corecte": [
     "A"
@@ -287,27 +269,231 @@
    "subtema": "Digestia bucală",
    "tip": "grupat",
    "dificultate": 3,
-   "format": "muffy_a_gresit",
-   "pacient": "Bunica Ana, 80 de ani",
-   "plangere": "„De când am 80 de ani am gura mereu uscată. Mâncarea nu mai are gust, iar gingiile se inflamează des.”",
+   "format": "dosarul_pacientului",
+   "pacient": "Doamna Lucia, 71 de ani, pensionară",
+   "plangere": "„Am gura mereu uscată, mâncarea nu mai are gust, iar gingiile mi se inflamează des.”",
    "indicii": [
     {
-     "unealta": "lupa",
-     "text": "Mucoasa bucală e uscată; gingiile sunt roșii pe alocuri."
-    },
-    {
      "unealta": "intrebare",
-     "text": "Bunica spune că bea apă, dar gura se usucă iar repede."
+     "text": "Doamna Lucia spune că o ustură gura când mănâncă ciorbă fierbinte."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy spune: „Bunica nu va mai digera proteinele în gură.” Ce ar putea pierde CORECT bunica Ana dacă are prea puțină salivă?",
+   "enunt": "Ce pierde doamna Lucia pentru că are prea puțină salivă?",
    "afirmatii": {
     "1": "apărarea bactericidă dată de lizozim",
-    "2": "digestia proteinelor în gură",
-    "3": "o parte din senzația de gust, pentru că saliva dizolvă substanțele cu gust",
-    "4": "absorbția glucozei în gură"
+    "2": "o parte din senzația de gust, pentru că saliva dizolvă substanțele cu gust",
+    "3": "protecția mucoasei, pe care saliva o răcește și o spală",
+    "4": "digestia proteinelor, care începe în gură"
+   },
+   "afirmatii_corecte": [
+    1,
+    2,
+    3
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "A"
+   ],
+   "explicatie_muffy": "Saliva protejează mucoasa (răcește și diluează), are lizozim bactericid și ajută gustul. Saliva nu digeră proteinele; ea începe doar digestia amidonului.",
+   "pagina": 75,
+   "pachet": 6
+  },
+  {
+   "id": "bio06-009",
+   "subtema": "Digestia bucală",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "alege_investigatia",
+   "pacient": "Fratele",
+   "plangere": "„Pâinea mi se face dulce în gură dacă o țin mult. Credeam că am o problemă la dinți.”",
+   "indicii": [],
+   "investigatii": [
+    {
+     "unealta": "microscop",
+     "text": "Frotiul din gingie al Fratelui e normal.",
+     "util": false
+    },
+    {
+     "unealta": "intrebare",
+     "text": "Fratele spune că pâinea se face dulce doar după ce o mestecă un minut.",
+     "util": true
+    },
+    {
+     "unealta": "stetoscop",
+     "text": "Plămânii Fratelui se aud curat.",
+     "util": false
+    }
+   ],
+   "document": null,
+   "enunt": "Ce se petrece în gura Fratelui de devine dulce pâinea?",
+   "variante": {
+    "A": "lipaza digeră grăsimile din pâine",
+    "B": "lizozimul transformă pâinea în zahăr",
+    "C": "pepsina digeră proteinele din pâine",
+    "D": "saliva adaugă zahăr peste pâine",
+    "E": "amilaza salivară hidrolizează amidonul preparat în trepte, până la maltoză"
+   },
+   "corecte": [
+    "E"
+   ],
+   "explicatie_muffy": "Amilaza salivară scindează amidonul fiert în dextrine și apoi în maltoză, care are gust dulce. Enzima se inactivează în stomac, din cauza pH-ului acid.",
+   "pagina": 75,
+   "pachet": 3
+  },
+  {
+   "id": "bio06-010",
+   "subtema": "Digestia bucală",
+   "tip": "simplu",
+   "dificultate": 3,
+   "format": "dosarul_pacientului",
+   "pacient": "Irina, 22 de ani, studentă",
+   "plangere": "„Mănânc pâinea foarte repede, aproape nemestecată, și apoi mă simt grea.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Irina spune că înghite după două–trei mestecături."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Amidonul din pâine abia apucă să fie atacat în gură. Ce se întâmplă cu amilaza salivară după ce bolul ajunge în stomac?",
+   "variante": {
+    "A": "trece neschimbată până în colon",
+    "B": "digeră proteinele din stomac",
+    "C": "devine mai activă în mediul acid",
+    "D": "e inactivată de pH-ul scăzut din stomac",
+    "E": "se transformă în pepsină"
+   },
+   "corecte": [
+    "D"
+   ],
+   "explicatie_muffy": "Amilaza salivară hidrolizează amidonul preparat până la maltoză, dar numai cât stă în gură și puțin după. În stomac e inactivată de pH-ul scăzut; restul amidonului e digerat în intestin de amilaza pancreatică.",
+   "pagina": 75,
+   "pachet": 5
+  },
+  {
+   "id": "bio06-011",
+   "subtema": "Digestia bucală",
+   "tip": "simplu",
+   "dificultate": 3,
+   "format": "laboratorul",
+   "pacient": "Ana, 27 de ani, laborantă",
+   "plangere": "„Mi se strică dinții unul după altul și mi se inflamează gura des.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Analiza salivei Anei: apă normală, dar una dintre substanțele organice e mult scăzută."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce substanțe organice ar trebui să găsești într-o salivă normală?",
+   "variante": {
+    "A": "pepsina și HCl",
+    "B": "amilaza salivară, mucina și lizozimul",
+    "C": "bila și pigmenții biliari",
+    "D": "gastrina și secretina",
+    "E": "tripsina și lipaza"
+   },
+   "corecte": [
+    "B"
+   ],
+   "explicatie_muffy": "Saliva are 99,5% apă și 0,5% reziduu uscat, din care substanțele organice principale sunt amilaza salivară, mucina și lizozimul. Pepsina și HCl sunt din sucul gastric, iar tripsina din sucul pancreatic.",
+   "pagina": 75,
+   "pachet": 5
+  },
+  {
+   "id": "bio06-012",
+   "subtema": "Deglutiția",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "consultatie_rapida",
+   "pacient": "Mama",
+   "plangere": "„Am înghițit o pastilă mare și am simțit-o cum coboară încet, ca un nod, până în piept.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Mama nu are nicio greutate în respirație; durerea a trecut."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce a împins pastila Mamei prin esofag, după ce a înghițit-o?",
+   "variante": {
+    "A": "doar gravitația",
+    "B": "contracțiile stomacului",
+    "C": "peristaltismul esofagului (timpul esofagian), după timpul bucal, voluntar, și cel faringian, automat",
+    "D": "respirația",
+    "E": "timpul bucal, voluntar"
+   },
+   "corecte": [
+    "C"
+   ],
+   "explicatie_muffy": "Mama împinge voluntar pastila spre faringe (timpul bucal), apoi timpul faringian se desfășoară automat, în 1–2 secunde, iar esofagul o duce prin peristaltism spre stomac.",
+   "pagina": 76,
+   "pachet": 3
+  },
+  {
+   "id": "bio06-013",
+   "subtema": "Deglutiția",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "consultatie_rapida",
+   "pacient": "Sofia, 8 ani",
+   "plangere": "„Am încercat să beau un pahar de suc dintr-o suflare și am rămas fără aer. Am crezut că mă sufoc.”",
+   "indicii": [
+    {
+     "unealta": "stetoscop",
+     "text": "Respirația Sofiei e normală acum; s-a liniștit imediat ce a terminat de înghițit."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "De ce a rămas Sofia fără aer cât timp a înghițit?",
+   "variante": {
+    "A": "diafragma s-a rupt",
+    "B": "epiglota a rămas deschisă",
+    "C": "esofagul a apăsat pe plămâni",
+    "D": "centrul deglutiției inhibă centrul respirator din bulb, oprind respirația",
+    "E": "sucul a intrat în trahee"
+   },
+   "corecte": [
+    "D"
+   ],
+   "explicatie_muffy": "În timpul deglutiției centrul deglutiției inhibă centrul respirator din bulb, în orice punct al ciclului respirator, ca alimentele să nu ajungă în trahee.",
+   "pagina": 76,
+   "pachet": 5
+  },
+  {
+   "id": "bio06-014",
+   "subtema": "Deglutiția",
+   "tip": "grupat",
+   "dificultate": 3,
+   "format": "dosarul_pacientului",
+   "pacient": "Domnul Paul, 63 de ani, grădinar",
+   "plangere": "„Am stat la pat o săptămână și am mâncat culcat. Mi-era frică să nu-mi rămână mâncarea în gât.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Domnul Paul spune că mâncarea a coborât fără probleme, chiar și culcat."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "De ce a coborât mâncarea în stomacul domnului Paul, deși stătea culcat?",
+   "afirmatii": {
+    "1": "peristaltismul primar, pornit de înghițire, e coordonat vagal",
+    "2": "unda de relaxare vine după contracție",
+    "3": "alimentele rămase în esofag declanșează peristaltismul secundar, coordonat de sistemul nervos enteric",
+    "4": "mâncarea coboară doar datorită gravitației"
    },
    "afirmatii_corecte": [
     1,
@@ -323,226 +509,7 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Saliva protejează mucoasa (răcește și diluează), are lizozim bactericid și ajută gustul. Saliva nu digeră proteinele, ea începe doar digestia amidonului.",
-   "pagina": 75,
-   "pachet": 6
-  },
-  {
-   "id": "bio06-009",
-   "subtema": "Digestia bucală",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "alege_investigatia",
-   "pacient": "Fratele",
-   "plangere": "„Pâinea mi se face dulce în gură dacă o țin mult. Mama zice că am stricat ceva la dinți.”",
-   "indicii": [],
-   "investigatii": [
-    {
-     "unealta": "lupa",
-     "text": "Dinții și limba Fratelui arată normal.",
-     "util": false
-    },
-    {
-     "unealta": "laborator",
-     "text": "Testul cu iod pe pâinea mestecată mult: culoarea albastră dispare treptat.",
-     "util": true
-    },
-    {
-     "unealta": "analize",
-     "text": "Glicemia Fratelui e normală.",
-     "util": false
-    }
-   ],
-   "document": null,
-   "enunt": "Ce se petrece în gura Fratelui de devine dulce pâinea?",
-   "variante": {
-    "A": "lipaza salivară digeră amidonul",
-    "B": "pepsina transformă amidonul în glucoză",
-    "C": "lizozimul descompune amidonul",
-    "D": "amilaza salivară hidrolizează amidonul preparat în trepte, până la maltoză",
-    "E": "saliva conține zahăr"
-   },
-   "corecte": [
-    "D"
-   ],
-   "explicatie_muffy": "Amilaza salivară scindează amidonul fiert în dextrine și apoi în maltoză, care are gust dulce. Enzima se inactivează în stomac, din cauza pH-ului acid.",
-   "pagina": 75,
-   "pachet": 2
-  },
-  {
-   "id": "bio06-010",
-   "subtema": "Digestia bucală",
-   "tip": "simplu",
-   "dificultate": 3,
-   "format": "pune_in_ordine",
-   "pacient": "Fratele",
-   "plangere": "„Am ținut pâinea în gură un minut și s-a făcut dulce, dar după ce am înghițit-o parcă «s-a oprit» ceva.”",
-   "indicii": [
-    {
-     "unealta": "laborator",
-     "text": "Testul cu iod: albastrul se pierde treptat în gură; în sucul gastric acid, enzima din salivă nu mai lucrează."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Etape: 1 – amilaza salivară este inactivată în stomac de pH-ul scăzut; 2 – amidonul preparat din pâine ajunge în gură; 3 – amilaza salivară îl hidrolizează în trepte până la maltoză; 4 – bolul este înghițit. În ce ordine se petrec, pentru pâinea Fratelui?",
-   "variante": {
-    "A": "2 – 4 – 3 – 1",
-    "B": "2 – 3 – 1 – 4",
-    "C": "3 – 2 – 4 – 1",
-    "D": "1 – 2 – 3 – 4",
-    "E": "2 – 3 – 4 – 1"
-   },
-   "corecte": [
-    "E"
-   ],
-   "explicatie_muffy": "Saliva începe digestia amidonului: amilaza salivară hidrolizează amidonul preparat în trepte, până la maltoză. După înghițire, enzima este inactivată de pH-ul scăzut din stomac.",
-   "pagina": 75,
-   "pachet": 6
-  },
-  {
-   "id": "bio06-011",
-   "subtema": "Digestia bucală",
-   "tip": "simplu",
-   "dificultate": 3,
-   "format": "laboratorul",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un pacient se plânge că i se strică dinții și i se inflamează gura des. Mi-a adus o probă de salivă.”",
-   "indicii": [
-    {
-     "unealta": "laborator",
-     "text": "Proba are 99,5% apă și 0,5% reziduu uscat; se caută substanțele organice normale."
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Pacientul spune că are gura des uscată și ia medicamente care îi scad saliva."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce substanțe organice ar trebui să găsească Ana într-o salivă normală?",
-   "variante": {
-    "A": "tripsina, lipaza și amilaza pancreatică",
-    "B": "lactaza și peptidazele",
-    "C": "amilaza salivară, mucina și lizozimul",
-    "D": "sărurile biliare și pigmenții biliari",
-    "E": "pepsina, HCl și factorul intrinsec"
-   },
-   "corecte": [
-    "C"
-   ],
-   "explicatie_muffy": "Saliva are 99,5% apă și 0,5% reziduu uscat, din care substanțele organice principale sunt amilaza salivară, mucina și lizozimul. Pepsina și HCl sunt din sucul gastric, iar tripsina din sucul pancreatic.",
-   "pagina": 75,
-   "pachet": 5
-  },
-  {
-   "id": "bio06-012",
-   "subtema": "Deglutiția",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "pune_in_ordine",
-   "pacient": "Mama",
-   "plangere": "„Am înghițit o pastilă mare și am simțit-o cum coboară încet, ca un nod, până în piept.”",
-   "indicii": [
-    {
-     "unealta": "intrebare",
-     "text": "Mama spune că a împins-o cu limba, apoi „a plecat singură”."
-    },
-    {
-     "unealta": "stetoscop",
-     "text": "Respirația e normală; nu a ajuns nimic în căile respiratorii."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Etape: 1 – timpul esofagian, cu peristaltism; 2 – timpul bucal, voluntar; 3 – timpul faringian, automat, de 1–2 secunde. În ce ordine se petrec timpii înghițirii pastilei?",
-   "variante": {
-    "A": "1 – 3 – 2",
-    "B": "3 – 2 – 1",
-    "C": "2 – 1 – 3",
-    "D": "2 – 3 – 1",
-    "E": "3 – 1 – 2"
-   },
-   "corecte": [
-    "D"
-   ],
-   "explicatie_muffy": "Mama împinge voluntar pastila spre faringe (timpul bucal), apoi timpul faringian se desfășoară automat, iar esofagul o duce prin peristaltism spre stomac.",
-   "pagina": 76,
-   "pachet": 5
-  },
-  {
-   "id": "bio06-013",
-   "subtema": "Deglutiția",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "intrebarea_pacientului",
-   "pacient": "Sofia, 8 ani",
-   "plangere": "„Am încercat să beau un pahar de suc dintr-o suflare și am rămas fără aer. Am crezut că mă sufoc.”",
-   "indicii": [
-    {
-     "unealta": "intrebare",
-     "text": "Afli că a înghițit de multe ori la rând, fără pauză."
-    },
-    {
-     "unealta": "stetoscop",
-     "text": "Plămânii se aud curați; respirația a revenit la normal."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "De ce a rămas Sofia fără aer cât timp a înghițit?",
-   "variante": {
-    "A": "traheea se închide definitiv",
-    "B": "centrul deglutiției inhibă centrul respirator bulbar, oprind respirația în orice punct al ciclului",
-    "C": "respirația nu are legătură cu înghițitul",
-    "D": "se oprește doar expirația, niciodată inspirația",
-    "E": "respirația se accelerează în timpul înghițirii"
-   },
-   "corecte": [
-    "B"
-   ],
-   "explicatie_muffy": "În timpul deglutiției centrul deglutiției inhibă centrul respirator din bulb, ca alimentele să nu ajungă în trahee.",
-   "pagina": 76,
-   "pachet": 5
-  },
-  {
-   "id": "bio06-014",
-   "subtema": "Deglutiția",
-   "tip": "grupat",
-   "dificultate": 3,
-   "format": "muffy_a_gresit",
-   "pacient": "Domnul Paul, 63 de ani, grădinar",
-   "plangere": "„Am fost bolnav, am stat la pat o săptămână și am mâncat culcat. Mi-era frică să nu-mi rămână mâncarea în gât.”",
-   "indicii": [
-    {
-     "unealta": "intrebare",
-     "text": "Domnul Paul spune că mâncarea a coborât de fiecare dată, deși stătea întins."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Muffy explică: „Esofagul împinge mâncarea prin peristaltism. Peristaltismul primar e pornit de înghițire și e coordonat vagal. Dacă rămâne mâncare în esofag, apare peristaltismul secundar, coordonat de sistemul nervos enteric. Unda de relaxare vine după contracție.” Ce afirmații CORECTE îi explică domnului Paul de ce mâncarea a coborât?",
-   "afirmatii": {
-    "1": "unda de relaxare vine după contracție",
-    "2": "peristaltismul primar e coordonat vagal",
-    "3": "mâncarea coboară doar datorită gravitației",
-    "4": "alimentele rămase în esofag declanșează peristaltismul secundar, coordonat de sistemul nervos enteric"
-   },
-   "afirmatii_corecte": [
-    2,
-    4
-   ],
-   "variante": {
-    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
-    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
-    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
-    "D": "dacă numai soluția 4 este corectă",
-    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
-   },
-   "corecte": [
-    "C"
-   ],
-   "explicatie_muffy": "Unda de relaxare merge înaintea contracției și pregătește stomacul. Fiindcă esofagul împinge activ, mâncarea coboară chiar și culcat.",
+   "explicatie_muffy": "Esofagul împinge activ mâncarea: peristaltismul primar e coordonat vagal, iar ce rămâne declanșează peristaltismul secundar, enteric. Unda de relaxare merge înaintea contracției și pregătește stomacul.",
    "pagina": 76,
    "pachet": 6
   },
@@ -556,26 +523,22 @@
    "plangere": "„După o masă mare și când mă aplec, simt cum îmi urcă ceva acru și fierbinte în gât.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Afli că senzația apare după mese mari, mai ales când se apleacă sau se culcă imediat."
-    },
-    {
      "unealta": "lupa",
-     "text": "Gâtul e ușor roșu; în rest, nimic deosebit."
+     "text": "Domnul Vasile arată arsura în spatele sternului, care urcă spre gât."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce structură ar trebui, în mod normal, să împiedice urcarea conținutului din stomac al domnului Vasile?",
+   "enunt": "Ce structură ar trebui, în mod normal, să împiedice urcarea conținutului din stomacul domnului Vasile?",
    "variante": {
-    "A": "musculatura circulară îngroșată din ultimii 2–5 cm ai esofagului, care funcționează ca un sfincter",
-    "B": "valva ileocecală",
-    "C": "sfincterul Oddi",
-    "D": "epiglota",
-    "E": "sfincterul piloric"
+    "A": "sfincterul Oddi",
+    "B": "epiglota",
+    "C": "pilorul",
+    "D": "valva ileocecală",
+    "E": "musculatura circulară îngroșată din ultimii 2–5 cm ai esofagului, care funcționează ca un sfincter"
    },
    "corecte": [
-    "A"
+    "E"
    ],
    "explicatie_muffy": "Capătul inferior al esofagului are musculatura circulară îngroșată pe 2–5 cm, cu contracție tonică. Ea previne refluxul conținutului gastric în esofag.",
    "pagina": 76,
@@ -592,19 +555,19 @@
    "indicii": [],
    "investigatii": [
     {
-     "unealta": "intrebare",
-     "text": "Mama spune că a mâncat sarmale, friptură și cozonac.",
+     "unealta": "microscop",
+     "text": "Frotiul de sânge al Mamei e normal.",
      "util": false
     },
     {
      "unealta": "lupa",
-     "text": "Pielea abdomenului e normală.",
-     "util": false
+     "text": "Abdomenul de sus e plin, dar moale; se aud zgomote de amestec.",
+     "util": true
     },
     {
-     "unealta": "stetoscop",
-     "text": "Se aud zgomote ritmice în partea de sus a abdomenului, ca o frământare.",
-     "util": true
+     "unealta": "analize",
+     "text": "Glicemia Mamei e ușor crescută după masă.",
+     "util": false
     }
    ],
    "document": null,
@@ -613,7 +576,7 @@
     "1": "stochează alimentele, relaxându-se receptiv",
     "2": "le amestecă cu secrețiile gastrice",
     "3": "le evacuează treptat în duoden, ca chim gastric",
-    "4": "digeră celuloza din salate"
+    "4": "digeră celuloza din salată"
    },
    "afirmatii_corecte": [
     1,
@@ -630,7 +593,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Stomacul stochează alimentele, le amestecă prin peristaltism și retropulsie și le trimite treptat în duoden. Grăsimile se absorb în intestin, iar celuloza nu se digeră.",
+   "explicatie_muffy": "Stomacul stochează alimentele, le amestecă prin peristaltism și retropulsie și le trimite treptat în duoden. Celuloza nu se digeră.",
    "pagina": 77,
    "pachet": 2
   },
@@ -639,57 +602,49 @@
    "subtema": "Digestia gastrică",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "consultatie_rapida",
+   "format": "dosarul_pacientului",
    "pacient": "Radu, 42 de ani, zidar",
    "plangere": "„După prânz simt cum mi se «frământă» mâncarea în stomac și mă incomodează la lucru.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Afli că mâncarea pare să meargă înainte și înapoi, nu doar în jos."
-    },
-    {
-     "unealta": "stetoscop",
-     "text": "Se aud zgomote ritmice în epigastru."
+     "text": "Radu spune că senzația vine în valuri, ca și cum mâncarea s-ar duce și s-ar întoarce."
     }
    ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce mișcare a stomacului simte Radu?",
    "variante": {
-    "A": "contracțiile segmentare ale intestinului subțire",
-    "B": "haustrațiile",
-    "C": "peristaltismul secundar al esofagului",
-    "D": "mișcările în masă ale colonului",
-    "E": "retropulsia: chimul e împins spre pilorul închis și se întoarce"
+    "A": "peristaltismul esofagian",
+    "B": "contracțiile segmentare ale intestinului",
+    "C": "deglutiția",
+    "D": "retropulsia: conținutul e împins spre pilorul închis și se întoarce",
+    "E": "mișcările în masă ale colonului"
    },
    "corecte": [
-    "E"
+    "D"
    ],
    "explicatie_muffy": "Când conținutul gastric e împins spre pilorul închis, se întoarce: aceasta e retropulsia, care amestecă bine alimentele cu sucul gastric.",
    "pagina": 77,
-   "pachet": 3
+   "pachet": 4
   },
   {
    "id": "bio06-018",
    "subtema": "Digestia gastrică",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "dosarul_pacientului",
-   "pacient": "Bunicul Petre, 75 de ani",
-   "plangere": "„Am anemie și mi-au făcut o biopsie din fundul stomacului ca să vadă dacă de acolo e problema.”",
+   "format": "laboratorul",
+   "pacient": "Doamna Viorica, 59 de ani, vânzătoare",
+   "plangere": "„Sunt palidă și obosită și mi-au făcut o biopsie din partea de sus a stomacului.”",
    "indicii": [
     {
-     "unealta": "analize",
-     "text": "Rezultatul biopsiei: fundul gastric, glande oxintice normale."
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Bunicul spune că medicul l-a întrebat dacă absoarbe bine vitamina B12."
+     "unealta": "microscop",
+     "text": "Proba din fundul stomacului arată glandele obișnuite pentru acea zonă, dar mai puține."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce pot secreta celulele din proba bunicului Petre?",
+   "enunt": "Ce secretă în mod normal glandele din proba doamnei Viorica?",
    "afirmatii": {
     "1": "HCl",
     "2": "factor intrinsec",
@@ -721,17 +676,13 @@
    "subtema": "Digestia gastrică",
    "tip": "grupat",
    "dificultate": 3,
-   "format": "consultatie_rapida",
-   "pacient": "Monica",
-   "plangere": "„Iau de un an pastile care opresc tot acidul din stomac. De atunci digerez greu carnea și am obosit, cu anemie.”",
+   "format": "dosarul_pacientului",
+   "pacient": "Monica, 34 de ani, contabilă",
+   "plangere": "„Iau de un an pastile care opresc tot acidul din stomac. De atunci digerez greu carnea și sunt anemică.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Monica spune că le ia din proprie inițiativă, fără control medical."
-    },
-    {
-     "unealta": "analize",
-     "text": "Fierul din sânge este scăzut."
+     "text": "Monica spune că a luat pastilele zilnic, fără pauză."
     }
    ],
    "investigatii": null,
@@ -766,33 +717,29 @@
    "subtema": "Digestia gastrică",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
+   "format": "dosarul_pacientului",
    "pacient": "Fratele",
-   "plangere": "„Am vărsat și a ieșit ceva foarte acru, care m-a ars în gât. Dacă stomacul are așa ceva înăuntru, de ce nu se arde singur?”",
+   "plangere": "„Am vărsat și a ieșit ceva foarte acru, care m-a ars în gât.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Fratele spune că nu are nicio durere de stomac, doar gâtul îl ustură după vomă."
-    },
-    {
-     "unealta": "lupa",
-     "text": "Mucoasa faringelui e roșie, iritată."
+     "text": "Fratele se miră că stomacul îl doare doar puțin, deși înăuntru e ceva atât de acru."
     }
    ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce protejează stomacul Fratelui de propriul suc gastric?",
    "variante": {
-    "A": "gelatinaza",
-    "B": "lipaza gastrică",
-    "C": "labfermentul",
-    "D": "mucusul, o glicoproteină cu rol de protecție mecanică și chimică",
-    "E": "factorul intrinsec"
+    "A": "amilaza salivară",
+    "B": "HCl",
+    "C": "mucusul, o glicoproteină cu rol de protecție mecanică și chimică",
+    "D": "bila",
+    "E": "pepsina"
    },
    "corecte": [
-    "D"
+    "C"
    ],
-   "explicatie_muffy": "Mucusul secretat de celulele mucoase acoperă mucoasa gastrică și o apără de HCl și pepsină.",
+   "explicatie_muffy": "Mucusul secretat de celulele mucoase acoperă mucoasa gastrică și o apără de HCl și pepsină. Gâtul nu are acest strat, de aceea l-a ars.",
    "pagina": 77,
    "pachet": 3
   },
@@ -802,28 +749,28 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "laboratorul",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un pacient digeră greu carnea. Am pus proteina cu pepsinogen la pH neutru și nu s-a întâmplat nimic. Apoi am adăugat HCl și a început digestia.”",
+   "pacient": "Doamna Viorica, 59 de ani, vânzătoare",
+   "plangere": "„Carnea îmi stă în stomac ore întregi, ca o piatră.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "La pH neutru: fără digestie; după HCl (pH în jur de 2): proteina începe să fie scindată."
+     "unealta": "analize",
+     "text": "Sucul gastric al doamnei Viorica are foarte puțin HCl; pepsinogenul e prezent."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "De ce a pornit digestia abia după ce Ana a adăugat HCl?",
+   "enunt": "De ce nu își digeră doamna Viorica proteinele din carne?",
    "variante": {
-    "A": "pepsinogenul e activ și fără HCl",
-    "B": "pepsinogenul e activat de HCl, iar pepsina lucrează în mediu acid (pH 1,8–3,5)",
-    "C": "HCl digeră singur proteinele, fără enzime",
-    "D": "pepsina e activă doar la pH neutru",
-    "E": "pepsina digeră lipidele"
+    "A": "pepsina lucrează doar în mediu neutru",
+    "B": "pepsinogenul e activat de bilă",
+    "C": "HCl distruge pepsina",
+    "D": "proteinele se digeră doar în gură",
+    "E": "pepsinogenul e activat de HCl, iar pepsina lucrează în mediu acid (pH 1,8–3,5)"
    },
    "corecte": [
-    "B"
+    "E"
    ],
-   "explicatie_muffy": "Pepsinogenul devine pepsină în contact cu HCl, iar pepsina lucrează doar în mediu acid.",
+   "explicatie_muffy": "Pepsinogenul devine pepsină în contact cu HCl, iar pepsina lucrează doar în mediu acid. Fără HCl, carnea rămâne nedigerată în stomac.",
    "pagina": 77,
    "pachet": 3
   },
@@ -832,33 +779,29 @@
    "subtema": "Digestia gastrică",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
-   "pacient": "Ioana, 35 de ani, profesoară de sport",
-   "plangere": "„Bebelușul meu de 3 luni varsă uneori lapte «brânzit», cu cocoloașe albe.”",
+   "format": "laboratorul",
+   "pacient": "Domnul Dorin, 45 de ani, avocat",
+   "plangere": "„Am arsuri foarte mari la stomac și ulcere care tot revin.”",
    "indicii": [
     {
-     "unealta": "lupa",
-     "text": "Bebelușul e vioi și crește normal; în vomă sunt cocoloașe albe de lapte închegat."
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Afli că bebelușul se hrănește numai cu lapte."
+     "unealta": "analize",
+     "text": "Gastrina din sânge e mult crescută."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce i s-a întâmplat laptelui în stomacul bebelușului Ioanei?",
+   "enunt": "Ce face gastrina în exces în stomacul domnului Dorin?",
    "variante": {
-    "A": "gelatinaza a digerat laptele",
-    "B": "amilaza salivară a închegat laptele",
-    "C": "labfermentul, prezent doar la sugar, a transformat cazeinogenul în paracazeinat de calciu, în prezența Ca2+",
-    "D": "pepsina a transformat lactoza în glucoză",
-    "E": "lipaza gastrică a coagulat laptele"
+    "A": "oprește complet secreția de HCl",
+    "B": "stimulează secreția de bilă din ficat",
+    "C": "neutralizează acidul",
+    "D": "stimulează secreția de HCl și forța contracțiilor stomacului",
+    "E": "inhibă pepsinogenul"
    },
    "corecte": [
-    "C"
+    "D"
    ],
-   "explicatie_muffy": "Labfermentul există doar la sugar și coagulează laptele: cazeinogenul solubil devine paracazeinat de calciu insolubil. De aceea laptele vomitat pare brânzit.",
+   "explicatie_muffy": "Acetilcolina și gastrina cresc secreția de HCl și forța contracțiilor stomacului, iar somatostatina o inhibă. Prea multă gastrină înseamnă prea mult acid.",
    "pagina": 77,
    "pachet": 2
   },
@@ -873,18 +816,18 @@
    "indicii": [],
    "investigatii": [
     {
-     "unealta": "intrebare",
-     "text": "Afli că nu mâncase nimic de dimineață.",
-     "util": true
-    },
-    {
-     "unealta": "lupa",
-     "text": "Domnul Paul e puțin roșu la față.",
+     "unealta": "microscop",
+     "text": "Frotiul de sânge al domnului Paul e normal.",
      "util": false
     },
     {
+     "unealta": "intrebare",
+     "text": "Domnul Paul spune că amețeala a venit în câteva minute, înainte să mănânce ceva.",
+     "util": true
+    },
+    {
      "unealta": "stetoscop",
-     "text": "Puls ușor crescut.",
+     "text": "Plămânii domnului Paul se aud curat.",
      "util": false
     }
    ],
@@ -892,13 +835,13 @@
    "enunt": "De ce a ajuns alcoolul atât de repede în sângele domnului Paul?",
    "variante": {
     "A": "alcoolul se absoarbe doar în colon",
-    "B": "factorul intrinsec transportă alcoolul",
-    "C": "vinul trece direct din gură în sânge",
-    "D": "stomacul absoarbe toate alimentele",
-    "E": "etanolul se absoarbe chiar din stomac, alături de apă și substanțele foarte liposolubile"
+    "B": "alcoolul e digerat de pepsină",
+    "C": "etanolul se absoarbe chiar din stomac, alături de apă și de substanțele foarte liposolubile",
+    "D": "stomacul absoarbe toate substanțele foarte repede",
+    "E": "alcoolul trece prin plămâni"
    },
    "corecte": [
-    "E"
+    "C"
    ],
    "explicatie_muffy": "Stomacul absoarbe puține substanțe: etanolul, apa, cele foarte liposolubile și foarte puțin Na, K, glucoză și aminoacizi. Pe stomacul gol alcoolul ajunge repede în sânge.",
    "pagina": 77,
@@ -909,102 +852,27 @@
    "subtema": "Digestia gastrică",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "muffy_a_gresit",
-   "pacient": "Fratele",
-   "plangere": "„Când miros sarmalele, simt cum mă «arde» stomacul de foame, chiar înainte să mănânc.”",
-   "indicii": [
-    {
-     "unealta": "intrebare",
-     "text": "Afli că arsura apare doar cât timp se gătește, la mirosul mâncării."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Muffy explică: „Secreția de HCl e stimulată de acetilcolină, eliberată de nervi, și de gastrină. Somatostatina ar frâna-o. Gastrina scade forța contracțiilor stomacului.” Ce afirmații CORECTE explică ce simte Fratele?",
-   "afirmatii": {
-    "1": "gastrina scade forța contracțiilor peristaltice gastrice",
-    "2": "gastrina stimulează secreția de HCl",
-    "3": "secreția de HCl nu poate fi frânată de nimic",
-    "4": "somatostatina inhibă secreția de HCl"
-   },
-   "afirmatii_corecte": [
-    2,
-    4
-   ],
-   "variante": {
-    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
-    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
-    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
-    "D": "dacă numai soluția 4 este corectă",
-    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
-   },
-   "corecte": [
-    "C"
-   ],
-   "explicatie_muffy": "Acetilcolina și gastrina cresc secreția de HCl și forța contracțiilor stomacului, iar somatostatina, eliberată de neuroni enterici, o inhibă.",
-   "pagina": 77,
-   "pachet": 4
-  },
-  {
-   "id": "bio06-025",
-   "subtema": "Intestinul subțire: motilitate și sucul pancreatic",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "consultatie_rapida",
-   "pacient": "Mihai, 30 de ani, maratonist",
-   "plangere": "„Am mâncat la prânz paste înainte de alergare și abia seara am simțit că se mișcă mâncarea în burta de jos.”",
-   "indicii": [
-    {
-     "unealta": "intrebare",
-     "text": "Afli că se referă la drumul prin intestinul subțire, după stomac."
-    },
-    {
-     "unealta": "stetoscop",
-     "text": "Zgomote intestinale normale."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Cam cât îi trebuie prânzului lui Mihai să ajungă de la pilor la valva ileocecală?",
-   "variante": {
-    "A": "1–2 secunde",
-    "B": "15 minute",
-    "C": "8–12 minute",
-    "D": "3–5 ore",
-    "E": "24 de ore"
-   },
-   "corecte": [
-    "D"
-   ],
-   "explicatie_muffy": "Undele peristaltice mută chimul cu 0,5–2 cm/s, deci de la pilor la valva ileocecală trec 3–5 ore.",
-   "pagina": 78,
-   "pachet": 2
-  },
-  {
-   "id": "bio06-026",
-   "subtema": "Intestinul subțire: motilitate și sucul pancreatic",
-   "tip": "grupat",
-   "dificultate": 2,
    "format": "dosarul_pacientului",
-   "pacient": "Domnul Paul, 63 de ani, grădinar",
-   "plangere": "„Am balonări după masă. Mi-au înregistrat mișcările intestinului și vreau să știu dacă e ceva în neregulă.”",
+   "pacient": "Fratele",
+   "plangere": "„Când miros sarmalele, mă arde stomacul de foame, chiar înainte să mănânc.”",
    "indicii": [
     {
-     "unealta": "analize",
-     "text": "Înregistrarea: contracții inelare, locale, care taie conținutul în bucăți de 8–12 ori pe minut; unde care avansează spre colon cu 0,5–2 cm/s, mai repede la început."
+     "unealta": "intrebare",
+     "text": "Fratele spune că arsura apare imediat ce simte mirosul din bucătărie."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce arată înregistrarea despre intestinul subțire al domnului Paul?",
+   "enunt": "Ce este adevărat despre secreția de HCl care îl arde pe Fratele?",
    "afirmatii": {
-    "1": "contracțiile segmentare amestecă chimul de 8–12 ori pe minut",
-    "2": "undele peristaltice merg cu 30 m/s",
-    "3": "undele peristaltice împing chimul spre colon",
-    "4": "contracțiile de amestec împing chimul înapoi în stomac"
+    "1": "gastrina stimulează secreția de HCl",
+    "2": "somatostatina inhibă secreția de HCl",
+    "3": "acetilcolina, eliberată de nervi, stimulează secreția de HCl",
+    "4": "gastrina scade forța contracțiilor stomacului"
    },
    "afirmatii_corecte": [
     1,
+    2,
     3
    ],
    "variante": {
@@ -1015,9 +883,82 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
+    "A"
+   ],
+   "explicatie_muffy": "Acetilcolina și gastrina cresc secreția de HCl și forța contracțiilor stomacului, iar somatostatina, eliberată de neuroni enterici, o inhibă.",
+   "pagina": 77,
+   "pachet": 5
+  },
+  {
+   "id": "bio06-025",
+   "subtema": "Intestinul subțire: motilitate și sucul pancreatic",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "consultatie_rapida",
+   "pacient": "Mihai, 30 de ani, maratonist",
+   "plangere": "„Am mâncat paste la prânz, înainte de alergare, și abia seara am simțit mâncarea mișcându-se în burta de jos.”",
+   "indicii": [
+    {
+     "unealta": "stetoscop",
+     "text": "Zgomote intestinale vii în dreapta jos, la patru ore după masa de prânz."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Cam cât îi trebuie prânzului lui Mihai să ajungă de la pilor la valva ileocecală?",
+   "variante": {
+    "A": "3–5 zile",
+    "B": "3–5 ore",
+    "C": "5 minute",
+    "D": "30 de minute",
+    "E": "24 de ore"
+   },
+   "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Rezultatul e normal: contracțiile segmentare amestecă chimul cu secrețiile, iar undele peristaltice îl împing încet spre colon.",
+   "explicatie_muffy": "Undele peristaltice mută chimul cu 0,5–2 cm/s, deci de la pilor la valva ileocecală trec 3–5 ore.",
+   "pagina": 78,
+   "pachet": 2
+  },
+  {
+   "id": "bio06-026",
+   "subtema": "Intestinul subțire: motilitate și sucul pancreatic",
+   "tip": "grupat",
+   "dificultate": 2,
+   "format": "laboratorul",
+   "pacient": "Domnul Paul, 63 de ani, grădinar",
+   "plangere": "„Am balonări după masă și mi-e teamă că intestinul nu lucrează bine.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Înregistrarea mișcărilor intestinului subțire arată contracții regulate."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Rezultatul domnului Paul e normal. Ce este adevărat despre intestinul lui subțire?",
+   "afirmatii": {
+    "1": "contracțiile segmentare amestecă chimul de 8–12 ori pe minut",
+    "2": "undele peristaltice împing chimul spre colon",
+    "3": "undele peristaltice mută chimul cu 0,5–2 cm/s",
+    "4": "contracțiile segmentare împing chimul înapoi spre stomac"
+   },
+   "afirmatii_corecte": [
+    1,
+    2,
+    3
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "A"
+   ],
+   "explicatie_muffy": "Contracțiile segmentare amestecă chimul cu secrețiile, iar undele peristaltice îl împing încet spre colon, cu 0,5–2 cm/s.",
    "pagina": 78,
    "pachet": 3
   },
@@ -1028,36 +969,36 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Doamna Rodica, 50 de ani, croitoreasă",
-   "plangere": "„Am luat de mai multe ori medicamente pentru stomac și m-am temut că acidul îmi ajunge în intestin. Dar n-am nicio problemă acolo.”",
+   "plangere": "„Am arsuri la stomac de ani de zile, dar intestinul nu mă doare deloc.”",
    "indicii": [],
    "investigatii": [
     {
-     "unealta": "intrebare",
-     "text": "Doamna Rodica spune că nu are arsuri și digeră bine.",
+     "unealta": "microscop",
+     "text": "Frotiul de sânge al doamnei Rodica e normal.",
      "util": false
     },
     {
      "unealta": "analize",
-     "text": "Sucul pancreatic recoltat are un pH alcalin, în jur de 8.",
+     "text": "Sucul din duoden are pH aproape neutru, deși vine foarte acid din stomac.",
      "util": true
     },
     {
-     "unealta": "lupa",
-     "text": "Doamna Rodica arată bine; abdomenul nu e umflat.",
+     "unealta": "stetoscop",
+     "text": "Inima doamnei Rodica bate regulat.",
      "util": false
     }
    ],
    "document": null,
    "enunt": "Ce neutralizează aciditatea chimului în intestinul doamnei Rodica?",
    "variante": {
-    "A": "bicarbonatul (HCO3-) secretat de celulele ductale ale pancreasului",
-    "B": "insulina",
-    "C": "lipaza pancreatică",
-    "D": "tripsina",
-    "E": "amilaza pancreatică"
+    "A": "pepsina",
+    "B": "lizozimul",
+    "C": "bicarbonatul (HCO3-) secretat de celulele ductale ale pancreasului",
+    "D": "HCl din duoden",
+    "E": "amilaza salivară"
    },
    "corecte": [
-    "A"
+    "C"
    ],
    "explicatie_muffy": "Celulele ductale ale pancreasului secretă zilnic 1 200–1 500 mL de suc bogat în HCO3-, care neutralizează aciditatea gastrică.",
    "pagina": 78,
@@ -1068,27 +1009,27 @@
    "subtema": "Intestinul subțire: motilitate și sucul pancreatic",
    "tip": "simplu",
    "dificultate": 3,
-   "format": "pune_in_ordine",
-   "pacient": "Fratele",
-   "plangere": "„Unchiul meu a avut o inflamație gravă a pancreasului; doctorul a zis că «pancreasul s-a digerat singur». Mie de ce nu mi se întâmplă?”",
+   "format": "laboratorul",
+   "pacient": "Domnul Gheorghe, 61 de ani, bucătar",
+   "plangere": "„Am o durere groaznică în capul pieptului, care merge ca o centură spre spate.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Fratele e sănătos; îl interesează cum se apără pancreasul în mod normal."
+     "unealta": "analize",
+     "text": "Enzimele pancreatice din sânge sunt mult crescute; pancreasul e inflamat."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Etape: 1 – tripsina transformă chimotripsinogenul în chimotripsină; 2 – pancreasul secretă tripsinogen și chimotripsinogen inactive; 3 – în intestin, enterokinaza transformă tripsinogenul în tripsină. În ce ordine se activează enzimele, ca pancreasul Fratelui să fie protejat?",
+   "enunt": "În mod normal, pancreasul domnului Gheorghe nu se digeră singur. Ce îl protejează?",
    "variante": {
-    "A": "2 – 1 – 3",
-    "B": "3 – 2 – 1",
-    "C": "3 – 1 – 2",
-    "D": "2 – 3 – 1",
-    "E": "1 – 2 – 3"
+    "A": "bila neutralizează proteazele în pancreas",
+    "B": "proteazele pleacă din pancreas inactive și sunt activate abia în intestin, unde enterokinaza activează tripsinogenul",
+    "C": "pancreasul nu produce proteaze",
+    "D": "HCl distruge proteazele",
+    "E": "proteazele nu digeră proteinele pancreasului"
    },
    "corecte": [
-    "D"
+    "B"
    ],
    "explicatie_muffy": "Proteazele pleacă din pancreas inactive, împreună cu inhibitorul tripsinei. Abia în intestin enterokinaza activează tripsinogenul, iar tripsina activează chimotripsinogenul.",
    "pagina": 78,
@@ -1099,27 +1040,23 @@
    "subtema": "Intestinul subțire: motilitate și sucul pancreatic",
    "tip": "grupat",
    "dificultate": 3,
-   "format": "muffy_a_gresit",
+   "format": "dosarul_pacientului",
    "pacient": "Mihai, 30 de ani, maratonist",
    "plangere": "„După cartofi cu multă salată de varză am balonare, iar în scaun văd bucăți de varză nedigerată.”",
    "indicii": [
     {
-     "unealta": "lupa",
-     "text": "Abdomenul e ușor balonat, moale, nedureros."
-    },
-    {
      "unealta": "intrebare",
-     "text": "Afli că bucățile de cartof nu apar în scaun, doar cele de varză."
+     "text": "Mihai spune că restul mesei pare digerat."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy spune: „Amilaza pancreatică, secretată activă, digeră amidonul din cartofi. Ea digeră și celuloza din varză. Lipazele pancreatice sunt și ele secretate active.” Ce afirmații sunt CORECTE pentru masa lui Mihai?",
+   "enunt": "Ce este adevărat despre ce s-a întâmplat cu masa lui Mihai?",
    "afirmatii": {
     "1": "amilaza pancreatică se secretă activă",
     "2": "amidonul din cartofi e hidrolizat de amilaza pancreatică până la dizaharide",
     "3": "celuloza din varză rămâne nedigerată",
-    "4": "amilaza pancreatică digeră celuloza din varză"
+    "4": "amilaza pancreatică digeră și celuloza"
    },
    "afirmatii_corecte": [
     1,
@@ -1147,126 +1084,119 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Fratele",
-   "plangere": "„Am mâncat icre de pește și m-am speriat: am citit că au mult ADN. Îmi rămâne în corp?”",
+   "plangere": "„Am mâncat mult caviar de Crăciun și am citit că are mult ADN. Mi-e frică să nu-mi rămână în corp.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Fratele e sănătos și digeră bine."
+     "unealta": "lupa",
+     "text": "Fratele arată bine; abdomenul e moale și nu doare la apăsare."
     }
    ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce enzime pancreatice digeră acizii nucleici din mâncarea Fratelui?",
    "variante": {
-    "A": "lipazele",
-    "B": "peptidazele",
-    "C": "amilazele",
-    "D": "dizaharidazele",
-    "E": "nucleazele"
+    "A": "amilazele",
+    "B": "lizozimul",
+    "C": "lipazele",
+    "D": "nucleazele",
+    "E": "peptidazele"
    },
    "corecte": [
-    "E"
+    "D"
    ],
    "explicatie_muffy": "Acinii pancreatici produc peptidaze (proteine), lipaze (lipide), amilaze (glucide) și nucleaze (acizi nucleici).",
    "pagina": 78,
-   "pachet": 5
+   "pachet": 6
   },
   {
    "id": "bio06-031",
    "subtema": "Secreția biliară",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
-   "pacient": "Mama",
-   "plangere": "„O colegă și-a scos vezica biliară și acum nu mai îndrăznește să mănânce nimic gras. Și pe mine mă înțeapă uneori sub coaste după friptură.”",
+   "format": "laboratorul",
+   "pacient": "Doamna Viorica, 59 de ani, vânzătoare",
+   "plangere": "„Mă înțeapă sub coastele din dreapta după friptură, iar medicul vrea să-mi scoată vezica biliară. Mai pot mânca gras după?”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Ecografia Mamei: vezica biliară și ficatul arată normal."
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Colega Mamei a fost operată acum o lună și se simte bine."
+     "text": "Ecografie: vezica biliară e plină de pietre; ficatul e normal."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce îi poate spune Mama colegei despre bila ei după operație?",
+   "enunt": "Ce se întâmplă cu bila doamnei Viorica dacă i se scoate vezica biliară?",
    "variante": {
-    "A": "nu, bila se formează doar în vezica biliară",
-    "B": "bila se formează în duoden",
-    "C": "bila se formează doar în timpul meselor, în stomac",
-    "D": "bila se formează în pancreas, deci nu contează",
-    "E": "bila ar fi produsă în continuare de ficat; vezica biliară doar o depozitează între mese"
+    "A": "bila va fi produsă de stomac",
+    "B": "grăsimile nu se vor mai digera deloc",
+    "C": "bila va fi produsă de pancreas",
+    "D": "bila nu se mai produce deloc",
+    "E": "ficatul o produce în continuare; vezica biliară doar o depozitează între mese"
    },
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Bila e produsă continuu de ficat, 250–1 100 mL/zi; vezica biliară doar o depozitează între mese și o eliberează la digestie.",
+   "explicatie_muffy": "Bila e produsă continuu de ficat, 250–1 100 mL/zi; vezica biliară doar o depozitează între mese și o eliberează la digestie. Fără vezică, bila curge direct în duoden.",
    "pagina": 78,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio06-032",
    "subtema": "Secreția biliară",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "pune_in_ordine",
-   "pacient": "Monica",
-   "plangere": "„După o friptură grasă simt o durere surdă sub coastele din dreapta, cam la o jumătate de oră după masă.”",
+   "format": "consultatie_rapida",
+   "pacient": "Monica, 34 de ani, contabilă",
+   "plangere": "„După o friptură grasă simt o durere surdă sub coastele din dreapta, la o jumătate de oră după masă.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Monica spune că după mâncăruri slabe nu o doare."
-    },
-    {
      "unealta": "lupa",
-     "text": "Abdomenul e moale; durerea e în hipocondrul drept."
+     "text": "Apăsarea sub coastele din dreapta e dureroasă la inspir."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Etape: 1 – vezica biliară se contractă și sfincterul Oddi se relaxează; 2 – grăsimile digerate parțial ajung în duoden; 3 – mucoasa duodenală eliberează colecistokinină; 4 – bila ajunge în duoden. Ce se întâmplă, în ordine, după friptura Monicăi?",
+   "enunt": "Grăsimile ajunse în duoden pornesc contracția vezicii biliare a Monicăi. Ce hormon o contractă?",
    "variante": {
-    "A": "1 – 2 – 3 – 4",
-    "B": "2 – 3 – 1 – 4",
-    "C": "2 – 1 – 3 – 4",
-    "D": "2 – 3 – 4 – 1",
-    "E": "3 – 2 – 1 – 4"
+    "A": "adrenalina",
+    "B": "somatostatina",
+    "C": "gastrina, eliberată de stomac",
+    "D": "insulina",
+    "E": "colecistokinina, eliberată de mucoasa duodenală"
    },
    "corecte": [
-    "B"
+    "E"
    ],
    "explicatie_muffy": "Grăsimile din duoden stimulează eliberarea colecistokininei, care contractă vezica biliară și relaxează sfincterul Oddi, iar bila curge în duoden.",
    "pagina": 78,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio06-033",
    "subtema": "Secreția biliară",
    "tip": "grupat",
    "dificultate": 3,
-   "format": "dosarul_pacientului",
-   "pacient": "Doamna Elena, 68 de ani, pensionară",
-   "plangere": "„Digerez greu grăsimile și medicul mi-a analizat bila. Pe buletin scrie că lipsesc enzimele; cred că laboratorul a greșit.”",
+   "format": "laboratorul",
+   "pacient": "Domnul Mircea, 66 de ani, pescar",
+   "plangere": "„Digerez greu grăsimile și mi-au analizat bila. Pe buletin scrie că nu are enzime; cred că laboratorul a greșit.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Bila: acizi și săruri biliare, bilirubină și biliverdină, lecitină, colesterol, electroliți, apă."
+     "text": "Bila conține apă, săruri biliare, pigmenți biliari și colesterol; enzime: absente."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce afirmații despre buletinul doamnei Elena sunt corecte?",
+   "enunt": "Ce este adevărat despre buletinul domnului Mircea?",
    "afirmatii": {
-    "1": "bila ar trebui să conțină amilază și lipază biliară",
-    "2": "nu e o greșeală: bila nu conține enzime digestive",
-    "3": "pigmenții biliari provin din colesterol",
-    "4": "acizii biliari sunt sintetizați în hepatocite din colesterol"
+    "1": "nu e o greșeală: bila nu conține enzime digestive",
+    "2": "acizii biliari sunt sintetizați în hepatocite din colesterol",
+    "3": "pigmenții biliari provin din hemoglobină",
+    "4": "bila conține lipază"
    },
    "afirmatii_corecte": [
+    1,
     2,
-    4
+    3
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -1276,7 +1206,7 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "C"
+    "A"
    ],
    "explicatie_muffy": "Buletinul e normal: bila nu are enzime, dar sărurile ei ajută lipaza pancreatică. Pigmenții vin din hemoglobină, acizii biliari din colesterol.",
    "pagina": 78,
@@ -1287,31 +1217,28 @@
    "subtema": "Secreția biliară",
    "tip": "grupat",
    "dificultate": 3,
-   "format": "muffy_a_gresit",
+   "format": "laboratorul",
    "pacient": "Doamna Elena, 68 de ani, pensionară",
-   "plangere": "„Am o piatră care îmi blochează drumul bilei. De atunci scaunele sunt deschise la culoare și lucioase, grase.”",
+   "plangere": "„Am o piatră care îmi blochează drumul bilei. De atunci scaunele sunt deschise la culoare, lucioase și grase.”",
    "indicii": [
     {
-     "unealta": "lupa",
-     "text": "Scaunul e decolorat și are aspect gras."
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Afli că doamna Elena mănâncă la fel ca înainte."
+     "unealta": "analize",
+     "text": "În scaun e multă grăsime nedigerată."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy spune: „Fără săruri biliare grăsimile nu mai sunt emulsionate. S-ar pierde prin fecale 40% din lipidele mâncate. Sărurile biliare se reabsorb activ în duoden.” Ce afirmații sunt CORECTE pentru situația doamnei Elena?",
+   "enunt": "Ce este adevărat despre ce se întâmplă cu grăsimile doamnei Elena?",
    "afirmatii": {
-    "1": "sărurile biliare se reabsorb activ în duoden",
-    "2": "grăsimile n-ar mai fi emulsionate bine de sărurile biliare",
-    "3": "grăsimile s-ar absorbi mai bine",
-    "4": "s-ar pierde prin fecale în jur de 40% din lipidele ingerate"
+    "1": "nu mai sunt emulsionate bine de sărurile biliare",
+    "2": "se pierd prin fecale în jur de 40% din lipidele mâncate",
+    "3": "în mod normal, sărurile biliare se reabsorb în ileon și revin la ficat prin vena portă",
+    "4": "în mod normal, sărurile biliare se reabsorb activ în duoden"
    },
    "afirmatii_corecte": [
+    1,
     2,
-    4
+    3
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -1321,11 +1248,11 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "C"
+    "A"
    ],
    "explicatie_muffy": "Sărurile biliare emulsionează lipidele și ajută la absorbția lor; fără ele se pierd 40% din lipide. În mod normal ele se reabsorb activ în ileon, nu în duoden, și se întorc la ficat prin vena portă.",
    "pagina": 78,
-   "pachet": 6
+   "pachet": 5
   },
   {
    "id": "bio06-035",
@@ -1333,28 +1260,28 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "laboratorul",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un pacient nu are bilă în intestin și elimină grăsimea nedigerată. Am pus ulei în două eprubete, una cu apă și una cu bilă, și le-am agitat.”",
+   "pacient": "Domnul Costel, 55 de ani, tâmplar",
+   "plangere": "„Am scaune grase, care plutesc, de când mi s-a blocat drumul bilei.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "În eprubeta cu bilă, picăturile fine de ulei rămân amestecate mult timp; în cea cu apă, uleiul se adună repede deasupra."
+     "unealta": "analize",
+     "text": "În duoden nu ajunge bilă; enzimele pancreatice sunt normale."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce a demonstrat Ana?",
+   "enunt": "Ce face bila, care îi lipsește domnului Costel, cu grăsimile?",
    "variante": {
-    "A": "bila emulsionează grăsimile în picături fine, stabile, fără a le digera chimic",
-    "B": "uleiul se dizolvă în apă fără bilă",
-    "C": "bila digeră grăsimile cu enzime proprii",
-    "D": "bila transformă grăsimile în glucoză",
-    "E": "bila neutralizează acidul din ulei"
+    "A": "le transformă în glucoză",
+    "B": "le emulsionează în picături fine, stabile, fără a le digera chimic",
+    "C": "le neutralizează aciditatea",
+    "D": "le digeră chimic cu lipaza ei",
+    "E": "le absoarbe în sânge"
    },
    "corecte": [
-    "A"
+    "B"
    ],
-   "explicatie_muffy": "Sărurile biliare scad tensiunea superficială a grăsimilor, iar emulsia devine stabilă. E o acțiune fizică, fără enzime.",
+   "explicatie_muffy": "Sărurile biliare scad tensiunea superficială a grăsimilor, iar emulsia devine stabilă. E o acțiune fizică, fără enzime, care ajută lipaza pancreatică să lucreze.",
    "pagina": 79,
    "pachet": 4
   },
@@ -1363,35 +1290,31 @@
    "subtema": "Secreția intestinală și acțiunea enzimelor",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "consultatie_rapida",
+   "format": "dosarul_pacientului",
    "pacient": "Ioana, 35 de ani, profesoară de sport",
    "plangere": "„Ori de câte ori beau lapte am balonare și gaze, după o oră.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Afli că se simte așa doar după lapte, nu și după pâine sau fructe."
-    },
-    {
-     "unealta": "lupa",
-     "text": "Abdomenul e balonat, dar moale."
+     "text": "Ioana spune că brânza veche și iaurtul nu îi fac rău."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce enzimă trebuie să descompună zahărul din laptele Ioanei și ce produși rezultă?",
+   "enunt": "Ce enzimă trebuie să descompună zahărul din laptele Ioanei și ce rezultă?",
    "variante": {
-    "A": "maltaza, care o descompune în două molecule de glucoză",
-    "B": "amilaza salivară, care o descompune în maltoză",
-    "C": "zaharaza, care o descompune în glucoză și fructoză",
+    "A": "lipaza, care descompune lactoza",
+    "B": "pepsina, care descompune lactoza",
+    "C": "zaharaza, care descompune zaharoza în glucoză și fructoză",
     "D": "lactaza, care descompune lactoza în glucoză și galactoză",
-    "E": "pepsina, care o descompune în aminoacizi"
+    "E": "maltaza, care dă doar glucoză"
    },
    "corecte": [
     "D"
    ],
    "explicatie_muffy": "Lactoza din lapte e descompusă de lactază, enzimă de pe marginea în perie a enterocitelor, în glucoză și galactoză.",
    "pagina": 79,
-   "pachet": 5
+   "pachet": 4
   },
   {
    "id": "bio06-037",
@@ -1400,29 +1323,25 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Domnul Vasile, 58 de ani, șofer de autobuz",
-   "plangere": "„Am făcut arsuri la stomac ani de zile și medicul se mira că duodenul meu e totuși întreg.”",
+   "plangere": "„Am arsuri la stomac de ani de zile, iar la endoscopie duodenul era totuși întreg.”",
    "indicii": [
     {
-     "unealta": "analize",
-     "text": "Biopsie din duoden: mucoasă intactă; glandele din submucoasă secretă un lichid vâscos."
-    },
-    {
      "unealta": "intrebare",
-     "text": "Domnul Vasile spune că acidul i-a ajuns des în duoden."
+     "text": "Domnul Vasile spune că acidul îi urcă des în gât, dar nu l-a durut niciodată intestinul."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce l-a ajutat pe domnul Vasile să-și protejeze duodenul de HCl?",
+   "enunt": "Ce i-a protejat domnului Vasile duodenul de HCl?",
    "variante": {
-    "A": "tripsinogenul secretat de glandele Brunner",
-    "B": "grăsimile absorbite de glandele Brunner",
-    "C": "bila produsă de glandele Brunner",
-    "D": "mucusul secretat de glandele Brunner, care apără mucoasa de HCl",
-    "E": "gastrina secretată de glandele Brunner"
+    "A": "bila, care conține enzime",
+    "B": "pepsina",
+    "C": "mucusul secretat de glandele Brunner, care apără mucoasa de HCl",
+    "D": "amilaza salivară",
+    "E": "lipaza pancreatică"
    },
    "corecte": [
-    "D"
+    "C"
    ],
    "explicatie_muffy": "Glandele Brunner din duoden și criptele Lieberkühn secretă mucus, care protejează mucoasa intestinală de agresiunea HCl.",
    "pagina": 79,
@@ -1433,27 +1352,23 @@
    "subtema": "Secreția intestinală și acțiunea enzimelor",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "laboratorul",
+   "format": "dosarul_pacientului",
    "pacient": "Sofia, 8 ani",
-   "plangere": "„Am mâncat jumătate de tort și m-a durut burta. Mama zice că «tot zahărul ăla merge în sânge».”",
+   "plangere": "„Am mâncat jumătate de tort și acum mă doare burta.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Afli că tortul era făcut cu zahăr obișnuit, nu cu lapte."
-    },
-    {
-     "unealta": "analize",
-     "text": "Glicemia, măsurată după tort, este crescută."
+     "text": "Sofia spune că tortul era foarte dulce, cu mult zahăr."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce molecule ajung să fie absorbite din zahărul din tortul Sofiei?",
+   "enunt": "Ce molecule se absorb din zahărul din tortul Sofiei?",
    "variante": {
-    "A": "glucoză și galactoză",
-    "B": "două molecule de glucoză",
-    "C": "acizi grași și glicerol",
-    "D": "maltoză",
+    "A": "maltoză",
+    "B": "amidon",
+    "C": "doar glucoză",
+    "D": "glucoză și galactoză",
     "E": "glucoză și fructoză"
    },
    "corecte": [
@@ -1468,26 +1383,27 @@
    "subtema": "Secreția intestinală și acțiunea enzimelor",
    "tip": "grupat",
    "dificultate": 3,
-   "format": "muffy_a_gresit",
+   "format": "dosarul_pacientului",
    "pacient": "Fratele",
-   "plangere": "„Am mâncat un sandviș cu pâine, șuncă și unt și am avut arsuri; vreau să știu unde se digeră fiecare, ca să știu ce să evit.”",
+   "plangere": "„Am mâncat un sandviș mare cu pâine, șuncă și unt și am avut arsuri.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Afli că arsurile apar la stomac, imediat după masă."
+     "text": "Fratele spune că a mâncat sandvișul în cinci minute, aproape nemestecat."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy spune: „Amidonul din pâine începe să fie digerat în gură. Proteinele din șuncă încep în stomac, cu pepsina. Grăsimile din unt sunt digerate în intestin de tripsină.” Ce afirmații sunt CORECTE pentru sandvișul Fratelui?",
+   "enunt": "Ce este adevărat despre digestia sandvișului Fratelui?",
    "afirmatii": {
-    "1": "proteinele din șuncă încep să fie digerate în stomac de pepsină, care digeră 20–30% din ele",
-    "2": "tripsina digeră grăsimile din unt",
+    "1": "amidonul din pâine începe să fie digerat în gură",
+    "2": "proteinele din șuncă încep să fie digerate în stomac de pepsină, care digeră 20–30% din ele",
     "3": "lipaza gastrică poate hidroliza grăsimile deja emulsionate",
-    "4": "bila conține enzime care digeră untul"
+    "4": "grăsimile din unt sunt digerate în intestin de tripsină"
    },
    "afirmatii_corecte": [
     1,
+    2,
     3
    ],
    "variante": {
@@ -1498,38 +1414,34 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "B"
+    "A"
    ],
    "explicatie_muffy": "Tripsina e o enzimă pentru proteine; grăsimile din unt sunt digerate de lipaze, după emulsionarea cu săruri biliare. Bila nu are enzime.",
    "pagina": 80,
-   "pachet": 4
+   "pachet": 5
   },
   {
    "id": "bio06-040",
    "subtema": "Absorbția intestinală",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
-   "pacient": "Fratele",
-   "plangere": "„Unui vecin i-au scos o bucată lungă de intestin subțire. Acum slăbește, deși mănâncă mult.”",
+   "format": "dosarul_pacientului",
+   "pacient": "Domnul Mircea, 66 de ani, pescar",
+   "plangere": "„Mi-au scos o bucată lungă de intestin subțire după o operație. Acum slăbesc, deși mănânc mult.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Fratele spune că stomacul vecinului e întreg, doar intestinul e mai scurt."
-    },
-    {
-     "unealta": "analize",
-     "text": "Vecinul are lipsă de mai mulți nutrienți în sânge."
+     "text": "Domnul Mircea spune că are des diaree după mese."
     }
    ],
    "investigatii": null,
    "document": null,
    "enunt": "De ce contează atât de mult intestinul subțire pentru absorbție?",
    "afirmatii": {
-    "1": "suprafața foarte mare de contact a mucoasei",
-    "2": "peretele foarte subțire pe care îl străbat moleculele",
-    "3": "rețeaua bogată de vase a vilozităților",
-    "4": "mișcările contractile ale vilozităților"
+    "1": "mucoasa are o suprafață foarte mare de contact",
+    "2": "peretele pe care îl străbat moleculele e foarte subțire",
+    "3": "vilozitățile au o rețea bogată de vase",
+    "4": "vilozitățile au mișcări contractile"
    },
    "afirmatii_corecte": [
     1,
@@ -1547,9 +1459,9 @@
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Intestinul subțire e construit pentru absorbție: suprafață mare, perete subțire, vilozități bogat vascularizate care se și contractă.",
+   "explicatie_muffy": "Intestinul subțire e construit pentru absorbție: suprafață mare, perete subțire, vilozități bogat vascularizate care se și contractă. Cu mai puțin intestin, absorbția scade.",
    "pagina": 80,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio06-041",
@@ -1558,38 +1470,38 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Mihai, 30 de ani, maratonist",
-   "plangere": "„La cursă am băut băuturi cu glucoză. Doar când le bei cu puțină sare ajută. Cum vine asta?”",
+   "plangere": "„La cursă, băuturile cu glucoză m-au ajutat doar când aveau și puțină sare.”",
    "indicii": [],
    "investigatii": [
     {
-     "unealta": "analize",
-     "text": "Glicemia crește la 20 de minute după băutură.",
+     "unealta": "microscop",
+     "text": "Frotiul de sânge al lui Mihai e normal.",
      "util": false
     },
     {
      "unealta": "intrebare",
-     "text": "Afli că pe etichetă scrie: glucoză și clorură de sodiu.",
+     "text": "Mihai spune că apa doar cu zahăr îi dădea balonare și nu-l învioram, iar cea cu sare și zahăr l-a pus pe picioare.",
      "util": true
     },
     {
      "unealta": "stetoscop",
-     "text": "Puls de sportiv, 54 de bătăi pe minut.",
+     "text": "Plămânii lui Mihai se aud curat.",
      "util": false
     }
    ],
    "document": null,
    "enunt": "Cum intră glucoza din băutura lui Mihai în celulele intestinului?",
    "variante": {
-    "A": "printr-un transport activ Na-dependent",
-    "B": "doar prin pinocitoză",
-    "C": "prin osmoză",
-    "D": "în chilomicroni, pe cale limfatică",
-    "E": "prin difuziune simplă"
+    "A": "prin osmoză",
+    "B": "prin pinocitoză",
+    "C": "doar prin difuziune facilitată, fără sodiu",
+    "D": "printr-un transport activ Na-dependent",
+    "E": "prin difuziune simplă prin lipide"
    },
    "corecte": [
-    "A"
+    "D"
    ],
-   "explicatie_muffy": "Glucoza și galactoza intră în enterocite prin transport activ Na-dependent, fructoza prin difuziune facilitată. Apoi trec în capilare.",
+   "explicatie_muffy": "Glucoza și galactoza intră în enterocite prin transport activ Na-dependent, iar fructoza prin difuziune facilitată. Apoi trec în capilare.",
    "pagina": 80,
    "pachet": 5
   },
@@ -1598,68 +1510,60 @@
    "subtema": "Absorbția intestinală",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "consultatie_rapida",
+   "format": "laboratorul",
    "pacient": "Doamna Rodica, 50 de ani, croitoreasă",
    "plangere": "„Mănânc multe legume crude și văd bucăți de salată nedigerate în scaun. Mi-e teamă că am o problemă.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Afli că mănâncă multe salate și legume crude."
-    },
-    {
-     "unealta": "lupa",
-     "text": "Abdomenul e moale, nedureros; doamna Rodica e bine hrănită."
+     "unealta": "microscop",
+     "text": "În proba de scaun se văd doar fibre vegetale; restul mâncării e digerat."
     }
    ],
    "investigatii": null,
    "document": null,
    "enunt": "De ce nu digeră doamna Rodica fibrele din legume?",
    "variante": {
-    "A": "celuloza se absoarbe direct în stomac",
-    "B": "celuloza e digerată de bilă",
+    "A": "bila digeră celuloza, iar ea nu are bilă",
+    "B": "pancreasul ei nu mai produce amilază",
     "C": "în tubul digestiv uman nu există enzime pentru celuloză",
-    "D": "celuloza e distrusă de HCl în stomac",
-    "E": "celuloza e un lipid"
+    "D": "stomacul ei nu mai produce HCl",
+    "E": "intestinul ei nu mai absoarbe nimic"
    },
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Omul nu are enzime pentru celuloză, deci fibrele rămân nedigerate. Ele ajută însă tranzitul și previn constipația.",
+   "explicatie_muffy": "Omul nu are enzime pentru celuloză, deci fibrele rămân nedigerate. Ele ajută însă tranzitul și previn constipația. E normal.",
    "pagina": 80,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio06-043",
    "subtema": "Absorbția intestinală",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "laboratorul",
+   "format": "dosarul_pacientului",
    "pacient": "Mihai, 30 de ani, maratonist",
    "plangere": "„Am slăbit și obosesc la antrenamente. Cântăresc 60 kg și mănânc foarte puțină carne și ouă.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Afli că mănâncă în special paste și fructe."
-    },
-    {
-     "unealta": "laborator",
-     "text": "Manualul dă un necesar de 0,5–0,7 g proteine/kg corp pe zi."
+     "text": "Mihai spune că mănâncă zilnic cam 15 g de proteine."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "De câte proteine pe zi are nevoie Mihai, după manual?",
+   "enunt": "De câte proteine pe zi are nevoie Mihai, ca minim, la 0,5–0,7 g pe kilogram?",
    "variante": {
     "A": "60–70 g",
-    "B": "0,5–0,7 g",
-    "C": "3–4,2 g",
-    "D": "30–42 g",
+    "B": "30–42 g",
+    "C": "15 g",
+    "D": "6–7 g",
     "E": "300–420 g"
    },
    "corecte": [
-    "D"
+    "B"
    ],
-   "explicatie_muffy": "60 × 0,5 = 30 g și 60 × 0,7 = 42 g. Proteinele se absorb ca aminoacizi, di- și tripeptide, prin transport activ Na-dependent.",
+   "explicatie_muffy": "60 × 0,5 = 30 g și 60 × 0,7 = 42 g, deci Mihai mănâncă prea puține proteine. Ele se absorb ca aminoacizi, di- și tripeptide, prin transport activ Na-dependent.",
    "pagina": 81,
    "pachet": 3
   },
@@ -1668,27 +1572,23 @@
    "subtema": "Absorbția intestinală",
    "tip": "grupat",
    "dificultate": 3,
-   "format": "dosarul_pacientului",
-   "pacient": "Andrei, 24 de ani, vânzător de fructe",
-   "plangere": "„Am mâncat cartofi prăjiți și după o oră am văzut, la analize, sângele ca laptele, tulbure.”",
+   "format": "laboratorul",
+   "pacient": "Andrei, 24 de ani, curier",
+   "plangere": "„Am mâncat cartofi prăjiți și după o oră mi-au luat sânge. Era tulbure, ca laptele.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Plasma recoltată după masa grasă e tulbure, lăptoasă; după 6 ore redevine clară."
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Andrei spune că a mâncat o porție mare de cartofi prăjiți."
+     "text": "Plasma lui Andrei e lăptoasă după masă; dimineața, pe nemâncate, e limpede."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce afirmații descriu corect drumul grăsimilor din cartofii lui Andrei?",
+   "enunt": "Ce este adevărat despre drumul grăsimilor din cartofii lui Andrei?",
    "afirmatii": {
     "1": "grăsimile se absorb prin difuziune pasivă",
     "2": "în enterocit se formează chilomicroni, care trec în chiliferul central",
     "3": "grăsimile pleacă pe cale limfatică, nu direct prin vena portă",
-    "4": "grăsimile se absorb prin transport activ Na-dependent"
+    "4": "grăsimile se absorb ca glucoză, prin transport activ"
    },
    "afirmatii_corecte": [
     1,
@@ -1705,7 +1605,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Lipidele se absorb pasiv, ajutate de sărurile biliare, și pleacă prin limfă. Aminoacizii și monozaharidele merg prin vena portă la ficat.",
+   "explicatie_muffy": "Lipidele se absorb pasiv, ajutate de sărurile biliare, și pleacă prin limfă, sub formă de chilomicroni, care ajung apoi în sânge și îl fac lăptos. Aminoacizii și monozaharidele merg prin vena portă la ficat.",
    "pagina": 81,
    "pachet": 6
   },
@@ -1714,29 +1614,29 @@
    "subtema": "Absorbția intestinală",
    "tip": "simplu",
    "dificultate": 3,
-   "format": "pune_in_ordine",
-   "pacient": "Monica",
-   "plangere": "„Mi-au făcut o operație în abdomen și mi-a curs din tubul de dren un lichid alb ca laptele după ce am mâncat pâine cu unt.”",
+   "format": "laboratorul",
+   "pacient": "Monica, 34 de ani, contabilă",
+   "plangere": "„După o operație în abdomen, din tubul de dren mi-a curs un lichid alb ca laptele după ce am mâncat pâine cu unt.”",
    "indicii": [
     {
-     "unealta": "lupa",
-     "text": "Lichidul din tub e alb, lăptos, mai ales după mesele cu grăsimi."
+     "unealta": "analize",
+     "text": "Lichidul din dren conține multă grăsime, sub formă de particule mici."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Etape: 1 – acizii grași și monogliceridele intră în micelii mixte; 2 – sărurile biliare emulsionează grăsimea; 3 – în enterocit se formează chilomicroni, care trec în limfă; 4 – lipaza hidrolizează trigliceridele. În ce ordine se petrec etapele pentru untul Monicăi?",
+   "enunt": "Pe ce cale au plecat grăsimile din intestinul Monicăi, de au ajuns în lichidul alb?",
    "variante": {
-    "A": "2 – 4 – 3 – 1",
-    "B": "2 – 4 – 1 – 3",
-    "C": "1 – 2 – 4 – 3",
-    "D": "2 – 1 – 4 – 3",
-    "E": "4 – 2 – 1 – 3"
+    "A": "direct prin vena portă, ca glucoza",
+    "B": "pe cale limfatică, sub formă de chilomicroni formați în enterocite",
+    "C": "prin colon, nedigerate",
+    "D": "prin vasele de sânge ale stomacului",
+    "E": "prin bilă"
    },
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Grăsimea e emulsionată, apoi hidrolizată de lipază; produșii intră în micelii, se absorb, iar enterocitul formează chilomicroni care pleacă prin limfă.",
+   "explicatie_muffy": "Grăsimea e emulsionată de sărurile biliare, hidrolizată de lipază, iar produșii intră în micelii și se absorb. Enterocitul formează chilomicroni, care pleacă prin limfă; de aceea limfa devine albă ca laptele după o masă grasă.",
    "pagina": 81,
    "pachet": 6
   },
@@ -1745,24 +1645,20 @@
    "subtema": "Absorbția intestinală",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "muffy_a_gresit",
-   "pacient": "Bunicul Petre, 75 de ani",
-   "plangere": "„Am oasele fragile și ies rar din casă. Medicul mi-a zis că am nevoie de vitamina D ca să-mi rețin calciul.”",
+   "format": "dosarul_pacientului",
+   "pacient": "Domnul Petre, 75 de ani, pensionar",
+   "plangere": "„Am oasele fragile și ies rar din casă. Mi s-a recomandat vitamina D.”",
    "indicii": [
     {
-     "unealta": "analize",
-     "text": "Calciul și vitamina D din sânge sunt scăzute."
-    },
-    {
      "unealta": "intrebare",
-     "text": "Bunicul spune că mănâncă aproape fără grăsimi, de frica colesterolului."
+     "text": "Domnul Petre spune că mănâncă foarte puțin gras."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy spune: „Calciul se absoarbe cu un transportor activat de vitamina D. Vitaminele A, D, K, E se absorb împreună cu grăsimile. Fierul se absoarbe mai ușor ca Fe3+. Vitamina C scade absorbția fierului.” Ce afirmații sunt CORECTE pentru bunicul Petre?",
+   "enunt": "Ce este adevărat despre absorbția din intestinul domnului Petre?",
    "afirmatii": {
-    "1": "fierul se absoarbe mai ușor sub formă de Fe3+",
+    "1": "fierul se absoarbe mai ușor ca Fe3+",
     "2": "calciul se absoarbe cu ajutorul unui transportor activat de vitamina D",
     "3": "vitamina C scade absorbția fierului",
     "4": "vitamina D, fiind liposolubilă, se absoarbe împreună cu lipidele, în micelii"
@@ -1781,7 +1677,7 @@
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Fe2+ se absoarbe mai ușor decât Fe3+, iar vitamina C stimulează absorbția fierului. Vitaminele liposolubile se absorb în intestinul subțire, cu micelii.",
+   "explicatie_muffy": "Calciul are nevoie de un transportor activat de vitamina D, iar vitaminele liposolubile (A, D, E, K) se absorb cu grăsimile, în micelii. Fe2+ se absoarbe mai ușor decât Fe3+, iar vitamina C stimulează absorbția fierului.",
    "pagina": 81,
    "pachet": 2
   },
@@ -1790,35 +1686,31 @@
    "subtema": "Absorbția intestinală",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
+   "format": "consultatie_rapida",
    "pacient": "Fratele",
    "plangere": "„Am mâncat chipsuri foarte sărate și apoi am avut diaree apoasă și o sete îngrozitoare.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Afli că a mâncat o pungă mare de chipsuri, aproape fără să bea apă."
-    },
-    {
      "unealta": "lupa",
-     "text": "Buzele sunt uscate, limba la fel."
+     "text": "Fratele are buzele uscate; lângă el e o pungă mare de chipsuri, goală."
     }
    ],
    "investigatii": null,
    "document": null,
    "enunt": "Cum se mișcă apa în intestinul subțire al Fratelui?",
    "variante": {
-    "A": "împotriva gradientului osmotic",
-    "B": "activ, consumând ATP, indiferent de sare",
-    "C": "doar în stomac",
+    "A": "activ, cu consum de ATP",
+    "B": "doar prin pompe de apă",
+    "C": "doar spre stomac",
     "D": "pasiv, izoosmotic, după gradientul osmotic creat de electroliți și nutrimente",
-    "E": "doar prin chilomicroni"
+    "E": "apa nu trece prin peretele intestinal"
    },
    "corecte": [
     "D"
    ],
    "explicatie_muffy": "Sodiul se absoarbe activ, clorul îl urmează pasiv, iar apa merge după ele, pasiv. Apa urmează mereu gradientul osmotic.",
    "pagina": 81,
-   "pachet": 3
+   "pachet": 4
   },
   {
    "id": "bio06-048",
@@ -1830,26 +1722,22 @@
    "plangere": "„Am scaune moi, apoase, de câteva zile, și mă simt slăbit.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Afli că mâncarea trece prin intestin mult mai repede decât de obicei."
-    },
-    {
      "unealta": "lupa",
-     "text": "Mucoasa bucală e ușor uscată."
+     "text": "Limba e uscată, iar abdomenul e zgomotos, dar nu dureros."
     }
    ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce funcție a colonului domnului Vasile nu se face bine dacă scaunele sunt prea moi?",
    "variante": {
-    "A": "absorbția apei și a electroliților, în jumătatea proximală a colonului",
-    "B": "secreția de pepsină",
-    "C": "secreția de bilă",
-    "D": "depozitarea materiilor fecale, în jumătatea proximală",
-    "E": "digestia proteinelor"
+    "A": "secreția de bilă",
+    "B": "digestia proteinelor",
+    "C": "digestia amidonului",
+    "D": "secreția de HCl",
+    "E": "absorbția apei și a electroliților, în jumătatea proximală a colonului"
    },
    "corecte": [
-    "A"
+    "E"
    ],
    "explicatie_muffy": "Jumătatea proximală a colonului absoarbe apa și electroliții, iar cea distală depozitează materiile fecale. Când apa nu se absoarbe, scaunele rămân moi.",
    "pagina": 81,
@@ -1860,29 +1748,29 @@
    "subtema": "Intestinul gros și defecația",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "dosarul_pacientului",
-   "pacient": "Doamna Elena, 68 de ani, pensionară",
-   "plangere": "„Am diaree și medicul mi-a spus să număr cât lichid pierd pe zi prin scaun. Nu știu ce e normal.”",
+   "format": "laboratorul",
+   "pacient": "Doamna Lucia, 71 de ani, pensionară",
+   "plangere": "„Am diaree de trei zile și pierd mult lichid prin scaun.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Bilanțul medicului: chim intrat în colon 1 500 mL/zi; acum se pierd prin scaun aproape 1 000 mL/zi."
+     "text": "Scaunul strâns în 24 de ore: aproape un litru, apos."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce volum se pierde normal prin fecale?",
+   "enunt": "Cât lichid se pierde, în mod normal, prin fecale într-o zi?",
    "variante": {
-    "A": "10 mL",
+    "A": "800–1 500 mL",
     "B": "80–200 mL",
-    "C": "800 mL",
-    "D": "2–3 L",
-    "E": "1 000–1 500 mL"
+    "C": "2–3 L",
+    "D": "10 mL",
+    "E": "1 500 mL"
    },
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Din 1 500 mL de chim care intră în colon, doar 80–200 mL se pierd prin fecale. Colonul poate absorbi cel mult 2–3 L de apă pe zi.",
+   "explicatie_muffy": "Din circa 1 500 mL de chim care intră în colon, doar 80–200 mL se pierd prin fecale. Colonul poate absorbi cel mult 2–3 L de apă pe zi, deci un litru pe zi e mult prea mult.",
    "pagina": 81,
    "pachet": 2
   },
@@ -1891,68 +1779,60 @@
    "subtema": "Intestinul gros și defecația",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
+   "format": "dosarul_pacientului",
    "pacient": "Mama",
    "plangere": "„Imediat după micul dejun trebuie să fug la toaletă și am întârziat de trei ori la serviciu.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Afli că se întâmplă de obicei în prima oră după masa de dimineață."
-    },
-    {
-     "unealta": "stetoscop",
-     "text": "Zgomote intestinale normale."
+     "text": "Mama spune că restul zilei nu are probleme."
     }
    ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce mișcări ale colonului Mamei apar mai ales după micul dejun?",
    "variante": {
-    "A": "haustrațiile de amestec",
-    "B": "contracțiile segmentare de 8–12 pe minut",
-    "C": "retropulsia",
-    "D": "peristaltismul esofagian secundar",
-    "E": "mișcările în masă, un peristaltism modificat"
+    "A": "contracțiile segmentare ale stomacului",
+    "B": "deglutiția",
+    "C": "mișcările în masă, un peristaltism modificat",
+    "D": "haustrațiile esofagului",
+    "E": "retropulsia"
    },
    "corecte": [
-    "E"
+    "C"
    ],
    "explicatie_muffy": "Mișcările în masă apar de câteva ori pe zi, mai ales în prima oră după micul dejun, durează cam 15 minute și împing fecalele spre rect.",
    "pagina": 82,
-   "pachet": 4
+   "pachet": 3
   },
   {
    "id": "bio06-051",
    "subtema": "Intestinul gros și defecația",
    "tip": "simplu",
    "dificultate": 3,
-   "format": "muffy_a_gresit",
+   "format": "laboratorul",
    "pacient": "Domnul Paul, 63 de ani, grădinar",
-   "plangere": "„Am diaree de o săptămână și analizele arată că mi-a scăzut potasiul. Mi-e teamă că e o boală de rinichi.”",
+   "plangere": "„Am diaree de o săptămână și analizele arată că mi-a scăzut potasiul. Mi-e teamă că am o boală de rinichi.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Potasiul din sânge e ușor scăzut; rinichii funcționează normal."
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Afli că pierde zilnic mult lichid prin scaun."
+     "text": "Potasiul din sânge e scăzut; funcția rinichilor e normală."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy spune: „Potasiul n-are legătură cu colonul: colonul doar absoarbe potasiu și nu e controlat de niciun hormon.” Ce îi spui CORECT domnului Paul?",
+   "enunt": "De ce i-a scăzut potasiul domnului Paul în diaree?",
    "variante": {
-    "A": "colonul absoarbe potasiul și secretă sodiul",
-    "B": "colonul absoarbe peste 10 L de apă pe zi",
-    "C": "procesul e controlat de insulină",
-    "D": "e normal: colonul absoarbe sodiul și clorul rămase și secretă potasiu, sub controlul aldosteronului",
-    "E": "colonul nu are nicio legătură cu electroliții"
+    "A": "stomacul secretă potasiu",
+    "B": "potasiul se pierde prin salivă",
+    "C": "colonul doar absoarbe potasiu",
+    "D": "colonul secretă potasiu, sub controlul aldosteronului, iar diareea îl pierde",
+    "E": "rinichii lui nu mai rețin potasiu"
    },
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "Colonul absoarbe cea mai mare parte a sodiului și clorului rămase și secretă potasiu, procese controlate de aldosteron.",
+   "explicatie_muffy": "Colonul absoarbe cea mai mare parte a sodiului și clorului rămase și secretă potasiu, procese controlate de aldosteron. În diaree, mai mult potasiu se pierde prin scaun.",
    "pagina": 82,
    "pachet": 5
   },
@@ -1961,27 +1841,27 @@
    "subtema": "Intestinul gros și defecația",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "pune_in_ordine",
+   "format": "dosarul_pacientului",
    "pacient": "Sofia, 8 ani",
-   "plangere": "„La școală simt că trebuie să merg la baie, dar mai pot aștepta până la pauză. Uneori mă doare burta dacă aștept mult.”",
+   "plangere": "„Simt des că trebuie să merg la baie, dar nu pot pleca imediat și mă țin. Dacă aștept mult, mă doare burta.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Sofia spune că poate „ține” voit câteva minute."
+     "text": "Sofia spune că poate „ține” până la pauză, fără accidente."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Etape: 1 – se relaxează sfincterele anale, iar cel extern, striat, e sub controlul Sofiei; 2 – mișcările în masă împing fecalele în rect, apărând dorința de defecație; 3 – se contractă musculatura netedă a colonului distal și a rectului. În ce ordine se petrece defecația la Sofia?",
+   "enunt": "De ce poate Sofia să amâne mersul la toaletă până la pauză?",
    "variante": {
-    "A": "2 – 1 – 3",
-    "B": "3 – 2 – 1",
-    "C": "1 – 2 – 3",
-    "D": "3 – 1 – 2",
-    "E": "2 – 3 – 1"
+    "A": "mișcările în masă se opresc la comandă",
+    "B": "rectul nu se contractă niciodată",
+    "C": "colonul absoarbe fecalele",
+    "D": "sfincterul anal extern are fibre striate și e sub controlul ei voluntar",
+    "E": "sfincterul anal intern e controlat voluntar"
    },
    "corecte": [
-    "E"
+    "D"
    ],
    "explicatie_muffy": "Fecalele ajung în rect, apare dorința, se contractă colonul distal și rectul, apoi se relaxează sfincterele. Sfincterul extern are fibre striate, de aceea Sofia poate aștepta voluntar.",
    "pagina": 82,
@@ -1994,27 +1874,27 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un pacient are scaune mici, fragmentate, ca niște bile. Pe radiografia cu substanță de contrast, colonul arată ciudat.”",
+   "plangere": "„Am scaune mici, fragmentate, ca niște bile, și balonare.”",
    "indicii": [
     {
-     "unealta": "microscop",
-     "text": "Peretele colonului are proeminențe ca niște saci, separate de contracții inelare."
+     "unealta": "analize",
+     "text": "Radiografie cu substanță de contrast: peretele colonului are o serie de saci care ies în afară."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce vede Ana pe colon?",
+   "enunt": "Ce sunt sacii de pe peretele colonului Anei?",
    "variante": {
-    "A": "haustre, formate prin contracțiile combinate ale musculaturii circulare și longitudinale",
-    "B": "plici gastrice",
-    "C": "cripte Lieberkühn",
-    "D": "glande Brunner",
-    "E": "vilozități intestinale"
+    "A": "pietre în colon",
+    "B": "diverticuli ai stomacului",
+    "C": "haustre, formate prin contracțiile combinate ale musculaturii circulare și longitudinale",
+    "D": "vilozități",
+    "E": "glande Brunner"
    },
    "corecte": [
-    "A"
+    "C"
    ],
-   "explicatie_muffy": "Haustrațiile sunt mișcări de amestec ale colonului: zonele nestimulate ale peretelui ies în afară ca niște saci (haustre).",
+   "explicatie_muffy": "Haustrațiile sunt mișcări de amestec ale colonului: zonele nestimulate ale peretelui ies în afară ca niște saci (haustre). Sunt normale.",
    "pagina": 81,
    "pachet": 4
   },
@@ -2029,21 +1909,17 @@
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Pe un molar se vede o eroziune a smalțului."
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Sofia spune că pe partea dureroasă abia îi curge salivă."
+     "text": "Gingia din jurul măselei e roșie; saliva e groasă și puțină."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce rol are saliva Sofiei în gură?",
+   "enunt": "Ce roluri are saliva Sofiei în gură?",
    "afirmatii": {
     "1": "protejează mucoasa bucală, răcind alimentele fierbinți și diluând HCl sau bila regurgitate",
     "2": "începe digestia amidonului preparat",
     "3": "lubrifiază alimentele și ușurează deglutiția",
-    "4": "digeră proteinele, cu ajutorul lizozimului"
+    "4": "digeră proteinele prin lizozim"
    },
    "afirmatii_corecte": [
     1,
@@ -2075,32 +1951,32 @@
    "indicii": [],
    "investigatii": [
     {
-     "unealta": "termometru",
-     "text": "37,8 °C: febra arată o inflamație, dar nu și unde.",
+     "unealta": "microscop",
+     "text": "Frotiul de sânge al lui Luca arată puține leucocite în plus.",
      "util": false
     },
     {
      "unealta": "lupa",
-     "text": "Mucoasa din fundul gurii, în spatele vălului palatin, este roșie; durerea apare la fiecare înghițitură.",
+     "text": "Gâtul e roșu; durerea apare exact în momentul în care mâncarea trece automat din gură spre esofag.",
      "util": true
     },
     {
      "unealta": "stetoscop",
-     "text": "Plămânii se aud curați.",
+     "text": "Plămânii lui Luca se aud curat.",
      "util": false
     }
    ],
    "document": null,
-   "enunt": "Ce se întâmplă în timpul faringian al deglutiției, care îl doare pe Luca?",
+   "enunt": "Ce se întâmplă în timpul faringian al înghițirii, care îl doare pe Luca?",
    "variante": {
-    "A": "peristaltismul primar coboară bolul prin esofag",
-    "B": "contracții faringiene automate, inițiate din trunchiul cerebral, împing bolul spre esofag și împiedică pătrunderea lui în trahee",
-    "C": "stomacul se relaxează receptiv",
-    "D": "bolul este împins voluntar de limbă spre faringe",
-    "E": "respirația continuă normal în tot acest timp"
+    "A": "peristaltism esofagian lent",
+    "B": "mișcări în masă",
+    "C": "contracții voluntare ale limbii",
+    "D": "retropulsie",
+    "E": "contracții faringiene automate, pornite din trunchiul cerebral, împing bolul spre esofag și îl țin departe de trahee"
    },
    "corecte": [
-    "B"
+    "E"
    ],
    "explicatie_muffy": "Bolul stimulează ariile receptoare de la intrarea în faringe, iar trunchiul cerebral declanșează contracții automate: alimentele merg spre esofag, nu în trahee. Procesul durează 1–2 secunde, iar centrul deglutiției oprește respirația.",
    "pagina": 76,
@@ -2112,32 +1988,28 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "dosarul_pacientului",
-   "pacient": "Monica",
+   "pacient": "Monica, 34 de ani, contabilă",
    "plangere": "„Am avut febră și diaree apoasă după o salată de la un fast-food. Merg la toaletă de zece ori pe zi.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Monica îți arată fișa: „Inflamație intestinală infecțioasă; pierderi mari prin scaun.”"
-    },
-    {
-     "unealta": "lupa",
-     "text": "Buze uscate, ochi ușor înfundați."
+     "text": "Monica spune că a mâncat salata acum două zile."
     }
    ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce rol al intestinului gros nu mai funcționează bine la Monica?",
    "variante": {
-    "A": "digestia celulozei cu enzime proprii",
-    "B": "secreția de bilă",
-    "C": "absorbția apei, a sodiului și a clorului rămase din chim",
-    "D": "digestia proteinelor cu pepsină",
-    "E": "absorbția majorității grăsimilor"
+    "A": "digestia proteinelor",
+    "B": "absorbția apei, a sodiului și a clorului rămase din chim",
+    "C": "producerea bilei",
+    "D": "digestia celulozei",
+    "E": "secreția de HCl"
    },
    "corecte": [
-    "C"
+    "B"
    ],
-   "explicatie_muffy": "Intestinul gros absoarbe sodiul și clorul rămase și, odată cu ele, apa, și secretă potasiu, sub controlul aldosteronului. Când e inflamat, apa nu mai e absorbită și apare diareea. Celuloza nu este digerată, pentru că nu avem enzime pentru ea.",
+   "explicatie_muffy": "Intestinul gros absoarbe sodiul și clorul rămase și, odată cu ele, apa, și secretă potasiu, sub controlul aldosteronului. Când e inflamat, apa nu mai e absorbită și apare diareea.",
    "pagina": 82,
    "pachet": 4
   },
@@ -2146,64 +2018,71 @@
    "subtema": "Noțiuni de igienă și patologie",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "consultatie_rapida",
-   "pacient": "Mama",
-   "plangere": "„Mi-am făcut o ecografie de control și doctorul a văzut ceva «ca niște pietricele» în vezica biliară. Acum mă doare după mâncare grasă.”",
+   "format": "laboratorul",
+   "pacient": "Doamna Carmen, 38 de ani, farmacistă",
+   "plangere": "„Mă doare sub coastele din dreapta după mâncare grasă, de câteva luni.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Ecografia arată calculi în vezica biliară; ficatul este normal."
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Durerea apare la o jumătate de oră după mesele grase."
+     "text": "Ecografie: câteva pietricele în vezica biliară; ficatul e normal."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce rol are în mod normal vezica biliară a Mamei?",
+   "enunt": "Ce rol are, în mod normal, vezica biliară a doamnei Carmen?",
    "variante": {
-    "A": "secretă enzime care digeră grăsimile",
-    "B": "depozitează bila produsă de ficat și o golește în duoden când musculatura ei se contractă și sfincterul Oddi se relaxează",
-    "C": "produce bila",
+    "A": "produce enzime pentru grăsimi",
+    "B": "produce bila",
+    "C": "depozitează bila produsă de ficat și o golește în duoden când se contractă, iar sfincterul Oddi se relaxează",
     "D": "absoarbe grăsimile",
-    "E": "secretă colecistokinină"
+    "E": "neutralizează acidul din stomac"
    },
    "corecte": [
-    "B"
+    "C"
    ],
-   "explicatie_muffy": "Bila e produsă de ficat, iar vezica biliară doar o depozitează. La masă, stimularea vagală și colecistokinina eliberată de mucoasa duodenală contractă vezica și relaxează sfincterul Oddi, iar bila ajunge în duoden.",
+   "explicatie_muffy": "Bila e produsă de ficat, iar vezica biliară doar o depozitează. La masă, stimularea vagală și colecistokinina contractă vezica și relaxează sfincterul Oddi, iar bila ajunge în duoden.",
    "pagina": 78,
    "pachet": 4
   },
   {
    "id": "bio06-058",
    "subtema": "Noțiuni de igienă și patologie",
-   "tip": "simplu",
+   "tip": "grupat",
    "dificultate": 3,
-   "format": "intrebarea_pacientului",
+   "format": "dosarul_pacientului",
    "pacient": "Domnul Paul, 63 de ani, grădinar",
-   "plangere": "„Un prieten bea mult de ani de zile și acum are dureri groaznice în burtă, iar medicul zice că i s-a inflamat pancreasul.”",
+   "plangere": "„Am băut mult la o nuntă și acum am dureri groaznice în burtă, care merg spre spate.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Domnul Paul spune că medicul a vorbit despre „enzime care se activează unde nu trebuie”."
+     "text": "Domnul Paul spune că durerea a început a doua zi după nuntă."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce îi spui corect domnului Paul despre enzimele pancreasului?",
+   "enunt": "Pancreasul domnului Paul e inflamat. Ce este adevărat despre enzimele lui?",
+   "afirmatii": {
+    "1": "tripsinogenul e activat în intestin de enterokinază",
+    "2": "amilaza pancreatică se secretă activă",
+    "3": "lipazele pancreatice se secretă active",
+    "4": "amilaza pancreatică digeră celuloza"
+   },
+   "afirmatii_corecte": [
+    1,
+    2,
+    3
+   ],
    "variante": {
-    "A": "amilaza pancreatică digeră și celuloza",
-    "B": "pancreasul secretă pepsină",
-    "C": "tripsina și chimotripsina sunt secretate inactive; tripsinogenul este activat de enterokinază",
-    "D": "toate enzimele pancreatice sunt secretate active, inclusiv tripsina",
-    "E": "enterokinaza este secretată de pancreas"
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "C"
+    "A"
    ],
-   "explicatie_muffy": "Proteazele pancreatice se secretă inactive (tripsinogen, chimotripsinogen). Tripsinogenul e activat în intestin de enterokinază sau de tripsina deja formată. Amilaza și lipazele se secretă active, iar celuloza nu e digerată.",
+   "explicatie_muffy": "Proteazele pancreatice se secretă inactive (tripsinogen, chimotripsinogen); tripsinogenul e activat în intestin de enterokinază sau de tripsina deja formată. Amilaza și lipazele se secretă active, iar celuloza nu e digerată.",
    "pagina": 78,
    "pachet": 5
   },
@@ -2212,35 +2091,31 @@
    "subtema": "Noțiuni de igienă și patologie",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "muffy_a_gresit",
+   "format": "consultatie_rapida",
    "pacient": "Domnul Ion, 72 de ani, fost miner",
-   "plangere": "„Am ficatul bolnav de mulți ani. Acum digerez foarte greu mâncărurile grase.”",
+   "plangere": "„Mi s-au îngălbenit ochii și nu mai suport deloc mâncarea grasă.”",
    "indicii": [
     {
-     "unealta": "analize",
-     "text": "Analizele arată o funcție a ficatului scăzută; pancreasul și vezica biliară sunt normale."
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Afli că după grăsimi are scaune grase și balonare."
+     "unealta": "lupa",
+     "text": "Albul ochilor e galben; scaunul pe care îl descrie e deschis la culoare."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy spune: „Asta e pentru că ficatul produce sucul pancreatic.” Ce îi spui CORECT domnului Ion?",
+   "enunt": "Ce produce ficatul domnului Ion, care nu mai ajunge bine în intestin?",
    "variante": {
-    "A": "bila conține lipază",
-    "B": "ficatul secretă amilază",
-    "C": "ficatul produce sucul pancreatic",
-    "D": "ficatul depozitează bila între mese",
-    "E": "hepatocitele produc bila; acizii biliari sunt sintetizați din colesterol"
+    "A": "insulina",
+    "B": "amilaza",
+    "C": "sucul pancreatic",
+    "D": "pepsina",
+    "E": "bila: hepatocitele sintetizează acizii biliari din colesterol"
    },
    "corecte": [
     "E"
    ],
    "explicatie_muffy": "Ficatul produce bila: hepatocitele sintetizează acizii biliari din colesterol. Bila nu are enzime, dar sărurile biliare emulsionează grăsimile. Vezica biliară o depozitează, iar sucul pancreatic vine din pancreas.",
    "pagina": 79,
-   "pachet": 5
+   "pachet": 6
   },
   {
    "id": "bio06-060",
@@ -2249,40 +2124,40 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Doamna Elena, 68 de ani, pensionară",
-   "plangere": "„Merg greu la toaletă de câteva luni și am burta mereu tare.”",
+   "plangere": "„Am senzația că trebuie să merg la toaletă doar o dată la câteva zile și mă doare burta.”",
    "indicii": [],
    "investigatii": [
     {
-     "unealta": "lupa",
-     "text": "Abdomenul doamnei Elena e moale și nu doare la apăsare.",
+     "unealta": "microscop",
+     "text": "Frotiul de sânge al doamnei Elena e normal.",
      "util": false
     },
     {
      "unealta": "intrebare",
-     "text": "Afli că de obicei amână mersul la toaletă, deși simte nevoia.",
+     "text": "Doamna Elena spune că simte nevoia doar când „coboară ceva” în partea de jos a burții, de obicei după micul dejun.",
      "util": true
     },
     {
-     "unealta": "analize",
-     "text": "Analizele de sânge sunt normale.",
+     "unealta": "stetoscop",
+     "text": "Inima doamnei Elena bate regulat.",
      "util": false
     }
    ],
    "document": null,
-   "enunt": "Ce inițiază, în mod normal, dorința de defecație a doamnei Elena?",
+   "enunt": "Ce pornește, în mod normal, dorința de defecație a doamnei Elena?",
    "variante": {
-    "A": "secreția de bilă",
-    "B": "contracția stomacului",
-    "C": "relaxarea sfincterului anal extern",
-    "D": "mișcările în masă, care propulsează fecalele în rect",
-    "E": "absorbția potasiului în colon"
+    "A": "peristaltismul esofagian",
+    "B": "secreția de bilă",
+    "C": "relaxarea sfincterului extern",
+    "D": "mișcările în masă, care împing fecalele în rect",
+    "E": "contracțiile stomacului"
    },
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "Unele mișcări în masă împing fecalele în rect și inițiază dorința de defecație. Apoi se contractă colonul distal și rectul, iar sfincterele anale se relaxează; cel extern, striat, este sub control voluntar.",
+   "explicatie_muffy": "Unele mișcări în masă împing fecalele în rect și pornesc dorința de defecație. Apoi se contractă colonul distal și rectul, iar sfincterele anale se relaxează; cel extern, striat, este sub control voluntar.",
    "pagina": 82,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio06-061",
@@ -2291,66 +2166,58 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Am răni albe în toată gura și mă ustură când mănânc. A început după ce am luat antibiotice și am avut gura foarte uscată.”",
+   "plangere": "„Fac des răni mici în gură, care se infectează ușor.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Toată mucoasa orală este inflamată."
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Tudor spune că săptămâna trecută abia avea salivă."
+     "text": "Pe interiorul buzei sunt două răni mici, albe, cu margine roșie."
     }
    ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce substanță din saliva lui Tudor apără în mod normal gura de bacterii?",
    "variante": {
-    "A": "lizozimul",
-    "B": "mucina",
-    "C": "amilaza salivară",
-    "D": "HCl",
-    "E": "pepsina"
+    "A": "amilaza salivară",
+    "B": "lizozimul",
+    "C": "mucina",
+    "D": "pepsina",
+    "E": "HCl"
    },
    "corecte": [
-    "A"
+    "B"
    ],
    "explicatie_muffy": "Saliva conține amilază, mucină și lizozim. Lizozimul distruge unele bacterii, mucina lubrifiază, iar amilaza începe digestia amidonului. Pepsina și HCl aparțin sucului gastric.",
    "pagina": 75,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio06-062",
    "subtema": "Noțiuni de igienă și patologie",
    "tip": "simplu",
    "dificultate": 3,
-   "format": "laboratorul",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un pacient vede bucăți de carne nedigerate în scaun. Am analizat ce rămâne din carnea pe care o mănâncă.”",
+   "format": "dosarul_pacientului",
+   "pacient": "Domnul Dorin, 45 de ani, avocat",
+   "plangere": "„Mi s-a scos o parte din stomac la o operație. Mai pot digera carnea?”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Proba de carne nedigerată conține mult azot, adică proteine."
-    },
-    {
      "unealta": "intrebare",
-     "text": "Pacientul are stomacul operat parțial și digeră greu."
+     "text": "Domnul Dorin spune că mănâncă porții mici și se simte bine."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Unde începe și unde se termină, în mod normal, digestia proteinelor din carne?",
+   "enunt": "Unde se digeră proteinele din carne, în mod normal, și de ce domnul Dorin le poate digera în continuare?",
    "variante": {
-    "A": "începe în gură, cu amilaza salivară",
-    "B": "se face cu ajutorul bilei, care are enzime",
-    "C": "începe în stomac, cu pepsina, și continuă în intestin, cu enzimele pancreatice și intestinale",
-    "D": "se face doar în stomac",
-    "E": "începe în intestinul gros"
+    "A": "nu se digeră deloc, se absorb întregi",
+    "B": "se digeră doar de bilă",
+    "C": "încep în stomac, cu pepsina, și continuă în intestin, cu enzimele pancreatice și intestinale",
+    "D": "se digeră doar în stomac",
+    "E": "se digeră doar în gură"
    },
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Pepsina din stomac digeră 20–30% din proteine. Digestia continuă în intestinul subțire, cu tripsina și chimotripsina pancreatice și cu peptidazele intestinale. Bila nu are enzime.",
+   "explicatie_muffy": "Pepsina din stomac digeră doar 20–30% din proteine. Digestia continuă în intestinul subțire, cu tripsina și chimotripsina pancreatice și cu peptidazele intestinale. Bila nu are enzime.",
    "pagina": 80,
    "pachet": 6
   }

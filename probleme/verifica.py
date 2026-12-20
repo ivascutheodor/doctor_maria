@@ -34,6 +34,26 @@ CUVINTE_GOALE = set("si sau de la in cu pe din un una o e este sunt ca care nu s
                     "spre iar fara mult multe foarte ori".split())
 
 
+# Biologie (Theo, 20-21.12.2026, „Doamna Rodica” e modelul): pacientul vine pentru că îl doare
+# sau îi e rău LUI, iar întrebarea e despre problema lui (ce o produce, ce e afectat, ce faci).
+# Fără lecții recitate, fără povești despre alt pacient, fără „în manual” sau „cum se clasifică”.
+FORMATE_FARA_BIO = {"intrebarea_pacientului", "muffy_a_gresit", "pune_in_ordine"}
+TIPARE_ENUNT_BIO = [
+    (r"\bmanual", "pomenește manualul"),
+    (r"\bclasific|\bîn ce categorie|\bdefini[tț]i", "cere o clasificare sau o definiție"),
+    (r"\bse nume[sș]te\b|\bcum se cheamă|\bce termen\b|\betichet|\bnoteaz[aă]", "cere un nume, nu o judecată"),
+    (r"\bMuffy (îi |le )?(explică|spune|enumeră|completează|încearcă|recită)", "Muffy recită o lecție"),
+    (r"\bîi (spui|explici|răspunzi)\b|\bce le poate spune", "cere o explicație, nu o decizie"),
+]
+TIPARE_PLANGERE_BIO = [
+    (r"\b(un|alt|unui|unei) pacient|\bpacientul\b|\bo pacientă|\bcoleg|\bvecin|\bprieten|\bbunic|"
+     r"\bmama mea|\btata\b|\bfratele meu|\bsora mea|\bcopilul|\bfiica|\bfiul\b|\bso[tț]ul|"
+     r"\bso[tț]ia|\bnepo[tț]|\belevii|\bun elev", "vorbește despre altcineva, nu despre el"),
+    (r"\bam uitat|\bnu (în)?țeleg|\bce înseamnă|\bmi-a explicat|\bvreau să (știu|înțeleg)|"
+     r"\bexplică-mi|\bla (școală|lucrarea)|\bprofa\b|\bpe planșă", "cere o lecție, nu ajutor"),
+]
+
+
 def cuvinte(text):
     """Rădăcinile (primele 6 litere, fără diacritice) ale cuvintelor cu sens."""
     t = unicodedata.normalize("NFD", text.lower())
@@ -146,6 +166,14 @@ def verifica_fisier(cale, ids, erori):
                 err(f"{pid}: la biologie documentul se arată doar printr-o unealtă, nu de la început")
             for s_ in scurgeri(p):
                 err(f"{pid}: indiciul dă răspunsul: {s_}")
+            if fmt in FORMATE_FARA_BIO:
+                err(f"{pid}: formatul {fmt} nu se folosește la biologie (producea lecții recitate)")
+            for tipar, motiv in TIPARE_ENUNT_BIO:
+                if re.search(tipar, p["enunt"], re.I):
+                    err(f"{pid}: întrebarea {motiv}: „{p['enunt'][:70]}…”")
+            for tipar, motiv in TIPARE_PLANGERE_BIO:
+                if re.search(tipar, p["plangere"], re.I):
+                    err(f"{pid}: plângerea {motiv}: „{p['plangere'][:70]}…”")
             propozitii = [x for x in re.split(r"(?<=[.!?…])\s+", p["plangere"].strip("„”\" ")) if x]
             if all(x.rstrip("”\" ").endswith("?") for x in propozitii):
                 err(f"{pid}: plângerea e doar o întrebare; pacientul trebuie să spună ce s-a întâmplat")
@@ -174,8 +202,9 @@ def verifica_fisier(cale, ids, erori):
         if len(caz) != MARIME_PACHET and k != nrs[-1] or len(caz) > MARIME_PACHET:
             err(f"pachetul {k} are {len(caz)} cazuri (trebuie {MARIME_PACHET}; doar ultimul poate fi mai mic)")
         f = collections.Counter(x["format"] for x in caz)
-        if max(f.values()) > 3:
-            err(f"pachetul {k}: un format apare de mai mult de 3 ori {dict(f)}")
+        lim = 4 if doc["materie"] == "biologie" else 3  # biologia are doar 4 formate
+        if max(f.values()) > lim:
+            err(f"pachetul {k}: un format apare de mai mult de {lim} ori {dict(f)}")
         if f["alege_investigatia"] > 2:
             err(f"pachetul {k}: alege_investigatia de mai mult de 2 ori")
         s = collections.Counter(x["subtema"] for x in caz)

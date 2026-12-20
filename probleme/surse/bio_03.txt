@@ -5,567 +5,560 @@
 @prefix bio03
 
 ## Organizarea analizatorilor
-? S 1 p38 Q
-@ Fratele
-» „M-am lovit la ceafă la fotbal și de atunci văd încețoșat, deși ochii nu mă dor deloc.”
-! lupa | Ochii arată normal; pupilele reacționează la lumină.
-! intrebare | Lovitura a fost în spatele capului, unde se află lobul occipital.
-Din ce segmente e alcătuit analizatorul vizual al Fratelui, care poate fi afectat și departe de ochi?
-+ periferic, intermediar și central
-- receptor, efector și centru
-- aferent, eferent și asociativ
-- senzitiv și motor
-- cortical și subcortical
-= Orice analizator are un segment periferic (receptorul), unul intermediar (căile care conduc impulsul) și unul central (aria din scoarță unde impulsul devine senzație). De aceea „vedem cu creierul”: senzația apare în segmentul central.
+? S 1 p38 L
+@ Domnul Ion, 72 de ani, fost miner
+» „De ieri nu mai văd nimic cu ochiul drept spre dreapta, deși ochelarii sunt noi.”
+! analize | Examenul ochilor e normal; CT-ul arată o leziune în lobul occipital stâng.
+Ochii domnului Ion sunt sănătoși. Ce segment al analizatorului vizual este afectat?
++ segmentul central, aria din scoarță unde impulsul devine senzație
+- segmentul periferic, receptorul din retină
+- segmentul intermediar, nervul optic
+- cristalinul
+- corneea
+= Orice analizator are un segment periferic (receptorul), unul intermediar (căile care conduc impulsul) și unul central (aria din scoarță unde impulsul devine senzație). De aceea „vedem cu creierul”: la domnul Ion ochii lucrează, dar aria vizuală nu.
 
-? K 2 p38 G
+? K 2 p38 R
 @ Domnul Vasile, 58 de ani, șofer de autobuz
-» „Am ațipit puțin la volan pe autostradă și m-a trezit de-a binelea un claxon, nu doar l-am auzit.”
-! intrebare | Domnul Vasile spune că după claxon a fost complet treaz câteva minute.
-Muffy îi explică: „Impulsul merge pe două căi. Calea directă are puține sinapse, conduce rapid și se proiectează într-o arie specifică. Calea indirectă, sistemul reticular ascendent activator, conduce tot rapid și se proiectează într-o arie specifică.” Ce îi spui CORECT domnului Vasile?
+» „După o lovitură la cap sunt somnoros toată ziua, deși simt bine unde mă atingi.”
+! lupa | Domnul Vasile arată exact locul unde îl atingi, dar ațipește cât vorbiți.
+Atingerea ajunge la scoarță pe două căi. Ce este adevărat despre ele?
 + calea directă are puține sinapse și conduce rapid
 + calea directă se proiectează într-o arie corticală specifică
-- calea indirectă conduce rapid
+- calea indirectă conduce la fel de rapid
 - calea indirectă se proiectează într-o arie specifică
-= Pe calea indirectă impulsurile merg lent și se proiectează difuz și nespecific pe scoarță. Calea directă este cea rapidă și precisă.
+= Calea directă e rapidă și precisă, de aceea domnul Vasile arată exact locul atins. Calea indirectă, prin sistemul reticular activator, conduce lent și se proiectează difuz pe scoarță, menținând starea de veghe.
 
 ## Pielea
 ? S 1 p38 R
 @ Sofia, 8 ani
-» „M-am zgâriat la genunchi pe asfalt, dar n-a curs sânge, doar s-a albit pielea.”
-! lupa | Zgârietura e foarte superficială, doar în stratul de la suprafață.
+» „M-am zgâriat la genunchi pe asfalt. Mă ustură, dar nu curge sânge.”
+! lupa | Zgârietura e superficială, albicioasă, fără picături de sânge.
 De ce nu sângerează zgârietura Sofiei?
 + în epiderm nu pătrund vase de sânge; el se hrănește prin osmoză din lichidul intercelular
-- epidermul are foarte multe capilare, dar se închid imediat
-- epidermul este format din țesut adipos
-- vasele se află doar în hipoderm, nu și în derm
-- epidermul nu are celule vii
-= Epidermul e un epiteliu pluristratificat keratinizat, fără vase. El conține totuși terminații nervoase libere, de aceea zgârietura poate să doară. Vasele se află în derm.
+- epidermul are vase, dar sângele s-a coagulat instant
+- zgârietura a ajuns în hipoderm, care nu are vase
+- pielea Sofiei nu are derm
+- sângele circulă doar prin hipoderm
+= Epidermul e un epiteliu pluristratificat keratinizat, fără vase. El conține totuși terminații nervoase libere, de aceea zgârietura ustură. Vasele se află în derm.
 
-? K 2 p38 D
+? K 2 p38 R
 @ Domnul Paul, 63 de ani, grădinar
-» „Am un neg pe mână și dermatologul zice că trebuie scos «până în derm». Mi-e frică.”
-! analize | Planșa dermatologului: sub epiderm e un strat cu vase, terminații nervoase, fire de păr și canale de glande; mai jos, țesut gras.
-Ce îi explici corect domnului Paul despre dermul lui?
+» „M-am tăiat adânc cu foarfeca de grădină și sângerează de zece minute.”
+! lupa | Tăietura trece de stratul de suprafață; pe fundul ei se văd fibre albe, iar sângele curge continuu.
+Tăietura domnului Paul a ajuns în derm. Ce este adevărat despre derm?
 + are un strat papilar, spre epiderm, și unul reticular, spre hipoderm
 + stratul reticular conține fascicule groase de fibre de colagen și elastice
-- conține bulbii firelor de păr și glomerulii glandelor sudoripare
-- este un epiteliu pluristratificat keratinizat
-= Dermul are două straturi: papilar (cu papilele dermice) și reticular (cu fibre groase). Bulbii firelor de păr și glomerulii glandelor sudoripare se află în hipoderm, iar epiteliul keratinizat este epidermul.
+- în derm se află bulbii firelor de păr și glomerulii glandelor sudoripare
+- dermul este un epiteliu keratinizat
+= Dermul are două straturi: papilar (cu papilele dermice) și reticular (cu fibre groase), și conține vase de sânge. Bulbii firelor de păr și glomerulii glandelor sudoripare se află în hipoderm, iar epiteliul keratinizat este epidermul.
 
-? S 1 p38 L
-@ Ana, 27 de ani, laborantă
-» „Un pacient și-a ars vârfurile degetelor și acum amprentele lui nu mai deblochează telefonul.”
-! lupa | Pe degetele sănătoase se văd linii fine, curbe, diferite de la o persoană la alta; pe cele arse, liniile s-au șters.
-Ce formațiuni ale pielii formează amprentele?
+? S 1 p38 R
+@ Andrei, 24 de ani, curier
+» „Mi-am ars vârfurile degetelor pe o tavă și telefonul nu-mi mai recunoaște amprenta.”
+! lupa | Pe vârfurile degetelor, liniile fine ale pielii s-au șters.
+Ce formațiuni ale pielii lui Andrei, care dau amprentele, au fost afectate?
 + crestele papilare, formate de papilele dermice
-- stratul cornos al epidermului
-- glandele sebacee
+- glandele sudoripare
+- bulbii firelor de păr
 - corpusculii Vater–Pacini
-- stratul reticular al dermului
-= În stratul papilar al dermului sunt papilele dermice. Pe degete ele formează crestele papilare, a căror întipărire dă amprentele, folosite în medicina legală și criminalistică.
+- unghiile
+= În stratul papilar al dermului sunt papilele dermice. Pe degete ele formează crestele papilare, a căror întipărire dă amprentele. Dacă dermul nu e distrus, crestele se refac.
 
 ## Receptorii cutanați
 ? S 2 p38 I
 @ Bianca, 19 ani, balerină
-» „Simt prin tălpi vibrațiile muzicii din podea, chiar dacă nu aud bine muzica.”
-!- lupa | Tălpile Biancăi au bătături de la vârfuri, dar pielea e sănătoasă.
-!+ intrebare | Afli că senzația apare doar cât timp podeaua vibrează și dispare imediat ce se oprește.
-!- analize | Analizele de sânge sunt normale.
-Ce receptori din picioarele Biancăi simt vibrațiile podelei?
+» „De la degerătura de iarnă nu mai simt vibrațiile podelei sub tălpi când cântă orchestra.”
+!- analize | Hemoleucograma Biancăi e normală.
+!+ lupa | Bianca simte atingerea pe talpă, dar nu simte deloc vibrația unui diapazon așezat pe călcâi.
+!- stetoscop | Inima Biancăi bate regulat.
+Ce receptori din tălpile Biancăi nu mai simt vibrațiile?
 + corpusculii Vater–Pacini
 - corpusculii Meissner
 - discurile Merkel
 - corpusculii Krause
-- terminațiile nervoase libere din epiderm
+- fusurile neuromusculare
 = Corpusculii Vater–Pacini sunt cei mai mari corpusculi, se află în hipoderm, se adaptează foarte rapid și recepționează vibrațiile. Meissner și Merkel, mai superficiali, recepționează atingerea.
 
-? K 2 p39 G
+? K 2 p39 R
 @ Doamna Elena, 68 de ani, pensionară
-» „După un accident vascular simt mai greu rece pe mâna dreaptă, dar caldul îl simt bine.”
-! intrebare | Doamna Elena spune că simte bine și atingerea.
-Muffy spune: „Corpusculii Ruffini sunt considerați receptori pentru cald, iar corpusculii Krause pentru rece. Receptorii pentru cald sunt mai numeroși decât cei pentru rece. Receptorii tactili sunt mai numeroși în pielea cu păr.” Ce îi spui CORECT doamnei Elena?
+» „Nu mai simt dacă apa de la robinet e caldă sau rece pe dosul mâinii.”
+! lupa | Pe dosul mâinii, doamna Elena nu deosebește o eprubetă caldă de una rece; atingerea e simțită.
+Ce este adevărat despre receptorii pentru temperatură din pielea doamnei Elena?
 + corpusculii Ruffini sunt considerați receptori pentru cald
 + corpusculii Krause sunt considerați receptori pentru rece
 - receptorii pentru cald sunt mai numeroși decât cei pentru rece
 - receptorii tactili sunt mai numeroși în pielea cu păr
-= Muffy a greșit de două ori: receptorii pentru rece îi depășesc numeric pe cei pentru cald, iar receptorii tactili sunt mai numeroși în pielea fără păr. Corpusculii Krause, Meissner și Ruffini se află în derm.
+= Corpusculii Ruffini sunt considerați receptori pentru cald, iar corpusculii Krause pentru rece. Receptorii pentru rece îi depășesc numeric pe cei pentru cald, iar receptorii tactili sunt mai numeroși în pielea fără păr.
 
-? S 2 p39 Q
-@ Andrei, 24 de ani, curier
-» „Mi-a căzut o cutie pe picior acum o oră și parcă mă doare tot mai tare.”
-! lupa | Degetul mare e învinețit și umflat.
-! intrebare | Andrei spune că durerea nu a scăzut deloc de la lovire.
-De ce o doare tot mai tare pe Andrei, în loc să se obișnuiască?
-+ se adaptează puțin sau deloc, iar persistența stimulului poate crește intensitatea senzației
-- se adaptează foarte repede, ca receptorii olfactivi
-- intră în perioada refractară absolută dacă stimulul persistă
-- sunt stimulați doar de factori chimici
-- sunt doar corpusculi încapsulați
+? S 2 p39 D
+@ Domnul Costel, 55 de ani, tâmplar
+» „Mă doare o măsea de trei zile și e tot mai rău, nu mă obișnuiesc deloc cu durerea.”
+! intrebare | Domnul Costel spune că durerea nu se oprește nici noaptea.
+De ce îl doare pe domnul Costel tot mai tare, în loc să se obișnuiască?
++ receptorii pentru durere se adaptează puțin sau deloc, iar un stimul care persistă poate crește senzația
+- receptorii pentru durere se adaptează foarte repede
+- durerea e transmisă de corpusculii Vater–Pacini
+- receptorii pentru durere sunt doar în epiderm
+- durerea scade întotdeauna după câteva minute
 = Receptorii pentru durere sunt mai ales terminații libere, stimulate de factori mecanici, termici și chimici. Ei se adaptează puțin sau deloc, iar un stimul care persistă poate face durerea mai puternică. Durerea are rol de alarmă.
 
 ? S 2 p39 R
 @ Mama
-» „Am atins tava scoasă din cuptor și m-a ars, nu doar am simțit cald.”
-! lupa | Pe deget e o mică bășică.
-! intrebare | Mama spune că a simțit întâi căldură, apoi o înțepătură.
-Ce receptori din degetul Mamei au fost stimulați de tava fierbinte?
-+ și receptorii pentru durere (algoreceptorii)
-- doar receptorii pentru rece
-- doar corpusculii Vater–Pacini
-- doar discurile Merkel
-- doar fusurile neuromusculare
+» „Am apucat tava din cuptor fără mănușă și m-a durut, nu doar m-a ars.”
+! lupa | O pată roșie pe vârfurile degetelor.
+Ce receptori din degetele Mamei au fost stimulați de tava fierbinte, pe lângă cei pentru căldură?
++ receptorii pentru durere (algoreceptorii)
+- corpusculii Krause
+- fusurile neuromusculare
+- corpusculii Vater–Pacini
+- baroreceptorii
 = Receptorii termici sunt terminații libere subțiri, fără mielină. Temperaturile extreme stimulează și algoreceptorii, de aceea tava fierbinte doare.
 
-? S 2 p39 L
+? S 2 p39 R
 @ Ana, 27 de ani, laborantă
-» „Am ținut mâna cinci minute în apă rece ca să-mi treacă o lovitură, iar acum palma îmi e înghețată.”
-! laborator | Apa din vas are 15 °C.
-Ce receptori din derm au transmis Anei senzația de rece?
+» „La cel mai mic frig îmi îngheață degetele și mă dor.”
+! lupa | Degetele Anei sunt reci și palide; când o atingi cu o eprubetă rece, tresare.
+Ce receptori din dermul Anei îi transmit senzația de rece?
 + corpusculii Krause
 - corpusculii Ruffini
 - corpusculii Meissner
 - discurile Merkel
 - fusurile neuromusculare
-= În derm se află corpusculii Meissner, Krause și Ruffini. Corpusculii Ruffini sunt considerați receptori pentru cald, iar corpusculii Krause pentru rece. Meissner și Merkel sunt receptori tactili, iar fusurile neuromusculare sunt proprioceptori.
+= În derm se află corpusculii Meissner, Krause și Ruffini. Corpusculii Ruffini sunt considerați receptori pentru cald, iar corpusculii Krause pentru rece. Meissner și Merkel sunt receptori tactili.
 
-? S 2 p39 D
-@ Bunicul Petre, 75 de ani
-» „M-am fript la deget cu apă clocotită și m-a durut tare, deși bășica e doar la suprafață.”
-! lupa | Bășica e în stratul de la suprafață al pielii, fără sânge.
-Ce structuri din epidermul bunicului au simțit arsura, deși epidermul nu are vase?
+? S 2 p39 R
+@ Domnul Petre, 75 de ani, pensionar
+» „M-am opărit pe dosul mâinii cu ceai. Pielea e doar roșie, dar mă arde tare.”
+! lupa | Pielea e roșie, fără bășici; arsura e doar la suprafață.
+Ce structuri din epidermul domnului Petre simt arsura, deși epidermul nu are vase?
 + terminațiile nervoase libere, arborizații dendritice ale neuronilor din ganglionii spinali
-- corpusculii Vater–Pacini, aflați în epiderm
-- glomerulii glandelor sudoripare
+- corpusculii Vater–Pacini
 - bulbii firelor de păr
-- celulele adipoase din stratul cornos
+- glomerulii glandelor sudoripare
+- fusurile neuromusculare
 = Epidermul e hrănit prin osmoză, fără vase, dar are terminații nervoase libere, care sunt receptori pentru durere. Corpusculii Vater–Pacini, bulbii firelor de păr și glomerulii glandelor sudoripare se află în hipoderm.
 
 ## Câmpul receptor și acuitatea tactilă
 ? S 3 p39 I
-@ Monica
-» „După un accident simt pe spate o singură înțepătură când medicul mă atinge cu două ace, dar pe limbă le simt pe amândouă.”
-!- lupa | Pielea limbii și a spatelui arată normal.
-!- intrebare | Monica spune că a făcut testul cu ochii închiși, de mai multe ori.
-!+ laborator | Cu esteziometrul Weber: pe vârful limbii pragul e de 2 mm, pe toracele posterior de 50 mm.
-De ce Monica distinge vârfurile pe limbă, dar nu pe spate?
-+ suprafața câmpului receptor este invers proporțională cu densitatea receptorilor
-- suprafața câmpului receptor este direct proporțională cu densitatea receptorilor
+@ Domnul Gheorghe, 61 de ani, bucătar
+» „Am o bubă pe spate care mă mănâncă, dar nu-ți pot arăta exact unde e. Pe mână știu exact.”
+!- analize | Hemoleucograma domnului Gheorghe e normală.
+!+ lupa | Pe spate, domnul Gheorghe simte ca un singur punct două vârfuri aflate la 4 cm unul de altul; pe deget le simte separat la 3 mm.
+!- stetoscop | Plămânii domnului Gheorghe se aud normal.
+De ce localizează domnul Gheorghe mult mai prost atingerea pe spate decât pe mână?
++ suprafața câmpului receptor e invers proporțională cu densitatea receptorilor
 - pe spate nu există receptori tactili
-- limba are doar receptori pentru gust
-- acuitatea tactilă e aceeași în toate regiunile
-= Unde receptorii sunt denși, câmpurile receptoare sunt mici și distingi două puncte foarte apropiate. Pe vârful limbii pragul e de 2 mm, iar pe toracele posterior de 50 mm.
+- pe spate receptorii sunt mai deși decât pe deget
+- câmpurile receptoare au aceeași mărime peste tot
+- atingerea de pe spate merge doar la cerebel
+= Unde receptorii sunt denși, câmpurile receptoare sunt mici și distingi două puncte foarte apropiate. Pe vârful limbii pragul e de 2 mm, iar pe toracele posterior de 50 mm, de aceea pe spate localizarea e grosieră.
 
-? S 2 p40 O
-@ Tudor, 16 ani, elev
-» „Am amorțeli la degete după ce am stat mult la calculator, iar medicul vrea să-mi măsoare sensibilitatea.”
-! intrebare | Medicul a scos un compas cu vârfuri boante.
-Pași: 1 – afli distanța cea mai mică la care vârfurile sunt simțite separat; 2 – aplici simultan cele două vârfuri ale compasului pe piele; 3 – apropii treptat vârfurile între ele. În ce ordine măsori acuitatea tactilă a lui Tudor?
-+ 2 – 3 – 1
-- 1 – 2 – 3
-- 3 – 2 – 1
-- 2 – 1 – 3
-- 3 – 1 – 2
-= Aplici ambele vârfuri, le apropii treptat și notezi distanța minimă la care încă le simți separat. Acea distanță, în milimetri, este acuitatea tactilă a regiunii.
+? S 2 p40 R
+@ Alexandra, 29 de ani, pianistă
+» „M-am tăiat la deget și, de când s-a vindecat, parcă îl simt mai «gros».”
+! lupa | Cicatricea e închisă; Alexandra simte atingerea pe deget.
+Ca să vezi dacă degetul Alexandrei și-a revenit, îi măsori acuitatea tactilă. Ce măsori, de fapt?
++ distanța cea mai mică la care două vârfuri aplicate simultan sunt simțite separat
+- temperatura cea mai mică pe care o simte
+- forța cu care strânge pumnul
+- timpul în care simte durerea
+- numărul de fire de păr de pe deget
+= Aplici ambele vârfuri ale unui compas, le apropii treptat și notezi distanța minimă la care încă le simți separat. Acea distanță, în milimetri, este acuitatea tactilă a regiunii.
 
 ## Analizatorul kinestezic
-? S 2 p41 Q
+? S 2 p41 D
 @ Ioana, 35 de ani, profesoară de sport
-» „Am încercat să ridic o greutate prea mare și brațul a «cedat» singur, l-am lăsat jos fără să vreau.”
-! lupa | Brațul nu e lovit; mușchiul e întreg.
-! intrebare | Ioana spune că mușchiul s-a relaxat brusc, de la sine.
-Ce receptori o protejează pe Ioana când greutatea e prea mare?
+» „Când încerc să ridic o greutate prea mare, brațul cedează singur, ca și cum s-ar opri ceva.”
+! intrebare | Ioana spune că nu o doare nimic; brațul doar „se lasă” brusc.
+Ce receptori o protejează pe Ioana, oprind contracția când tendonul e întins prea tare?
 + corpusculii neurotendinoși Golgi, de la joncțiunea mușchi–tendon
-- corpusculii Meissner din derm
+- fusurile neuromusculare din centrul mușchiului
+- corpusculii Meissner din piele
 - discurile Merkel
 - corpusculii Krause
-- celulele cu bastonașe
 = Corpusculii Golgi sunt la joncțiunea mușchi–tendon și sunt stimulați de întinderea puternică a tendonului. Ei monitorizează continuu tensiunea și previn contracția excesivă sau alungirea exagerată a mușchiului.
 
-? K 3 p41 D
-@ Ana, 27 de ani, laborantă
-» „Un pacient are crampe și am primit biopsia lui musculară, în care se vede un fus neuromuscular.”
-! microscop | O formațiune cu 5–10 fibre modificate, într-o capsulă conjunctivă, alături de fibrele musculare obișnuite. Capetele sunt contractile, centrul are nuclei și nu se contractă.
-Ce notează Ana corect pe raport?
-+ fibrele din interiorul lui se numesc fibre intrafusale
+? K 3 p41 R
+@ Ștefan, 17 ani, handbalist
+» „După antrenamente grele, mușchii coapsei îmi rămân tari chiar și când stau.”
+! lupa | Coapsele lui Ștefan sunt încordate în repaus; nu îl doare la palpare.
+Tonusul mușchilor lui Ștefan e menținut cu ajutorul fusurilor neuromusculare. Ce este adevărat despre ele?
++ fibrele din interiorul lor se numesc fibre intrafusale
 + fibrele intrafusale sunt dispuse paralel cu cele extrafusale
+- fibrele intrafusale primesc comenzi de la motoneuronii alfa
 - porțiunea centrală a fibrelor intrafusale este contractilă
-- fibrele intrafusale sunt inervate motor de motoneuronii alfa
 = Fusul are 5–10 fibre intrafusale, paralele cu cele extrafusale. Capetele lor sunt contractile, iar centrul nu. Fibrele intrafusale primesc comenzi de la motoneuronii gama, iar fibrele extrafusale de la motoneuronii alfa.
 
-? S 3 p41 O
+? S 3 p41 R
 @ Mihai, 30 de ani, maratonist
-» „Stau ore întregi în picioare la start și mușchii nu mi se înmoaie, deși nu mă gândesc la ei.”
-! lupa | Mușchii gambei sunt ușor încordați chiar în repaus.
-Etape: 1 – se contractă fibrele extrafusale; 2 – motoneuronii gama contractă capetele fibrelor intrafusale; 3 – se întinde porțiunea centrală și se stimulează fibrele senzitive; 4 – impulsul ajunge la motoneuronul alfa. Ce se petrece în mușchii lui Mihai, în ordine?
-+ 2 – 3 – 4 – 1
-- 3 – 2 – 4 – 1
-- 2 – 4 – 3 – 1
-- 1 – 2 – 3 – 4
-- 4 – 2 – 3 – 1
+» „După cursă mușchii gambelor nu se mai relaxează; tresar și stau încordați.”
+! lupa | Gambele sunt încordate, iar tendonul lui Ahile e tare.
+Tonusul mușchilor lui Mihai pornește când motoneuronii gama contractă capetele fibrelor intrafusale. Ce urmează?
++ se întinde porțiunea centrală, se stimulează fibrele senzitive, iar motoneuronul alfa contractă fibrele extrafusale
+- se relaxează toate fibrele musculare
+- impulsul merge direct la scoarță, fără măduvă
+- se contractă doar corpusculii Golgi
+- fibrele extrafusale trimit impulsul înapoi la motoneuronii gama
 = Motoneuronii gama contractă capetele fibrelor intrafusale, partea centrală se întinde și stimulează fibrele senzitive (anulospirale și „în floare”). Impulsul ajunge la motoneuronul alfa, care contractă fibrele extrafusale. Așa se menține tonusul.
 
 ? S 2 p41 R
 @ Luca, 12 ani, jucător de fotbal
-» „M-am lovit la genunchi la meci și mă doare în interiorul articulației când îl îndoi.”
-! lupa | Durere la mișcarea genunchiului, fără rană și fără vânătaie pe piele.
+» „M-am lovit la genunchi de bară și mă doare în interiorul articulației.”
+! lupa | Genunchiul e puțin umflat; durerea crește la îndoire.
 Ce receptori din genunchiul lui Luca transmit durerea?
 + terminațiile nervoase libere din capsula articulară
 - corpusculii Ruffini din capsula articulară
 - fusurile neuromusculare
-- corpusculii neurotendinoși Golgi
+- corpusculii Krause
 - discurile Merkel
 = Terminațiile nervoase libere se ramifică în toată grosimea capsulei articulare și transmit durerea. Corpusculii Ruffini din capsulă recepționează poziția și mișcările articulației.
 
-? K 2 p40 G
+? K 2 p40 R
 @ Bianca, 19 ani, balerină
-» „M-am lovit la gleznă și, cu ochii închiși, nu-mi mai dau seama bine cum îmi țin piciorul.”
-! intrebare | Bianca spune că înainte de lovitură știa exact poziția piciorului, chiar și pe întuneric.
-Muffy spune: „Receptorii kinestezici se află în mușchi, tendoane, articulații, periost și ligamente. În periost și articulații sunt corpusculii Vater–Pacini, identici cu cei din piele. Corpusculii Ruffini din capsula articulară simt poziția. Receptorii kinestezici sunt în epiderm.” Ce îi spui CORECT Biancăi?
+» „Mi-am sucit glezna la o săritură și acum nu mai simt bine cum îmi stă piciorul.”
+! lupa | Ligamentele din jurul gleznei sunt umflate; cu ochii închiși, Bianca nu știe bine în ce poziție îi ții laba piciorului.
+Ce este adevărat despre receptorii care îi spun Biancăi poziția gleznei?
 + receptorii kinestezici se află în mușchi, tendoane, articulații, periost și ligamente
 + în periost și articulații se află corpusculi Vater–Pacini, identici cu cei din piele
++ corpusculii Ruffini din capsula articulară simt poziția articulației
 - receptorii kinestezici se află în epiderm
-- fusurile neuromusculare sunt în capsula articulară
-= Ultima afirmație a lui Muffy e greșită: proprioceptorii se află în aparatul locomotor, nu în epiderm. Fusurile neuromusculare sunt printre fibrele musculare striate.
+= Proprioceptorii se află în aparatul locomotor: mușchi, tendoane, articulații, periost și ligamente, nu în epiderm. Fusurile neuromusculare sunt printre fibrele musculare striate.
 
 ## Analizatorul olfactiv
-? S 2 p42 Q
+? S 2 p42 R
 @ Mama
-» „Am răcit și nu mai simt niciun miros, nici măcar al cafelei.”
-! lupa | Mucoasa nazală e umflată; nasul e înfundat.
-! intrebare | Mama respiră doar pe gură.
+» „Sunt răcită și nu mai simt mirosul cafelei de dimineață.”
+! lupa | Nasul e înfundat, iar mucoasa din nări e umflată.
 Unde se află receptorii olfactivi ai Mamei, la care mirosul nu mai ajunge?
 + în partea postero-superioară a foselor nazale, în mucoasa olfactivă
-- în partea inferioară a foselor nazale, la nări
-- pe limbă, în papilele foliate
+- chiar la intrarea în nări
+- pe limbă
 - în faringe
-- în sinusurile maxilare
+- în sinusurile frontale
 = Receptorii olfactivi ocupă partea de sus și din spate a foselor nazale. Substanța mirositoare trebuie să ajungă acolo și să se dizolve în mucus, iar când mucoasa e umflată de la răceală, mirosul se pierde.
 
-? S 2 p42 L
-@ Ana, 27 de ani, laborantă
-» „Un pacient și-a pierdut mirosul după o lovitură la cap. Am primit o lamă cu mucoasă olfactivă normală, pentru comparație.”
-! microscop | Celule cu o dendrită scurtă și groasă, terminată cu o veziculă cu cili, și un axon care pleacă de la polul opus.
-Ce celule vede Ana pe lamă?
-+ celule bipolare, care sunt și primul neuron al căii
-- neuroni pseudounipolari din ganglionul spinal
-- celule epiteliale fără prelungiri
-- neuroni multipolari (celulele mitrale)
-- celule senzoriale cu un microvil
+? S 2 p42 D
+@ Domnul Mircea, 66 de ani, pescar
+» „De când m-am lovit la cap în barcă nu mai simt mirosul peștelui, nici al fumului.”
+! intrebare | Domnul Mircea spune că gustul dulce și sărat le simte bine.
+Primii neuroni ai căii mirosului s-au lezat la lovitură. Ce sunt ei?
++ celulele bipolare din mucoasa olfactivă, ale căror axoni formează nervii olfactivi
+- celulele mitrale din bulbul olfactiv
+- neuronii din talamus
+- celulele gustative
+- neuronii pseudounipolari din ganglionul spinal
 = Receptorii olfactivi sunt celule bipolare: dendrita se termină cu butonul olfactiv cu cili, iar axonii formează nervii olfactivi. Celulele mitrale din bulbul olfactiv sunt al doilea neuron.
 
-? S 2 p42 O
+? S 2 p42 L
 @ Tudor, 16 ani, elev
-» „M-am lovit la cap și de atunci nu mai simt mirosul cozonacului. Medicul zice că «drumul mirosului» s-a întrerupt.”
-! intrebare | Medicul a spus că lovitura a fost la baza craniului, în spatele nasului.
-Stații: 1 – bulbul olfactiv (celulele mitrale); 2 – celulele bipolare din mucoasa olfactivă; 3 – fața medială a lobului temporal; 4 – lama ciuruită a etmoidului; 5 – tractul olfactiv. Pe ce drum merge, normal, mirosul cozonacului, în ordine?
-+ 2 – 4 – 1 – 5 – 3
-- 2 – 1 – 4 – 5 – 3
-- 4 – 2 – 1 – 5 – 3
-- 2 – 4 – 5 – 1 – 3
-- 2 – 4 – 1 – 3 – 5
-= Axonii celulelor bipolare străbat lama ciuruită și fac sinapsă cu celulele mitrale din bulbul olfactiv. Axonii acestora formează tractul olfactiv, care se proiectează pe fața medială a lobului temporal. Calea olfactivă nu trece prin talamus.
+» „Mi-am rupt nasul la baschet și, de atunci, nu mai simt mirosurile.”
+! analize | CT: o fisură în lama subțire, plină de găuri, din tavanul foselor nazale.
+Pe unde trec axonii celulelor olfactive, rupți la fractura lui Tudor?
++ prin lama ciuruită a etmoidului, spre bulbul olfactiv
+- prin gaura occipitală, spre măduvă
+- prin canalul optic
+- prin trompa lui Eustachio
+- prin talamus
+= Axonii celulelor bipolare străbat lama ciuruită a etmoidului și fac sinapsă cu celulele mitrale din bulbul olfactiv. Axonii acestora formează tractul olfactiv, care se proiectează pe fața medială a lobului temporal.
 
-? K 2 p42 G
+? K 2 p42 D
 @ Radu, 42 de ani, zidar
-» „Lucrez cu var și ciment și de ani buni nu mai simt bine mirosurile.”
-! lupa | Mucoasa nazală e uscată și iritată.
-Muffy spune: „Ca să fie mirosită, o substanță trebuie să fie volatilă și solubilă. Omul poate deosebi până la 10 000 de mirosuri. Există circa 50 de mirosuri primare. Calea olfactivă trece prin talamus.” Ce îi spui CORECT lui Radu?
+» „De când lucrez în praf de ciment, simt tot mai slab mirosurile.”
+! intrebare | Radu spune că nasul îi e mereu uscat și plin de praf.
+Ce este adevărat despre mirosul lui Radu?
++ substanța trebuie să fie volatilă, ca să ajungă în nări
 + substanța trebuie să fie solubilă, ca să traverseze mucusul
 + există aproximativ 50 de mirosuri primare
 - calea olfactivă trece prin talamus
-- omul poate deosebi cel mult 50 de mirosuri
-= Calea olfactivă nu are legături directe cu talamusul, deci afirmația lui Muffy e greșită. Din combinarea celor circa 50 de mirosuri primare omul deosebește până la 10 000 de mirosuri.
+= Ca să fie mirosită, o substanță trebuie să fie volatilă și solubilă, ca să traverseze mucusul. Din combinarea celor circa 50 de mirosuri primare omul deosebește până la 10 000 de mirosuri. Calea olfactivă nu are legături directe cu talamusul.
 
 ? S 2 p43 D
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „Azi-noapte m-a trezit un miros urât de gaz și am descoperit că se scurgea butelia. Noroc că am simțit!”
-! intrebare | Eticheta buteliei: „Gazul conține un odorizant, în cantitate foarte mică.”
-De ce i s-a adăugat mercaptan gazului din butelia doamnei Rodica?
-+ pentru că avem o sensibilitate olfactivă foarte mare la mercaptan, deci detectăm ușor gazul scăpat
-- pentru că mercaptanul face metanul mai puțin inflamabil
-- pentru că mercaptanul este un miros primar care nu poate fi simțit
-- pentru că metanul are un miros neplăcut care trebuie acoperit
-- pentru că mercaptanul stimulează mugurii gustativi
+» „Am simțit miros de gaz în bucătărie și m-a apucat o durere de cap.”
+! intrebare | Doamna Rodica a oprit robinetul buteliei și a deschis geamul; acum se simte mai bine.
+Cum și-a dat seama doamna Rodica de scurgere, deși gazul din butelie nu are miros?
++ gazului i se adaugă mercaptan, la care avem o sensibilitate olfactivă foarte mare
+- metanul are un miros foarte puternic
+- receptorii olfactivi simt orice gaz, chiar fără miros
+- gazul a fost simțit de receptorii gustativi
+- durerea de cap a fost semnalul, nu mirosul
 = Metanul este inodor. Mercaptanul, un derivat organic al sulfului, se simte chiar la concentrații extrem de mici, de aceea un adaos infim ne avertizează imediat de o scurgere de gaz.
 
 ? S 3 p42 I
 @ Ana, 27 de ani, laborantă
-» „Am răcit și am mucus mult în nas. Nu mai simt mirosul cafelei, deși cafeaua e chiar sub nasul meu.”
-!- intrebare | Ana spune că aude și vede normal.
-!+ lupa | Fosele nazale sunt pline de secreții groase, lipicioase.
-!- microscop | Mucusul conține câteva celule descuamate, nimic deosebit.
+» „Am nasul înfundat de o săptămână și nu mai simt nici mirosul cafelei.”
+!- analize | Hemoleucograma Anei arată doar o ușoară creștere a leucocitelor.
+!+ lupa | În nări e un mucus gros, lipicios, care acoperă mucoasa.
+!- microscop | Pe frotiul de sânge al Anei nu se vede nimic deosebit.
 Ce condiție necesară mirosului nu mai este îndeplinită la Ana?
-+ substanța odorantă nu mai poate traversa stratul de mucus ca să ajungă la celulele olfactive
-- substanța odorantă nu mai este volatilă
++ substanța mirositoare nu mai poate traversa stratul de mucus ca să ajungă la celulele olfactive
+- substanța nu mai e volatilă
 - calea olfactivă nu mai trece prin talamus
-- mirosurile primare au dispărut
-- mugurii gustativi nu mai trimit informații
-= Ca să fie mirosită, o substanță trebuie să fie volatilă, să ajungă în nări și să fie solubilă, ca să traverseze stratul de mucus și să atingă celulele olfactive. Calea olfactivă oricum nu are legături directe cu talamusul.
+- celulele olfactive s-au transformat în celule gustative
+- aerul nu mai intră deloc în plămâni
+= Ca să fie mirosită, o substanță trebuie să fie volatilă, să ajungă în nări și să fie solubilă, ca să traverseze stratul de mucus și să atingă celulele olfactive. Mucusul gros o oprește.
 
 ## Analizatorul gustativ
 ? S 2 p43 R
 @ Fratele
-» „Mi-am ars limba cu ciocolată caldă și acum nu mai simt gust în vârful limbii, dar o simt aspră.”
-! lupa | Pe vârful limbii, papilele în formă de ciupercă sunt iritate; cele fine, ca niște fire, sunt neatinse.
-Fratele se întreabă dacă toate papilele lui simt gustul. Ce papile NU au muguri gustativi?
+» „M-am ars pe limbă cu ciocolată caldă și acum vârful limbii e aspru, ca o perie.”
+! lupa | Pe vârful limbii se văd multe proeminențe mici, ascuțite, ușor înroșite.
+Proeminențele aspre de pe limba Fratelui nu au muguri gustativi. Ce papile sunt?
 + papilele filiforme
+- papilele caliciforme
 - papilele fungiforme
-- papilele caliciforme (circumvalate)
 - papilele foliate
-- toate papilele au muguri gustativi
-= Mugurii gustativi se află în papilele caliciforme, fungiforme și foliate. Papilele filiforme nu au muguri gustativi.
+- papilele dermice
+= Mugurii gustativi se află în papilele caliciforme, fungiforme și foliate. Papilele filiforme, care dau limbii aspectul aspru, nu au muguri gustativi.
 
-? S 2 p43 Q
+? S 2 p43 D
 @ Sofia, 8 ani
-» „Am gura uscată de la febră și nu simt deloc gustul bomboanei, decât după ce beau apă.”
-! termometru | 38 °C.
-! lupa | Limba e uscată.
-De ce simte Sofia gustul bomboanei doar după ce bea apă? Ce condiție trebuie să îndeplinească o substanță ca să aibă gust?
-+ să fie solubilă în apă sau în salivă
-- să fie volatilă
-- să fie colorată
-- să fie solidă
-- să fie fierbinte
+» „Am febră și limba îmi e uscată. Bomboana nu are niciun gust până nu beau apă.”
+! intrebare | Sofia spune că după o gură de apă a simțit imediat dulcele.
+De ce simte Sofia gustul bomboanei abia după ce bea apă?
++ ca să aibă gust, o substanță trebuie să fie dizolvată în apă sau în salivă
+- bomboana nu are deloc zahăr
+- mugurii gustativi funcționează doar la rece
+- febra distruge toți mugurii gustativi
+- gustul dulce e simțit doar pe baza limbii
 = Doar substanțele dizolvate în apă sau în salivă stimulează mugurii gustativi. Pe limba uscată de febră, bomboana nu se dizolvă, deci nu are gust până când Sofia nu bea apă.
 
-? S 3 p43 O
-@ Sofia, 8 ani
-» „Am avut o infecție la ureche și de atunci căpșunile au alt gust pe o parte a limbii.”
-! intrebare | Medicul a spus că infecția a iritat un nerv care trece prin ureche spre limbă.
-Stații: 1 – talamusul; 2 – ganglionii anexați nervilor VII, IX, X; 3 – aria gustativă, din partea inferioară a girului postcentral; 4 – nucleul solitar din bulb. Pe ce drum merge, normal, gustul căpșunii, în ordine?
-+ 2 – 4 – 1 – 3
-- 4 – 2 – 1 – 3
-- 2 – 1 – 4 – 3
-- 2 – 4 – 3 – 1
-- 1 – 2 – 4 – 3
-= Protoneuronul e în ganglionii nervilor facial, glosofaringian și vag, deutoneuronul în nucleul solitar din bulb. Axonii se încrucișează și urcă la talamus, iar de acolo impulsul ajunge în aria gustativă.
+? S 3 p43 L
+@ Domnul Petre, 75 de ani, pensionar
+» „Mâncarea nu mai are gust de o săptămână și înghit cam greu.”
+! analize | RMN: o leziune mică în bulb, în dreptul unui nucleu prin care trece gustul.
+Ce neuron al căii gustului se află în bulb, unde e leziunea domnului Petre?
++ al doilea neuron (deutoneuronul), în nucleul solitar
+- primul neuron, în ganglionii nervilor VII, IX și X
+- al treilea neuron, în talamus
+- celula gustativă
+- neuronii din aria gustativă
+= Protoneuronul e în ganglionii nervilor facial, glosofaringian și vag, deutoneuronul în nucleul solitar din bulb. Axonii urcă la talamus, iar de acolo impulsul ajunge în aria gustativă, în partea de jos a girului postcentral.
 
-? K 3 p43 G
-@ Monica
-» „Pun prea multă sare în mâncare și tot mi se pare nesărată, de când am răcit.”
-! lupa | Limba e acoperită de un strat alb.
-Muffy spune: „Substanțele se leagă de proteine receptoare din membrana microvililor și deschid canale ionice. Intră ionii de potasiu și depolarizează celula. Apare potențialul de receptor.” Ce se petrece CORECT în celula gustativă?
+? K 3 p43 L
+@ Monica, 34 de ani, contabilă
+» „De la răceală mâncarea mi se pare fadă, chiar și cea sărată.”
+! microscop | Raclajul de pe limbă: celule descuamate și mucus, care acoperă papilele.
+Ce este adevărat despre ce se petrece în celulele gustative ale Monicăi când gustul funcționează?
++ substanțele se leagă de proteine receptoare din membrana microvililor
 + se deschid canale ionice
 + apare potențialul de receptor
 - intră ionii de potasiu și depolarizează celula
-- celula gustativă se hiperpolarizează
-= Ionii care intră și depolarizează celula gustativă sunt ionii de sodiu, nu de potasiu. Restul mecanismului e descris corect.
+= Substanțele se leagă de proteine receptoare de pe microvili și deschid canale ionice; intră ionii de sodiu, nu de potasiu, celula se depolarizează și apare potențialul de receptor.
 
 ? S 2 p44 D
 @ Domnul Vasile, 58 de ani, șofer de autobuz
-» „Simt amarul cafelei chiar și când e foarte diluată, dar zahărul trebuie să-l pun mult ca să-l simt.”
-! analize | Fișa de la un curs de degustare: pragul la 24 °C – zahăr 1 g/L; chinină (amar) 0,005 g/L.
-Ce arată valorile de pe fișa domnului Vasile?
-+ pragul este mai ridicat pentru substanțele dulci și mai scăzut pentru cele amare
-- pragul este mai scăzut pentru substanțele dulci
-- pragul este același pentru toate substanțele
-- gustul amar nu poate fi perceput
-- băuturile foarte calde au gust mai intens
-= Simțim amarul la concentrații mult mai mici decât dulcele. Băuturile prea calde sau prea reci nu au gust.
+» „Cafeaua mi se pare amară și cu foarte puțin zaț, dar zahăr trebuie să pun mult ca s-o simt dulce.”
+! intrebare | Domnul Vasile spune că toți colegii de drum o beau la fel.
+Ce explică ce simte domnul Vasile?
++ pragul gustativ e mai ridicat pentru dulce și mai scăzut pentru amar
+- pragul e același pentru toate gusturile
+- pragul e mai scăzut pentru dulce decât pentru amar
+- amarul nu are prag
+- cafeaua caldă are mai mult gust decât cea răcită
+= Simțim amarul la concentrații mult mai mici decât dulcele, de aceea un pic de zaț e suficient, iar zahărul trebuie pus mult. Băuturile prea calde sau prea reci nu au gust.
 
-? S 1 p43 R
-@ Mama
-» „Ori de câte ori mănânc ceva acru, îmi lasă gura apă, chiar dacă nu mi-e foame.”
-! intrebare | Mama spune că i se întâmplă de fiecare dată când gustă lămâie, de când se știe.
-Ce face gustul acru al lămâii în gura Mamei?
-+ declanșează reflex necondiționat secreția glandelor digestive
-- controlează echilibrul corpului
-- reglează temperatura corpului
-- detectează vibrațiile
-- produce vitamina A
+? S 1 p43 D
+@ Domnul Ion, 72 de ani, fost miner
+» „Am gura mereu uscată. Doar când sug o felie de lămâie îmi vine saliva.”
+! intrebare | Domnul Ion spune că saliva apare imediat ce simte acrul.
+Ce face gustul acru al lămâii în gura domnului Ion?
++ declanșează reflex necondiționat secreția glandelor digestive, de exemplu saliva
+- oprește secreția salivară
+- e un reflex condiționat, învățat
+- distruge mugurii gustativi
+- stimulează doar receptorii olfactivi
 = Gustul ne informează despre calitatea alimentelor și declanșează reflex secrețiile digestive, de exemplu saliva. Cele patru gusturi primare sunt acru, sărat, dulce și amar.
 
 ## Globul ocular
 ? S 2 p45 I
-@ Bunicul Petre, 75 de ani
-» „Văd tot mai încețoșat, ca printr-un geam aburit.”
-!- intrebare | Bunicul spune că poartă ochelari de citit de 20 de ani.
-!+ lupa | În spatele pupilei se vede o lentilă albicioasă, opacă.
-!- analize | Glicemie normală.
-Ce îi explici corect bunicului despre lentila lui?
-+ este cristalinul, o lentilă biconvexă transparentă, situată între iris și corpul vitros, hrănită prin difuziune
-- este corneea, care conține numeroase vase sangvine
-- este corpul vitros, care se află înaintea irisului
-- este cristalinul, care se hrănește din propriile vase de sânge
-- este retina, membrana fotosensibilă
-= Cristalinul e o lentilă biconvexă, transparentă, între iris și corpul vitros, învelită de cristaloidă și ținută de ligamentul suspensor. Nu are vase: se hrănește prin difuziune de la vasele proceselor ciliare.
+@ Domnul Petre, 75 de ani, pensionar
+» „Văd ca printr-o ceață și lumina farurilor mă orbește noaptea.”
+!- stetoscop | Inima domnului Petre bate regulat.
+!+ lupa | Prin pupilă se vede o lentilă albicioasă, opacă, în spatele irisului.
+!- analize | Glicemia domnului Petre e normală.
+Ce lentilă s-a opacifiat în ochiul domnului Petre?
++ cristalinul, o lentilă biconvexă între iris și corpul vitros, hrănită prin difuziune
+- corneea, partea transparentă a tunicii externe
+- corpul vitros, o masă gelatinoasă
+- retina, tunica internă
+- coroida, din tunica medie
+= Cristalinul e o lentilă biconvexă, transparentă, între iris și corpul vitros, ținută de ligamentul suspensor. Nu are vase: se hrănește prin difuziune de la vasele proceselor ciliare. Opacifierea lui încețoșează vederea.
 
-? K 2 p44 D
+? K 2 p44 L
 @ Doamna Elena, 68 de ani, pensionară
-» „Am ochiul roșu și mă doare la lumină. Oftalmologul zice că am o inflamație în «tunica medie» a ochiului.”
-! analize | Planșa oftalmologului: ochiul are trei învelișuri, iar inflamația e în cel din mijloc, cel vascular.
-Ce structuri ale ochiului doamnei Elena fac parte din tunica medie?
+» „Ochiul drept e roșu, mă doare și lumina îmi face rău.”
+! analize | Examenul cu lampa cu fantă: roșeață în jurul inelului colorat al ochiului, pupilă mică, care reacționează leneș.
+Inflamația doamnei Elena e în tunica medie, vasculară, a ochiului. Ce structuri fac parte din ea?
 + coroida
 + corpul ciliar
 + irisul
-- retina
+- corneea
 = Tunica medie, vasculară, are de la spate spre față coroida, corpul ciliar și irisul. Corneea și sclerotica formează tunica externă, iar retina este tunica internă.
 
-? S 2 p44 Q
+? S 2 p44 R
 @ Luca, 12 ani, jucător de fotbal
-» „Mi-a intrat un fir de praf în ochi și m-a durut foarte tare, deși nu sângerează nimic.”
-! lupa | Pe suprafața transparentă din fața ochiului se vede un fir mic de praf; ochiul lăcrimează.
-De ce l-a durut atât de tare pe Luca firul de praf?
+» „Mi-a intrat un fir de praf în ochi pe teren și m-a durut îngrozitor, am lăcrimat întruna.”
+! lupa | Pe partea transparentă din fața ochiului se vede un fir mic de praf; ochiul e roșu.
+De ce l-a durut atât de tare pe Luca un fir atât de mic?
 + corneea nu are vase de sânge, dar are numeroase fibre nervoase
-- corneea are multe vase de sânge
-- corneea conține fotoreceptori
-- corneea este opacă
-- corneea face parte din tunica medie
-= Corneea e transparentă tocmai pentru că nu are vase, dar e foarte bogat inervată, deci orice fir de praf doare. Atingerea ei declanșează reflexul cornean de clipire.
+- corneea are multe vase de sânge, care s-au rupt
+- firul a ajuns pe retină
+- sclerotica e foarte bogat inervată
+- corneea nu are terminații nervoase
+= Corneea e transparentă tocmai pentru că nu are vase, dar e foarte bogat inervată, deci orice fir de praf doare. Atingerea ei declanșează reflexul cornean de clipire și lăcrimarea.
 
-? K 2 p44 G
+? K 2 p44 R
 @ Domnul Ion, 72 de ani, fost miner
-» „Mi se face o operație pe ochi pentru cataractă. Doctorul mi-a explicat ce e acolo, dar am uitat tot.”
-! intrebare | Domnul Ion e emoționat și cere să-i reamintești.
-Muffy încearcă să-i amintească: „Sclerotica e opacă și reprezintă 5/6 din tunica fibroasă. Pe ea se inseră mușchii extrinseci. Irisul are în mijloc pupila. Procesele ciliare secretă corpul vitros.” Ce îi spui CORECT domnului Ion?
-+ pe sclerotică se inseră mușchii extrinseci ai globului ocular
+» „M-am lovit la ochi cu o creangă. Acum văd dublu, iar pupila a rămas strâmbă.”
+! lupa | Ochiul stâng nu urmărește bine degetul în sus; pupila e deformată, ca o pară.
+Ce este adevărat despre ochiul lovit al domnului Ion?
++ pe sclerotică se inseră mușchii extrinseci, care mișcă globul ocular
 + irisul are în mijloc un orificiu, pupila
 - procesele ciliare secretă corpul vitros
 - sclerotica este transparentă
-= Procesele ciliare secretă umoarea apoasă, nu corpul vitros. Corpul vitros e gelatinos și ocupă camera vitroasă, înapoia cristalinului.
+= Sclerotica, opacă, formează 5/6 din tunica fibroasă, iar pe ea se inseră mușchii extrinseci; de aceea ochiul lovit nu se mai mișcă bine. Irisul are în mijloc pupila. Procesele ciliare secretă umoarea apoasă, nu corpul vitros.
 
-? S 2 p44 R
+? S 2 p44 L
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „Mă doare ochiul și văd cercuri colorate în jurul becurilor. Mi s-a spus că am «tensiune mare în ochi».”
-! analize | Presiunea din ochi e crescută, pentru că lichidul din camera anterioară nu se scurge destul.
-Ce structură a ochiului produce umoarea apoasă care se acumulează la doamna Rodica?
+» „Mă doare ochiul și văd cercuri colorate în jurul becurilor.”
+! analize | Tensiunea măsurată în ochi e mult crescută.
+Lichidul care se acumulează în ochiul doamnei Rodica e umoarea apoasă. Ce structură o produce?
 + procesele ciliare ale corpului ciliar
 - cristalinul
-- coroida, prin orificiul nervului optic
+- retina
+- corneea
 - sclerotica
-- corpul vitros
 = Umoarea apoasă e un lichid incolor secretat de procesele ciliare, aglomerări capilare din corpul ciliar. Ea face parte din mediile refringente, alături de cornee, cristalin și corpul vitros.
 
 ## Retina și fotoreceptorii
-? S 2 p45 Q
+? S 2 p45 D
 @ Fratele
-» „La tabără, noaptea, văd stelele slabe doar dacă mă uit puțin pe lângă ele, nu drept.”
-! intrebare | Fratele spune că ziua vede perfect.
-De ce nu vede Fratele bine stelele slabe când le privește direct?
-+ în fovea centralis există numai conuri, adaptate pentru lumină intensă, nu bastonașe
-- în fovea centralis există numai bastonașe
-- fovea centralis este pata oarbă
-- conurile sunt mai sensibile decât bastonașele
-- bastonașele lipsesc din toată retina
-= Când privești direct, imaginea cade pe fovea centralis, unde sunt numai conuri, adaptate pentru lumină puternică și culori. Bastonașele, mult mai sensibile la lumină slabă, sunt în restul retinei.
+» „Când mă uit fix la o stea slabă, dispare. Dacă mă uit puțin pe lângă ea, o văd.”
+! intrebare | Fratele spune că ziua vede perfect și citește fără probleme.
+De ce nu vede Fratele steaua slabă când o privește direct?
++ în fovea centralis sunt numai conuri, adaptate pentru lumină intensă, nu bastonașe
+- în fovea centralis sunt numai bastonașe
+- fovea centralis e pata oarbă
+- conurile sunt cele mai sensibile la lumina slabă
+- ochiul lui are miopie
+= Când privești direct, imaginea cade pe fovea centralis, unde sunt numai conuri, adaptate pentru lumină puternică și culori. Bastonașele, mult mai sensibile la lumină slabă, sunt în restul retinei, de aceea steaua apare când te uiți pe lângă ea.
 
-? K 2 p45 L
-@ Ana, 27 de ani, laborantă
-» „Un pacient vede prost noaptea. Am un model de retină normală pentru comparație.”
-! microscop | Pe model sunt două tipuri de fotoreceptori, cu prelungiri de forme diferite.
-Ce trebuie să noteze Ana corect despre fotoreceptori?
+? K 2 p45 D
+@ Domnul Costel, 55 de ani, tâmplar
+» „Seara, la volan, văd tot mai prost, dar ziua văd bine culorile semafoarelor.”
+! intrebare | Domnul Costel spune că problema a apărut treptat, în ultimul an.
+Ce este adevărat despre fotoreceptorii domnului Costel?
 + celulele cu bastonașe sunt circa 125 de milioane
 + celulele cu conuri sunt 6–7 milioane
 + bastonașele sunt adaptate pentru vederea nocturnă
 + conurile sunt mai numeroase în pata galbenă
-= Sunt circa 125 de milioane de bastonașe, pentru lumină slabă, și 6–7 milioane de conuri, pentru vederea diurnă, colorată. Conurile sunt mai numeroase în pata galbenă.
+= Sunt circa 125 de milioane de bastonașe, pentru lumină slabă, și 6–7 milioane de conuri, pentru vederea diurnă, colorată, mai numeroase în pata galbenă. La domnul Costel lucrează bine conurile, dar nu bastonașele.
 
-? S 2 p45 D
-@ Monica
-» „La un test la oftalmolog mi-a dispărut un punct din imagine când am închis un ochi. M-am speriat.”
-! analize | Fișa oftalmologului: punctul a dispărut când imaginea a căzut puțin medial și inferior de fovee, în locul de unde pleacă nervul optic.
-În ce structură a ochiului Monicăi a căzut imaginea punctului dispărut?
-+ pata oarbă
+? S 2 p45 L
+@ Monica, 34 de ani, contabilă
+» „Când închid un ochi și mă uit la un punct de pe ecran, alt punct dispare. M-am speriat!”
+! analize | Testul câmpului vizual: la fiecare ochi există un singur loc mic în care nu se vede nimic, mereu în aceeași poziție.
+În ce loc al retinei Monicăi cade imaginea punctului care dispare?
++ pata oarbă, unde iese nervul optic
+- pata galbenă
 - fovea centralis
-- macula lutea
-- ora serrata
-- corpul ciliar
-= Pata oarbă e locul unde nervul optic iese din ochi și intră arterele. Acolo nu sunt fotoreceptori, deci un obiect a cărui imagine cade acolo nu se vede.
+- irisul
+- cristalinul
+= Pata oarbă e locul unde nervul optic iese din ochi și intră arterele. Acolo nu sunt fotoreceptori, deci un obiect a cărui imagine cade acolo nu se vede. E normal, la orice ochi.
 
-? S 2 p45 O
-@ Luca, 12 ani, jucător de fotbal
-» „Nu mai prind mingea așa repede ca înainte, iar oftalmologul zice că retina mea e sănătoasă.”
-! lupa | Fundul de ochi arată normal.
-Celule: 1 – celulele multipolare (ganglionare); 2 – celulele cu conuri și bastonașe; 3 – celulele bipolare. Prin ce celule ale retinei lui Luca trece impulsul, în ordine?
-+ 2 – 3 – 1
-- 3 – 2 – 1
-- 1 – 3 – 2
-- 2 – 1 – 3
-- 3 – 1 – 2
+? S 2 p45 L
+@ Domnul Gheorghe, 61 de ani, bucătar
+» „Câmpul vederii mi s-a îngustat, parcă mă uit printr-un tub.”
+! analize | Examenul ochiului: tensiune oculară mare de mult timp și nervul optic subțiat.
+Ce celule ale retinei domnului Gheorghe, ai căror axoni formează nervul optic, s-au pierdut?
++ celulele multipolare (ganglionare), al doilea neuron al căii optice
+- celulele cu conuri
+- celulele cu bastonașe
+- celulele bipolare, primul neuron
+- celulele mitrale
 = Fotoreceptorii transformă lumina în impuls, celulele bipolare sunt primul neuron al căii optice, iar celulele multipolare sunt al doilea neuron. Axonii lor formează nervul optic.
 
 ## Mediile refringente și acomodarea
-? S 2 p45 O
+? S 2 p45 R
 @ Tudor, 16 ani, elev
-» „Am fost lovit la ochi cu o minge, iar medicul a verificat dacă lumina mai trece prin tot ochiul până la retină.”
-! lupa | Corneea, camera anterioară și cristalinul sunt clare.
-Medii refringente: 1 – cristalinul; 2 – corneea; 3 – corpul vitros; 4 – umoarea apoasă. În ce ordine le străbate lumina în ochiul lui Tudor?
-+ 2 – 4 – 1 – 3
-- 4 – 2 – 1 – 3
-- 2 – 1 – 4 – 3
-- 2 – 4 – 3 – 1
-- 1 – 2 – 4 – 3
-= Lumina trece prin cornee, umoarea apoasă din camera anterioară, cristalin și corpul vitros, apoi ajunge la retină.
+» „M-am zgâriat la ochi cu colțul unei foi și văd încețoșat cu ochiul drept.”
+! lupa | Pe partea transparentă din fața ochiului drept se vede o zgârietură fină.
+Lumina trece prin corneea zgâriată a lui Tudor. Prin ce trece apoi, în ordine, până la retină?
++ umoarea apoasă, cristalinul, corpul vitros
+- corpul vitros, cristalinul, umoarea apoasă
+- cristalinul, umoarea apoasă, corpul vitros
+- sclerotica, coroida, retina
+- pupila, coroida, corpul vitros
+= Lumina trece prin cornee, umoarea apoasă din camera anterioară, cristalin și corpul vitros, apoi ajunge la retină. Orice zgârietură a corneei, primul mediu refringent, încețoșează imaginea.
 
-? S 2 p45 L
+? S 2 p45 D
 @ Ioana, 35 de ani, profesoară de sport
-» „Mi se face o operație de cataractă și trebuie aleasă o lentilă artificială. Oftalmologul mi-a spus câte dioptrii are fiecare parte a ochiului.”
-! laborator | Corneea are aproximativ 40 de dioptrii, iar cristalinul aproximativ 20 de dioptrii.
-Ce putere are aparatul dioptric al Ioanei, considerat o singură lentilă?
+» „Am nevoie de ochelari de +2 dioptrii pentru citit. Cât adaugă ei față de ochiul meu?”
+! intrebare | Ioana vrea să știe cât de mult schimbă ochelarii puterea ochiului.
+Ca să judeci cât contează ochelarii Ioanei, pornești de la ochiul normal. Ce putere are aparatul lui dioptric, considerat o singură lentilă?
 + aproximativ 60 de dioptrii, cu centrul optic la 17 mm în fața retinei
-- aproximativ 20 de dioptrii
-- aproximativ 40 de dioptrii
-- aproximativ 100 de dioptrii
-- aproximativ 60 de dioptrii, cu centrul optic la 6 m de retină
-= 40 + 20 = 60 de dioptrii. Imaginea pe retină este reală, mai mică și răsturnată. Cea mai mare parte a puterii de refracție aparține feței anterioare a corneei.
+- 2 dioptrii
+- 20 de dioptrii, cu centrul optic pe retină
+- 100 de dioptrii
+- 6 dioptrii, cu centrul optic în cristalin
+= Corneea și cristalinul dau împreună circa 60 de dioptrii (40 + 20), cu centrul optic la 17 mm în fața retinei. Ochelarii de +2 adaugă foarte puțin la această putere.
 
-? K 3 p45 G
-@ Monica
-» „Când citesc mult de aproape, mă dor ochii și mă ia durerea de cap.”
-! intrebare | Monica spune că, privind departe, durerea trece.
-Muffy explică: „Când privești aproape, mușchiul ciliar se relaxează, ligamentul suspensor se întinde, iar cristalinul se aplatizează.” Ce se întâmplă CORECT în acomodarea pentru aproape?
+? K 3 p45 D
+@ Monica, 34 de ani, contabilă
+» „După o zi întreagă de citit facturi, mă dor ochii și fruntea.”
+! intrebare | Monica spune că se simte mai bine după ce privește pe geam, în depărtare.
+Ochii Monicăi obosesc când se acomodează pentru aproape. Ce se întâmplă în acomodarea pentru aproape?
 + mușchiul ciliar se contractă
 + fibrele ligamentului suspensor se relaxează
 + cristalinul se bombează datorită elasticității lui
 - mușchiul ciliar se relaxează
-= Muffy a descris vederea la distanță. Pentru aproape, mușchiul ciliar se contractă, ligamentul se relaxează, iar cristalinul se bombează și puterea de convergență crește. De aici oboseala la cititul îndelungat.
+= Pentru aproape, mușchiul ciliar se contractă, ligamentul se relaxează, iar cristalinul se bombează și puterea de convergență crește. Contracția prelungită a mușchiului ciliar obosește ochii; privitul în depărtare îl relaxează.
 
 ? S 2 p46 R
 @ Mama
-» „Nu mai pot citi prețurile din magazin fără să țin bonul departe de ochi.”
-! intrebare | Mama are 50 de ani și până de curând citea fără probleme.
-! lupa | Ochii arată sănătoși.
-De ce nu mai poate Mama citi bonul de aproape?
+» „Nu mai pot citi bonul de la magazin decât dacă îl țin la distanța brațului.”
+! lupa | Mama citește bine textul de pe perete, dar literele mici de aproape îi apar neclare.
+De ce nu mai poate Mama citi de aproape?
 + prezbiopia: cu vârsta cristalinul devine mai gros și mai puțin elastic
-- miopia: retina se află la peste 17 mm de centrul optic
-- cataracta: opacifierea corneei
-- daltonismul: lipsa conurilor
-- glaucomul: scăderea presiunii intraoculare
-= Odată cu trecerea anilor cristalinul își pierde elasticitatea și nu se mai poate bomba suficient pentru aproape. Aceasta este prezbiopia.
+- miopia: imaginea se formează înaintea retinei
+- astigmatismul: corneea are mai multe raze de curbură
+- cataracta: cristalinul devine opac
+- lipsa vitaminei A
+= Odată cu trecerea anilor cristalinul își pierde elasticitatea și nu se mai poate bomba suficient pentru aproape. Aceasta este prezbiopia, iar ea se corectează cu lentile convergente pentru citit.
 
 ? S 2 p46 D
-@ Doamna Elena, 68 de ani, pensionară
-» „Văd bine departe, dar la 68 de ani nu mai pot citi ziarul de aproape nici cu brațul întins.”
-! analize | Fișa oftalmologului: punctul cel mai apropiat de vedere clară e mult mai departe decât la tineri; vederea la distanță e normală.
-Cum se numește punctul cel mai apropiat la care un ochi normal vede clar fără efort de acomodare?
-+ punct remotum
-- punct proxim
-- fovea centralis
-- pata oarbă
-- centru optic
-= La tineri punctul proxim (cu acomodare maximă) e la 25 cm, iar punctul remotum (fără acomodare) e la 6 m.
+@ Tudor, 16 ani, elev
+» „După ore la telefon mă ustură ochii și văd încețoșat.”
+! intrebare | Tudor ține telefonul la 20 de cm de ochi, ore întregi.
+Îl sfătuiești pe Tudor să facă pauze în care privește departe, ca ochii lui să nu mai facă deloc efort de acomodare. Cât de departe trebuie să privească?
++ cel puțin 6 m, unde e punctul remotum al ochiului normal
+- 25 cm, punctul proxim
+- 17 mm
+- 1 m
+- oriunde, acomodarea nu depinde de distanță
+= La tineri, punctul proxim (cu acomodare maximă) e la 25 cm, iar punctul remotum (fără acomodare) e la 6 m. Privind la 6 m sau mai departe, mușchiul ciliar se relaxează complet.
 
-? S 3 p46 Q
-@ Monica
-» „Citesc mult și, când ridic ochii din carte spre fereastră, văd încețoșat câteva secunde.”
-! intrebare | Monica spune că imaginea se clarifică singură, fără să facă nimic.
-Ce centri reglează acomodarea ochilor Monicăi?
+? S 3 p46 L
+@ Domnul Nicu, 47 de ani, electrician
+» „Nu mai pot focaliza pe firele mici când lucrez de aproape, deși de departe văd bine.”
+! analize | RMN: o leziune în mezencefal, în dreptul coliculilor superiori.
+Ce centri reglează acomodarea ochilor domnului Nicu?
 + centrii corticali și coliculii cvadrigemeni superiori, prin nucleul parasimpatic anexat nervului oculomotor
-- cerebelul, prin pedunculii cerebeloși
-- măduva cervicală, prin coarnele laterale
-- talamusul, prin calea vestibulară
-- bulbul, prin nucleul solitar
+- cerebelul, prin nervul facial
+- bulbul, prin nervul vag
+- măduva spinării, prin fibre simpatice
+- hipotalamusul, prin hipofiză
 = Acomodarea e un act reflex reglat de centrii corticali și de coliculii superiori. Comanda ajunge la mușchiul ciliar prin nucleul parasimpatic al nervului oculomotor (III), din mezencefal.
 
 ## Viciile de refracție
 ? S 2 p46 I
 @ Fratele
-» „Nu văd tabla din ultima bancă, dar pe telefon văd perfect.”
-!+ lupa | Fratele își apropie mult cartea de ochi ca să citească și miji ochii la tablă.
-!- intrebare | Fratele spune că stă mult pe telefon și că nu-l dor ochii.
-!- analize | Fierul și hemoglobina din sânge sunt normale.
-Ce viciu de refracție are Fratele și cu ce se corectează?
+» „Nu văd ce scrie pe tablă din ultima bancă, dar citesc perfect cartea.”
+!- analize | Glicemia Fratelui e normală.
+!+ lupa | Fratele citește literele mari de pe panou doar de foarte aproape; când apropie obiectele, le vede clar.
+!- stetoscop | Inima Fratelui bate regulat.
+Ce problemă de vedere are Fratele și cu ce se corectează?
 + miopie, corectată cu lentile divergente
 - hipermetropie, corectată cu lentile convergente
 - astigmatism, corectat cu lentile cilindrice
@@ -575,457 +568,452 @@ Ce viciu de refracție are Fratele și cu ce se corectează?
 
 ? S 2 p46 R
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „Trebuie să țin acul departe de ochi ca să-l văd, iar seara mă dor ochii.”
-! intrebare | Afli că are această problemă de când era tânără, nu de curând.
-Ce viciu de refracție are doamna Rodica și cum se corectează?
+» „Ca să bag ața în ac, trebuie să țin acul cât mai departe de ochi.”
+! lupa | Doamna Rodica depărtează obiectele ca să le vadă clar.
+Ce problemă de vedere are doamna Rodica și cum se corectează?
 + hipermetropie, corectată cu lentile convergente
 - miopie, corectată cu lentile divergente
-- astigmatism, corectat cu lentile convergente
-- daltonism, corectat cu lentile colorate
+- astigmatism, corectat cu lentile cilindrice
 - hipermetropie, corectată cu lentile divergente
+- daltonism, corectat cu lentile colorate
 = La ochiul hipermetrop retina e la mai puțin de 17 mm de centrul optic, iar persoana depărtează obiectele ca să le vadă clar. Se corectează cu lentile convergente.
 
-? S 2 p46 D
-@ Monica
-» „Văd literele «strâmbe» și unele linii mai clare decât altele, indiferent cât de aproape țin cartea.”
-! analize | Rețeta oftalmologului: o cornee cu mai multe raze de curbură; lentile cilindrice.
-Ce viciu de refracție are Monica?
-+ astigmatism
+? S 2 p46 L
+@ Monica, 34 de ani, contabilă
+» „Pe planșa cu linii, unele linii le văd clare, iar altele, în altă direcție, încețoșate.”
+! analize | Testul cu planșa în raze: liniile verticale sunt clare, cele orizontale neclare, la aceeași distanță.
+Ce problemă de vedere are Monica?
++ astigmatism, pentru că corneea are mai multe raze de curbură
 - miopie
 - hipermetropie
 - prezbiopie
-- cataractă
+- daltonism
 = Astigmatismul apare când corneea are mai multe raze de curbură, deci imaginile punctelor dintr-un meridian sunt neclare. Se corectează cu lentile cilindrice.
 
 ## Procesele fotochimice și vederea colorată
 ? S 2 p46 I
 @ Mihai, 30 de ani, maratonist
-» „Când intru din soare într-o cameră întunecată, nu văd nimic câteva minute.”
-!- lupa | Ochii lui Mihai arată sănătoși, cu pupile egale.
-!+ intrebare | Afli că după câteva minute începe să distingă obiectele, din ce în ce mai bine.
-!- stetoscop | Puls normal după alergare.
+» „Când intru alergând în tunel, câteva secunde nu văd nimic, apoi încep să văd treptat.”
+!- analize | Glicemia lui Mihai după alergare e normală.
+!+ intrebare | Mihai spune că, după un minut în tunel, deosebește tot mai bine marginile drumului.
+!- stetoscop | Pulsul lui Mihai e rapid după efort, dar regulat.
 Ce se petrece în retina lui Mihai de începe să vadă treptat?
 + adaptarea la întuneric: crește cantitatea de pigment vizual din conuri și bastonașe
-- adaptarea la lumină: pigmentul vizual se descompune
-- contracția mușchiului ciliar
-- distrugerea bastonașelor
-- închiderea pupilei
-= În întuneric retinenul și opsinele se recombină în pigmenți vizuali, iar vitamina A trece în retinen, deci sensibilitatea crește. Vederea nocturnă e asigurată de bastonașe.
+- pigmentul vizual se descompune complet
+- conurile preiau vederea nocturnă
+- pupila se strânge
+- cristalinul se opacifiază
+= În întuneric retinenul și opsinele se recombină în pigmenți vizuali, iar vitamina A trece în retinen, deci sensibilitatea crește. Vederea nocturnă e asigurată de bastonașe, iar pupila se lărgește.
 
-? K 3 p46 G
-@ Bianca, 19 ani, balerină
-» „Când se sting reflectoarele pe scenă, văd decorurile doar în nuanțe de gri.”
-! intrebare | Bianca spune că, în lumină, culorile sunt perfecte.
-Muffy îi explică: „Bastonașele conțin rodopsină, iar conurile trei feluri de iodopsine. Lumina descompune pigmentul în retinen și opsină. Retinenul diferă de la un pigment la altul, iar opsina e comună.” Ce îi spui CORECT Biancăi?
+? K 3 p46 D
+@ Doamna Viorica, 59 de ani, vânzătoare
+» „Seara, când se aprind felinarele, ochii mei se obișnuiesc foarte greu cu întunericul.”
+! intrebare | Doamna Viorica spune că ziua vede bine și deosebește culorile.
+Ce este adevărat despre pigmenții vizuali ai doamnei Viorica?
 + bastonașele conțin un singur pigment, rodopsina
-+ pigmentul vizual se descompune în retinen și opsină
-- retinenul diferă de la un pigment la altul, iar opsina este comună
-- conurile sunt mai sensibile la lumină decât bastonașele
-= Muffy a inversat: retinenul (derivat din vitamina A) e comun tuturor pigmenților, iar opsina diferă. Bastonașele sunt mult mai sensibile decât conurile; unui bastonaș îi ajunge o singură cuantă de lumină.
++ pigmentul vizual se descompune la lumină în retinen și opsină
++ conurile conțin trei feluri de iodopsine
+- retinenul diferă de la un pigment la altul, iar opsina e comună
+= Retinenul (derivat din vitamina A) e comun tuturor pigmenților, iar opsina diferă. Bastonașele au doar rodopsină și sunt mult mai sensibile decât conurile; unui bastonaș îi ajunge o singură cuantă de lumină.
 
-? S 2 p47 R
-@ Bunicul Petre, 75 de ani
-» „Mănânc foarte puțin de când am rămas singur și, de o vreme, nu mai văd deloc la apus.”
-! analize | Nivel scăzut de vitamina A.
-! intrebare | Bunicul spune că ziua vede bine.
-Ce funcție a ochilor bunicului e afectată de lipsa vitaminei A?
+? S 2 p47 D
+@ Domnul Petre, 75 de ani, pensionar
+» „Seara, în casă, abia mai găsesc ușa. Mănânc doar pâine și ceai de când locuiesc singur.”
+! intrebare | Domnul Petre nu mai mănâncă legume, ouă sau ficat de luni de zile.
+Ce funcție a ochilor domnului Petre e afectată de lipsa vitaminei A din alimentație?
 + adaptarea la întuneric
+- vederea culorilor la lumină puternică
 - acomodarea pentru aproape
-- vederea colorată a conurilor roșii
+- mișcările globilor oculari
 - reflexul cornean
-- producția de umoare apoasă
-= Retinenul se formează din vitamina A. Fără ea pigmentul vizual nu se reface și adaptarea la întuneric e compromisă.
+= Retinenul se formează din vitamina A. Fără ea, pigmentul vizual nu se reface și adaptarea la întuneric e compromisă.
 
 ? S 3 p47 D
 @ Domnul Ion, 72 de ani, fost miner
-» „Ziua, în soare, văd tot mai prost. Noaptea mă descurc.”
-! lupa | Ochii arată sănătoși.
-! intrebare | Domnul Ion spune că lumina puternică îl orbește.
-Ce termen a scris medicul pe fișa domnului Ion?
-+ hemeralopie
-- nictalopie
-- prezbiopie
-- daltonism
-- astigmatism
-= În manual, reducerea vederii diurne se numește hemeralopie, iar a celei nocturne nictalopie.
+» „Ziua, la lumină puternică, văd prost, iar la amurg văd mai bine.”
+! intrebare | Domnul Ion spune că pe lumină mare deosebește greu și culorile.
+Ce funcție a ochilor domnului Ion e redusă?
++ vederea diurnă (hemeralopie), care ține de conuri
+- vederea nocturnă (nictalopie), care ține de bastonașe
+- acomodarea pentru aproape
+- vederea în profunzime
+- mișcările ochilor
+= Reducerea vederii diurne se numește hemeralopie, iar a celei nocturne nictalopie. Vederea diurnă și a culorilor e asigurată de conuri, cea nocturnă de bastonașe.
 
-? K 2 p47 Q
+? K 2 p47 L
 @ Fratele
-» „Prietenul meu a trecut pe roșu cu bicicleta și zice că nu deosebește roșul de verde la semafor.”
-! intrebare | Prietenul Fratelui spune că are problema de mic, la fel ca un unchi de-al lui.
-Ce îi spui corect Fratelui despre prietenul lui?
-+ persoana nu are din naștere conuri pentru una dintre culorile fundamentale
+» „Am trecut pe roșu cu bicicleta pentru că nu deosebesc bine roșul de verde.”
+! analize | Testul cu planșe cu buline colorate: Fratele nu vede cifra ascunsă în buline roșii pe fond verde.
+Ce este adevărat despre problema Fratelui?
++ nu are din naștere conurile pentru una dintre culorile fundamentale
 + apare aproape exclusiv la bărbați
-- afectează circa 50% dintre bărbați
-- persoana vede culoarea lipsă ca pe un alb strălucitor
+- se datorează lipsei bastonașelor
+- culoarea lipsă e văzută mai strălucitor decât celelalte
 = Daltonismul e un defect al vederii cromatice, cu genă recesivă pe cromozomul X, de aceea apare mai ales la băieți, la circa 8% dintre bărbați. În locul culorii lipsă se vede un ton cenușiu.
 
 ? S 2 p47 L
-@ Ana, 27 de ani, laborantă
-» „Un pacient vede totul cu altă nuanță. Am proiectat pe ecran culorile primare suprapuse, ca să testez vederea normală.”
-! laborator | Lumină roșie, verde și albastră, suprapuse în proporții egale.
-Ce culoare va vedea Ana pe ecran și de ce?
+@ Irina, 22 de ani, studentă
+» „De la operația de ochi mi se pare că totul are o tentă gălbuie.”
+! analize | Testul culorilor: proiectezi pe ecran lumină roșie, verde și albastră, cu aceeași intensitate, suprapuse.
+Ce ar trebui să vadă Irina pe ecran, dacă toate conurile ei lucrează normal?
 + alb, pentru că cele trei tipuri de conuri sunt stimulate egal
-- negru, pentru că nu e stimulat niciun con
-- roșu, pentru că domină conurile roșii
-- cenușiu, pentru că se stimulează doar bastonașele
-- verde, pentru că se află la mijlocul spectrului
+- negru, pentru că se anulează
+- galben
+- verde
+- doar cele trei culori separat
 = Stimularea egală a celor trei tipuri de conuri dă senzația de alb. Roșu, verde și albastru sunt culorile primare, din care se pot obține toate celelalte.
 
 ## Calea optică și aria vizuală
-? S 2 p47 O
-@ Sofia, 8 ani
-» „M-am lovit la ceafă când m-am dat cu sania și acum văd bradul de Crăciun încețoșat.”
-! lupa | Ochii arată normal.
-Stații: 1 – corpul geniculat extern (metatalamus); 2 – chiasma optică; 3 – lobul occipital, în jurul scizurii calcarine; 4 – nervul optic; 5 – tractul optic. Pe ce drum merge, normal, imaginea bradului, în ordine?
-+ 4 – 2 – 5 – 1 – 3
-- 4 – 5 – 2 – 1 – 3
-- 2 – 4 – 5 – 1 – 3
-- 4 – 2 – 1 – 5 – 3
-- 4 – 2 – 5 – 3 – 1
-= Nervul optic duce fibrele unui ochi la chiasma optică. După chiasmă, tractul optic are fibre de la ambii ochi și ajunge la corpul geniculat extern, iar al treilea neuron se proiectează în lobul occipital.
+? S 2 p47 L
+@ Domnul Nicu, 47 de ani, electrician
+» „Mă lovesc de tocurile ușilor, pe ambele părți. Nu văd ce e lângă mine, doar ce e în față.”
+! analize | RMN: o formațiune care apasă pe chiasma optică, sub creier.
+De ce o leziune în chiasma optică îi strică domnului Nicu vederea laterală la ambii ochi?
++ în chiasmă se încrucișează fibrele din retina nazală, care primesc imaginile din câmpul lateral
+- în chiasmă se încrucișează fibrele din retina temporală
+- chiasma conține doar fibre de la un singur ochi
+- chiasma e aria vizuală primară
+- chiasma e în lobul frontal
+= Nervul optic duce fibrele unui ochi la chiasmă. Acolo se încrucișează fibrele din jumătatea nazală a fiecărei retine, care primesc imaginile din partea laterală a câmpului vizual; apăsarea pe chiasmă le afectează pe amândouă.
 
-? K 3 p47 G
+? K 3 p47 L
 @ Domnul Paul, 63 de ani, grădinar
-» „Mă lovesc de uși pe ambele părți, pentru că nu văd ce e lateral. Medicul zice că am o umflătură care apasă pe chiasma optică.”
-! analize | Pierderea vederii e pe partea dinspre tâmplă, la ambii ochi.
-Muffy îi explică: „Se încrucișează axonii din câmpul extern (temporal) al retinei. Nervul optic conține fibre de la ambii ochi, iar tractul optic fibre de la un singur ochi.” Ce îi spui CORECT domnului Paul?
-+ se încrucișează axonii din câmpul intern (nazal) al retinei
+» „Nu văd nimic din partea dreaptă, cu niciun ochi.”
+! analize | CT: leziune în tractul optic stâng, după chiasmă.
+Ce este adevărat despre fibrele căii optice ale domnului Paul?
++ în chiasmă se încrucișează axonii din câmpul intern (nazal) al retinei
 + axonii din câmpul temporal trec în tractul optic de aceeași parte
 + tractul optic conține fibre de la ambii ochi
 - nervul optic conține fibre de la ambii ochi
-= Muffy a încurcat totul. În chiasmă se încrucișează fibrele nazale, cele temporale rămân de aceeași parte. Nervul optic are fibre de la un singur ochi, iar tractul optic de la ambii.
+= În chiasmă se încrucișează fibrele nazale, cele temporale rămân de aceeași parte. Nervul optic are fibre de la un singur ochi, iar tractul optic de la ambii; de aceea leziunea tractului stâng strică aceeași jumătate de câmp la ambii ochi.
 
-? S 2 p48 R
-@ Domnul Paul, 63 de ani, grădinar
-» „Fratele meu a avut un accident la cap. Vede literele, dar nu înțelege ce citește.”
-! intrebare | Afli că literele sunt văzute clar, dar cuvintele nu au sens pentru el.
-! lupa | Ochii fratelui sunt sănătoși.
-Ce arii ale fratelui domnului Paul au fost afectate?
+? S 2 p48 L
+@ Doamna Viorica, 59 de ani, vânzătoare
+» „Văd literele, dar nu mai înțeleg ce scrie pe etichete.”
+! analize | CT: leziune în lobul occipital, în jurul ariei vizuale primare, care e intactă.
+Ce arii ale doamnei Viorica sunt afectate?
 + ariile vizuale secundare (asociative), ceea ce produce afazia vizuală
 - aria vizuală primară, ceea ce produce orbirea
 - aria gustativă
-- aria auditivă primară
+- aria auditivă
 - cerebelul
 = Distrugerea ariilor vizuale secundare produce afazia vizuală: bolnavul vede literele, dar nu înțelege cuvintele. Extirparea ariei vizuale primare duce la orbire.
 
-? S 2 p48 Q
+? S 2 p48 R
 @ Luca, 12 ani, jucător de fotbal
-» „De când am un ochi pansat după o lovitură, nu mai prind bine mingea și apreciez greșit distanțele.”
-! lupa | Ochiul drept e acoperit cu pansament; cel stâng e sănătos.
+» „De când am un ochi bandajat ratez toate mingile, nu-mi dau seama cât de departe sunt.”
+! lupa | Cu un singur ochi deschis, Luca nu reușește să atingă vârful unui creion ținut în fața lui.
 Ce a pierdut Luca de când vede doar cu un ochi?
 + vederea în profunzime (stereoscopică)
-- vederea colorată
-- adaptarea la întuneric
+- vederea culorilor
 - acomodarea pentru aproape
-- reflexul pupilar
+- adaptarea la întuneric
+- reflexul fotomotor
 = Obiectele din câmpul binocular dau câte o imagine pe fiecare retină, iar imaginile fuzionează pe scoarță într-una singură. Aceasta permite aprecierea distanței, deci vederea în profunzime.
 
-? S 2 p48 L
-@ Ana, 27 de ani, laborantă
-» „Am un pacient care vede cu fiecare ochi, dar nu apreciază bine distanțele și vede uneori dublu.”
-! laborator | Testul arată că imaginile celor doi ochi nu se suprapun corect.
-Unde începe procesul de fuziune a imaginilor celor doi ochi?
+? S 2 p48 R
+@ Irina, 22 de ani, studentă
+» „De când m-am lovit la cap văd dublu: două tăblițe în loc de una.”
+! lupa | Când acoperi un ochi, imaginea dublă dispare.
+Imaginile celor doi ochi ai Irinei ar trebui să se unească într-una singură. Unde începe procesul de fuziune?
 + la nivelul corpilor geniculați laterali
+- în cristalin
 - în chiasma optică
-- în retină, la nivelul petei galbene
-- în nucleii nervului oculomotor
+- în retină
 - în cerebel
-= Partea comună a celor două câmpuri vizuale este câmpul binocular. Imaginile celor doi ochi fuzionează pe scoarță într-una singură, dacă se formează în puncte corespondente. Fuziunea începe în corpii geniculați laterali și dă vederea în profunzime.
+= Partea comună a celor două câmpuri vizuale este câmpul binocular. Imaginile celor doi ochi fuzionează într-una singură dacă se formează în puncte corespondente. Fuziunea începe în corpii geniculați laterali și se încheie pe scoarță.
 
 ## Reflexele pupilar și cornean
 ? S 2 p46 I
 @ Sofia, 8 ani
-» „Când mama aprinde lumina dimineața, mă dor ochii și mijesc.”
-!- intrebare | Mama spune că Sofia nu are febră și se joacă normal.
-!- analize | Hemoleucogramă normală.
-!+ lupa | Luminezi ochiul cu lanterna: orificiul negru din mijlocul ochiului se strânge în câteva secunde.
+» „Mă orbește lumina când mama aprinde becul dimineața, apoi trece.”
+!- analize | Hemoleucograma Sofiei e normală.
+!+ lupa | La aprinderea lanternei, pupilele Sofiei se micșorează imediat.
+!- stetoscop | Inima Sofiei bate regulat.
 Ce se contractă în ochii Sofiei când se aprinde lumina?
 + mușchii circulari ai irisului, producând mioză
 - mușchii radiari ai irisului, producând midriază
-- mușchiul ciliar, producând acomodare
-- mușchii extrinseci ai globului ocular
-- corneea
+- mușchiul ciliar
+- mușchii extrinseci ai ochiului
+- cristalinul
 = La lumină puternică se contractă mușchii circulari ai irisului, iar pupila se micșorează (mioză). La întuneric se contractă mușchii radiari și apare midriaza. Centrii acestui reflex sunt în mezencefal.
 
-? S 3 p47 O
-@ Tudor, 16 ani, elev
-» „După o lovitură la cap, pupila mea stângă nu se mai strânge la lumină, iar cea dreaptă da.”
-! lupa | Pupila stângă rămâne mare la lanternă.
-Etapele reflexului fotomotor normal: 1 – comanda pleacă pe fibrele parasimpatice ale nervului oculomotor (III); 2 – lumina stimulează fotoreceptorii din retină; 3 – centrul reflexului fotomotor din trunchiul cerebral primește informația; 4 – impulsul pleacă pe nervul optic; 5 – se contractă mușchiul circular al irisului (mioză). În ce ordine?
-+ 2 – 4 – 3 – 1 – 5
-- 2 – 3 – 4 – 1 – 5
-- 4 – 2 – 3 – 1 – 5
-- 2 – 4 – 1 – 3 – 5
-- 2 – 4 – 3 – 5 – 1
+? S 3 p47 R
+@ Domnul Mircea, 66 de ani, pescar
+» „De când m-am lovit la cap, ochiul drept nu mai suportă lumina.”
+! lupa | La lanternă, pupila dreaptă rămâne largă, deși domnul Mircea vede lumina cu ochiul drept; pupila stângă se strânge normal.
+Domnul Mircea vede lumina, deci retina și nervul optic lucrează. Pe ce nerv ar trebui să vină comanda care strânge pupila?
++ pe fibrele parasimpatice ale nervului oculomotor (III)
+- pe nervul optic (II)
+- pe nervul trigemen (V)
+- pe fibrele simpatice din măduva toracală
+- pe nervul facial (VII)
 = Lumina e captată de retină, impulsul merge pe nervul optic la centrul reflexului fotomotor din trunchiul cerebral, iar comanda vine pe fibrele parasimpatice ale nervului III la mușchiul circular al irisului, care micșorează pupila.
 
-? S 3 p44 D
-@ Bunicul Petre, 75 de ani
-» „Medicul mi-a atins ochiul cu vată și am clipit imediat. Mi-e frică să nu fi zgâriat ceva.”
-! lupa | Partea transparentă din fața ochiului e intactă și clară.
-Ce îi explici corect bunicului despre partea atinsă cu vata?
-+ este porțiunea transparentă, anterioară, a tunicii fibroase, fără vase de sânge, dar cu multe fibre nervoase
-- este o parte a tunicii vasculare, alături de iris
-- reprezintă 5/6 din tunica fibroasă
-- conține numeroase vase sangvine, de aceea e roșie
-- este membrana fotosensibilă a ochiului
-= Tunica fibroasă are sclerotica opacă (5/6) și corneea transparentă în față. Corneea nu are vase, dar are numeroase fibre nervoase, de aceea simte imediat atingerea. Membrana fotosensibilă e retina.
+? S 3 p44 R
+@ Domnul Petre, 75 de ani, pensionar
+» „Nu simt nimic când îmi intră praf în ochiul stâng și ochiul s-a înroșit.”
+! lupa | Când atingi ușor cu un vârf de vată partea transparentă din fața ochiului stâng, domnul Petre nu clipește.
+Ce parte a ochiului domnului Petre atingi cu vata?
++ corneea, porțiunea transparentă, anterioară, a tunicii fibroase, fără vase, dar cu multe fibre nervoase
+- sclerotica, opacă, fără fibre nervoase
+- irisul, din tunica medie
+- retina, membrana fotosensibilă
+- cristalinul
+= Tunica fibroasă are sclerotica opacă (5/6) și corneea transparentă în față. Corneea nu are vase, dar are numeroase fibre nervoase, de aceea în mod normal atingerea ei declanșează clipitul.
 
 ## Urechea și recepția auditivă
-? S 2 p49 Q
+? S 2 p49 R
 @ Fratele
-» „În avion mi s-au înfundat urechile și mă dureau la aterizare. După ce am înghițit, s-au desfundat.”
-! lupa | Timpanul arată normal acum.
+» „În avion mi s-au înfundat urechile și m-au durut, iar când am înghițit s-au desfundat.”
+! lupa | Timpanele sunt întregi.
 Ce structură i-a desfundat Fratelui urechile când a înghițit?
 + trompa lui Eustachio, care leagă casa timpanului de nazofaringe
 - conductul auditiv extern
-- fereastra rotundă
+- fereastra ovală
+- melcul
 - canalele semicirculare
-- helicotrema
-= Trompa lui Eustachio se deschide în peretele anterior al urechii medii și comunică cu nazofaringele. Când înghiți, aerul trece și presiunea se egalizează.
+= Trompa lui Eustachio se deschide în peretele anterior al urechii medii și comunică cu nazofaringele. Când înghiți, aerul trece și presiunea se egalizează pe ambele fețe ale timpanului.
 
-? S 2 p49 O
-@ Tudor, 16 ani, elev
-» „Am o infecție la ureche și medicul a spus că s-ar putea să fie afectate oscioarele.”
-! analize | Fișa: inflamație în urechea medie.
-Oscioare: 1 – scărița; 2 – ciocanul; 3 – nicovala. În ce ordine se află, de la timpan spre fereastra ovală?
-+ 2 – 3 – 1
-- 1 – 3 – 2
-- 3 – 2 – 1
-- 2 – 1 – 3
-- 3 – 1 – 2
-= Ciocanul e prins de timpan, nicovala e la mijloc, iar scărița se sprijină pe fereastra ovală.
+? S 2 p49 L
+@ Doamna Lucia, 71 de ani, pensionară
+» „Aud tot mai prost cu urechea stângă, mai ales vocile încete.”
+! analize | Audiograma și examenul urechii arată că osciorul sprijinit pe fereastra ovală s-a înțepenit.
+Ce oscior al doamnei Lucia s-a înțepenit?
++ scărița
+- ciocanul
+- nicovala
+- timpanul
+- melcul
+= Ciocanul e prins de timpan, nicovala e la mijloc, iar scărița se sprijină pe fereastra ovală. Dacă scărița nu mai vibrează, sunetul nu mai trece bine în urechea internă.
 
-? S 2 p49 R
+? S 2 p49 D
 @ Ioana, 35 de ani, profesoară de sport
-» „Am stat lângă boxe la un concert rock și nu m-au durut urechile, deși sunetul era enorm.”
-! intrebare | Ioana spune că sunetul a fost puternic de la început, nu a crescut brusc.
+» „Am stat lângă boxe la un concert. Urechile mă țiuie, dar nu m-au durut cât mă așteptam.”
+! intrebare | Ioana spune că la primele bubuituri a simțit o mică „strângere” în urechi.
 Ce mușchi a protejat-o pe Ioana de vibrațiile puternice?
 + mușchiul ciocanului
 - mușchiul scăriței
 - mușchiul ciliar
-- mușchiul tensor al nicovalei
-- mușchii radiari ai irisului
+- mușchiul sternocleidomastoidian
+- diafragma
 = Mușchiul ciocanului diminuează vibrațiile puternice, iar mușchiul scăriței le amplifică pe cele slabe. Așa se reglează intensitatea undei sonore.
 
 ? K 3 p49 D
-@ Ana, 27 de ani, laborantă
-» „Un pacient are amețeli și auz scăzut. Am o secțiune normală prin melc și trebuie să notez lichidele, pentru comparație.”
-! microscop | Secțiunea arată trei compartimente: unul sus, unul jos și unul între ele, pe care stă organul Corti.
-Ce notează Ana corect pe secțiune?
+@ Domnul Gheorghe, 61 de ani, bucătar
+» „Îmi vâjâie urechea dreaptă și aud înfundat de o săptămână.”
+! intrebare | Domnul Gheorghe spune că vâjâitul se întețește noaptea.
+Problema domnului Gheorghe e în melcul urechii interne. Ce este adevărat despre lichidele din melc?
 + rampa vestibulară conține perilimfă
 + rampa timpanică conține perilimfă
 + canalul cohlear conține endolimfă
-- canalul cohlear conține perilimfă
+- organul Corti stă pe fereastra ovală
 = Rampele vestibulară și timpanică conțin perilimfă, iar canalul cohlear endolimfă. Organul Corti stă pe membrana bazilară. La vârful melcului rampele comunică prin helicotremă.
 
-? S 2 p51 O
-@ Monica
-» „După ce am ascultat muzică tare la căști, aud un țiuit și sunetele parcă înfundate.”
-! lupa | Timpanul e intact.
-Etape: 1 – vibrează membrana bazilară; 2 – vibrează timpanul; 3 – vibrează lanțul de oscioare; 4 – se transmite vibrația ferestrei ovale, perilimfei și endolimfei; 5 – cilii celulelor auditive se deformează la contactul cu membrana tectoria. Pe ce drum merge muzica la Monica, în ordine?
-+ 2 – 3 – 4 – 1 – 5
-- 3 – 2 – 4 – 1 – 5
-- 2 – 3 – 1 – 4 – 5
-- 2 – 4 – 3 – 1 – 5
-- 2 – 3 – 4 – 5 – 1
+? S 2 p51 L
+@ Monica, 34 de ani, contabilă
+» „Mi-a explodat o petardă lângă ureche și de atunci aud înfundat cu urechea stângă.”
+! analize | Otoscopia arată o mică perforație în timpanul stâng.
+Timpanul Monicăi e perforat și vibrează slab. Ce structură primește, imediat după timpan, vibrația sunetului?
++ lanțul de oscioare
+- membrana bazilară
+- membrana tectoria
+- trompa lui Eustachio
+- canalele semicirculare
 = Unda sonoră pune în vibrație timpanul, apoi oscioarele, fereastra ovală, perilimfa și endolimfa. Membrana bazilară vibrează, iar cilii celulelor auditive se îndoaie la contactul cu membrana tectoria.
 
 ? S 2 p51 I
-@ Bunicul Petre, 75 de ani
-» „Nu mai aud bine vocile subțiri ale nepoților, dar aud vocea groasă a fiului meu.”
-!- analize | Analizele bunicului sunt bune pentru vârsta lui.
-!+ intrebare | Afli că aude bine sunetele joase, dar pe cele înalte nu le mai aude deloc.
-!- lupa | Conductul auditiv extern e curat.
-Ce zonă a membranei bazilare a bunicului nu mai funcționează bine?
+@ Domnul Petre, 75 de ani, pensionar
+» „Nu mai aud sunetele subțiri, ca soneria telefonului sau ciripitul păsărilor, dar vocile groase le aud.”
+!- stetoscop | Tensiunea domnului Petre e bună, iar pulsul regulat.
+!+ analize | Audiograma: pierdere a sunetelor cu frecvență înaltă; frecvențele joase sunt auzite normal.
+!- microscop | Pe frotiul de sânge nu se vede nimic deosebit.
+Ce zonă a membranei bazilare a domnului Petre nu mai funcționează bine?
 + baza melcului
 - vârful melcului
-- mijlocul membranei bazilare
+- mijlocul melcului
 - helicotrema
-- canalele semicirculare
+- fereastra rotundă
 = Baza melcului rezonează cu frecvențele înalte (în jur de 15 000 Hz), mijlocul cu cele medii (5 000 Hz), iar vârful cu cele joase (20–500 Hz).
 
-? S 2 p51 Q
+? S 2 p51 D
 @ Sofia, 8 ani
-» „Câinele meu tresare la fluierul special, dar eu nu aud nimic. Am crezut că aud prost.”
-! lupa | Urechile Sofiei sunt curate, timpanul normal.
-Ce sunete poate auzi Sofia?
+» „Cățelul nostru vine la un fluier pe care eu nu-l aud deloc. Am ceva la urechi?”
+! intrebare | Sofia aude bine șoaptele și muzica.
+Urechile Sofiei sunt în regulă. Ce sunete poate auzi omul?
 + sunete cu frecvența între 20 și 20 000 Hz
-- sunete cu frecvența între 2 și 200 Hz
-- sunete de orice frecvență
+- orice sunet, oricât de înalt
 - doar sunete sub 20 Hz
 - doar sunete peste 20 000 Hz
+- sunete între 500 și 1 000 Hz
 = Urechea umană percepe frecvențe între 20 și 20 000 Hz. Fluierul pentru câini produce sunete mai înalte, pe care noi nu le auzim.
 
-? K 2 p51 G
+? K 2 p51 D
 @ Ioana, 35 de ani, profesoară de sport
-» „Am răgușit și elevii nu mă recunosc la telefon, deși vorbesc la fel de tare și pe aceeași notă.”
-! intrebare | Ioana spune că vocea ei sună „altfel”, mai aspră.
-Muffy îi explică: „Înălțimea sunetului depinde de frecvență, intensitatea de amplitudine, iar timbrul de frecvență.” Ce îi spui CORECT Ioanei?
-+ înălțimea sunetului este determinată de frecvența undelor
-+ intensitatea este determinată de amplitudine
-- timbrul este determinat de frecvență
-- înălțimea este determinată de amplitudine
-= Timbrul e dat de vibrațiile armonice superioare care însoțesc sunetul, nu de frecvență. Înălțimea ține de frecvență, iar intensitatea de amplitudine.
+» „Am răgușit și la telefon lumea nu-mi mai recunoaște vocea, deși vorbesc la fel de tare și pe același ton.”
+! intrebare | Ioana spune că vocea e „aspră”, dar nici mai groasă, nici mai încet.
+Ce este adevărat despre ce s-a schimbat la vocea Ioanei?
++ înălțimea sunetului e determinată de frecvența undelor
++ intensitatea e determinată de amplitudine
++ timbrul e dat de vibrațiile armonice superioare, care s-au schimbat la Ioana
+- timbrul e determinat de frecvență
+= Înălțimea ține de frecvență, intensitatea de amplitudine, iar timbrul de vibrațiile armonice superioare care însoțesc sunetul. Ioana vorbește la fel de tare și pe același ton, dar timbrul s-a schimbat, de aceea nu e recunoscută.
 
 ? S 2 p50 L
-@ Ana, 27 de ani, laborantă
-» „Un pacient aude, dar nu înțelege ce i se spune, după un accident vascular. Fac o schemă cu calea acustică.”
-! laborator | Neuronul I: ganglionul spiral Corti. Neuronul II: nucleii cohleari din punte. Neuronul IV: corpul geniculat medial.
-Unde se află al treilea neuron al căii acustice?
-+ în coliculul inferior
-- în coliculul superior
-- în corpul geniculat extern
-- în nucleul solitar
-- în talamus, în nucleii vestibulari
+@ Domnul Nicu, 47 de ani, electrician
+» „De la problema din creier aud zgomote, dar le aud ciudat, ca prin vată.”
+! analize | RMN: leziune în coliculul inferior.
+Ce neuron al căii auzului se află în coliculul inferior?
++ al treilea neuron
+- primul neuron (protoneuronul)
+- al doilea neuron
+- al patrulea neuron
+- celula auditivă din organul Corti
 = Calea acustică are protoneuronul în ganglionul Corti, al doilea neuron în nucleii cohleari din punte, al treilea în coliculul inferior și al patrulea în corpul geniculat medial. Se proiectează în girul temporal superior.
 
 ? S 2 p51 R
 @ Mama
-» „De când am o otită pe stânga, nu-mi mai dau seama de unde sună telefonul.”
-! lupa | Urechea stângă e înfundată; dreapta e normală.
-Cum își dă seama, în mod normal, Mama de unde sună telefonul?
-+ decalajul în timp și diferența de intensitate cu care sunetul ajunge la cele două urechi
-- doar intensitatea sunetului într-o singură ureche
-- mișcarea otolitelor
-- deplasarea endolimfei în canalele semicirculare
-- contracția mușchiului scăriței
-= Sunetul ajunge puțin mai devreme și puțin mai tare la urechea mai apropiată de sursă. Creierul compară cele două semnale și apreciază direcția.
+» „De când am urechea dreaptă înfundată de la răceală, nu mai știu de unde sună telefonul în casă.”
+! lupa | Urechea dreaptă e înfundată cu ceară; cea stângă e curată.
+Cum își dă seama Mama, în mod normal, de unde vine sunetul?
++ din decalajul în timp și din diferența de intensitate cu care sunetul ajunge la cele două urechi
+- doar din înălțimea sunetului
+- doar cu urechea stângă
+- din vibrațiile simțite în piele
+- cu ajutorul canalelor semicirculare
+= Sunetul ajunge puțin mai devreme și puțin mai tare la urechea mai apropiată de sursă. Creierul compară cele două semnale și apreciază direcția; cu o ureche înfundată, comparația nu mai iese.
 
 ## Analizatorul vestibular
-? S 2 p52 Q
+? S 2 p52 D
 @ Fratele
-» „În lift mi se face rău când pornește și când se oprește, dar nu și când merge constant.”
-! intrebare | Fratele spune că nu are probleme pe scări.
-Ce simt receptorii din utricula și sacula Fratelui în lift?
-+ accelerația, nu viteza: utricula pe cea orizontală, sacula pe cea verticală
-- viteza de deplasare a corpului
-- accelerațiile circulare ale capului
-- doar accelerația orizontală, în ambele organe
-- sunetele de frecvență joasă
+» „Mă ia cu amețeală în lift doar când pornește și când se oprește, nu și cât urcă.”
+! intrebare | Fratele spune că senzația durează o secundă, de fiecare dată.
+De ce simte Fratele doar pornirea și oprirea liftului?
++ receptorii din utriculă și saculă simt accelerația, nu viteza constantă
+- receptorii din utriculă simt doar rotațiile
+- urechea internă simte doar viteza
+- crestele ampulare simt urcarea liftului
+- vederea simte singură mișcarea liftului
 = Receptorii maculari detectează accelerația, nu viteza. Liftul care urcă constant nu are accelerație, deci nu îl simți. Utricula detectează accelerația orizontală, iar sacula pe cea verticală.
 
 ? S 2 p52 I
 @ Bianca, 19 ani, balerină
-» „Când fac piruete, simt cum mi se rotește capul și după ce mă opresc.”
-!- stetoscop | Puls ușor crescut după exercițiu.
-!+ intrebare | Afli că senzația apare la începutul și la sfârșitul rotației, nu în timpul unei rotații constante.
-!- analize | Analizele Biancăi sunt bune.
-Ce receptori ai Biancăi simt rotația din piruetă?
+» „După piruete mă amețesc și camera se învârte, deși am stat pe loc.”
+!- analize | Glicemia Biancăi e normală.
+!+ intrebare | Bianca spune că amețeala apare doar după rotiri repetate, nu și după sărituri.
+!- stetoscop | Pulsul Biancăi e regulat.
+Ce receptori ai Biancăi simt rotația?
 + crestele ampulare din canalele semicirculare
-- maculele din utriculă și saculă
+- maculele din utriculă
+- maculele din saculă
 - organul Corti
-- corpusculii Vater–Pacini
 - fusurile neuromusculare
 = Crestele ampulare din ampulele canalelor semicirculare detectează rotațiile. Endolimfa rămâne în urmă și înclină cupola, iar cilii celulelor senzoriale se îndoaie. Receptorii otolitici nu participă la accelerațiile circulare.
 
 ? K 2 p52 D
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „Am amețeli când mă aplec sau mă întorc în pat. Medicul mi-a explicat ceva despre «pietricele din ureche».”
-! intrebare | Medicul a spus că niște granule mici din urechea internă s-au deplasat.
-Ce îi explici corect doamnei Rodica despre otolite?
+» „Am amețeli când mă aplec sau mă întorc în pat, câteva secunde.”
+! intrebare | Doamna Rodica spune că amețeala apare doar la schimbarea poziției capului.
+Amețeala doamnei Rodica vine de la otolite. Ce este adevărat despre ele?
 + sunt granule de carbonat de calciu și magneziu
 + informează centrii despre poziția capului față de gravitație, chiar când capul stă nemișcat
 + sunt mai dense decât endolimfa
 + se află în membrana otolitică a maculelor din utriculă și saculă
 = Otolitele se află în membrana otolitică a maculelor din utriculă și saculă. Fiind mai dense decât endolimfa, ele apasă pe cili când capul stă nemișcat și sunt împinse în sens opus la accelerațiile liniare.
 
-? K 3 p51 L
-@ Ana, 27 de ani, laborantă
-» „Un pacient cu amețeli are și ochii care «fug» singuri și nu poate sta drept. Urmăresc fasciculele care pleacă din nucleii vestibulari.”
-! laborator | Din nucleii vestibulari din bulb pleacă fibre spre măduvă, cerebel, nucleii nervilor oculomotori și talamus.
-Ce notează Ana corect despre rolul fiecărui fascicul?
-+ fasciculul vestibulo-spinal – controlează tonusul muscular
-+ fasciculul vestibulo-cerebelos – controlează echilibrul static și dinamic
-+ fasciculul vestibulo-nuclear – controlează mișcările globilor oculari
-- fasciculul vestibulo-talamic – controlează tonusul muscular
+? K 3 p51 R
+@ Domnul Costel, 55 de ani, tâmplar
+» „Mă ia cu amețeală, ochii parcă îmi fug singuri și nu pot sta drept.”
+! lupa | Ochii domnului Costel tresar ritmic într-o parte; mușchii picioarelor sunt moi; se clatină când stă în picioare.
+Toate cele trei probleme vin de la căile vestibulare. Ce este adevărat despre ele?
++ fasciculul vestibulo-spinal controlează tonusul muscular
++ fasciculul vestibulo-cerebelos controlează echilibrul static și dinamic
++ fasciculul vestibulo-nuclear controlează mișcările globilor oculari
+- fasciculul vestibulo-spinal controlează mișcările globilor oculari
 = Fiecare fascicul vestibular are rolul lui: spre măduvă pentru tonus, spre cerebel pentru echilibru, spre nucleii nervilor III, IV și VI pentru mișcările ochilor, iar spre talamus pentru proiecția pe scoarță.
 
-? S 2 p52 G
+? S 2 p52 D
 @ Doamna Elena, 68 de ani, pensionară
-» „Mă clatin când mă ridic repede și mai ales pe întuneric.”
-! intrebare | Doamna Elena spune că pe lumină se descurcă mult mai bine.
-Muffy spune: „Simțul vestibular este singurul simț al echilibrului.” Ce îi spui CORECT doamnei Elena?
-+ simțul vestibular este o componentă a reglării echilibrului, alături de analizatorii kinestezic, vizual, tactil și de cerebel
-- echilibrul este reglat exclusiv de cerebel
-- echilibrul este reglat doar de ochi
-- urechea medie reglează echilibrul
-- echilibrul nu depinde de sistemul nervos
-= Simțul vestibular nu e propriu-zis un simț al echilibrului, ci una dintre componentele care îl reglează, alături de analizatorii kinestezic, vizual, tactil și de cerebel.
+» „Mă clatin mai ales noaptea, pe întuneric, când merg la baie. Ziua merg bine.”
+! intrebare | Doamna Elena spune că se sprijină de pereți doar când stinge lumina.
+De ce se clatină doamna Elena mai ales pe întuneric?
++ echilibrul e reglat de simțul vestibular împreună cu analizatorii kinestezic, vizual, tactil și cu cerebelul; fără vedere rămân mai puține informații
+- simțul vestibular este singurul simț al echilibrului
+- echilibrul depinde doar de vedere
+- pe întuneric cerebelul se oprește
+- canalele semicirculare funcționează doar la lumină
+= Simțul vestibular nu e singurul simț al echilibrului, ci una dintre componentele care îl reglează, alături de analizatorii kinestezic, vizual, tactil și de cerebel. Când lipsește vederea, celelalte trebuie să compenseze.
 
 ## Noțiuni de igienă și patologie
-? S 2 p49 R
+? S 2 p49 L
 @ Luca, 12 ani, jucător de fotbal
-» „După o răceală mă doare tare urechea și am febră.”
-! termometru | 38,4 °C.
-! lupa | Timpanul e roșu și bombat.
-Prin ce structură comunică urechea medie a lui Luca cu nazofaringele, pe unde pot urca microbii de la răceală?
-+ trompa lui Eustachio, care egalizează presiunea pe ambele fețe ale timpanului
-- conductul auditiv extern
-- fereastra rotundă
-- canalul cohlear
-- canalele semicirculare
-= Urechea medie e o cavitate în stânca temporalului. Pe peretele ei anterior se deschide trompa lui Eustachio, prin care casa timpanului comunică cu nazofaringele; așa se egalizează presiunea pe ambele fețe ale timpanului.
+» „Am fost răcit, iar acum mă doare urechea și aud înfundat.”
+! analize | Otoscopia: timpanul e roșu și bombat spre afară.
+Pe ce cale au urcat microbii de la răceală până în urechea medie a lui Luca?
++ prin trompa lui Eustachio, care leagă urechea medie de nazofaringe
+- prin conductul auditiv extern
+- prin canalele semicirculare
+- prin nervul auditiv
+- prin melc
+= Urechea medie e o cavitate în stânca temporalului. Pe peretele ei anterior se deschide trompa lui Eustachio, prin care casa timpanului comunică cu nazofaringele; pe aici pot urca microbii de la răceală.
 
 ? S 2 p38 I
 @ Tudor, 16 ani, elev
-» „Am coșuri pe față, în jurul firelor de păr, și pielea îmi e grasă.”
-!+ lupa | Leziunile sunt în jurul firelor de păr; pielea e lucioasă, unsuroasă.
-!- intrebare | Tudor spune că se spală pe față în fiecare seară.
+» „Am niște bube roșii, cu puroi, chiar la rădăcina firelor de păr de pe brațe.”
 !- analize | Glicemia lui Tudor e normală.
+!+ lupa | Fiecare bubă are în mijloc un fir de păr; se văd și porii glandelor din jur.
+!- stetoscop | Plămânii lui Tudor se aud curat.
 În ce strat al pielii se află firele de păr și canalele glandelor exocrine ale lui Tudor?
 + în derm, o pătură conjunctivă densă, cu vase de sânge și terminații nervoase
-- în epiderm, care este bogat vascularizat
-- în stratul cornos
-- doar în hipoderm, fără legătură cu dermul
-- în stratul germinativ al epidermului
+- în epiderm, care are vase de sânge
+- doar în stratul cornos
+- în mușchii de sub piele
+- în cartilaj
 = Dermul conține vase de sânge și limfatice, terminații nervoase și anexe cutanate: firele de păr și canalele glandelor exocrine. Epidermul nu are vase. Bulbii firelor de păr se află mai profund, în hipoderm.
 
-? S 2 p38 D
-@ Monica
-» „Am o bășicuță pe buză care revine din când în când și mă ustură.”
-! analize | Fișa medicului: leziune superficială, care nu sângerează.
-Ce îi explici corect Monicăi despre epiderm, stratul afectat?
-+ este un epiteliu pluristratificat keratinizat, fără vase, hrănit prin osmoză
-- este o pătură conjunctivă densă, cu vase de sânge și limfatice
-- conține bulbii firelor de păr și glomerulii glandelor sudoripare
-- este alcătuit din țesut conjunctiv lax cu celule adipoase
-- are un strat papilar și unul reticular
+? S 2 p38 R
+@ Monica, 34 de ani, contabilă
+» „M-am ars la soare și acum mi se cojește pielea de pe umeri.”
+! lupa | Pielea e roșie și se desprinde în fâșii subțiri, fără sânge sub ele.
+Arsura de soare a Monicăi a afectat doar stratul de la suprafață, care se descuamează. Ce este acest strat?
++ epidermul, un epiteliu pluristratificat keratinizat, fără vase, hrănit prin osmoză
+- dermul, cu straturile papilar și reticular
+- hipodermul, cu bulbii firelor de păr
+- un epiteliu simplu cubic
+- un țesut muscular
 = Epidermul este un epiteliu pluristratificat keratinizat, cu stratul germinativ în profunzime și cel cornos la suprafață. Nu are vase și se hrănește prin osmoză din lichidul intercelular. Straturile papilar și reticular sunt ale dermului.
 
-? K 2 p38 G
+? K 2 p38 R
 @ Mihai, 30 de ani, maratonist
-» „Mă mănâncă pielea între degetele de la picioare după alergări și s-a crăpat.”
-! lupa | Piele albă, înmuiată, cu fisuri superficiale, fără sânge.
-Muffy spune: „Pielea are trei straturi: epidermul, dermul și hipodermul. Epidermul este un epiteliu pluristratificat keratinizat. În hipoderm se află bulbii firelor de păr și glomerulii glandelor sudoripare. Epidermul e bogat în vase de sânge.” Ce îi spui CORECT lui Mihai?
+» „Mi-au ieșit bășici pe tălpi după maraton și una s-a spart, sângerând puțin.”
+! lupa | O bășică e întreagă, cu lichid clar; cea spartă are la bază un punct de sânge.
+Ce este adevărat despre pielea de pe tălpile lui Mihai?
 + pielea are, de la suprafață spre profunzime, epiderm, derm și hipoderm
 + epidermul este un epiteliu pluristratificat keratinizat
 + în hipoderm se află bulbii firelor de păr și glomerulii glandelor sudoripare
 - epidermul este bogat în vase de sânge
-= Muffy a greșit doar la vase: în epiderm nu pătrund vase, el e hrănit prin osmoză din lichidul intercelular. Vasele de sânge și limfatice sunt în derm.
+= În epiderm nu pătrund vase, el e hrănit prin osmoză; dacă bășica sângerează, rana a ajuns în derm, unde sunt vasele. Bulbii firelor de păr și glomerulii glandelor sudoripare sunt în hipoderm.
 
-? S 2 p44 Q
+? S 2 p44 R
 @ Mama
-» „Mi s-au înroșit ochii după ce am stat lângă florile din grădină, iar acum mă deranjează lumina puternică.”
-! lupa | Ochii sunt roșii; pupilele se strâng normal la lumină.
-Ce tunică a ochiului Mamei conține irisul, care reglează cantitatea de lumină ce ajunge la retină?
-+ tunica medie, vasculară, formată din coroidă, corp ciliar și iris
-- tunica externă, fibroasă, formată din sclerotică și cornee
-- tunica internă, retina
-- corpul vitros
-- cristaloida
+» „La control mi-au pus picături în ochi și acum mă orbește lumina de afară.”
+! lupa | Pupilele Mamei sunt foarte largi și nu se strâng la lanternă.
+Picăturile au blocat diafragma care reglează lumina ce intră în ochi. În ce tunică a ochiului se află ea?
++ în tunica medie, vasculară, formată din coroidă, corp ciliar și iris
+- în tunica externă, fibroasă
+- în tunica internă, retina
+- în cristalin
+- în corpul vitros
 = Tunica medie are, dinspre posterior spre anterior, coroida, corpul ciliar și irisul. Irisul e o diafragmă cu pupila în mijloc, care reglează cantitatea de lumină ce ajunge la retină.
 
 ? S 1 p42 R
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „Mi-e nasul înfundat și îmi curge întruna. Nu mai simt mirosul florilor.”
-! lupa | Mucoasa nazală este umflată și congestionată.
-! intrebare | Doamna Rodica respiră greu pe nas.
+» „De la gripă nu mai simt mirosul parfumului și nici al mâncării.”
+! lupa | Mucoasa din nas e umflată și roșie.
 Unde se află mucoasa olfactivă la care nu mai ajung mirosurile doamnei Rodica?
 + în partea postero-superioară a foselor nazale
-- pe limbă, în mugurii gustativi
+- la intrarea în nări
+- pe vârful limbii
 - în urechea medie
-- în faringe
-- în partea inferioară a foselor nazale, lângă nări
+- în laringe
 = Mucoasa olfactivă se află în partea postero-superioară a foselor nazale. Când mucoasa e umflată, substanțele odorante nu mai ajung ușor până acolo, așa că doamna Rodica nu mai simte mirosurile.

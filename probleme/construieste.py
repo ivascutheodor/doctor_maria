@@ -223,16 +223,17 @@ def aseaza(meta, probleme):
 
 MARIME_PACHET = 10
 MAX_FORMAT_PACHET = 3      # același format de cel mult 3 ori într-un pachet
+MAX_FORMAT_PACHET_BIO = 4  # biologia are doar 4 formate (fără lecții recitate), deci 4
 MAX_INVESTIGATIE_PACHET = 2
 MAX_SUBTEMA_PACHET = 3
 MAX_PACIENT_PACHET = 2
 MAX_GRELE_PACHET_1 = 1     # pachetul 1 e cel blând: cel mult un caz de dificultate 3
 
 
-def penalizare_pachet(cazuri, nr_pachet, subteme):
+def penalizare_pachet(cazuri, nr_pachet, subteme, max_format=MAX_FORMAT_PACHET):
     """Cât de mult încalcă un pachet regulile de amestec (0 = perfect)."""
     pen = 0
-    for c, lim in ((collections.Counter(x["format"] for x in cazuri), MAX_FORMAT_PACHET),
+    for c, lim in ((collections.Counter(x["format"] for x in cazuri), max_format),
                    (collections.Counter(x["subtema"] for x in cazuri), MAX_SUBTEMA_PACHET),
                    (collections.Counter(x["pacient"].split(",")[0] for x in cazuri), MAX_PACIENT_PACHET)):
         pen += sum(max(0, v - lim) for v in c.values()) * 100
@@ -252,6 +253,7 @@ def penalizare_pachet(cazuri, nr_pachet, subteme):
 def imparte_in_pachete(meta, lista, subteme):
     """Pune fiecărui caz câmpul "pachet" (1, 2, 3...): pachete de 10, de la blând la greu."""
     rnd = random.Random("pachete-" + meta["chapter"])
+    max_format = MAX_FORMAT_PACHET_BIO if meta.get("materie") == "biologie" else MAX_FORMAT_PACHET
     n = len(lista)
     ordine = sorted(range(n), key=lambda i: (lista[i]["dificultate"], rnd.random()))
     pachet = [0] * n
@@ -262,7 +264,7 @@ def imparte_in_pachete(meta, lista, subteme):
 
     def cost_pachet(p):
         cazuri = [lista[i] for i in range(n) if pachet[i] == p]
-        return penalizare_pachet(cazuri, p, subteme)
+        return penalizare_pachet(cazuri, p, subteme, max_format)
 
     def cost_dif(i):  # cât de departe e cazul de locul lui după dificultate
         return abs(pachet[i] - ideal[i])
