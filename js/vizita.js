@@ -114,12 +114,14 @@ export function deschideVizita(item, { laInchidere, urmator = false } = {}) {
     bulaMuffyRef.replaceWith(nou);
     bulaMuffyRef = nou;
   }
-  function adauga(sectiune, deruleaza = true) {
+  function adauga(sectiune, deruleaza = true, dupaMs = 0) {
     fisa.append(sectiune);
     if (!deruleaza) return;
     // scroll the card just enough to show the new part, without hiding what came
-    // before more than needed (scrollIntoView would also scroll the whole screen)
-    requestAnimationFrame(() => {
+    // before more than needed (scrollIntoView would also scroll the whole screen).
+    // dupaMs: wait a moment first, so what just happened on screen can be seen.
+    const ruleaza = dupaMs ? (f) => setTimeout(f, dupaMs) : requestAnimationFrame;
+    ruleaza(() => {
       const sus = sectiune.getBoundingClientRect().top - fisa.getBoundingClientRect().top;
       const jos = sus + sectiune.offsetHeight;
       if (jos > fisa.clientHeight) {
@@ -270,9 +272,9 @@ export function deschideVizita(item, { laInchidere, urmator = false } = {}) {
       else schimba(poza, () => (poza.innerHTML = portret(nume, "vesel")));
       schimba(plangere, () => (plangere.textContent = multumire));
       muffy(rezultat === "prima" ? alege(BRAVO, Math.random) : rezultat === "aDoua" ? alege(BRAVO_A_DOUA, Math.random) : CU_AJUTOR);
+      const prima = butoane.find((b, i) => corecte.has(ordine[i]));
       if (rezultat !== "cuAjutor") {
         reactie("hop");
-        const prima = butoane.find((b, i) => corecte.has(ordine[i]));
         if (prima) confetti(prima.getBoundingClientRect(), rezultat === "prima" ? 26 : 14);
       }
 
@@ -290,15 +292,18 @@ export function deschideVizita(item, { laInchidere, urmator = false } = {}) {
           urmatorul && el("button", { class: "buton", onclick: () => urmatorulPacient(urmatorul) }, T.urmatorul),
           el("button", { class: urmatorul ? "buton secundar" : "buton", onclick: inchide }, T.inchide)),
       );
-      adauga(final);
+      // the tick, the confetti and the coins get a moment before the chart scrolls on
+      adauga(final, true, 1100);
 
-      // rewards fly up to the counters
-      const deLa = final.getBoundingClientRect();
+      // rewards fly from the right answer up to the counters; the number rolls up
+      // when the last coin lands
       setTimeout(() => {
-        if (castig.banuti) zboaraCastig(`+${castig.banuti}`, deLa, "c-banuti");
-        if (castig.inimioare) setTimeout(() => zboaraCastig(`+${castig.inimioare} ❤`, deLa, "c-inimioare"), 250);
-        setTimeout(() => actualizeazaContoare(true), 1100);
-      }, 400);
+        const deLa = (prima || fisa).getBoundingClientRect();
+        Promise.all([
+          castig.banuti && zboaraCastig(`+${castig.banuti}`, deLa, "c-banuti"),
+          castig.inimioare && zboaraCastig(`+${castig.inimioare}`, deLa, "c-inimioare", 250),
+        ]).then(() => actualizeazaContoare(true));
+      }, 300);
       for (const pn of castig.pacheteNoi) {
         setTimeout(() => toast(`Ai terminat un pachet! Muffy a deblocat 10 cazuri noi la „${pn.titlu}”. 🎁`, 5000), 1600);
       }

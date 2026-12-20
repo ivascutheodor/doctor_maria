@@ -56,7 +56,9 @@
   filter: drop-shadow(0 6px 4px rgba(60, 40, 60, 0.25));
   cursor: pointer;
 }
-#muffy-lab.miau { animation: miau 0.5s ease; }
+#muffy-lab { animation: respira-corp 3.2s ease-in-out infinite; }
+#muffy-lab.miau { animation: miau 0.5s ease, respira-corp 3.2s ease-in-out infinite; }
+#maria-lab { transform-origin: 50% 100%; animation: respira-corp 4.1s ease-in-out -1.3s infinite; }
 #maria-lab {
   position: absolute; left: 34%; bottom: 17%; height: 33%;
   transform: translateX(-50%);
@@ -135,6 +137,6 @@
   .lab, .lab.pleaca { transition: none; }
   #joc:has(> .lab.intra:not([hidden])) #scena { transform: translate(-50%, -50%); }
   .proba-banc { animation: estompare 0.25s ease both; }
-  .flacara, .fum, .proba-banc .sticla, .lab::before { animation: none; }
+  .flacara, .fum, .proba-banc .sticla, .lab::before, #muffy-lab, #maria-lab { animation: none; }
 }
 .proba-banc.deja { animation: none; }
