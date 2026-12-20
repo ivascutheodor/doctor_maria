@@ -5,7 +5,7 @@ Rulare:  python verifica.py
 Afișează, pe capitol: numărul de cazuri, distribuția literelor corecte, a formatelor,
 a tipurilor și a dificultăților, plus orice eroare găsită. Codul de ieșire e 1 dacă există erori.
 """
-import collections, glob, json, os, sys
+import collections, glob, json, os, re, sys, unicodedata
 
 try:
     sys.stdout.reconfigure(encoding="utf-8")
@@ -25,6 +25,50 @@ MAX_TERMOMETRU = 1  # pe capitol, ca investigație greșită
 # Cheia complementului grupat, ca în caietele UMF „Carol Davila”: litera -> afirmațiile corecte
 TIPAR_GRUPAT = {"A": [[1, 2, 3]], "B": [[1, 3]], "C": [[2, 4]], "D": [[4]], "E": [[1, 2, 3, 4], []]}
 TIPURI = ("simplu", "grupat", "calcul")
+# Biologie (Theo, 20.12.2026): fiecare caz pornește de la o problemă reală, Maria caută singură
+# 1-2 indicii, nimic nu se dă de la început, iar niciun indiciu nu conține răspunsul.
+# capitolele de biologie rescrise deja după regulile noi (în curs: restul urmează)
+CAPITOLE_NOI = {"bio_06_digestia_si_absorbtia"}
+FORMATE_BIO = {k: (0, 0) if k == "alege_investigatia" else (1, 2) for k in FORMATE}
+PRAG_SCURGERE = 0.5   # cât din cuvintele răspunsului corect poate apărea într-un indiciu
+CUVINTE_GOALE = set("si sau de la in cu pe din un una o e este sunt ca care nu se al ale a lui ei "
+                    "mai pentru prin dupa sa ce cel cea cele cei lor fi are au fost doar ii il le "
+                    "spre iar fara mult multe foarte ori".split())
+
+
+def cuvinte(text):
+    """Rădăcinile (primele 6 litere, fără diacritice) ale cuvintelor cu sens."""
+    t = unicodedata.normalize("NFD", text.lower())
+    t = "".join(ch for ch in t if unicodedata.category(ch) != "Mn")
+    return [w[:6] for w in re.findall(r"[a-z0-9]+", t) if len(w) > 2 and w not in CUVINTE_GOALE]
+
+
+def scurgeri(p):
+    """Indiciile care repetă cuvintele răspunsului corect (Maria ar putea doar potrivi cuvinte)."""
+    if p["tip"] == "grupat":
+        raspunsuri = [p["afirmatii"][str(k)] for k in p.get("afirmatii_corecte") or []]
+    else:
+        raspunsuri = [p["variante"][L] for L in p["corecte"]]
+    indicii = list(p["indicii"]) + [x for x in p.get("investigatii") or [] if x.get("util")]
+    if p["tip"] == "grupat":
+        gresite = [v for k, v in p["afirmatii"].items() if int(k) not in (p.get("afirmatii_corecte") or [])]
+    else:
+        gresite = [v for L, v in p["variante"].items() if L not in p["corecte"]]
+
+    def potrivire(r, ci):
+        cr = cuvinte(r)
+        return bool(cr) and sum(w in ci for w in cr) / len(cr) >= PRAG_SCURGERE
+
+    gasite = []
+    for ind in indicii:
+        ci = set(cuvinte(ind["text"]))
+        # un buletin care le conține și pe cele greșite nu arată spre răspuns (Maria trebuie să judece)
+        if any(potrivire(g, ci) for g in gresite):
+            continue
+        for r in raspunsuri:
+            if potrivire(r, ci):
+                gasite.append(f"„{r}” în indiciul „{ind['text'][:60]}…”")
+    return gasite
 
 
 def verifica_fisier(cale, ids, erori):
@@ -73,10 +117,11 @@ def verifica_fisier(cale, ids, erori):
         if p["dificultate"] not in (1, 2, 3):
             err(f"{pid}: dificultate invalidă")
         fmt = p["format"]
+        bio = cap in CAPITOLE_NOI
         if fmt not in FORMATE:
             err(f"{pid}: format necunoscut {fmt}")
         else:
-            lo, hi = FORMATE[fmt]
+            lo, hi = (FORMATE_BIO if bio else FORMATE)[fmt]
             if not lo <= len(p["indicii"]) <= hi:
                 err(f"{pid}: {fmt} cu {len(p['indicii'])} indicii")
         for ind in p["indicii"] + (p.get("investigatii") or []):
@@ -98,7 +143,15 @@ def verifica_fisier(cale, ids, erori):
                     texte_gresite.setdefault(t, pid)
         elif inv:
             err(f"{pid}: investigații în afara formatului alege_investigatia")
-        if (fmt == "dosarul_pacientului") != bool(p.get("document")):
+        if bio:
+            if p.get("document"):
+                err(f"{pid}: la biologie documentul se arată doar printr-o unealtă, nu de la început")
+            for s_ in scurgeri(p):
+                err(f"{pid}: indiciul dă răspunsul: {s_}")
+            propozitii = [x for x in re.split(r"(?<=[.!?…])\s+", p["plangere"].strip("„”\" ")) if x]
+            if all(x.rstrip("”\" ").endswith("?") for x in propozitii):
+                err(f"{pid}: plângerea e doar o întrebare; pacientul trebuie să spună ce s-a întâmplat")
+        elif (fmt == "dosarul_pacientului") != bool(p.get("document")):
             err(f"{pid}: document doar (și obligatoriu) la dosarul_pacientului")
         for L in c:
             litere[L] += 1
