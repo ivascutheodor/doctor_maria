@@ -76,33 +76,79 @@ export const icoanaUnealta = (u) => ICOANE[u === "laborator" ? "laborator_unealt
 
 // ---------- counters at the top right ----------
 import { s } from "./stare.js";
+import { ascunde, numara, calm } from "./miscare.js";
 
 export function actualizeazaContoare(animat = false) {
   for (const [id, val] of [["c-banuti", s().banuti], ["c-inimioare", s().inimioare]]) {
     const c = document.getElementById(id);
     const span = c.querySelector("span");
-    if (span.textContent !== String(val)) {
-      span.textContent = val;
-      if (animat) { c.classList.remove("creste"); void c.offsetWidth; c.classList.add("creste"); }
+    if (span.dataset.val !== String(val)) {
+      span.dataset.val = val;                          // the real value; the text may still be counting
+      if (animat) {
+        numara(span, val);                             // 10 → 20 rolls up instead of jumping
+        // remove + re-add the class to replay the bump. Reading offsetWidth in between
+        // forces the browser to notice the class was gone ("reflow"), or it would merge both steps.
+        c.classList.remove("creste", "primeste"); void c.offsetWidth; c.classList.add("creste");
+      } else span.textContent = val;
     }
   }
 }
 
-// A "+10" that flies from a point on screen to its counter.
-export function zboaraCastig(text, deLa, spre) {
-  const tinta = document.getElementById(spre).getBoundingClientRect();
+// A reward: "+10" pops up where Maria answered, and a few coins (or hearts) fly in an
+// arc to their counter. Resolves when the last one lands.
+//
+// How to fly in a curve with only transform: two nested elements. The outer one moves
+// sideways at an even pace, the inner one moves up/down with a different easing.
+// Added together, two straight movements with different speeds make a curved path,
+// the same way a thrown ball moves steadily forward while gravity changes its height.
+export function zboaraCastig(text, deLa, spre, intarziere = 0) {
+  const contor = document.getElementById(spre);
+  const tinta = contor.querySelector("svg").getBoundingClientRect();
+  const joc = document.getElementById("joc");
   const x = deLa.left + deLa.width / 2, y = deLa.top + deLa.height / 2;
-  const f = el("div", { class: "castig" }, text);
-  f.style.left = `${x}px`;
-  f.style.top = `${y}px`;
-  f.style.setProperty("--dx", `${tinta.left + 20 - x}px`);
-  f.style.setProperty("--dy", `${tinta.top + 10 - y}px`);
-  document.getElementById("joc").append(f);
-  f.addEventListener("animationend", () => f.remove());
+  const dx = tinta.left + tinta.width / 2 - x, dy = tinta.top + tinta.height / 2 - y;
+
+  const eticheta = el("div", { class: "castig" }, text);
+  eticheta.style.left = `${x}px`;
+  eticheta.style.top = `${y}px`;
+  eticheta.style.animationDelay = `${intarziere}ms`;
+  joc.append(eticheta);
+  eticheta.addEventListener("animationend", () => eticheta.remove());
+
+  if (calm()) return new Promise((r) => setTimeout(r, 400 + intarziere));
+  const n = 5;
+  const zboruri = [];
+  for (let i = 0; i < n; i++) {
+    const orizontal = el("div", { class: "banut-zbor" });
+    const vertical = el("div", { html: contor.querySelector("svg").outerHTML });
+    orizontal.append(vertical);
+    orizontal.style.left = `${x + (i - 2) * 14}px`;
+    orizontal.style.top = `${y}px`;
+    joc.append(orizontal);
+    const t = { duration: 750, delay: intarziere + 120 + i * 80, fill: "both" };
+    // sideways: steady; up: starts fast and slows down near the top (like a throw)
+    orizontal.animate([{ transform: "translateX(0)" }, { transform: `translateX(${dx - (i - 2) * 14}px)` }],
+      { ...t, easing: "cubic-bezier(.4, 0, .6, 1)" });
+    // each keyframe can carry its own easing for the stretch after it:
+    // pop up quickly (ease-out), then speed up toward the counter (ease-in)
+    const zbor = vertical.animate([
+      { transform: "translateY(0) scale(0.4)", opacity: 0, easing: "ease-out" },
+      { transform: "translateY(-2.5rem) scale(1.1)", opacity: 1, offset: 0.2, easing: "cubic-bezier(.55, 0, .9, .6)" },
+      { transform: `translateY(${dy}px) scale(0.7)`, opacity: 1 },
+    ], t);
+    zboruri.push(zbor.finished.then(() => {
+      orizontal.remove();
+      contor.classList.remove("primeste"); void contor.offsetWidth; contor.classList.add("primeste");
+    }, () => orizontal.remove()));
+  }
+  return Promise.all(zboruri);
 }
 
 export function toast(text, ms = 3500) {
   const t = el("div", { class: "toast" }, text);
   document.getElementById("joc").append(t);
-  setTimeout(() => t.remove(), ms);
+  setTimeout(async () => {
+    await ascunde(t, [{ transform: "translate(-50%, 0)", opacity: 1 }, { transform: "translate(-50%, -120%)", opacity: 0 }], 300);
+    t.remove();
+  }, ms);
 }

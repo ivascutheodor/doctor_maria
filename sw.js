@@ -6,10 +6,10 @@
 // (fast, works offline), and in the background it fetches a fresh copy for next
 // time ("stale-while-revalidate"). So updates arrive by themselves on the next launch.
 
-const CACHE = "clinica-v3";
+const CACHE = "clinica-v4";
 const FISIERE = [
   "./", "index.html", "manifest.webmanifest", "css/joc.css", "css/laborator.css",
-  "js/main.js", "js/stare.js", "js/aleator.js", "js/cazuri.js", "js/vizita.js", "js/pacienti.js", "js/ui.js", "js/laborator.js",
+  "js/main.js", "js/stare.js", "js/aleator.js", "js/cazuri.js", "js/vizita.js", "js/pacienti.js", "js/ui.js", "js/laborator.js", "js/miscare.js",
   "assets/camera.svg", "assets/muffy.svg", "assets/muffy_doarme.svg", "assets/maria.svg",
   "assets/laborator.svg", "assets/muffy_lab.svg", "assets/maria_lab.svg",
   "assets/icon-180.png", "assets/icon-192.png", "assets/icon-512.png",

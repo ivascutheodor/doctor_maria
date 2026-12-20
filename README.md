@@ -58,6 +58,7 @@ once the game is hosted (for example on GitHub Pages).
 | `js/stare.js` | Saving and loading progress |
 | `js/aleator.js` | Seeded randomness (same patients after a reload) |
 | `js/ui.js` | Small helpers and the icons |
+| `js/miscare.js` | Motion helpers: animated hiding, count-up numbers, flips, shake, confetti, Reduce Motion |
 | `sw.js` | Service worker: keeps the game working offline |
 | `manifest.webmanifest` | Name, icon and full-screen mode for "Add to Home Screen" |
 | `assets/` | Sprites made from `concept/`, icons, the Nunito font (SIL Open Font License) |
