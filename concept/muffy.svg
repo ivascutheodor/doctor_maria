@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 960" width="1000" height="960" font-family="Nunito, 'Trebuchet MS', 'DejaVu Sans', sans-serif">
+  <!-- Muffy: character concept, based on Maria's photos.
+       Grey tabby, white chest / muzzle / paws, pink nose and paw pads,
+       yellow-green eyes with an amber centre, big ears. -->
+  <defs>
+    <radialGradient id="bg" cx="40%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#fff8ef"/><stop offset="1" stop-color="#f3e6d8"/>
+    </radialGradient>
+    <radialGradient id="eye" cx="50%" cy="55%" r="55%">
+      <stop offset="0" stop-color="#e8a93c"/>
+      <stop offset="0.45" stop-color="#d6c046"/>
+      <stop offset="1" stop-color="#9fb444"/>
+    </radialGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a2a3ad"/><stop offset="1" stop-color="#83848f"/>
+    </linearGradient>
+    <linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ecebf0"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+
+  <rect width="1000" height="960" fill="url(#bg)"/>
+  <!-- sage backdrop circle with a few snowflakes -->
+  <circle cx="390" cy="520" r="350" fill="#cfe0cb" opacity="0.55"/>
+  <g fill="#ffffff" opacity="0.9">
+    <circle cx="140" cy="260" r="5"/><circle cx="640" cy="220" r="4"/><circle cx="120" cy="640" r="4"/>
+    <circle cx="680" cy="560" r="5"/><circle cx="230" cy="180" r="3"/><circle cx="590" cy="360" r="3"/>
+  </g>
+
+  <!-- ground shadow -->
+  <ellipse cx="390" cy="878" rx="230" ry="26" fill="#6b5a6e" opacity="0.25" filter="url(#soft)"/>
+
+  <!-- TAIL: one thick stroke, then the same curve with a dashed darker stroke = tabby rings -->
+  <path d="M470,846 C610,866 676,770 632,682 C620,656 600,646 590,656" fill="none" stroke="#8a8b96" stroke-width="48" stroke-linecap="round"/>
+  <path d="M470,846 C610,866 676,770 632,682 C620,656 600,646 590,656" fill="none" stroke="#6b6c77" stroke-width="48" stroke-dasharray="12 30" stroke-dashoffset="-20"/>
+
+  <!-- BODY -->
+  <path d="M250,862 C222,760 248,600 390,578 C532,600 558,760 530,862 Z" fill="url(#fur)" stroke="#5f5f6b" stroke-width="4"/>
+  <!-- back stripes on the sides of the body -->
+  <g stroke="#6b6c77" stroke-width="10" stroke-linecap="round" fill="none">
+    <path d="M262,700 q18,6 30,-4"/><path d="M256,744 q18,6 30,-4"/>
+    <path d="M518,700 q-18,6 -30,-4"/><path d="M524,744 q-18,6 -30,-4"/>
+  </g>
+  <!-- haunches -->
+  <ellipse cx="282" cy="804" rx="66" ry="80" fill="#8c8d98" stroke="#5f5f6b" stroke-width="4"/>
+  <ellipse cx="498" cy="804" rx="66" ry="80" fill="#8c8d98" stroke="#5f5f6b" stroke-width="4"/>
+  <path d="M240,780 q20,8 36,-4 M246,820 q18,8 34,-4" stroke="#6b6c77" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M540,780 q-20,8 -36,-4 M534,820 q-18,8 -34,-4" stroke="#6b6c77" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- white back feet -->
+  <ellipse cx="252" cy="866" rx="44" ry="20" fill="url(#white)" stroke="#5f5f6b" stroke-width="4"/>
+  <ellipse cx="528" cy="866" rx="44" ry="20" fill="url(#white)" stroke="#5f5f6b" stroke-width="4"/>
+
+  <!-- WHITE CHEST (big bib, like in the photos) -->
+  <path d="M318,598 C292,700 300,830 390,858 C480,830 488,700 462,598 Z" fill="url(#white)"/>
+  <path d="M352,700 q10,8 20,0 M398,730 q10,8 20,0 M362,780 q10,8 20,0" stroke="#dcdbe3" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- front leg on the ground (white sock) -->
+  <rect x="318" y="700" width="58" height="170" rx="29" fill="url(#white)" stroke="#5f5f6b" stroke-width="4"/>
+  <path d="M334,858 l0,-12 M348,860 l0,-12 M362,858 l0,-12" stroke="#c9c8d0" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- STETHOSCOPE around the neck: Muffy is the clinic's assistant -->
+  <path d="M302,536 C298,612 346,646 390,652 C434,646 482,612 478,536" fill="none" stroke="#4b6fbf" stroke-width="10" stroke-linecap="round"/>
+  <path d="M390,652 C394,684 410,696 424,708" fill="none" stroke="#4b6fbf" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="430" cy="722" r="19" fill="#dfe3ea" stroke="#8a93a0" stroke-width="4"/>
+  <circle cx="430" cy="722" r="8" fill="#b9c0cc"/>
+  <circle cx="424" cy="715" r="4" fill="#ffffff"/>
+
+  <!-- EARS: big, slightly rounded triangles, pink inside with white tufts -->
+  <path d="M262,352 C246,290 238,236 246,198 Q250,182 264,192 C296,214 330,250 350,292 Z" fill="#8f909b" stroke="#5f5f6b" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M276,330 C268,286 266,246 270,222 C296,240 318,268 330,296 Z" fill="#f2b3bd"/>
+  <path d="M284,320 l-6,-26 M296,312 l-4,-22 M306,302 l-2,-16" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+  <path d="M518,352 C534,290 542,236 534,198 Q530,182 516,192 C484,214 450,250 430,292 Z" fill="#8f909b" stroke="#5f5f6b" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M504,330 C512,286 514,246 510,222 C484,240 462,268 450,296 Z" fill="#f2b3bd"/>
+  <path d="M496,320 l6,-26 M484,312 l4,-22 M474,302 l2,-16" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- HEAD: wide with fluffy cheeks -->
+  <path d="M390,290 C478,290 548,330 556,410 C562,470 538,500 528,512 C510,540 456,566 390,566 C324,566 270,540 252,512 C242,500 218,470 224,410 C232,330 302,290 390,290 Z"
+        fill="url(#fur)" stroke="#5f5f6b" stroke-width="5"/>
+  <!-- the tabby "M" on the forehead -->
+  <g stroke="#666772" stroke-width="9" stroke-linecap="round" fill="none">
+    <path d="M362,300 L368,352"/><path d="M390,296 L390,356"/><path d="M418,300 L412,352"/>
+    <path d="M330,318 Q348,350 352,372"/><path d="M450,318 Q432,350 428,372"/>
+  </g>
+  <!-- cheek stripes -->
+  <g stroke="#666772" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M228,418 q22,4 40,-6"/><path d="M232,452 q20,4 36,-6"/>
+    <path d="M552,418 q-22,4 -40,-6"/><path d="M548,452 q-20,4 -36,-6"/>
+  </g>
+
+  <!-- WHITE MUZZLE: a little lopsided, it goes higher on one side like Muffy's -->
+  <path d="M296,508 C294,474 318,452 342,448 C352,426 372,432 382,450 C400,446 420,452 436,462 C466,472 486,492 482,514 C476,548 432,562 390,562 C342,562 300,546 296,508 Z" fill="url(#white)"/>
+  <path d="M326,454 C330,424 350,414 362,430" fill="#ffffff"/>
+
+  <!-- EYES: yellow-green with an amber centre, big highlights (cute style) -->
+  <g stroke="#3d3550" stroke-width="5">
+    <ellipse cx="322" cy="418" rx="40" ry="44" fill="url(#eye)"/>
+    <ellipse cx="458" cy="418" rx="40" ry="44" fill="url(#eye)"/>
+  </g>
+  <ellipse cx="324" cy="422" rx="10" ry="27" fill="#2b2433"/>
+  <ellipse cx="456" cy="422" rx="10" ry="27" fill="#2b2433"/>
+  <circle cx="310" cy="402" r="10" fill="#ffffff"/><circle cx="334" cy="440" r="4.5" fill="#ffffff"/>
+  <circle cx="446" cy="402" r="10" fill="#ffffff"/><circle cx="470" cy="440" r="4.5" fill="#ffffff"/>
+  <!-- eyeliner flick, typical of tabbies -->
+  <path d="M286,412 q-12,-2 -20,-10 M494,412 q12,-2 20,-10" stroke="#3d3550" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- NOSE (dusty pink) and mouth -->
+  <path d="M374,468 L406,468 L390,488 Z" fill="#d98892" stroke="#d98892" stroke-width="8" stroke-linejoin="round"/>
+  <ellipse cx="386" cy="466" rx="5" ry="2.5" fill="#f4c3c9"/>
+  <path d="M390,494 L390,504 M390,504 C384,516 368,516 364,505 M390,504 C396,516 412,516 416,505" stroke="#3d3550" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <!-- blush -->
+  <ellipse cx="282" cy="486" rx="22" ry="11" fill="#f2a3b2" opacity="0.45"/>
+  <ellipse cx="498" cy="486" rx="22" ry="11" fill="#f2a3b2" opacity="0.45"/>
+  <!-- whiskers -->
+  <g stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.95">
+    <path d="M306,494 L196,470"/><path d="M306,504 L192,504"/><path d="M308,514 L200,536"/>
+    <path d="M474,494 L584,470"/><path d="M474,504 L588,504"/><path d="M472,514 L580,536"/>
+  </g>
+  <g stroke="#9b97a6" stroke-width="1.4" stroke-linecap="round" fill="none" opacity="0.8">
+    <path d="M224,476 L196,470"/><path d="M220,504 L192,504"/><path d="M226,530 L200,536"/>
+    <path d="M556,476 L584,470"/><path d="M560,504 L588,504"/><path d="M554,530 L580,536"/>
+  </g>
+
+  <!-- RAISED PAW waving hello: shows the pink "toe beans" from the photo -->
+  <path d="M452,664 C480,640 520,600 548,548" fill="none" stroke="#5f5f6b" stroke-width="62" stroke-linecap="round"/>
+  <path d="M452,664 C480,640 520,600 548,548" fill="none" stroke="#8f909b" stroke-width="54" stroke-linecap="round"/>
+  <path d="M470,646 q14,10 26,-2 M500,612 q14,10 26,-2" stroke="#6b6c77" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <circle cx="556" cy="520" r="42" fill="url(#white)" stroke="#5f5f6b" stroke-width="4"/>
+  <path d="M556,550 C538,550 530,536 540,526 C548,518 564,518 572,526 C582,536 574,550 556,550 Z" fill="#ee9fac"/>
+  <ellipse cx="530" cy="506" rx="8.5" ry="10.5" fill="#ee9fac" transform="rotate(-25 530 506)"/>
+  <ellipse cx="547" cy="494" rx="8.5" ry="10.5" fill="#ee9fac" transform="rotate(-8 547 494)"/>
+  <ellipse cx="566" cy="494" rx="8.5" ry="10.5" fill="#ee9fac" transform="rotate(8 566 494)"/>
+  <ellipse cx="583" cy="506" rx="8.5" ry="10.5" fill="#ee9fac" transform="rotate(25 583 506)"/>
+  <!-- little motion marks -->
+  <path d="M612,478 q14,-8 18,-24 M622,520 q16,-2 24,-14" stroke="#c49aa6" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- ===== side panel: name + colour palette ===== -->
+  <text x="720" y="150" font-size="64" font-weight="800" fill="#4a7f74">Muffy</text>
+  <text x="722" y="190" font-size="22" font-weight="600" fill="#8a7b8c">concept personaj · v1</text>
+
+  <g font-size="21" font-weight="600" fill="#5b5266">
+    <circle cx="742" cy="262" r="22" fill="#8f909b" stroke="#5f5f6b" stroke-width="3"/><text x="778" y="270">blană gri</text>
+    <circle cx="742" cy="322" r="22" fill="#666772" stroke="#4d4d58" stroke-width="3"/><text x="778" y="330">dungi tabby</text>
+    <circle cx="742" cy="382" r="22" fill="#fbfbf8" stroke="#c9c8d0" stroke-width="3"/><text x="778" y="390">piept, bot, lăbuțe</text>
+    <circle cx="742" cy="442" r="22" fill="#ee9fac" stroke="#d98892" stroke-width="3"/><text x="778" y="450">nas și pernuțe</text>
+    <circle cx="742" cy="502" r="22" fill="url(#eye)" stroke="#3d3550" stroke-width="3"/><text x="778" y="510">ochi galben-verzi</text>
+    <circle cx="742" cy="562" r="22" fill="#f2b3bd" stroke="#d98892" stroke-width="3"/><text x="778" y="570">urechi mari, roz</text>
+  </g>
+
+  <g font-size="17" fill="#8a7b8c">
+    <text x="720" y="650">• „M” de tabby pe frunte</text>
+    <text x="720" y="680">• botul alb e puțin asimetric</text>
+    <text x="720" y="710">• stetoscop: ajutorul Dr. Maria</text>
+  </g>
+</svg>
