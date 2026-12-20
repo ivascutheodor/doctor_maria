@@ -7,7 +7,7 @@
 // at the top, the panels, the visit screen and the saved progress.
 
 import { salveaza } from "./stare.js";
-import { caz, numePacient, coada, pregatesteZiua, cheamaInca, LOCURI } from "./cazuri.js";
+import { caz, numePacient, coada, pregatesteZiua, cheamaInca } from "./cazuri.js";
 import { deschideVizita } from "./vizita.js";
 import { el, $, asteapta, ICOANE, actualizeazaContoare } from "./ui.js";
 import { alege, rng } from "./aleator.js";
@@ -26,7 +26,7 @@ const LICHIDE = ["#a9a3ee", "#8fd0c0", "#f6c859", "#ff9fc6", "#9cc2ff", "#d9773a
 
 const BUTOANE_LAB = [
   { id: "clinica", text: "Clinica", parte: "stanga", actiune: () => iesi() },
-  { id: "probe", text: "Probe de azi", parte: "stanga", actiune: () => probeDeAzi() },
+  { id: "probe", text: "Probe", parte: "stanga", actiune: () => probeDeAzi() },
   { id: "caiet", text: "Caietul de laborator", parte: "dreapta", actiune: () => ajutor.jurnal() },
 ];
 
@@ -73,7 +73,7 @@ export async function deschideLaborator() {
   const n = probeAsteapta();
   spune(n
     ? `Bine ai venit în laborator! Pe banc ${n === 1 ? "te așteaptă o probă" : `te așteaptă ${n} probe`}. Atinge una ca s-o cercetăm.`
-    : "Laboratorul e liniștit azi. Poți să mai aduci o probă din „Probe de azi”.", 6500);
+    : "Ai lămurit toate probele de chimie! 🎉", 6500);
 }
 
 async function iesi() {
@@ -118,7 +118,7 @@ function deseneazaProbe() {
     b.addEventListener("click", () => incepe(item));
     banc.append(b);
   });
-  // badge on the "Probe de azi" button
+  // badge on the "Probe" button
   const btn = $("#bl-probe");
   if (btn) {
     btn.querySelector(".insigna")?.remove();
@@ -136,10 +136,11 @@ function dupaProba() {
   actualizeazaContoare();
   ajutor.laIesire?.(true);
   const n = probeAsteapta();
-  spune(n ? `Mai ${n === 1 ? "e o probă" : `sunt ${n} probe`} pe banc.` : alege([
-    "Toate probele de azi sunt lămurite! Laborator curat, inimă liniștită. 💜",
-    "Gata pe azi în laborator! Ești o chimistă pe cinste. 🧪",
-  ], Math.random), 5000);
+  spune(n ? alege([
+    "Bravo! Am pus o probă nouă pe banc. 🧪",
+    "Încă una lămurită! Pe banc te așteaptă următoarea.",
+    "Ești o chimistă pe cinste! Mai cercetăm una?",
+  ], Math.random) : "Ai lămurit toate probele de chimie! 💜", 5000);
 }
 
 function probeDeAzi() {
@@ -162,14 +163,14 @@ function probeDeAzi() {
   const adu = () => {
     const p = cheamaInca(null, "laborator");
     if (p) { probeDeAzi(); deseneazaProbe(); }
-    else spune("Nu mai sunt probe noi deocamdată. 🐾");
+    else spune("Ai lămurit toate probele de chimie! 🎉");
   };
-  ajutor.panou("Probe de azi",
-    lista.length ? `Muffy pregătește ${LOCURI.laborator.peZi} probe pe zi. Alege una.` : null,
+  ajutor.panou("Probe",
+    lista.length ? "Alege o probă. Când o lămurești, vine alta în locul ei." : null,
     lista.length
       ? el("div", { class: "pacienti" }, carduri)
       : el("div", { class: "gol" },
-          el("p", {}, "Ai lămurit toate probele de azi! 💜"),
+          el("p", {}, "Ai lămurit toate probele de chimie! 💜"),
           el("button", { class: "buton secundar", onclick: adu }, "Mai adu o probă")));
 }
 

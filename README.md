@@ -13,14 +13,14 @@ Screen, and to work offline.
   *Grădina, Magazin, Calendar* are locked and Muffy says they are coming soon.
 - **Laborator**: the chemistry room. It slides in from the clinic; Maria and Muffy wear
   safety goggles, and today's **samples** stand on the bench as flasks to tap. The clinic gets
-  only biology patients (3 a day), the lab only chemistry samples (2 a day, like the
-  exam's 60/40 split). Both share bănuți, inimioare, packs of 10 and the first-try counters.
+  only biology patients, the lab only chemistry samples, and there is **no daily limit**:
+  three wait in each room and a new one comes in every time one is solved. Both share bănuți, inimioare, packs of 10 and the first-try counters.
   *Caietul de laborator* shows the chemistry books, with "Adu o probă de aici".
 - **Patient visits** with the real cases from `probleme/*.json`: complaint, examination
   tools or a document, the question with shuffled options, a gentle retry, Muffy's
   explanation and the textbook page.
-- **3 patients a day**, picked so no pattern shows (see `js/cazuri.js`), plus at most one
-  *control* (a case missed earlier coming back). Patients not seen keep waiting.
+- **No daily limit**: 3 patients wait at a time and the next one walks in as soon as one is done, picked so no pattern shows (see `js/cazuri.js`), plus at most one
+  *control* waiting at a time (a case missed earlier coming back). Patients not seen keep waiting.
 - **Jurnal**: one book per chapter with the counter *corecte din prima / deblocate*
   (e.g. `7/20`) and the progress of the current pack of 10. A finished pack unlocks the next.
 - **Bănuți** (10 first try, 5 on the retry, 3 with Muffy's help) and **inimioare**

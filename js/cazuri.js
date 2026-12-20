@@ -20,15 +20,15 @@ export const CAPITOLE = [
   "chim_04_alcadiene",
 ];
 
-export const PACIENTI_PE_ZI = 3;
-
 // Two rooms, one bank. The clinic gets the biology chapters as patients, the lab
-// gets the chemistry chapters as samples. Each room has its own queue for the day
-// and its own short history, but counters, packs and rewards are shared.
-// 3 patients + 2 samples a day mirrors the exam: 60 biology and 40 chemistry questions.
+// gets the chemistry chapters as samples. Each room has its own queue and its own
+// short history, but counters, packs and rewards are shared.
+// There is NO daily limit (Theo, 2026-12-20): a few cases wait in each room, and
+// every time one is solved a new one takes its place, for as long as Maria wants.
+// `inAsteptare` is only how many wait at once, so the room doesn't feel crowded.
 export const LOCURI = {
-  clinica: { materie: "biologie", cheie: "zi", istoric: "istoric", peZi: PACIENTI_PE_ZI },
-  laborator: { materie: "chimie", cheie: "lab", istoric: "istoricLab", peZi: 2 },
+  clinica: { materie: "biologie", cheie: "zi", istoric: "istoric", inAsteptare: 3 },
+  laborator: { materie: "chimie", cheie: "lab", istoric: "istoricLab", inAsteptare: 3 },
 };
 export const locCaz = (p) => (p.materie === "chimie" ? "laborator" : "clinica");
 export const coada = (loc) => s()[LOCURI[loc].cheie];
@@ -228,9 +228,9 @@ function noteazaIstoric(p) {
 
 function adaugaInCoada(r, capId, loc) {
   const z = coada(loc);
-  // at most one check-up ("control") a day, never as the very first patient
-  const areControl = [...z.coada, ...z.facute].some((x) => x.control);
-  if (!capId && !areControl && z.coada.length + z.facute.length >= 1) {
+  // at most one check-up ("control") waiting at a time, never first in line
+  const areControl = z.coada.some((x) => x.control);
+  if (!capId && !areControl && z.coada.length >= 1) {
     const ctl = filtreaza(controaleScadente(loc), null, loc);
     if (ctl.length) {
       const p = alege(ctl, r);
@@ -246,8 +246,8 @@ function adaugaInCoada(r, capId, loc) {
   return p;
 }
 
-// Called at every launch, once per room. A new day brings new patients (or samples);
-// the ones not seen yesterday keep waiting (no one leaves angry).
+// Called at every launch, once per room, and again after every solved case, so the
+// room is always full. The ones not seen yesterday keep waiting (no one leaves angry).
 export function pregatesteZiua(loc = "clinica") {
   const st = s();
   const L = LOCURI[loc];
@@ -255,12 +255,13 @@ export function pregatesteZiua(loc = "clinica") {
   const potrivit = (x) => caz(x.id) && caz(x.id).materie === L.materie;
   if (!st[L.cheie] || st[L.cheie].data !== zi) {
     const ramase = (st[L.cheie]?.coada || []).filter((x) => potrivit(x) && (!rezolvat(x.id) || x.control));
-    st[L.cheie] = { data: zi, coada: ramase.slice(0, L.peZi), facute: [] };
+    st[L.cheie] = { data: zi, coada: ramase.slice(0, L.inAsteptare), facute: [] };
   }
   // older saves had chemistry patients in the clinic: they now wait in the lab instead
   st[L.cheie].coada = st[L.cheie].coada.filter(potrivit);
-  const r = rng(`${zi}:${loc === "clinica" ? "zi" : "lab"}`);
-  while (st[L.cheie].coada.length + st[L.cheie].facute.length < L.peZi) {
+  // the seed includes how many were done today, so a reload gives the same next case
+  const r = rng(`${zi}:${loc === "clinica" ? "zi" : "lab"}:${st[L.cheie].facute.length}`);
+  while (st[L.cheie].coada.length < L.inAsteptare) {
     if (!adaugaInCoada(r, null, loc)) break;
   }
   salveaza();
@@ -318,6 +319,6 @@ export function inregistreaza(p, rezultat, eControl) {
   const z = coada(locCaz(p));
   const i = z.coada.findIndex((x) => x.id === p.id);
   if (i >= 0) z.facute.push(...z.coada.splice(i, 1));
-  salveaza();
+  pregatesteZiua(locCaz(p));   // no limit: a new case comes in at once
   return castig;
 }

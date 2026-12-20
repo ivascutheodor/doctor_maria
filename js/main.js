@@ -85,10 +85,8 @@ function inapoiInClinica() {
   actualizeazaInsigna();
   actualizeazaContoare();
   const n = s().zi.coada.length;
-  spune(n ? `Mai ${n === 1 ? "așteaptă un pacient" : `așteaptă ${n} pacienți`} în sală.` : alege([
-    "Ai terminat pacienții de azi! Sunt mândră de tine. 💛",
-    "Gata pe azi! Acum poți să te odihnești, sau să mai chemi un pacient. 🐾",
-  ], Math.random), 5000);
+  spune(n ? `${n === 1 ? "Te așteaptă un pacient" : `Te așteaptă ${n} pacienți`} în sală. Poți face oricâte vrei!` :
+    "Ai rezolvat toate cazurile de biologie! Sunt mândră de tine. 💛", 5000);
 }
 
 function salaDeAsteptare() {
@@ -108,7 +106,7 @@ function salaDeAsteptare() {
   });
   const chemaInca = () => {
     const p = cheamaInca();
-    if (p) salaDeAsteptare(); else spune("Nu mai sunt pacienți noi deocamdată. 🐾");
+    if (p) salaDeAsteptare(); else spune("Ai rezolvat toate cazurile de biologie! 🎉");
     actualizeazaInsigna();
   };
   panou("Sala de așteptare",
@@ -116,7 +114,7 @@ function salaDeAsteptare() {
     coada.length
       ? el("div", { class: "pacienti" }, carduri)
       : el("div", { class: "gol" },
-          el("p", {}, "Ai consultat toți pacienții de azi! Muffy e foarte mândră de tine. 💛"),
+          el("p", {}, "Ai rezolvat toate cazurile de biologie! Muffy e foarte mândră de tine. 💛"),
           el("button", { class: "buton secundar", onclick: chemaInca }, "Mai cheamă un pacient")));
 }
 
