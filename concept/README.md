@@ -5,6 +5,8 @@
 | `clinic_room.svg` / `.png` | The clinic as a 2.5D isometric "miniature room", cozy Christmas, modern clinic |
 | `muffy.svg` / `.png` | Muffy character concept + colour palette, based on Maria's photos |
 | `maria.svg` / `.png` | Dr. Maria character concept in a white doctor's coat, same style as Muffy |
+| `theo.svg` / `.png` | Theo in 3 hairstyles (buzz cut, medium, long curly), same style |
+| `tools/theo.py` | Generates `theo.svg`: one character function, only the hair changes |
 | `tools/room.py` | Generates `clinic_room.svg` from 3D coordinates (isometric projection) |
 | `tools/render.js` | Turns an SVG into a PNG with Playwright: `node render.js in.svg out.png 2` |
 
