@@ -25,11 +25,20 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Luca, 12 ani, jucător de fotbal",
-   "plangere": "„Până la ce vârstă mai cresc în înălțime?”",
-   "indicii": [],
+   "plangere": "„Sunt cel mai mic din echipă și mi-e frică să nu rămân așa. Mă dor des genunchii noaptea.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Radiografie de genunchi: între corpul osului și capete se vede încă o bandă deschisă la culoare."
+    },
+    {
+     "unealta": "intrebare",
+     "text": "Luca a crescut 6 cm de vara trecută."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce structură din oasele lui Luca îl face să crească în înălțime?",
+   "enunt": "Ce structură din oasele lui Luca îi permite încă să crească în înălțime?",
    "variante": {
     "A": "osul compact din diafiză",
     "B": "măduva galbenă din canalul diafizei",
@@ -51,16 +60,20 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Mihai, 30 de ani, maratonist",
-   "plangere": "„Am 30 de ani și nu mai cresc în înălțime, dar doctorul zice că oasele mi se pot îngroșa. Cum?”",
+   "plangere": "„Am 30 de ani și nu mai cresc în înălțime, dar radiografia arată că oasele picioarelor mi s-au îngroșat față de acum cinci ani.”",
    "indicii": [
     {
      "unealta": "intrebare",
      "text": "Afli că Mihai face antrenamente de forță de câțiva ani."
+    },
+    {
+     "unealta": "analize",
+     "text": "Benzile de creștere de la capetele oaselor s-au închis de mult."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce structură îi poate îngroșa lui Mihai oasele?",
+   "enunt": "Ce structură i-a îngroșat lui Mihai oasele?",
    "variante": {
     "A": "cartilajul de creștere",
     "B": "cartilajul articular",
@@ -82,8 +95,13 @@
    "dificultate": 2,
    "format": "muffy_a_gresit",
    "pacient": "Ioana, 35 de ani, profesoară de sport",
-   "plangere": "„Bebelușul meu are «moalele capului». Cum se formează oasele lui?”",
-   "indicii": [],
+   "plangere": "„Bebelușul meu are «moalele capului» și îmi e frică să-l spăl pe cap. Pediatrul zice că se va închide singur.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Pe creștetul bebelușului se simte o zonă moale, care pulsează ușor."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy îi explică: „Osificarea desmală dă oasele bolții craniului și, parțial, claviculele și mandibula. Osificarea encondrală dă oasele membrelor, oasele scurte și oasele bazei craniului. Osificarea desmală dă oasele bazei craniului.” Ce îi spui CORECT Ioanei?",
@@ -118,8 +136,13 @@
    "dificultate": 2,
    "format": "pune_in_ordine",
    "pacient": "Luca, 12 ani, jucător de fotbal",
-   "plangere": "„Cum s-a format femurul meu, de când eram bebeluș până acum?”",
-   "indicii": [],
+   "plangere": "„Mi-am rupt femurul acum doi ani și medicul a zis că trebuie să fim atenți, pentru că «încă nu s-a terminat de format».”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Radiografia arată capetele osului încă despărțite de corp printr-o zonă de cartilaj."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Etape: 1 – epifizele se sudează la diafiză; 2 – apare punctul primar de osificare în diafiză; 3 – apar centrii secundari de osificare în epifize; 4 – modelul cartilaginos al osului. Ce se petrece cu femurul lui Luca, în ordine (inclusiv ce urmează)?",
@@ -144,7 +167,7 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Bunicul Petre, 75 de ani",
-   "plangere": "„Mă dor genunchii. Ce strat acoperă capetele oaselor?”",
+   "plangere": "„Mă dor genunchii la urcatul scărilor și îmi pocnesc când mă ridic de pe scaun.”",
    "indicii": [],
    "investigatii": [
     {
@@ -159,7 +182,7 @@
     },
     {
      "unealta": "lupa",
-     "text": "La radiografie, capetele oaselor genunchiului sunt acoperite de un strat subțire, neted, nu de os.",
+     "text": "La radiografie, capetele oaselor genunchiului sunt acoperite de un strat subțire, neted, care nu e os.",
      "util": true
     }
    ],
@@ -186,16 +209,16 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Sortez un schelet de muzeu pe tăvi: oase lungi, late, scurte.”",
+   "plangere": "„Un copil a fost lovit de mașină și are mai multe fracturi. Medicul îmi cere să le grupez după forma oaselor.”",
    "indicii": [
     {
-     "unealta": "lupa",
-     "text": "Pe masă sunt: femur, parietal, oase carpiene, scapulă, tibie."
+     "unealta": "analize",
+     "text": "Radiografiile arată fracturi la femur, parietal, oasele carpiene, scapulă și tibia."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce oase pune Ana corect pe tăvi?",
+   "enunt": "Cum grupează Ana corect oasele fracturate?",
    "afirmatii": {
     "1": "femurul – os lung",
     "2": "parietalul – os lat",
@@ -228,11 +251,16 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Fratele",
-   "plangere": "„De ce rotula e într-un tendon, nu legată de alte oase ca restul?”",
-   "indicii": [],
+   "plangere": "„Am căzut în genunchi pe asfalt și mă doare osul acela mic și rotund din fața genunchiului.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Osul dureros e mic, rotund, prins în tendonul mușchiului din fața coapsei."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce fel de os este rotula Fratelui?",
+   "enunt": "Ce fel de os și-a lovit Fratele?",
    "variante": {
     "A": "oase scurte",
     "B": "oase de membrană",
@@ -254,13 +282,19 @@
    "dificultate": 3,
    "format": "dosarul_pacientului",
    "pacient": "Andrei, 24 de ani, curier",
-   "plangere": "„Mi-am fisurat o coastă și clavicula. Sunt oase lungi, nu?”",
-   "indicii": [],
+   "plangere": "„Am căzut cu bicicleta și mă doare la o coastă și la claviculă. Respir greu de durere.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Radiografie: fisuri la o coastă și la claviculă."
+    },
+    {
+     "unealta": "intrebare",
+     "text": "Andrei crede că sunt oase lungi, „ca femurul”."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "raportul radiologului",
-    "text": "„Coasta și clavicula: predomină lungimea, dar nu au diafiză și epifize.”"
-   },
+   "document": null,
    "enunt": "În ce categorie intră oasele lovite ale lui Andrei?",
    "variante": {
     "A": "oase sesamoide",
@@ -283,14 +317,16 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Am un craniu de plastic cu oasele numerotate. Care sunt neperechi la neurocraniu?”",
-   "indicii": [],
+   "plangere": "„M-am lovit la cap la handbal și am cucui. Profesorul de biologie m-a pus să recapitulez oasele cutiei craniene, ca pedeapsă.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Cucuiul e pe frunte, pe un os median, nepereche."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "eticheta craniului",
-    "text": "Neurocraniu: frontal, etmoid, sfenoid, occipital, temporale, parietale."
-   },
-   "enunt": "Ce oase nepereche trebuie să numerotească Tudor pe neurocraniu?",
+   "document": null,
+   "enunt": "Ce oase nepereche are neurocraniul lui Tudor?",
    "variante": {
     "A": "frontal, parietal, sfenoid și zigomatic",
     "B": "frontal, etmoid, sfenoid și occipital",
@@ -312,8 +348,13 @@
    "dificultate": 2,
    "format": "muffy_a_gresit",
    "pacient": "Monica",
-   "plangere": "„M-am lovit la față la schi. Ce oase are fața?”",
-   "indicii": [],
+   "plangere": "„M-am lovit la față la schi. Mă doare obrazul și nu pot deschide bine gura.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Umflătură pe pomete și în dreptul maxilarului de jos."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy îi explică: „Viscerocraniul are șase oase perechi: maxilare, palatine, nazale, lacrimale, zigomatice și cornetele nazale inferioare. Are două oase nepereche: vomerul și mandibula. Sfenoidul e tot os al feței.” Ce îi spui CORECT Monicăi?",
@@ -348,11 +389,15 @@
    "dificultate": 1,
    "format": "consultatie_rapida",
    "pacient": "Mama",
-   "plangere": "„M-am lovit la ceafă de dulap. Ce os e acolo?”",
+   "plangere": "„M-am lovit la ceafă de ușa dulapului și mi-a ieșit un cucui.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Umflătură în partea posterioară, jos, a craniului."
+     "text": "Umflătură în partea posterioară, jos, a craniului, chiar deasupra gâtului."
+    },
+    {
+     "unealta": "intrebare",
+     "text": "Mama nu a amețit și nu a vomitat."
     }
    ],
    "investigatii": null,
@@ -379,8 +424,17 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Domnul Vasile, 58 de ani, șofer de autobuz",
-   "plangere": "„Stau toată ziua pe scaun și mă doare spatele. De ce e coloana atât de importantă?”",
-   "indicii": [],
+   "plangere": "„Stau toată ziua pe scaun și mă doare spatele. Uneori mă furnică picioarele.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Mușchii din jurul coloanei lombare sunt încordați."
+    },
+    {
+     "unealta": "intrebare",
+     "text": "Domnul Vasile spune că durerea scade când se plimbă."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce roluri are coloana domnului Vasile?",
@@ -416,16 +470,16 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am o vertebră lombară pe masă. Prin ce orificiu ies nervii spinali?”",
+   "plangere": "„Un pacient are dureri care pleacă din spate și coboară pe picior. Medicul a zis că un nerv e strâns la ieșirea din coloană.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Când suprapui două vertebre, între pediculii lor rămâne lateral un orificiu."
+     "text": "Pe vertebrele de model, nervul iese lateral, între două vertebre suprapuse."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Prin ce orificii ies nervii spinali pe vertebrele Anei?",
+   "enunt": "Prin ce orificii ies nervii spinali din coloană?",
    "variante": {
     "A": "gaura occipitală",
     "B": "orificiile intervertebrale (de conjugare), delimitate de pediculii vertebrelor suprapuse",
@@ -447,11 +501,16 @@
    "dificultate": 2,
    "format": "pune_in_ordine",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Desenez coloana de sus în jos. Câte vertebre pun în fiecare regiune?”",
-   "indicii": [],
+   "plangere": "„Am făcut o radiografie a coloanei după o căzătură la schi și vreau să înțeleg ce vertebre se văd.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Radiografia arată coloana întreagă, fără fracturi."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Regiuni: 1 – lombară (5 vertebre); 2 – sacrală (5 vertebre sudate); 3 – cervicală (7 vertebre); 4 – coccigiană (4–5 vertebre); 5 – toracală (12 vertebre). În ce ordine le desenează Tudor, de sus în jos?",
+   "enunt": "Regiuni: 1 – lombară (5 vertebre); 2 – sacrală (5 vertebre sudate); 3 – cervicală (7 vertebre); 4 – coccigiană (4–5 vertebre); 5 – toracală (12 vertebre). În ce ordine apar regiunile pe radiografia lui Tudor, de sus în jos?",
    "variante": {
     "A": "3 – 5 – 2 – 1 – 4",
     "B": "3 – 1 – 5 – 2 – 4",
@@ -473,7 +532,7 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Doamna Rodica, 50 de ani, croitoreasă",
-   "plangere": "„Mă doare jos, în partea de mijloc a bazinului, la spate.”",
+   "plangere": "„Mă doare jos, în partea de mijloc a bazinului, la spate, când stau mult pe scaun.”",
    "indicii": [],
    "investigatii": [
     {
@@ -483,7 +542,7 @@
     },
     {
      "unealta": "lupa",
-     "text": "Durerea e pe un os median, triunghiular, cu baza în sus, între cele două oase ale bazinului.",
+     "text": "Durerea e pe un os median, triunghiular, cu baza în sus, între cele două oase ale bazinului, la spate.",
      "util": true
     },
     {
@@ -515,13 +574,15 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Ioana, 35 de ani, profesoară de sport",
-   "plangere": "„Am o fișă cu curburile coloanei pentru elevi. E bine?”",
-   "indicii": [],
+   "plangere": "„Elevii mei stau strâmb în bănci și unul are spatele curbat lateral. Vreau să le explic ce e normal.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Privit din spate, un elev are coloana deviată spre dreapta."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "fișa Ioanei",
-    "text": "„Plan sagital: lordoze cervicală și lombară (concavitatea posterior); cifoze toracală și sacrală (concavitatea anterior). Plan frontal: scolioze.”"
-   },
+   "document": null,
    "enunt": "Ce le poate spune Ioana corect elevilor?",
    "afirmatii": {
     "1": "cifozele se află în regiunile toracală și sacrală",
@@ -554,11 +615,11 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Andrei, 24 de ani, curier",
-   "plangere": "„Am căzut pe o parte și mă doare la ultimele coaste, care parcă nu se leagă de nimic în față.”",
+   "plangere": "„Am căzut pe o parte și mă doare jos, la ultimele coaste.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Durere la coastele XI și XII, care nu ajung la stern."
+     "text": "Durere la coastele XI și XII, care nu ajung în față până la stern."
     }
    ],
    "investigatii": null,
@@ -585,8 +646,13 @@
    "dificultate": 3,
    "format": "muffy_a_gresit",
    "pacient": "Domnul Paul, 63 de ani, grădinar",
-   "plangere": "„La radiografia toracelui, medicul a vorbit de stern și de coaste false. Ce sunt?”",
-   "indicii": [],
+   "plangere": "„Am o tuse care nu trece și mi-au făcut o radiografie de torace. Medicul a vorbit de stern și de coaste false.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Radiografia toracelui: plămâni curați; oasele sunt normale."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy îi explică: „Sternul are manubriu, corp și apendice xifoid. Apendicele xifoid rămâne cartilaginos până pe la 40 de ani. Coastele false se articulează direct cu sternul. Sunt 12 perechi de coaste.” Ce îi spui CORECT domnului Paul?",
@@ -621,7 +687,7 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Bianca, 19 ani, balerină",
-   "plangere": "„Mi-am lovit umărul și mă doare la osul în formă de S de sub gât.”",
+   "plangere": "„Am căzut pe umăr la o piruetă și mă doare la osul de sub gât.”",
    "indicii": [
     {
      "unealta": "lupa",
@@ -652,16 +718,16 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Număr oasele unei mâini de schelet. Câte trebuie să am?”",
+   "plangere": "„Un pacient și-a zdrobit mâna într-o presă. Pe radiografie trebuie să verific dacă se văd toate oasele.”",
    "indicii": [
     {
-     "unealta": "lupa",
-     "text": "Am separat oasele carpiene, metacarpiene și falangele."
+     "unealta": "analize",
+     "text": "Radiografia mâinii: oasele încheieturii, ale palmei și ale degetelor."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Câte oase trebuie să numere Ana?",
+   "enunt": "Câte oase trebuie să numere Ana pe radiografia unei mâini întregi?",
    "variante": {
     "A": "8 carpiene, 5 metacarpiene și 15 falange, adică 28",
     "B": "5 carpiene, 5 metacarpiene și 10 falange, adică 20",
@@ -683,11 +749,16 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Sofia, 8 ani",
-   "plangere": "„De ce degetul mare are doar două «bucăți», iar celelalte trei?”",
-   "indicii": [],
+   "plangere": "„Mi-am prins degetul mare în ușă și s-a umflat. Doctorul zice că doar o «bucată» e lovită.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Degetul mare e umflat; se văd două articulații pe el."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce îi răspunzi Sofiei: care deget are doar două falange?",
+   "enunt": "Ce îi explici Sofiei: care deget are doar două falange?",
    "variante": {
     "A": "degetul V",
     "B": "degetul III",
@@ -709,13 +780,15 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Domnul Paul, 63 de ani, grădinar",
-   "plangere": "„Am căzut de pe scară. Radiologul a scris ceva despre bazin.”",
-   "indicii": [],
+   "plangere": "„Am căzut de pe scară pe șold și mă doare când merg.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Radiografie: osul coxal drept fără fractură; simfiza pubiană intactă."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "raportul radiologului",
-    "text": "„Os coxal drept: fără fractură la nivelul ilionului, ischionului și pubisului. Simfiza pubiană intactă.”"
-   },
+   "document": null,
    "enunt": "Ce îi explici corect domnului Paul despre bazinul lui?",
    "afirmatii": {
     "1": "osul coxal provine din sudarea sacrului cu coccigele",
@@ -748,7 +821,7 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Luca, 12 ani, jucător de fotbal",
-   "plangere": "„Am primit o lovitură în fața gambei și mă doare pe osul de pe partea dinăuntru.”",
+   "plangere": "„Am primit o lovitură în fața gambei la meci și mă doare tare pe partea dinăuntru.”",
    "indicii": [],
    "investigatii": [
     {
@@ -790,11 +863,16 @@
    "dificultate": 1,
    "format": "pune_in_ordine",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Desenez membrul inferior de sus în jos.”",
-   "indicii": [],
+   "plangere": "„Am căzut de pe skateboard și mă doare tot piciorul. Medicul vrea radiografii de la șold până la gleznă.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Radiografiile nu arată fracturi."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Oase: 1 – tibia și fibula; 2 – oasele tarsiene; 3 – osul coxal; 4 – femurul. În ce ordine le desenează Tudor, de sus în jos?",
+   "enunt": "Oase: 1 – tibia și fibula; 2 – oasele tarsiene; 3 – osul coxal; 4 – femurul. În ce ordine apar pe radiografiile lui Tudor, de sus în jos?",
    "variante": {
     "A": "3 – 4 – 1 – 2",
     "B": "4 – 3 – 1 – 2",
@@ -816,11 +894,16 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Fratele",
-   "plangere": "„Când stau pe vârfuri, piciorul e ca o pârghie? Am învățat la fizică!”",
-   "indicii": [],
+   "plangere": "„Mă dor gambele după ce am stat o oră pe vârfuri la concert ca să văd scena.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Mușchii din spatele gambei sunt încordați; tendonul lui Ahile e dureros."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce tip de pârghie folosește Fratele când stă pe vârfuri?",
+   "enunt": "Ce tip de pârghie a folosit Fratele când a stat pe vârfuri?",
    "variante": {
     "A": "pârghie de gradul I",
     "B": "nu este o pârghie",
@@ -842,11 +925,11 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Radu, 42 de ani, zidar",
-   "plangere": "„Am lucrat cu vopsele cu plumb ani de zile. Analizele arată plumb, dar nu foarte mult în sânge.”",
+   "plangere": "„Am lucrat cu vopsele cu plumb ani de zile. Am oprit lucrul de un an, dar analizele tot arată plumb în sânge.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Plumb ușor crescut în sânge, cu eliminare lentă prin urină."
+     "text": "Plumb ușor crescut în sânge, cu eliminare lentă prin urină, deși expunerea a încetat."
     }
    ],
    "investigatii": null,
@@ -873,8 +956,13 @@
    "dificultate": 3,
    "format": "muffy_a_gresit",
    "pacient": "Cristina, 45 de ani, asistentă medicală",
-   "plangere": "„Un pacient adult trebuie să facă puncție de măduvă. Din ce os ar trebui recoltată?”",
-   "indicii": [],
+   "plangere": "„Un pacient adult are o boală a sângelui și trebuie să facă puncție de măduvă. Mă întreabă de unde se recoltează.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Pacientul are 45 de ani."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy spune: „La copii toate oasele au măduvă roșie. La adult măduva roșie se află în oasele late. În canalul diafizei oaselor lungi ale adultului e tot măduvă roșie. La vârstnici măduva din diafiză e cenușie.” Ce îi spui CORECT Cristinei?",
@@ -909,13 +997,15 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am analizat chimic un fragment de os. Îmi interpretezi rezultatul?”",
-   "indicii": [],
+   "plangere": "„O pacientă și-a rupt mâna la o căzătură ușoară. Am analizat chimic un fragment de os.”",
+   "indicii": [
+    {
+     "unealta": "laborator",
+     "text": "Apă: 20%. Reziduu uscat: 80%. Partea organică e mai ales o proteină fibroasă; partea minerală e mai ales fosfat de calciu."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "buletin de laborator",
-    "text": "Apă: 20%. Reziduu uscat: 80%. Matricea organică: 90–95% fibre de colagen și substanță fundamentală (oseină). Săruri: mai ales fosfat de calciu."
-   },
+   "document": null,
    "enunt": "Ce notează Ana corect în interpretarea rezultatului?",
    "afirmatii": {
     "1": "fibrele de colagen dau osului rezistența la compresiune, nu la tensiune",
@@ -948,18 +1038,18 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Doamna Elena, 68 de ani, pensionară",
-   "plangere": "„Am căzut și m-am lovit la cap, dar creierul n-a pățit nimic. Mi-a spus doctorul că am avut noroc cu oasele.”",
+   "plangere": "„Am alunecat pe gheață și m-am lovit cu capul de bordură. Am doar un cucui.”",
    "indicii": [],
    "investigatii": [
     {
-     "unealta": "lupa",
-     "text": "Doamna Elena are doar o mică umflătură pe frunte.",
-     "util": false
+     "unealta": "intrebare",
+     "text": "Afli că a căzut direct pe ceafă, fără să-și piardă cunoștința.",
+     "util": true
     },
     {
-     "unealta": "intrebare",
-     "text": "Îți amintești că oasele cutiei craniene, canalul rahidian, cutia toracică și bazinul protejează organe.",
-     "util": true
+     "unealta": "lupa",
+     "text": "Doamna Elena are doar o mică umflătură pe spatele capului.",
+     "util": false
     },
     {
      "unealta": "analize",
@@ -990,8 +1080,13 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Sofia, 8 ani",
-   "plangere": "„Bebelușii au «moalele capului». Oasele capului se mișcă între ele?”",
-   "indicii": [],
+   "plangere": "„Fratele meu bebeluș are capul puțin turtit după naștere și mama zice că «o să-și revină».”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Pe capul bebelușului se simt marginile oaselor, unite prin benzi moi."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce articulații leagă oasele capului bebelușului?",
@@ -1016,14 +1111,16 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Bianca, 19 ani, balerină",
-   "plangere": "„Ortopedul mi-a dat o schemă cu genunchiul.”",
-   "indicii": [],
+   "plangere": "„Mi-am răsucit genunchiul la o săritură și s-a umflat. Ortopedul mi-a făcut o ecografie.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Ecografie: lichid în exces în genunchi; meniscul e intact."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "schema ortopedului",
-    "text": "Genunchi: suprafețe articulare, capsulă, membrană sinovială, cavitate articulară, ligamente, menisc, rotulă."
-   },
-   "enunt": "Ce elemente din schema Biancăi are orice articulație mobilă (artrodie)?",
+   "document": null,
+   "enunt": "Ce elemente are orice articulație mobilă (artrodie), ca genunchiul Biancăi?",
    "afirmatii": {
     "1": "suprafețe articulare și capsulă articulară",
     "2": "membrană sinovială și cavitate articulară",
@@ -1056,11 +1153,11 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Domnul Vasile, 58 de ani, șofer de autobuz",
-   "plangere": "„Când mă aplec, simt cum se mișcă puțin vertebrele una față de alta.”",
+   "plangere": "„Când mă aplec să leg șireturile, mă doare spatele și simt cum se mișcă puțin vertebrele una față de alta.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Îi explici că între corpurile vertebrale se află discurile intervertebrale."
+     "unealta": "analize",
+     "text": "Radiografie: între corpurile vertebrelor sunt spații normale, ocupate de discuri."
     }
    ],
    "investigatii": null,
@@ -1087,8 +1184,13 @@
    "dificultate": 3,
    "format": "muffy_a_gresit",
    "pacient": "Bunicul Petre, 75 de ani",
-   "plangere": "„Doctorul zice că unele articulații ale mele s-au «sudat» cu vârsta. Ce articulații am?”",
-   "indicii": [],
+   "plangere": "„Doctorul zice că unele articulații ale mele s-au «sudat» cu vârsta și de aceea mă mișc mai greu.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Radiografie: unele suturi ale craniului și articulații din bazin nu se mai văd."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy îi explică: „Sinartrozele au cavitate articulară. Sincondrozele au țesut cartilaginos interpus, ca simfizele. Sinostozele sunt sindesmoze sau sincondroze osificate cu vârsta. Diartrozele cuprind amfiartrozele și artrodiile.” Ce îi spui CORECT bunicului?",
@@ -1123,11 +1225,11 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Mama zice că stau cocoșat la calculator și că o să rămân așa.”",
+   "plangere": "„Mă doare între omoplați după ce stau seara la calculator, iar mama zice că stau cocoșat.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Curbura din regiunea toracală a coloanei este accentuată."
+     "text": "Privit din profil, spatele lui Tudor e rotunjit în partea de sus."
     }
    ],
    "investigatii": null,
@@ -1154,7 +1256,7 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Ioana, 35 de ani, profesoară de sport",
-   "plangere": "„Mi-am răsucit glezna pe teren și s-a umflat.”",
+   "plangere": "„Mi-am răsucit glezna pe teren și s-a umflat imediat.”",
    "indicii": [],
    "investigatii": [
     {
@@ -1164,7 +1266,7 @@
     },
     {
      "unealta": "lupa",
-     "text": "Glezna e umflată pe traseul ligamentelor; suprafețele articulare sunt la locul lor.",
+     "text": "Glezna e umflată pe traseul benzilor fibroase care leagă oasele; oasele sunt la locul lor.",
      "util": true
     },
     {
@@ -1196,13 +1298,19 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Andrei, 24 de ani, curier",
-   "plangere": "„Mi-a ieșit umărul din loc când am ridicat un colet. Am fișa de la urgențe.”",
-   "indicii": [],
+   "plangere": "„Mi-a ieșit umărul din loc când am ridicat un colet greu. Mă doare și nu pot mișca brațul.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Fișa de la urgențe: suprafețele articulare ale umărului dislocate."
+    },
+    {
+     "unealta": "lupa",
+     "text": "Umărul are o formă neobișnuită, „în treaptă”."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "fișa de la urgențe",
-    "text": "„Dislocarea suprafețelor articulare ale umărului; capsula articulară întinsă.”"
-   },
+   "document": null,
    "enunt": "Ce structură ține la locul lor suprafețele articulare ale umărului lui Andrei, alături de ligamente?",
    "variante": {
     "A": "capsula articulară, căptușită de membrana sinovială",
@@ -1225,11 +1333,20 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Bunicul Petre, 75 de ani",
-   "plangere": "„Cum se poate rupe un os fără să mă lovesc? Ce îl face rezistent pe al tău?”",
-   "indicii": [],
+   "plangere": "„Mi-am rupt încheietura doar sprijinindu-mă în mână când m-am împiedicat.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Densitatea minerală a oaselor e scăzută."
+    },
+    {
+     "unealta": "intrebare",
+     "text": "Bunicul Petre spune că oasele lui erau „tari ca fierul” în tinerețe."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce îi explici corect bunicului despre ce face osul rezistent?",
+   "enunt": "Ce îi explici corect bunicului despre ce face un os sănătos rezistent?",
    "variante": {
     "A": "sărurile minerale principale sunt carbonații de sodiu",
     "B": "fibrele de colagen dau doar rezistența la compresiune",
@@ -1255,7 +1372,11 @@
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Articulațiile degetelor sunt umflate și dureroase; degetele se mișcă greu."
+     "text": "Încheieturile degetelor sunt umflate și dureroase; degetele se mișcă greu."
+    },
+    {
+     "unealta": "analize",
+     "text": "Ecografia arată lichid în exces în articulații."
     }
    ],
    "investigatii": null,
@@ -1282,11 +1403,16 @@
    "dificultate": 2,
    "format": "pune_in_ordine",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am secționat un mușchi și vreau să pun etichetele de la exterior spre interior.”",
-   "indicii": [],
+   "plangere": "„Un sportiv și-a rupt un mușchi al coapsei. Am primit o bucată din țesutul cusut în operație.”",
+   "indicii": [
+    {
+     "unealta": "microscop",
+     "text": "Se văd mai multe straturi de țesut conjunctiv, de la cel care învelește tot mușchiul până la cel din jurul fiecărei fibre."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Învelișuri: 1 – endomisium (în jurul fiecărei fibre); 2 – fascia mușchiului; 3 – perimisium (septuri spre interior); 4 – epimisium. În ce ordine pune Ana etichetele, de la exterior spre interior?",
+   "enunt": "Învelișuri: 1 – endomisium (în jurul fiecărei fibre); 2 – fascia mușchiului; 3 – perimisium (septuri spre interior); 4 – epimisium. În ce ordine se văd învelișurile, de la exterior spre interior?",
    "variante": {
     "A": "2 – 3 – 4 – 1",
     "B": "2 – 4 – 3 – 1",
@@ -1308,16 +1434,16 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Fac o colecție de modele de mușchi după formă.”",
+   "plangere": "„Un pacient are paralizie facială și nu-și poate strânge buzele. Pregătesc un model de mușchi pentru exercițiile lui de recuperare.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Pe masă: biceps, diafragmă, trapez, orbicularul buzelor, marele dorsal."
+     "text": "Pe masă sunt modele de mușchi ai brațului, mușchiul din jurul gurii și mușchiul care desparte toracele de abdomen."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce modele pune Ana corect în colecție?",
+   "enunt": "Ce asocieri mușchi – formă sunt corecte?",
    "afirmatii": {
     "1": "bicepsul – fusiform",
     "2": "diafragma – în formă de cupolă",
@@ -1351,8 +1477,13 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Fratele",
-   "plangere": "„De ce se cheamă biceps? Are două capete?”",
-   "indicii": [],
+   "plangere": "„Mi-am întins mușchiul din fața brațului la sală și mă doare la cot când ridic gantera.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Durerea e la tendonul de jos al mușchiului, prins de antebraț."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce îi explici Fratelui despre originea și inserția bicepsului lui?",
@@ -1377,11 +1508,11 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Bianca, 19 ani, balerină",
-   "plangere": "„Ridic brațele lateral până la orizontală și mă doare umărul.”",
+   "plangere": "„Când ridic brațele lateral până la orizontală, mă doare umărul.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Durerea e în mușchiul de sub pielea umărului, care face abducția brațului."
+     "text": "Durerea e în mușchiul rotunjit de sub pielea umărului; se accentuează când depărtează brațul de corp."
     }
    ],
    "investigatii": null,
@@ -1423,7 +1554,7 @@
     },
     {
      "unealta": "lupa",
-     "text": "Durere în loja posterioară a coapsei.",
+     "text": "Durere în partea din spate a coapsei, între fesă și genunchi.",
      "util": true
     }
    ],
@@ -1450,8 +1581,13 @@
    "dificultate": 2,
    "format": "muffy_a_gresit",
    "pacient": "Mihai, 30 de ani, maratonist",
-   "plangere": "„Ce mușchi lucrează când alerg pe vârfuri?”",
-   "indicii": [],
+   "plangere": "„Am crampe în pulpe la ultimii kilometri ai maratonului.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Mușchii din spatele gambei sunt contractați, tari."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy spune: „Gastrocnemianul și solearul formează tricepsul sural, în loja posterioară a gambei. Tibialul anterior e în loja anterioară. Peronierii sunt în loja posterioară.” Ce îi spui CORECT lui Mihai?",
@@ -1486,14 +1622,16 @@
    "dificultate": 1,
    "format": "dosarul_pacientului",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Am un concurs de biologie: «cel mai lung mușchi din corp». Am o fișă.”",
-   "indicii": [],
+   "plangere": "„Mă doare de-a lungul coapsei, oblic, de la șold până la genunchi, după ce am stat turcește o oră.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Durerea urmează o fâșie lungă, subțire, care traversează oblic fața anterioară a coapsei."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "fișa de concurs",
-    "text": "„Mușchi din loja anterioară a coapsei, sub care se află cvadricepsul.”"
-   },
-   "enunt": "Ce răspuns trebuie să dea Tudor la concurs?",
+   "document": null,
+   "enunt": "Ce mușchi îl doare pe Tudor?",
    "variante": {
     "A": "croitorul",
     "B": "cvadricepsul",
@@ -1515,11 +1653,15 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Monica",
-   "plangere": "„Când strâng picioarele unul lângă altul la yoga, simt mușchii din interiorul coapselor.”",
+   "plangere": "„Mă dor mușchii din interiorul coapselor după prima oră de yoga.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Mușchii activi sunt pe fața medială a coapsei."
+     "text": "Mușchii dureroși sunt pe fața dinspre interior a coapsei."
+    },
+    {
+     "unealta": "intrebare",
+     "text": "Monica a strâns mult timp o minge între genunchi."
     }
    ],
    "investigatii": null,
@@ -1546,8 +1688,13 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Fratele",
-   "plangere": "„Ce e de fapt în mușchi care se strânge?”",
-   "indicii": [],
+   "plangere": "„Am crampe la gambe noaptea și mușchiul se face tare ca piatra.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Mușchiul gambei e contractat, scurtat."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce structură din mușchii Fratelui se scurtează de fapt la contracție?",
@@ -1572,13 +1719,19 @@
    "dificultate": 3,
    "format": "dosarul_pacientului",
    "pacient": "Domnul Ion, 72 de ani, fost miner",
-   "plangere": "„Mi s-a lezat un nerv la picior și medicul zice că mușchiul și-a pierdut tonusul. Am o fișă.”",
-   "indicii": [],
+   "plangere": "„Mi s-a lezat un nerv la picior într-un accident la mină și mușchiul s-a înmuiat de tot.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Mușchiul gambei e moale, flasc, fără tensiune la palpare."
+    },
+    {
+     "unealta": "intrebare",
+     "text": "Medicul i-a explicat că nervul acelui mușchi a fost secționat."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "fișa de la recuperare",
-    "text": "„Extensibilitate: alungire pasivă, prin fibre conjunctive și elastice. Elasticitate: revenire pasivă, prin fibrele elastice din perimisium. Tonus: tensiune permanentă, de natură reflexă.”"
-   },
+   "document": null,
    "enunt": "Ce îi explici corect domnului Ion?",
    "afirmatii": {
     "1": "extensibilitatea este alungirea pasivă sub acțiunea unei forțe exterioare",
@@ -1612,11 +1765,11 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am atârnat greutăți de un mușchi gastrocnemian de broască și am măsurat alungirea.”",
+   "plangere": "„Un pacient zice că după o întindere mușchiul nu-și mai revine la lungimea normală. Am făcut un experiment pe un mușchi de broască.”",
    "indicii": [
     {
      "unealta": "laborator",
-     "text": "La primele greutăți mușchiul se alungește mult, la ultimele mai puțin. Când scot greutățile, revine la lungimea inițială."
+     "text": "La primele greutăți mușchiul se lungește mult, la ultimele mai puțin. Când scot greutățile, revine la lungimea inițială."
     }
    ],
    "investigatii": null,
@@ -1653,7 +1806,7 @@
     },
     {
      "unealta": "intrebare",
-     "text": "Afli că mușchii ei își păstrează lungimea, dar tensiunea crește foarte mult.",
+     "text": "Afli că mușchii ei rămân la fel de lungi, dar sunt foarte încordați.",
      "util": true
     },
     {
@@ -1685,8 +1838,13 @@
    "dificultate": 2,
    "format": "muffy_a_gresit",
    "pacient": "Mihai, 30 de ani, maratonist",
-   "plangere": "„La alergare mușchii lucrează mereu la fel?”",
-   "indicii": [],
+   "plangere": "„La ultimele cursuri am avut crampe la urcare, dar nu și pe teren drept.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Mihai spune că la urcare simte mușchii mai încordați și mai scurtați decât pe plat."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy spune: „În contracția izotonică lungimea variază, iar tensiunea rămâne constantă. În contracția auxotonică variază și lungimea, și tensiunea. Un mușchi lucrează doar într-un singur tip de contracție.” Ce îi spui CORECT lui Mihai?",
@@ -1721,11 +1879,16 @@
    "dificultate": 2,
    "format": "pune_in_ordine",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„La laborator am înregistrat o secusă cu miograful. Ce faze apar?”",
-   "indicii": [],
+   "plangere": "„Un pacient are reflexe încetinite. Medicul a înregistrat contracția unui mușchi la un singur stimul.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Graficul durează 0,1 s în total: o scurtă pauză, apoi urcare, apoi coborâre."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Faze: 1 – faza de relaxare (0,05 s); 2 – faza de latență (cca 0,01 s); 3 – faza de contracție (0,04 s). În ce ordine apar fazele pe graficul lui Tudor?",
+   "enunt": "Faze: 1 – faza de relaxare (0,05 s); 2 – faza de latență (cca 0,01 s); 3 – faza de contracție (0,04 s). În ce ordine apar fazele pe grafic?",
    "variante": {
     "A": "2 – 3 – 1",
     "B": "3 – 1 – 2",
@@ -1747,11 +1910,11 @@
    "dificultate": 3,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Stimulez un mușchi cu 80 de stimuli pe secundă și graficul arată un platou neted.”",
+   "plangere": "„Un pacient are crampe care nu se mai relaxează. Am stimulat un mușchi de broască cu frecvențe diferite, ca să înțeleg.”",
    "indicii": [
     {
      "unealta": "laborator",
-     "text": "La 15 stimuli/s graficul are un platou dințat; la 80 stimuli/s platoul e regulat."
+     "text": "La 15 stimuli/s graficul are un platou dințat; la 80 stimuli/s platoul e neted, fără nicio relaxare."
     }
    ],
    "investigatii": null,
@@ -1778,11 +1941,20 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Monica",
-   "plangere": "„Când îmi e frig, tremur. E aceeași contracție ca atunci când ridic o cană?”",
-   "indicii": [],
+   "plangere": "„Când îmi e frig, tremur fără să vreau. Mi-e frică să nu fie ceva la nervi.”",
+   "indicii": [
+    {
+     "unealta": "termometru",
+     "text": "36,2 °C; camera e rece."
+    },
+    {
+     "unealta": "intrebare",
+     "text": "Monica spune că tremuratul se oprește când se încălzește."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce îi răspunzi Monicăi?",
+   "enunt": "Ce îi explici Monicăi despre tremurat, comparat cu o mișcare voluntară?",
    "variante": {
     "A": "sistola cardiacă este un tetanos",
     "B": "frisonul este o contracție izometrică voluntară",
@@ -1804,7 +1976,7 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Ioana, 35 de ani, profesoară de sport",
-   "plangere": "„După ore de sport îmi e cald, chiar dacă sala e rece.”",
+   "plangere": "„După orele de sport îmi e cald și transpir, chiar dacă sala e rece.”",
    "indicii": [
     {
      "unealta": "termometru",
@@ -1835,14 +2007,16 @@
    "dificultate": 3,
    "format": "dosarul_pacientului",
    "pacient": "Mihai, 30 de ani, maratonist",
-   "plangere": "„Am un raport de la testul de efort. Ce înseamnă «primele 45–90 de secunde»?”",
-   "indicii": [],
+   "plangere": "„La începutul cursei simt că mă «sufoc» și mă ard picioarele, dar după două minute îmi revin.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Testul de efort: în primul minut se acumulează acid lactic, apoi consumul de oxigen crește și se stabilizează."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "raportul de efort",
-    "text": "„Metabolism muscular anaerob în primele 45–90 de secunde de efort intens; după primele 2 minute, predominant aerob.”"
-   },
-   "enunt": "De ce lucrează mușchii lui Mihai anaerob la începutul efortului?",
+   "document": null,
+   "enunt": "De ce lucrează mușchii lui Mihai fără oxigen la începutul efortului?",
    "variante": {
     "A": "pentru că mușchii nu folosesc niciodată oxigen",
     "B": "pentru că glicogenul lipsește din mușchi",
@@ -1864,8 +2038,13 @@
    "dificultate": 2,
    "format": "muffy_a_gresit",
    "pacient": "Luca, 12 ani, jucător de fotbal",
-   "plangere": "„La începutul meciului obosesc repede, apoi îmi revin. De ce?”",
-   "indicii": [],
+   "plangere": "„La începutul meciului obosesc repede și mă ard picioarele, apoi îmi revin.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Luca spune că senzația trece după primele minute de joc."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy spune: „Metabolismul muscular este anaerob în primele 45–90 de secunde ale unui efort intens. După primele 2 minute, energia vine mai ales aerob. Potențialul de acțiune merge în fibra musculară cu 30 m/s. În efort, mușchiul lucrează doar anaerob.” Ce îi spui CORECT lui Luca?",
@@ -1901,7 +2080,7 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Ioana, 35 de ani, profesoară de sport",
-   "plangere": "„Ce le spun elevilor despre ce fac mușchii lor când aleargă?”",
+   "plangere": "„Un elev a făcut febră musculară după ce a urcat scările stadionului de zece ori.”",
    "indicii": [],
    "investigatii": [
     {
@@ -1916,7 +2095,7 @@
     },
     {
      "unealta": "intrebare",
-     "text": "Îți amintești ce tipuri de contracție descrie manualul.",
+     "text": "Afli că elevul a ridicat corpul pe trepte, iar mușchii coapselor s-au scurtat la fiecare pas, cu aceeași forță.",
      "util": true
     }
    ],
@@ -1943,13 +2122,15 @@
    "dificultate": 3,
    "format": "dosarul_pacientului",
    "pacient": "Doamna Elena, 68 de ani, pensionară",
-   "plangere": "„Nepotul vecinei are o boală ereditară a mușchilor scheletici. Am citit fișa lui.”",
-   "indicii": [],
+   "plangere": "„Nepotul vecinei, de 8 ani, cade des și se ridică greu de pe jos. Medicii zic că are o boală ereditară a mușchilor.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Biopsie musculară: fibrele mușchilor scheletici sunt înlocuite treptat cu alt țesut."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "fișa medicală",
-    "text": "„Fibrele musculare striate scheletice sunt înlocuite treptat cu alt țesut.”"
-   },
+   "document": null,
    "enunt": "Ce țesut formează în mod normal mușchii scheletici ai nepotului?",
    "variante": {
     "A": "țesut cartilaginos hialin",
