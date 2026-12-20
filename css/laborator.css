@@ -24,7 +24,14 @@
   animation: ninge 30s linear infinite;
   will-change: transform; pointer-events: none;
 }
-.lab.pleaca { transform: translateX(100%); transition-duration: 0.45s; }
+.lab.pleaca { transform: translateX(100%); transition-duration: 0.45s; transition-timing-function: cubic-bezier(.5, 0, .75, .4); }
+/* "parallax": while the lab slides in from the right, the clinic behind it drifts a
+   little to the left and darkens, as if Maria walked through a door. Far things move
+   less than near things, and the eye reads that as depth. (:has() asks "does #joc
+   contain a lab that is coming in?", so no extra JavaScript is needed.) */
+#butoane-stanga, #butoane-dreapta { transition: opacity 0.4s ease; }
+#joc:has(> .lab.intra:not([hidden])) #scena { transform: translate(-58%, -50%) scale(0.97); opacity: 0.6; }
+#joc:has(> .lab.intra:not([hidden])) .butoane:not(.lab .butoane) { opacity: 0; }
 
 #scena-lab {
   position: absolute; z-index: 1;
@@ -76,20 +83,28 @@
   transform: translate(-50%, -100%);
   display: flex; flex-direction: column; align-items: center; gap: 0.15rem;
   background: none; border: 0; padding: 0.3rem 0.3rem 0;
+  /* a new sample is set down on the bench: it drops in and settles */
+  animation: pune-proba 0.6s cubic-bezier(.3, 1.4, .5, 1) both;
+  animation-delay: calc(0.25s + var(--i, 0) * 0.12s);
+}
+@keyframes pune-proba {
+  from { transform: translate(-50%, -160%) scale(0.6); opacity: 0; }
+  to { transform: translate(-50%, -100%); opacity: 1; }
 }
 .proba-banc .sticla {
   width: 3.2rem; height: 3.7rem; display: block;
   filter: drop-shadow(0 0 0.5rem rgba(255, 246, 200, 0.9)) drop-shadow(0 3px 3px rgba(40, 30, 70, 0.3));
   /* only the flask bobs; the button itself stays still, so it is easy to tap */
   animation: pluteste 2.2s ease-in-out infinite;
-  animation-delay: inherit;
+  animation-delay: var(--bob, 0s);   /* each flask bobs out of step with the others */
 }
 .proba-banc .sticla svg { width: 100%; height: 100%; }
 .eticheta-proba {
   background: var(--hartie); color: #5a55a5; font-weight: 800; font-size: 0.75rem;
   padding: 0.1rem 0.5rem; border-radius: 1rem; box-shadow: var(--umbra); white-space: nowrap;
 }
-.proba-banc:active .sticla { transform: scale(0.9); }
+.proba-banc .sticla svg { transition: transform 0.3s cubic-bezier(.3, 1.5, .5, 1); }
+.proba-banc:active .sticla svg { transform: scale(0.88); transition-duration: 0.08s; }
 @keyframes pluteste { 50% { transform: translateY(-0.4rem); } }
 
 .proba-mica { width: 3.6rem !important; height: 4.4rem !important; }
@@ -104,13 +119,22 @@
 .vizita.in-lab .plangere { border-left: 0.35rem solid #a9a3ee; }
 .vizita.in-lab .plangere::before { display: none; }
 .vizita.in-lab .stanga .poza { width: 44%; }
-.vizita.in-lab .poza.lamurita svg { animation: lamurit 0.8s ease both; }
-@keyframes lamurit {
-  40% { transform: scale(1.12) rotate(-4deg); filter: drop-shadow(0 0 1rem #fff6c8); }
-  100% { transform: scale(1); filter: drop-shadow(0 0 0.6rem #fff6c8); }
+/* solved: the flask wobbles happily. Only transform moves; the soft glow is a
+   pre-drawn gradient behind it that just fades in (opacity), not an animated filter. */
+.vizita.in-lab .poza { position: relative; }
+.vizita.in-lab .poza::before {
+  content: ""; position: absolute; inset: -15%; z-index: -1; border-radius: 50%;
+  background: radial-gradient(closest-side, #fff6c8, transparent);
+  opacity: 0; transition: opacity 0.8s ease;
 }
+.vizita.in-lab .poza.lamurita::before { opacity: 1; }
+.vizita.in-lab .poza.lamurita svg { animation: lamurit 0.8s cubic-bezier(.3, 1.4, .5, 1) both; }
+@keyframes lamurit { 40% { transform: scale(1.12) rotate(-4deg); } 100% { transform: scale(1); } }
 
 @media (prefers-reduced-motion: reduce) {
   .lab, .lab.pleaca { transition: none; }
+  #joc:has(> .lab.intra:not([hidden])) #scena { transform: translate(-50%, -50%); }
+  .proba-banc { animation: estompare 0.25s ease both; }
   .flacara, .fum, .proba-banc .sticla, .lab::before { animation: none; }
 }
+.proba-banc.deja { animation: none; }

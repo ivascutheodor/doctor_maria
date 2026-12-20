@@ -76,14 +76,20 @@ export const icoanaUnealta = (u) => ICOANE[u === "laborator" ? "laborator_unealt
 
 // ---------- counters at the top right ----------
 import { s } from "./stare.js";
+import { ascunde, numara } from "./miscare.js";
 
 export function actualizeazaContoare(animat = false) {
   for (const [id, val] of [["c-banuti", s().banuti], ["c-inimioare", s().inimioare]]) {
     const c = document.getElementById(id);
     const span = c.querySelector("span");
-    if (span.textContent !== String(val)) {
-      span.textContent = val;
-      if (animat) { c.classList.remove("creste"); void c.offsetWidth; c.classList.add("creste"); }
+    if (span.dataset.val !== String(val)) {
+      span.dataset.val = val;                          // the real value; the text may still be counting
+      if (animat) {
+        numara(span, val);                             // 10 → 20 rolls up instead of jumping
+        // remove + re-add the class to replay the bump. Reading offsetWidth in between
+        // forces the browser to notice the class was gone ("reflow"), or it would merge both steps.
+        c.classList.remove("creste"); void c.offsetWidth; c.classList.add("creste");
+      } else span.textContent = val;
     }
   }
 }
@@ -104,5 +110,8 @@ export function zboaraCastig(text, deLa, spre) {
 export function toast(text, ms = 3500) {
   const t = el("div", { class: "toast" }, text);
   document.getElementById("joc").append(t);
-  setTimeout(() => t.remove(), ms);
+  setTimeout(async () => {
+    await ascunde(t, [{ transform: "translate(-50%, 0)", opacity: 1 }, { transform: "translate(-50%, -120%)", opacity: 0 }], 300);
+    t.remove();
+  }, ms);
 }
