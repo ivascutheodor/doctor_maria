@@ -23,6 +23,7 @@ FRAME = "0 140 1200 945"     # the game frame (same crop as assets/camera.svg)
 FONT = "font-family=\"Nunito, 'Trebuchet MS', 'DejaVu Sans', sans-serif\""
 
 out = []
+JOC = False    # True: tools/gradina_assets.py asks for the game's version (no UI, no pots, no prices)
 
 def P(x, y, z=0):
     return (OX + (x - y) * U, OY + (x + y) * U / 2 - z * ZU)
@@ -88,7 +89,7 @@ def garland(p_at, n_loops, length, sag_k=0.35):
         if i % 3 == 1:
             bx, by = P(*p_at(s, sag))
             c = LIGHTS[k % len(LIGHTS)]; k += 1
-            out.append(f'<circle cx="{bx:.1f}" cy="{by + 4:.1f}" r="11" fill="{c}" opacity="0.35" filter="url(#blur2)"/>')
+            out.append(f'<circle class="bec b{k % 3}" cx="{bx:.1f}" cy="{by + 4:.1f}" r="11" fill="{c}" opacity="0.35" filter="url(#blur2)"/>')
             out.append(f'<circle cx="{bx:.1f}" cy="{by + 4:.1f}" r="4.2" fill="{c}"/>')
 
 # ---------------- icons used by the UI ----------------
@@ -221,7 +222,7 @@ def start(viewbox="0 140 1200 945", w=1200, h=945):
 
 def save(name):
     out.append("</svg>")
-    (ROOT / "concept" / name).write_text("\n".join(out), encoding="utf-8")
+    (ROOT / ("assets" if JOC else "concept") / name).write_text("\n".join(out), encoding="utf-8")
     print("wrote", name)
 
 def snowfall(x0, y0, x1, y1, n, seed):
@@ -271,8 +272,9 @@ def pot(cx, cy, color, dry=False):
 def scene_garden():
     start()
     W, H = 1200, 1120
-    out.append(f'<rect width="{W}" height="{H}" fill="url(#bg)"/>')
-    snowfall(0, 0, W, H, 150, 11)
+    if not JOC:
+        out.append(f'<rect width="{W}" height="{H}" fill="url(#bg)"/>')
+        snowfall(0, 0, W, H, 150, 11)
     fx, fy = P(5, 5, -0.6)
     out.append(f'<ellipse cx="{fx:.0f}" cy="{fy + 30:.0f}" rx="560" ry="150" fill="#0d1230" opacity="0.45" filter="url(#soft)"/>')
 
@@ -395,6 +397,13 @@ def scene_garden():
     # a warm pool of light on the floor
     out.append(f'<ellipse cx="{P(5, 5)[0]:.0f}" cy="{P(5, 5)[1]:.0f}" rx="330" ry="160" fill="#ffd98a" opacity="0.12" filter="url(#soft)"/>')
 
+    if JOC:   # the game draws the pots, plants and Muffy itself; the room keeps only the stone tiles
+        for ix in range(3):
+            for iy in range(3):
+                box(C3[ix] - 0.95, C3[iy] - 0.95, 0, 1.9, 1.9, 0.12, "#d6c8b2", top="#e4d8c4")
+        save("gradina.svg")
+        return
+
     # --- pots, back to front; Muffy walks in the aisle on the right ---
     items = []
     for (ix, iy), v in GARDEN.items():
@@ -461,13 +470,14 @@ def thin(svg):
     return re.sub(r'stroke-width="([\d.]+)"', lambda m: f'stroke-width="{float(m.group(1)) * (0.45 if float(m.group(1)) < 2 else 1):.2f}"', svg)
 
 def scene_closeup():
-    start("0 0 1200 945")
+    # the game's version is wider, so it can fill any iPad screen ("slice")
+    start("-200 0 1600 945" if JOC else "0 0 1200 945", 1600 if JOC else 1200)
     out.append('<defs><filter id="bokeh" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="14"/></filter>'
                '<linearGradient id="cbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26346b"/><stop offset="0.6" stop-color="#4b5d9c"/><stop offset="1" stop-color="#d9c3a5"/></linearGradient>'
                '<linearGradient id="bench" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6a777"/><stop offset="1" stop-color="#b98757"/></linearGradient>'
                '<radialGradient id="vig" cx="40%" cy="50%" r="75%"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#0d1230" stop-opacity="0.55"/></radialGradient>'
                '<linearGradient id="potg" x1="0" x2="1"><stop offset="0" stop-color="#f6c2cd"/><stop offset="0.55" stop-color="#eaa6b4"/><stop offset="1" stop-color="#d98a9b"/></linearGradient></defs>')
-    out.append('<rect width="1200" height="945" fill="url(#cbg)"/>')
+    out.append('<rect x="-200" width="1600" height="945" fill="url(#cbg)"/>')
     # the greenhouse behind, out of focus ("depth of field"): glass bars, lights, other pots
     out.append('<g filter="url(#bokeh)">')
     for x in (60, 300, 540, 780, 1020):
@@ -485,11 +495,14 @@ def scene_closeup():
         c = rnd.choice(LIGHTS)
         out.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{rnd.uniform(10, 26):.0f}" fill="{c}" opacity="{rnd.uniform(0.18, 0.4):.2f}"/>')
     # bench
-    out.append('<path d="M0,800 L1200,800 L1200,945 L0,945 Z" fill="url(#bench)"/>')
-    out.append('<path d="M0,800 L1200,800" stroke="#e6bf92" stroke-width="6"/>')
+    out.append('<path d="M-200,800 L1400,800 L1400,945 L-200,945 Z" fill="url(#bench)"/>')
+    out.append('<path d="M-200,800 L1400,800" stroke="#e6bf92" stroke-width="6"/>')
     for y in (846, 896):
-        out.append(f'<path d="M0,{y} L1200,{y}" stroke="#a87a4c" stroke-width="2" opacity="0.6"/>')
+        out.append(f'<path d="M-200,{y} L1400,{y}" stroke="#a87a4c" stroke-width="2" opacity="0.6"/>')
     out.append('<ellipse cx="440" cy="842" rx="210" ry="26" fill="#000" opacity="0.22" filter="url(#soft)"/>')
+    if JOC:
+        save("gradina_aproape.svg")
+        return
 
     # the pot, seen from the front (pink, with a white heart)
     cx = 440
@@ -697,7 +710,8 @@ def item_pic(kind, x, y, s=1.0):
 def scene_shop():
     start()
     W, H = 1200, 1120
-    out.append(f'<rect width="{W}" height="{H}" fill="url(#bg)"/>')
+    if not JOC:
+        out.append(f'<rect width="{W}" height="{H}" fill="url(#bg)"/>')
     snowfall(0, 0, W, H, 170, 31)
     fx, fy = P(5, 5, -0.6)
     out.append(f'<ellipse cx="{fx:.0f}" cy="{fy + 30:.0f}" rx="560" ry="150" fill="#0d1230" opacity="0.45" filter="url(#soft)"/>')
@@ -902,6 +916,9 @@ def scene_shop():
                f'<rect x="{sx - 16:.0f}" y="{sy - 102:.0f}" width="32" height="8" rx="3" fill="#3d3550"/><rect x="{sx - 11:.0f}" y="{sy - 122:.0f}" width="22" height="22" rx="3" fill="#3d3550"/>'
                f'<circle cx="{sx:.0f}" cy="{sy - 32:.0f}" r="2.6" fill="#3d3550"/><circle cx="{sx:.0f}" cy="{sy - 20:.0f}" r="2.6" fill="#3d3550"/>')
 
+    if JOC:
+        save("magazin.svg")
+        return
     out.append(f'<rect width="{W}" height="{H}" fill="url(#warm)"/>')
     out.append(round_button(76, 214, "Clinica", back_arrow(76, 214)))
     out.append(wallet(1176, 170))
@@ -938,7 +955,7 @@ def scene_shop_front():
     out.append('<rect x="110" y="170" width="280" height="64" rx="14" fill="#fbf3e4" stroke="#d9535f" stroke-width="5"/>'
                '<text x="250" y="213" text-anchor="middle" font-size="34" font-weight="900" fill="#b8405e">Magazinul</text>')
     # speech bubble
-    out.append('<rect x="170" y="256" width="300" height="84" rx="24" fill="#ffffff" stroke="#e9d9bd" stroke-width="3"/>'
+    if not JOC: out.append('<rect x="170" y="256" width="300" height="84" rx="24" fill="#ffffff" stroke="#e9d9bd" stroke-width="3"/>'
                '<path d="M330,338 L306,372 L350,338 Z" fill="#ffffff" stroke="#e9d9bd" stroke-width="3"/><path d="M328,336 L352,336" stroke="#ffffff" stroke-width="6"/>'
                '<text x="320" y="291" text-anchor="middle" font-size="21" font-weight="800" fill="#5b4a3a">Ce-ți place azi,</text>'
                '<text x="320" y="321" text-anchor="middle" font-size="21" font-weight="800" fill="#5b4a3a">Dr. Maria?</text>')
@@ -975,6 +992,8 @@ def scene_shop_front():
                    f'<circle cx="{L + 16}" cy="{y + 11}" r="2.5" fill="{stroke}"/><circle cx="{L + w}" cy="{y + 11}" r="2.5" fill="{stroke}"/>' +
                    (inner or f'<text x="{L + 8 + w / 2}" y="{y + 18}" text-anchor="middle" font-size="20" font-weight="900" fill="#6b4529">{text}</text>'))
     def items(y, lst, k=2.1, tagw=78):
+        if JOC:
+            return
         for x, (kind, price) in zip(xs, lst):
             op = "" if affordable(price) else ' opacity="0.38"'
             out.append(f'<g{op}>{item_pic(kind, x, y, k)}</g>')
@@ -983,7 +1002,7 @@ def scene_shop_front():
     cy0, cy1 = 172, 352
     out.append(f'<rect x="{L - 6}" y="{cy0 - 14}" width="{R - L + 12}" height="18" rx="5" fill="#f6c859" stroke="#c99526" stroke-width="2"/>')
     out.append(f'<rect x="{L}" y="{cy0}" width="{R - L}" height="{cy1 - cy0}" fill="url(#case)"/>')
-    for x, (kind, price) in zip((700, 860, 1020), [("scrisoare", ("h", 3)), ("glob", ("h", 4)), ("coronita", ("h", 6))]):
+    for x, (kind, price) in ([] if JOC else zip((700, 860, 1020), [("scrisoare", ("h", 3)), ("glob", ("h", 4)), ("coronita", ("h", 6))])):
         op = "" if affordable(price) else ' opacity="0.38"'
         out.append(f'<ellipse cx="{x}" cy="{cy1 - 6}" rx="52" ry="9" fill="#e7b9c4" opacity="0.6"/>')
         out.append(f'<g{op}>{item_pic(kind, x, cy1 - 8, 2.5)}</g>')
@@ -1000,8 +1019,9 @@ def scene_shop_front():
         plank(y)
         items(y, shelf_items[name])
         label(y, name)
-    out.append('<rect x="640" y="862" width="420" height="56" rx="28" fill="#8fd0c0" stroke="#ffffff" stroke-width="3"/>'
-               '<text x="850" y="898" text-anchor="middle" font-size="21" font-weight="900" fill="#ffffff">Toate cele 25 de flori  →</text>')
+    if not JOC:
+        out.append('<rect x="640" y="862" width="420" height="56" rx="28" fill="#8fd0c0" stroke="#ffffff" stroke-width="3"/>'
+                   '<text x="850" y="898" text-anchor="middle" font-size="21" font-weight="900" fill="#ffffff">Toate cele 25 de flori  →</text>')
     # canopy across the top, drawn last so it overlaps the panel
     for k in range(12):
         x = k * 100
@@ -1014,8 +1034,9 @@ def scene_shop_front():
         y = 134 + 12 * (1 if i % 2 == 0 else 0) + 4
         c = LIGHTS[i % len(LIGHTS)]
         out.append(f'<circle cx="{x}" cy="{y}" r="13" fill="{c}" opacity="0.35" filter="url(#blur2)"/><circle cx="{x}" cy="{y}" r="5.5" fill="{c}"/>')
-    out.append(round_button(76, 70, "Afară", back_arrow(76, 70), r=34))
-    out.append(wallet(1176, 24))
+    if not JOC:
+        out.append(round_button(76, 70, "Afară", back_arrow(76, 70), r=34))
+        out.append(wallet(1176, 24))
     save("magazin_rafturi.svg")
 
 

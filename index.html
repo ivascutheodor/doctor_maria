@@ -16,6 +16,7 @@
   <title>Clinica</title>
   <link rel="stylesheet" href="css/joc.css">
   <link rel="stylesheet" href="css/laborator.css">
+  <link rel="stylesheet" href="css/gradina.css">
   <script type="module" src="js/main.js"></script>
 </head>
 <body>
@@ -23,6 +24,7 @@
     <!-- the clinic: layers stacked on top of each other, back to front -->
     <div id="scena">
       <div id="camera" class="strat"></div>
+      <div id="decor" class="strat"></div>
       <img id="muffy-doarme" class="strat" src="assets/muffy_doarme.svg" alt="">
       <img id="maria" src="assets/maria.svg" alt="Dr. Maria">
       <img id="muffy" src="assets/muffy.svg" alt="Muffy">
@@ -58,6 +60,30 @@
       </div>
       <nav id="lab-stanga" class="butoane"></nav>
       <nav id="lab-dreapta" class="butoane"></nav>
+    </section>
+
+    <!-- the garden: a third scene, the greenhouse behind the clinic -->
+    <section id="gradina" class="scena-noua" hidden>
+      <div id="scena-gradina" class="scena-cutie">
+        <div id="camera-gradina" class="strat"></div>
+        <div id="ghivece" class="strat"></div>
+        <img id="muffy-gradina" src="assets/muffy_gradina.svg" alt="Muffy">
+        <div id="bula-gradina" class="bula" hidden><p></p></div>
+      </div>
+      <nav id="gradina-stanga" class="butoane stanga"></nav>
+      <nav id="gradina-dreapta" class="butoane dreapta"></nav>
+      <section id="aproape" hidden></section>
+    </section>
+
+    <!-- the shop: the stall in front of the clinic, and its shelves seen up close -->
+    <section id="magazin" class="scena-noua" hidden>
+      <div id="scena-magazin" class="scena-cutie">
+        <div id="camera-magazin" class="strat"></div>
+        <button id="taraba" aria-label="Rafturile"><span>Atinge taraba ca să vezi rafturile</span></button>
+      </div>
+      <nav id="magazin-stanga" class="butoane stanga"></nav>
+      <nav id="magazin-dreapta" class="butoane dreapta"></nav>
+      <section id="rafturi" hidden></section>
     </section>
 
     <!-- panels that open over the clinic (and the lab) -->

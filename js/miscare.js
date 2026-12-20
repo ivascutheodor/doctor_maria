@@ -40,19 +40,34 @@ export function anim(elem, cadre, ms = 250, easing = USOR.intrare) {
 const iesiri = new WeakMap();
 export async function ascunde(elem, cadre = [{ opacity: 1 }, { opacity: 0, transform: "scale(0.96)" }], ms = 200) {
   if (!elem || elem.hidden) return;
-  if (iesiri.has(elem)) return iesiri.get(elem);        // already leaving
-  const gata = (async () => {
+  if (iesiri.has(elem)) return iesiri.get(elem).gata;   // already leaving
+  const iesire = { anulata: false };
+  iesire.gata = (async () => {
     elem.style.pointerEvents = "none";                   // no taps on something that is leaving
     const a = elem.animate ? elem.animate(cadre.map((c) => (calm() ? { opacity: c.opacity } : c)),
       { duration: calm() ? 150 : ms, easing: USOR.iesire, fill: "forwards" }) : null;
+    iesire.a = a;
     await a?.finished.catch(() => {});
+    iesiri.delete(elem);
+    if (iesire.anulata) return;                          // shown again while it was leaving: stay
     elem.hidden = true;
     elem.style.pointerEvents = "";
     a?.cancel();
-    iesiri.delete(elem);
   })();
-  iesiri.set(elem, gata);
-  return gata;
+  iesiri.set(elem, iesire);
+  return iesire.gata;
+}
+
+// Something that is fading out is needed again (e.g. a panel closes and a new one opens
+// right away): stop the exit, so it doesn't hide the new content when it ends.
+// Returns true if it was leaving.
+export function anuleazaIesirea(elem) {
+  const iesire = iesiri.get(elem);
+  if (!iesire) return false;
+  iesire.anulata = true;
+  iesire.a?.cancel();
+  elem.style.pointerEvents = "";
+  return true;
 }
 
 // A number that counts up (or down) to its new value instead of jumping.
