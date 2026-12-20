@@ -5,88 +5,84 @@
 @prefix bio04
 
 ## Noțiuni generale despre glandele endocrine
-? S 1 p54 Q
+? S 1 p54 D
 @ Fratele
-» „M-am speriat de un câine și inima mi-a sărit imediat, dar tremuratul și transpirația au ținut încă jumătate de oră după ce a plecat.”
-! intrebare | Fratele spune că reacția a început într-o clipă, dar s-a stins foarte încet.
-! stetoscop | Acum, inima bate din nou normal.
-Cum acționează hormonii care l-au ținut pe Fratele tremurând atâta timp?
-+ sunt eliberați direct în sânge și acționează la distanță de locul sintezei
-- sunt eliberați prin canale în cavitatea digestivă
-- acționează doar în celula care i-a produs
-- sunt transmiși prin axoni, ca impulsurile nervoase
-- sunt produși doar de neuroni
-= Glandele endocrine își eliberează hormonii direct în sânge, iar sângele îi duce la toate celulele. Hormonii acționează la distanță și produc efecte caracteristice, mai lent decât impulsurile nervoase.
+» „M-a speriat un câine și am tremurat încă o oră după ce a plecat.”
+! intrebare | Fratele spune că inima i-a bătut tare mult timp după ce pericolul trecuse.
+De ce au ținut efectele sperieturii atât de mult la Fratele?
++ hormonii sunt eliberați direct în sânge și acționează la distanță, mai lent și mai lung decât impulsurile nervoase
+- hormonii trec prin canale direct la mușchi, într-o fracțiune de secundă
+- hormonii acționează doar pe organul care i-a produs
+- impulsurile nervoase durează mai mult decât hormonii
+- hormonii sunt eliberați în tubul digestiv
+= Glandele endocrine își eliberează hormonii direct în sânge, iar sângele îi duce la toate celulele. Hormonii acționează la distanță de locul sintezei și mai lent decât impulsurile nervoase, dar efectele lor țin mai mult.
 
-? K 2 p54 G
+? K 2 p54 L
 @ Doamna Elena, 68 de ani, pensionară
-» „Am anemie și nefrologul zice că e din cauza rinichilor, nu a sângelui. Credeam că doar glandele fac hormoni.”
-! analize | Hemoglobina e scăzută; funcția rinichilor e redusă.
-Muffy spune: „Antrul piloric secretă gastrină, duodenul secretă 6–8 hormoni, rinichiul secretă renină și eritropoietină, iar unii neuroni hipotalamici au neurosecreție. Ficatul secretă insulină.” Ce îi spui CORECT doamnei Elena?
+» „Am rinichii slăbiți de ani de zile și acum sunt și palidă, și cu tensiunea mare.”
+! analize | Hemoglobină scăzută; doi hormoni produși de rinichi sunt dereglați.
+Rinichii doamnei Elena au celule endocrine. Ce este adevărat despre organele care, ca rinichiul, au celule endocrine?
 + antrul piloric secretă gastrină
 + rinichiul secretă renină și eritropoietină
++ unii neuroni din hipotalamus au neurosecreție
 - ficatul secretă insulină
-- duodenul nu are nicio celulă endocrină
-= Ultima afirmație a lui Muffy e greșită: insulina e secretată de celulele beta din insulele Langerhans ale pancreasului. Restul sunt exemple corecte de organe cu celule endocrine.
+= Multe organe au celule endocrine: antrul piloric (gastrina), duodenul, rinichiul (renina și eritropoietina), neuronii hipotalamici. Insulina e secretată de celulele beta din insulele Langerhans ale pancreasului.
 
-? S 1 p54 R
+? S 1 p54 D
 @ Domnul Ion, 72 de ani, fost miner
-» „De când m-am pensionat obosesc repede, iar endocrinologul zice că glandele mele endocrine nu mai lucrează bine.”
-! analize | Mai mulți hormoni au valori scăzute.
-! intrebare | Domnul Ion spune că mănâncă la fel ca înainte, dar s-a îngrășat.
-Care este principalul rol al glandelor endocrine, pe care îl pierde domnul Ion?
+» „De o vreme mi-e frig tot timpul, m-am îngrășat și abia mă mișc.”
+! intrebare | Domnul Ion spune că mănâncă la fel ca înainte.
+Glandele endocrine ale domnului Ion lucrează prea încet. Care este principalul lor rol, care s-a dereglat la el?
 + reglarea metabolismului celular
-- digestia alimentelor
-- conducerea impulsului nervos
-- producerea anticorpilor
+- digestia alimentelor în stomac
+- conducerea impulsurilor nervoase
+- transportul oxigenului
 - contracția mușchilor scheletici
 = Principalul rol al glandelor endocrine este reglarea metabolismului celular. Sistemul endocrin coordonează pe cale umorală activitatea organelor și este controlat de sistemul nervos.
 
 ## Hipofiza și legăturile cu hipotalamusul
-? K 2 p54 D
+? K 2 p54 L
 @ Domnul Paul, 63 de ani, grădinar
-» „Am dureri de cap și uneori văd încețoșat lateral. Mi se face un RMN la baza craniului.”
-! analize | RMN: o formațiune de 1,3 cm, pe șaua turcească a sfenoidului, chiar înapoia chiasmei optice; aspect normal.
-! intrebare | Domnul Paul spune că a citit că organul are un lob anterior mare și un lob intermediar foarte mic.
-Ce îi explici corect domnului Paul despre organul văzut pe RMN?
+» „Mă doare capul în spatele ochilor și de o vreme nu mai văd bine în lateral.”
+! analize | RMN: o formațiune mică pe glanda așezată în șaua turcească, chiar sub încrucișarea nervilor optici.
+Formațiunea domnului Paul e pe hipofiză. Ce este adevărat despre această glandă?
 + lobul anterior și cel intermediar formează adenohipofiza
 + lobul posterior formează neurohipofiza
-- lobul intermediar este partea cea mai dezvoltată
-- hipofiza se află în fața chiasmei optice
-= Hipofiza stă pe șaua turcească, înapoia chiasmei optice. Lobul anterior e cel mai dezvoltat (75%), iar cel intermediar are doar 2%. Lobii anterior și intermediar formează adenohipofiza, iar cel posterior neurohipofiza.
++ stă pe șaua turcească, înapoia chiasmei optice
+- lobul intermediar este cel mai dezvoltat
+= Hipofiza stă pe șaua turcească, înapoia chiasmei optice; de aceea o formațiune pe ea poate apăsa pe căile vederii. Lobul anterior e cel mai dezvoltat (75%), iar cel intermediar are doar 2%. Lobii anterior și intermediar formează adenohipofiza, iar cel posterior neurohipofiza.
 
-? S 2 p54 Q
-@ Monica
-» „Am dureri de cap și am făcut un RMN. Medicul mi-a explicat că hipotalamusul și hipofiza comunică printr-o rețea specială de vase.”
-! intrebare | Monica spune că medicul a pomenit că un cercetător român a descris primul aceste vase.
-Ce au descris Grigore T. Popa și Unna Fielding?
-+ sistemul port-hipotalamo-hipofizar, legătura vasculară dintre hipotalamus și adenohipofiză
-- tractul nervos dintre hipotalamus și neurohipofiză
-- insulina
-- legătura dintre epifiză și retină
+? S 2 p54 L
+@ Monica, 34 de ani, contabilă
+» „După accidentul de mașină sunt mereu obosită, mi-e frig și nu mai am ciclu.”
+! analize | RMN: vasele care leagă hipotalamusul de lobul anterior al hipofizei sunt lezate; hipofiza însăși e intactă.
+Ce legătură s-a întrerupt la Monica?
++ sistemul port-hipotalamo-hipofizar, descris de Grigore T. Popa și Unna Fielding
+- tractul nervos hipotalamo-hipofizar spre neurohipofiză
+- calea optică
 - calea piramidală
+- legătura dintre tiroidă și paratiroide
 = Grigore T. Popa și Unna Fielding au descris sistemul port-hipotalamo-hipofizar, prin care hipotalamusul controlează adenohipofiza pe cale vasculară. Cu neurohipofiza, hipotalamusul e legat prin tractul nervos hipotalamo-hipofizar.
 
-? S 2 p54 O
-@ Doamna Elena, 68 de ani, pensionară
-» „Am oboseală, frig și piele uscată, dar medicul zice că tiroida mea e bună și că problema e «mai sus», în creier.”
+? S 2 p54 L
+@ Doamna Viorica, 59 de ani, vânzătoare
+» „Sunt fără vlagă, mi-e frig și mi-a căzut părul. Tiroida mea a ieșit sănătoasă la ecografie.”
 ! analize | Hormonii tiroidieni sunt scăzuți, iar TSH-ul e și el scăzut.
-Etape: 1 – tiroida secretă tiroxină; 2 – hipotalamusul eliberează un factor de eliberare; 3 – adenohipofiza secretă TSH. Cum ajunge, în mod normal, comanda la tiroida doamnei Elena, în ordine?
-+ 2 – 3 – 1
-- 3 – 2 – 1
-- 1 – 2 – 3
-- 2 – 1 – 3
-- 3 – 1 – 2
+Tiroida doamnei Viorica e sănătoasă, dar primește comenzi slabe. De unde pleacă, în mod normal, comanda spre tiroidă?
++ din hipotalamus, care stimulează adenohipofiza să secrete TSH, iar TSH stimulează tiroida
+- din tiroidă, care stimulează hipotalamusul
+- din neurohipofiză, care secretă tiroxină
+- direct din măduva spinării
+- din pancreas, prin insulină
 = Hipotalamusul controlează hipofiza, iar hipofiza controlează celelalte glande. Factorul hipotalamic stimulează adenohipofiza să secrete TSH, iar TSH stimulează tiroida. Hormonii tiroidieni frânează apoi lanțul, prin feedback.
 
 ## Adenohipofiza
 ? S 2 p55 R
-@ Mama
-» „Vecina are un băiat de 13 ani care a crescut deja peste 2 metri și încă crește. Pantofii nu-i mai vin la două luni.”
-! analize | Hormonul de creștere (STH) are valori foarte mari.
-! intrebare | Vecina spune că băiatul nu a intrat încă la pubertate.
-Ce afecțiune are băiatul vecinei?
-+ gigantismul
+@ Matei, 13 ani, elev
+» „Am crescut 15 centimetri într-un an și am deja aproape 2 metri. Mâinile și picioarele îmi tot cresc.”
+! lupa | Matei e foarte înalt pentru vârsta lui, proporționat, cu mâini și picioare lungi; la teste de logică răspunde normal.
+Ce problemă are Matei?
++ gigantismul, prin excesul de STH înainte de pubertate
 - acromegalia
 - nanismul hipofizar
 - cretinismul
@@ -95,605 +91,592 @@ Ce afecțiune are băiatul vecinei?
 
 ? S 2 p55 I
 @ Domnul Vasile, 58 de ani, șofer de autobuz
-» „Nu-mi mai vin mănușile și pantofii, iar fața mi s-a schimbat în ultimii ani.”
-!- intrebare | Domnul Vasile spune că nu mănâncă mai mult ca înainte.
-!+ lupa | Mandibula proeminentă, buze îngroșate, mâini și picioare mari.
-!- stetoscop | Inimă regulată, puțin mai rapidă.
-Ce afecțiune sugerează semnele domnului Vasile?
+» „Verigheta nu-mi mai intră pe deget și am luat pantofi cu două numere mai mari.”
+!- stetoscop | Inima domnului Vasile bate regulat.
+!+ lupa | Nasul, bărbia, buzele și mâinile domnului Vasile s-au îngroșat față de poza din buletin, de acum zece ani.
+!- microscop | Frotiul de sânge al domnului Vasile e normal.
+Ce problemă sugerează semnele domnului Vasile?
 + acromegalia, produsă de hipersecreția de STH după pubertate
-- gigantismul, produs de hiposecreția de STH
+- gigantismul
 - nanismul hipofizar
-- boala Addison
 - mixedemul
+- diabetul insipid
 = La adult excesul de STH nu mai poate lungi oasele, așa că apare acromegalia: cresc oasele feței, mandibula, oasele late, buzele, viscerele, mâinile și picioarele.
 
 ? S 2 p55 D
-@ Doamna Rodica, 50 de ani, croitoreasă
-» „Nepotul meu de 10 ani e mult mai mic decât colegii, deși e cel mai bun din clasă. Colegii râd de el.”
-! analize | Buletinul nepotului: STH scăzut.
-! lupa | Copilul are proporții armonioase, e doar mult mai mic; vorbește și gândește ca un copil de vârsta lui.
-Ce afecțiune are nepotul doamnei Rodica?
-+ nanism hipofizar
-- cretinism
-- acromegalie
+@ Ilie, 10 ani, elev
+» „Sunt cel mai mic din clasă, deși sunt printre cei mai buni la teste.”
+! intrebare | Ilie spune că are 1,10 m, iar colegii lui sunt cu un cap mai înalți; e bine proporționat.
+Ce problemă are Ilie?
++ nanism hipofizar, prin lipsa de STH la copil
+- cretinism, prin lipsa hormonilor tiroidieni
 - gigantism
-- boala Simmonds
-= Hiposecreția de STH la copil oprește creșterea somatică, dar nu și pe cea neuropsihică. Persoanele au 1,20–1,30 m, sunt proporționate și au intelect normal. Cretinismul, în schimb, afectează și dezvoltarea psihică.
+- acromegalie
+- diabet insipid
+= Hiposecreția de STH la copil oprește creșterea somatică, dar nu și pe cea neuropsihică. Persoanele ajung la 1,20–1,30 m, sunt proporționate și au intelect normal. Cretinismul, în schimb, afectează și dezvoltarea psihică.
 
-? K 2 p54 G
+? K 2 p54 R
 @ Luca, 12 ani, jucător de fotbal
-» „Sunt cel mai scund din echipă. Vreau să cresc înalt ca să joc în poartă și mi-e teamă că am rămas mic.”
-! analize | STH normal; oasele lungi mai au zone de creștere deschise la capete.
-Muffy spune: „STH stimulează creșterea împreună cu insulina, hormonii tiroidieni și cei gonadici. Stimulează condrogeneza în cartilajele de creștere. Stimulează creșterea tuturor organelor, inclusiv a creierului. Majoritatea efectelor sale sunt indirecte, prin somatomedine.” Ce îi spui CORECT lui Luca?
-+ STH stimulează creșterea împreună cu insulina, hormonii tiroidieni și gonadici
+» „Am crescut 10 centimetri vara asta și mă dor genunchii la alergare.”
+! lupa | Durere ușoară sub rotule, la capetele oaselor care încă se lungesc.
+Ce este adevărat despre hormonul de creștere (STH) care lucrează acum la Luca?
++ stimulează creșterea împreună cu insulina, hormonii tiroidieni și gonadici
 + stimulează condrogeneza în cartilajele de creștere
-- stimulează creșterea tuturor organelor, inclusiv a creierului
-- produce eliminarea compușilor de calciu și fosfor
-= STH stimulează creșterea mușchilor și a viscerelor, dar nu a creierului. El produce retenția compușilor de Ca, Na, K, P și N, nu eliminarea lor.
+- stimulează creșterea creierului
+- produce eliminarea compușilor de Ca, Na, K, P și N
+= STH stimulează creșterea mușchilor și a viscerelor, dar nu a creierului, și stimulează condrogeneza în cartilajele de creștere. El produce retenția compușilor de Ca, Na, K, P și N, nu eliminarea lor.
 
-? S 2 p55 Q
+? S 2 p55 D
 @ Ioana, 35 de ani, profesoară de sport
-» „Alăptez de trei luni, iar de când dorm puțin și sunt stresată am parcă mai puțin lapte.”
-! intrebare | Ioana spune că bebelușul suge des și crește bine.
-! analize | Un hormon al adenohipofizei are valori la limita de jos.
-Ce hormon îi stimulează Ioanei secreția de lapte?
+» „Am născut acum o lună și am prea puțin lapte.”
+! intrebare | Ioana spune că laptele crește puțin după fiecare supt.
+Ce hormon îi stimulează Ioanei producerea laptelui?
 + prolactina
 - oxitocina
-- vasopresina
-- hormonul luteinizant
-- calcitonina
+- STH
+- ADH
+- aldosteronul
 = Prolactina stimulează secreția de lapte, iar suptul îi crește temporar secreția. Oxitocina nu produce laptele, ci îl expulzează din glandă.
 
 ? K 3 p55 L
-@ Ana, 27 de ani, laborantă
-» „Un pacient are oboseală, frig și slăbiciune; medicul bănuiește că hipofiza nu mai trimite comenzi către alte glande.”
-! laborator | Medicul a cerut analize pentru toți hormonii lobului anterior al hipofizei.
-Care dintre hormonii lobului anterior al hipofizei țintesc alte glande endocrine (glandulotropi)?
+@ Doamna Carmen, 38 de ani, farmacistă
+» „De la nașterea grea de acum un an sunt mereu obosită, palidă, mi-e frig și nu mi-a mai revenit ciclul.”
+! analize | Hormonii tiroidieni, cei suprarenali și cei ovarieni sunt toți scăzuți; hipofiza anterioară e mică pe RMN.
+Hipofiza anterioară a doamnei Carmen nu mai comandă celelalte glande. Ce hormoni ai ei țintesc alte glande endocrine?
 + ACTH
 + TSH
 + FSH
 + LH
-= ACTH, TSH, FSH și LH acționează asupra altor glande endocrine. STH și prolactina sunt non-glandulotropi.
+= ACTH, TSH, FSH și LH acționează asupra altor glande endocrine (sunt glandulotropi), de aceea lipsa lor scade hormonii mai multor glande deodată. STH și prolactina sunt non-glandulotropi.
 
 ? S 2 p55 R
-@ Monica
-» „Un prieten s-a închis la culoare pe piele, deși nu a stat la soare. E și foarte obosit.”
-! analize | ACTH crescut.
-! lupa | Pielea e mai închisă mai ales pe față și pe mâini.
-De ce s-a închis la culoare pielea prietenului Monicăi?
-+ stimulează melanogeneza în melanocite
-- stimulează secreția de insulină
-- crește absorbția intestinală a calciului
-- stimulează secreția de ADH
-- dilată vasele pielii
-= Pe lângă stimularea corticosuprarenalei, ACTH stimulează direct melanogeneza, deci pielea se închide la culoare. Excesul de ACTH dă și efectele excesului de glucocorticoizi (diabet bronzat).
+@ Domnul Dorin, 45 de ani, avocat
+» „M-am închis la culoare pe piele, deși nu am stat deloc la soare.”
+! lupa | Pielea domnului Dorin e bronzată și pe zonele mereu acoperite, iar pe gingii are pete închise.
+Cum explică ACTH-ul crescut culoarea pielii domnului Dorin?
++ stimulează direct melanogeneza în melanocite
+- distruge melanocitele
+- scade secreția de cortizol
+- stimulează direct tiroida
+- blochează secreția de MSH
+= Pe lângă stimularea corticosuprarenalei, ACTH stimulează direct melanogeneza, deci pielea se închide la culoare. Excesul de ACTH dă și efectele excesului de glucocorticoizi.
 
-? K 3 p55 D
+? K 3 p55 L
 @ Ioana, 35 de ani, profesoară de sport
-» „Eu și soțul încercăm de doi ani să avem un copil. Ne-am făcut analizele de fertilitate.”
-! analize | Medicul a cerut FSH și LH pentru amândoi.
-! intrebare | Ioana spune că are cicluri neregulate.
-Ce îi explici corect Ioanei?
-+ FSH stimulează spermatogeneza la bărbat
+» „Încerc de doi ani să rămân însărcinată, iar ciclul meu e foarte neregulat.”
+! analize | La mijlocul ciclului, LH nu crește; foliculii ovarieni se maturează doar parțial.
+Ce este adevărat despre hormonii gonadotropi ai Ioanei?
 + FSH determină maturarea foliculului de Graaf la femeie
-+ LH stimulează secreția de androgeni de către celulele Leydig
 + LH determină ovulația și apariția corpului galben
-= Explicația ginecologului e corectă. FSH maturează foliculul, iar LH declanșează ovulația și formarea corpului galben, a cărui secreție de progesteron și estrogeni o stimulează.
++ FSH stimulează spermatogeneza la bărbat
++ LH stimulează secreția de androgeni de către celulele Leydig la bărbat
+= FSH maturează foliculul, iar LH declanșează ovulația și formarea corpului galben, a cărui secreție de progesteron și estrogeni o stimulează. La bărbat, FSH stimulează spermatogeneza, iar LH celulele Leydig. Fără vârful de LH, Ioana nu ovulează.
 
-? S 3 p55 G
+? S 3 p55 L
 @ Andrei, 24 de ani, curier
-» „Am dureri de cap și la RMN mi-au găsit un nodul mic în lobul intermediar al hipofizei.”
-! analize | Nodul de 3 mm, în lobul dintre cel anterior și cel posterior.
-Muffy spune: „Lobul intermediar face parte din neurohipofiză și secretă oxitocină.” Ce îi spui CORECT lui Andrei?
-+ lobul intermediar face parte din adenohipofiză și secretă hormonul melanocitostimulant (MSH)
-- lobul intermediar secretă ADH
-- lobul intermediar reprezintă 75% din hipofiză
-- MSH și ACTH nu au nicio legătură
-- hipotalamusul stimulează permanent secreția de MSH
+» „Mi-au apărut pete maronii pe față și pe mâini, deși e iarnă.”
+! analize | Hormonul melanocitostimulant (MSH) e crescut în sânge.
+Ce porțiune a hipofizei lui Andrei secretă MSH?
++ lobul intermediar, care face parte din adenohipofiză
+- lobul intermediar, care face parte din neurohipofiză
+- lobul posterior
+- hipotalamusul
+- epifiza
 = Lobul intermediar (2% din hipofiză) aparține adenohipofizei și secretă MSH, care are același precursor ca ACTH. Hipotalamusul secretă un hormon care inhibă secreția de MSH.
 
 ? S 3 p55 I
 @ Bianca, 19 ani, balerină
-» „Fac antrenamente foarte grele și ciclul meu a devenit neregulat; uneori nu vine deloc.”
-!- intrebare | Bianca spune că se antrenează 6 ore pe zi și doarme puțin.
-!- stetoscop | Puls de sportiv, rar.
-!+ analize | Un hormon al adenohipofizei, care în mod normal crește la alăptare, e crescut după efort fizic intens.
+» „De când repet câte opt ore pe zi pentru spectacol, mi-a dispărut ciclul.”
+!- stetoscop | Inima Biancăi bate rar, ca la sportivi.
+!+ analize | Prolactina e crescută; hormonii tiroidieni sunt normali.
+!- microscop | Pe frotiul de sânge al Biancăi celulele arată normal.
 De ce i s-a dereglat Biancăi ciclul?
-+ este un inhibitor al activității gonadotrope și poate preveni ovulația
-- stimulează direct ovulația
-- crește secreția de calcitonină
-- produce acromegalie
-- scade secreția de lapte
++ prolactina, crescută la efort și stres, inhibă activitatea gonadotropă și poate preveni ovulația
+- prolactina stimulează ovulația
+- lipsa de STH oprește ciclul
+- oxitocina blochează ovarul
+- tiroida nu mai funcționează
 = Secreția de prolactină crește la efort fizic, stres, hipoglicemie și în somn. Prolactina inhibă activitatea gonadotropă și poate preveni ovulația.
 
 ## Neurohipofiza
 ? S 2 p55 D
 @ Domnul Paul, 63 de ani, grădinar
-» „Fratele meu bea apă toată ziua și urinează aproape 20 de litri pe zi, de când a avut un accident la cap.”
-! analize | Fișa de la spital: poliurie masivă, polidipsie; hormonul antidiuretic scăzut.
-! intrebare | Glicemia fratelui este normală.
-Ce afecțiune are fratele domnului Paul?
-+ diabet insipid, prin deficitul de ADH
-- diabet zaharat, prin deficitul de insulină
+» „De când m-am lovit la cap beau apă toată ziua și urinez aproape 20 de litri pe zi.”
+! intrebare | Domnul Paul spune că urina e limpede ca apa, iar setea nu trece.
+Ce problemă are domnul Paul?
++ diabet insipid, prin lipsa de ADH
+- diabet zaharat, prin lipsa de insulină
 - boala Conn
-- sindromul Cushing
 - mixedem
-= Fără ADH, apa nu se mai reabsoarbe în tubii distali și colectori, deci se pierd până la 20 l de urină pe zi. Diabetul insipid apare în leziuni ale hipotalamusului sau neurohipofizei și se tratează cu ADH.
+- acromegalie
+= Fără ADH, apa nu se mai reabsoarbe în tubii distali și colectori, deci se pot pierde până la 20 l de urină pe zi. Diabetul insipid apare în leziuni ale hipotalamusului sau neurohipofizei.
 
-? K 2 p55 G
+? K 2 p55 L
 @ Cristina, 45 de ani, asistentă medicală
-» „Un pacient operat la cap urinează foarte mult și primește tratament cu un hormon. Mă întreabă de unde vine, normal, hormonul ăsta.”
-! analize | Pacientul primește vasopresină (ADH).
-Muffy spune: „Vasopresina și oxitocina sunt secretate în hipotalamusul anterior și eliberate prin neurohipofiză. ADH crește reabsorbția apei în tubii proximali. În doze mari, ADH produce vasodilatație.” Ce îi poate spune CORECT Cristina pacientului?
-+ vasopresina și oxitocina sunt secretate în hipotalamusul anterior
+» „Urinez des și mult, iar noaptea mă trezesc de câteva ori însetată.”
+! analize | Glicemie normală; ADH scăzut în sânge.
+ADH-ul Cristinei e scăzut. Ce este adevărat despre acest hormon?
++ vasopresina (ADH) și oxitocina sunt secretate în hipotalamusul anterior
 + sunt eliberate în circulație prin neurohipofiză
 - ADH crește reabsorbția apei în tubii proximali
-- în doze mari ADH produce vasodilatație
-= ADH acționează pe tubii distali și colectori, unde crește absorbția facultativă a apei. În doze mari produce vasoconstricție și reduce secrețiile glandelor exocrine.
+- în doze mari, ADH produce vasodilatație
+= ADH e secretat în hipotalamusul anterior și eliberat prin neurohipofiză. El acționează pe tubii distali și colectori, unde crește absorbția facultativă a apei. În doze mari produce vasoconstricție.
 
-? K 2 p56 Q
-@ Mama
-» „Când alăptam, laptele «țâșnea» singur când plângea copilul, iar burta mă strângea ca la contracții.”
-! intrebare | Mama spune că se întâmpla mai ales când copilul începea să sugă.
-Ce făcea în corpul Mamei hormonul eliberat de neurohipofiză în acele momente?
-+ stimulează contracția musculaturii netede a uterului gravid, mai ales la travaliu
+? K 2 p56 D
+@ Doamna Carmen, 38 de ani, farmacistă
+» „Când alăptez, laptele țâșnește singur, iar burta mă strânge ca la contracții.”
+! intrebare | Doamna Carmen a născut acum trei săptămâni.
+Ambele senzații sunt produse de același hormon, eliberat din neurohipofiză. Ce este adevărat despre el?
++ stimulează contracția musculaturii netede a uterului
 + produce expulzia laptelui prin contracția celulelor mioepiteliale din jurul alveolelor
-- stimulează secreția lactată
-- crește reabsorbția apei în rinichi
-= Oxitocina contractă uterul gravid și celulele mioepiteliale din jurul alveolelor mamare, deci laptele este expulzat. Producerea laptelui ține de prolactină.
+- produce laptele în glanda mamară
+- este secretat de adenohipofiză
+= Oxitocina contractă uterul și celulele mioepiteliale din jurul alveolelor mamare, deci laptele este expulzat. Producerea laptelui ține de prolactina din adenohipofiză.
 
 ## Glandele suprarenale
-? S 2 p56 R
+? S 2 p56 D
 @ Radu, 42 de ani, zidar
-» „Am tensiunea mare și medicul a zis că am ceva la glandele de deasupra rinichilor. Mi-a spus să nu-mi fac griji de colesterol, că «de acolo se fac hormonii».”
-! analize | Hormonii corticosuprarenalei au valori crescute.
-De ce natură sunt hormonii corticosuprarenalei lui Radu?
-+ lipidică (steroizi)
-- protidică
-- glucidică
-- nucleică
-- minerală
-= Hormonii corticosuprarenalei se sintetizează din colesterol, deci sunt de natură lipidică. Rolul lor este vital.
+» „De când țin o dietă fără nicio grăsime sunt sleit și nu mai fac față la stres.”
+! intrebare | Radu spune că nu mai mănâncă nici ouă, nici unt, nici carne de luni de zile.
+Din ce își fac suprarenalele lui Radu hormonii corticali?
++ din colesterol: sunt de natură lipidică (steroizi)
+- din aminoacizi: sunt proteine
+- din glucoză: sunt glucide
+- din iod
+- din calciu
+= Hormonii corticosuprarenalei se sintetizează din colesterol, deci sunt de natură lipidică (steroizi). Rolul lor este vital.
 
 ? K 3 p56 L
 @ Ana, 27 de ani, laborantă
-» „Un pacient are tensiune mare și crize de palpitații. Am primit o secțiune prin glanda lui de deasupra rinichiului.”
-! microscop | La periferie: o zonă cu trei straturi de celule. În centru: o zonă diferită, cu celule înrudite cu neuronii simpatici.
-Ce trebuie să noteze Ana că secretă fiecare porțiune?
+» „Am crize în care inima o ia la goană, transpir și tensiunea sare foarte sus.”
+! analize | RMN: o formațiune în partea din interior a glandei de deasupra rinichiului drept; adrenalina e foarte crescută.
+Formațiunea Anei e în medulosuprarenală. Ce este adevărat despre cele două părți ale suprarenalei?
 + corticala secretă mineralocorticoizi, glucocorticoizi și sexosteroizi
 + medulara secretă adrenalină și noradrenalină
 - medulara secretă aldosteron
-- corticala secretă catecolamine
-= Corticosuprarenala produce cele trei grupe de hormoni steroizi, iar medulosuprarenala produce catecolamine: adrenalină (80%) și noradrenalină (20%).
+- corticala secretă adrenalină
+= Corticosuprarenala produce cele trei grupe de hormoni steroizi, iar medulosuprarenala produce catecolamine: adrenalină (80%) și noradrenalină (20%). Excesul de adrenalină explică crizele Anei.
 
-? K 3 p56 D
+? K 3 p56 L
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „Am crampe în picioare și pe analiza de urină scrie că pierd mult potasiu. Medicul a zis ceva despre un hormon al suprarenalei.”
-! analize | În urină: potasiu crescut și urină acidă.
-! intrebare | Doamna Rodica spune că, în schimb, reține sarea.
-Ce îi explici corect doamnei Rodica despre hormonul care reglează sodiul și potasiul?
+» „Mi s-au umflat gleznele, am tensiunea mare și am des crampe.”
+! analize | Aldosteronul e crescut; potasiul din sânge e scăzut.
+Ce este adevărat despre aldosteronul care e în exces la doamna Rodica?
 + determină reabsorbția Na+ în schimbul K+ sau H+
-+ reabsorbția sodiului este însoțită de reabsorbția clorului și, prin osmoză, a apei
++ reabsorbția sodiului e însoțită de reabsorbția clorului și, prin osmoză, a apei
 + menține presiunea osmotică și volumul sangvin
-- determină eliminarea Na+ prin urină
-= Aldosteronul reține Na+ (cu Cl- și apă) și elimină K+ (kaliurie) și H+ (acidurie). Așa menține presiunea osmotică, volumul sangvin și echilibrul acido-bazic.
+- crește eliminarea de Na+ prin urină
+= Aldosteronul reține Na+ (cu Cl- și apă) și elimină K+ și H+. Așa menține presiunea osmotică, volumul sangvin și echilibrul acido-bazic. În exces, apa reținută umflă gleznele, iar pierderea de K+ dă crampe.
 
 ? S 2 p56 I
 @ Domnul Vasile, 58 de ani, șofer de autobuz
-» „Mi s-au umflat picioarele, am tensiunea mare și urinez puțin.”
-!- stetoscop | Inima bate puternic.
-!+ analize | Un mineralocorticoid are valori foarte mari; sodiul și apa sunt reținute în organism.
-!- lupa | Gleznele sunt umflate; apeși cu degetul și rămâne o adâncitură.
-Ce afecțiune are domnul Vasile?
+» „Am picioarele umflate seara și tensiunea mare, deși nu mănânc sărat.”
+!- stetoscop | Inima domnului Vasile bate puternic, dar regulat.
+!+ analize | Aldosteronul e mult crescut.
+!- microscop | Pe frotiul de sânge al domnului Vasile nu se vede nimic anormal.
+Ce problemă are domnul Vasile?
 + boala Conn, cu edeme și hipertensiune
-- boala Addison, cu hipotensiune
-- diabetul insipid
-- sindromul Cushing
-- tetania
+- boala Addison
+- diabet insipid
+- mixedem
+- acromegalie
 = Excesul de aldosteron (boala Conn) reține masiv sare și apă, deci apar edeme și hipertensiune. În boala Addison se pierd sare și apă și apare hipotensiunea.
 
-? S 3 p56 D
-@ Cristina, 45 de ani, asistentă medicală
-» „Un pacient e slăbit, cu tensiune mică, și obosește la cel mai mic efort. Pofta de sare i-a crescut mult.”
-! analize | Fișa: insuficiență globală a corticosuprarenalei; sodiu scăzut, potasiu crescut.
-! lupa | Pacientul e palid și deshidratat.
-Lipsa cărui hormon explică pierderea de sare și apă a pacientului Cristinei?
+? S 3 p56 L
+@ Domnul Dorin, 45 de ani, avocat
+» „Sunt slăbit, am tensiunea mică și îmi vine să mănânc sare goală.”
+! analize | Sodiul din sânge e scăzut, potasiul e crescut; corticosuprarenala secretă foarte puțin.
+Lipsa cărui hormon explică pierderea de sare și apă a domnului Dorin?
 + aldosteronul, un mineralocorticoid care reabsoarbe Na+ în schimbul K+ sau H+
-- adrenalina, din medulosuprarenală
-- vasopresina, eliberată de neurohipofiză
-- calcitonina, din celulele „C” ale tiroidei
-- insulina, din celulele beta ale pancreasului
-= Aldosteronul reține Na+, iar odată cu el clorul și, prin osmoză, apa. Așa menține presiunea osmotică și volumul sangvin. Când corticosuprarenala nu mai secretă destul (boala Addison), se pierd sare și apă, iar tensiunea scade.
+- insulina
+- adrenalina
+- calcitonina
+- prolactina
+= Aldosteronul reține Na+, iar odată cu el clorul și, prin osmoză, apa. Când corticosuprarenala nu mai secretă destul (boala Addison), se pierd sare și apă, iar tensiunea scade.
 
 ? S 2 p57 R
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „Am luat mult timp un tratament cu pastile pentru articulații și acum m-am îngrășat pe față și pe trunchi și am tensiunea mare.”
-! analize | Glicemia și tensiunea arterială sunt crescute.
-! intrebare | Pe cutia pastilelor scrie că sunt „corticoizi”.
-Excesul căror hormoni explică obezitatea, glicemia mare și hipertensiunea doamnei Rodica?
+» „M-am îngrășat mult pe burtă și pe față, deși brațele și picioarele mi s-au subțiat.”
+! lupa | Fața e rotundă, burta mare, brațele și picioarele subțiri; tensiunea e mare.
+Excesul căror hormoni explică problemele doamnei Rodica?
 + glucocorticoizii (cortizolul), secretați de corticosuprarenală
-- mineralocorticoizii, singurii hormoni hiperglicemianți
-- catecolaminele din medulosuprarenală
-- hormonii tiroidieni, care scad glicemia
-- oxitocina, eliberată de neurohipofiză
-= Glucocorticoizii, mai ales cortizolul, produc hiperglicemie și cresc catabolismul în mușchi. În excesul lor (sindromul Cushing) predomină dereglările metabolice: obezitate, diabet și hipertensiune.
+- mineralocorticoizii (aldosteronul)
+- hormonii tiroidieni
+- insulina
+- oxitocina
+= Glucocorticoizii, mai ales cortizolul, produc hiperglicemie și cresc catabolismul în mușchi, de aceea membrele se subțiază. În excesul lor (sindromul Cushing) predomină dereglările metabolice: obezitate, diabet și hipertensiune.
 
-? S 2 p57 Q
+? S 2 p57 D
 @ Tudor, 16 ani, elev
-» „La 15 ani mi-a crescut mustața și mi s-a îngroșat vocea, iar colegii râd de mine când mi se «sparge» vocea.”
-! lupa | Pilozitate pe buza superioară; voce în schimbare.
-Ce hormoni ai suprarenalelor lui Tudor contribuie la apariția mustății și a vocii groase?
-+ hormonii sexosteroizi (androgeni și estrogeni)
+» „În ultimul an mi-a crescut mustața, mi s-a îngroșat vocea și am coșuri.”
+! intrebare | Tudor spune că s-a făcut și mai musculos, fără să meargă la sală.
+Ce hormoni ai suprarenalelor lui Tudor contribuie la aceste schimbări?
++ sexosteroizii (androgeni și estrogeni)
 - mineralocorticoizii
-- catecolaminele
+- adrenalina
 - calcitonina
-- glucagonul
+- melatonina
 = Sexosteroizii suprarenalieni completează acțiunea hormonilor gonadelor în apariția caracterelor sexuale secundare: barba, mustața, vocea groasă și musculatura la băieți.
 
 ? K 2 p57 R
-@ Monica
-» „Când m-a speriat câinele vecinilor, inima mi-a luat-o la goană, am respirat repede și m-am făcut palidă.”
-! stetoscop | Inima bate foarte repede; respirația e amplă.
-! lupa | Pupilele sunt foarte mari; pielea e palidă și rece.
+@ Monica, 34 de ani, contabilă
+» „M-a speriat un câine și inima mi-a luat-o la goană, m-am albit la față și respiram adânc.”
+! lupa | Pupilele Monicăi sunt largi, pielea palidă, pulsul rapid.
 Ce au făcut hormonii medulosuprarenalei în corpul Monicăi?
-+ tahicardie, vasoconstricție și hipertensiune
++ tahicardie, vasoconstricție în piele și hipertensiune
 + dilatarea bronhiilor
 + glicogenoliză și hiperglicemie
 + midriază
 = Adrenalina și noradrenalina au efecte identice cu stimularea simpaticului: tahicardie, vasoconstricție în piele (de aici paloarea), bronhodilatație, hiperglicemie și midriază.
 
-? S 3 p57 G
-@ Monica
-» „Când m-a speriat câinele, am simțit exact ce simt și când mă emoționez la examen: inima bate tare, gura se usucă.”
-! stetoscop | Tahicardie.
-Muffy spune: „Medulosuprarenala este o glandă exocrină obișnuită.” Ce îi spui CORECT Monicăi?
-+ anatomic și funcțional, medulara suprarenalei este un ganglion simpatic ai cărui neuroni nu au prelungiri
-- medulosuprarenala este o glandă exocrină
-- medulosuprarenala secretă 80% noradrenalină
-- medulosuprarenala are inervație doar parasimpatică
-- medulosuprarenala secretă hormoni din colesterol
+? S 3 p57 D
+@ Ștefan, 17 ani, handbalist
+» „Înainte de fiecare meci important îmi bate inima, mi se usucă gura și transpir.”
+! intrebare | Ștefan spune că simte asta chiar și când doar se gândește la meci.
+Efectele hormonilor medulosuprarenalei lui Ștefan seamănă cu stimularea simpaticului. De ce?
++ medulara suprarenalei este, anatomic și funcțional, un ganglion simpatic ai cărui neuroni nu au prelungiri
+- medulara suprarenalei este o glandă exocrină obișnuită
+- medulara secretă acetilcolină
+- medulara e comandată de parasimpatic
+- medulara face parte din hipofiză
 = Medulosuprarenala e un ganglion simpatic modificat, cu neuroni fără prelungiri, de aceea efectele ei seamănă cu stimularea simpatică. Ea secretă 80% adrenalină și 20% noradrenalină.
 
-? S 2 p57 O
+? S 2 p57 D
 @ Mihai, 30 de ani, maratonist
-» „Înaintea fiecărei curse nu pot dormi, iar analizele de dimineață îmi arată cortizolul mare.”
-! analize | Cortizol crescut în ziua cursei; ACTH crescut.
-Etape: 1 – corticosuprarenala secretă cortizol; 2 – stresul acționează asupra hipotalamusului; 3 – adenohipofiza secretă ACTH. Ce se petrece în corpul lui Mihai, în ordine?
-+ 2 – 3 – 1
-- 3 – 2 – 1
-- 2 – 1 – 3
-- 1 – 3 – 2
-- 3 – 1 – 2
+» „În săptămâna dinaintea maratonului nu dorm bine și am glicemia mai mare.”
+! intrebare | Mihai spune că e foarte stresat de cursă.
+Cortizolul lui Mihai a crescut de la stres. Ce stimulează direct corticosuprarenala lui să secrete cortizol?
++ ACTH-ul secretat de adenohipofiză, la comanda hipotalamusului
+- TSH-ul secretat de tiroidă
+- insulina
+- ADH-ul eliberat de neurohipofiză
+- melatonina
 = Stresul ajunge la hipotalamus, care stimulează adenohipofiza să secrete ACTH, iar ACTH stimulează corticosuprarenala să secrete cortizol. Acești hormoni ajută organismul să se adapteze la agresiuni.
 
 ## Tiroida
 ? S 1 p58 R
 @ Doamna Elena, 68 de ani, pensionară
-» „Mi s-a umflat gâtul în față și am senzația că mă strânge gulerul.”
-! lupa | Umflătura e sub laringe și urcă când doamna Elena înghite.
-! intrebare | Afli că a locuit mulți ani într-o zonă de munte.
+» „Mi s-a umflat gâtul în față și îmi strâng gulerele.”
+! lupa | În partea din față a gâtului se palpează o glandă mărită, cu doi lobi uniți la mijloc.
 Ce organ s-a mărit la doamna Elena?
 + tiroida
 - timusul
-- hipofiza
 - epifiza
 - suprarenala
+- hipofiza
 = Tiroida se află în partea anterioară a gâtului și are doi lobi laterali uniți prin istmul tiroidian. Mărirea ei de volum se numește gușă.
 
-? S 2 p58 O
-@ Fratele
-» „Medicul mi-a spus să folosesc sare iodată, pentru că mâncăm prea puțin iod și tiroida «nu are din ce lucra».”
-! intrebare | Fratele locuiește într-o zonă de munte, unde apa are puțin iod.
-Etape: 1 – iodarea moleculelor de tirozină din tireoglobulină; 2 – celulele foliculare sintetizează tireoglobulina; 3 – hormonii sunt eliberați din coloid în sânge, sub acțiunea TSH. Ce se petrece în tiroida Fratelui, în ordine?
-+ 2 – 1 – 3
-- 1 – 2 – 3
-- 2 – 3 – 1
-- 3 – 2 – 1
-- 1 – 3 – 2
-= Celulele foliculare sintetizează tireoglobulina, care se depune în coloid. Tirozina din ea este iodată și rezultă tiroxina și triiodotironina, eliberate în sânge sub acțiunea TSH.
+? S 2 p58 D
+@ Irina, 22 de ani, studentă
+» „Am gâtul tot mai gros și sunt mereu obosită. Folosesc doar sare de mare neiodată.”
+! intrebare | Irina spune că nu mănâncă pește și nici lactate.
+Tiroida Irinei nu primește destul iod. Cum își face tiroida hormonii, folosind iodul?
++ iodează tirozina din tireoglobulină, depusă în coloid, apoi hormonii sunt eliberați în sânge sub acțiunea TSH
+- iodul se transformă direct în insulină
+- iodul e folosit doar de paratiroide
+- tiroida face hormoni din colesterol
+- iodul e eliberat direct în sânge ca hormon
+= Celulele foliculare sintetizează tireoglobulina, care se depune în coloid. Tirozina din ea este iodată și rezultă tiroxina și triiodotironina, eliberate în sânge sub acțiunea TSH. Fără iod destul, glanda crește.
 
-? K 2 p58 D
+? K 2 p58 R
 @ Mihai, 30 de ani, maratonist
-» „Am palpitații la odihnă și transpir mult, deși antrenamentele sunt ca înainte.”
-! analize | Hormonii tiroidieni sunt puțin crescuți.
-! stetoscop | Puls mai rapid decât de obicei, inimă care bate puternic.
-Ce îi explici corect lui Mihai despre acțiunile hormonilor tiroidieni?
+» „Slăbesc deși mănânc mult, transpir întruna și inima îmi bate repede chiar și în repaus.”
+! stetoscop | Puls 110 pe minut în repaus.
+Hormonii tiroidieni ai lui Mihai sunt în exces. Ce este adevărat despre acțiunile lor?
 + cresc metabolismul bazal și consumul de energie
-+ stimulează diferențierea neuronală și mielinizarea
++ cresc forța și frecvența contracțiilor inimii
 + au efect hipocolesterolemiant
-- scad forța și frecvența contracțiilor cardiace
+- scad glicemia
 = Hormonii tiroidieni cresc metabolismul, produc hiperglicemie, scad colesterolul și cresc catabolismul proteic. Ei cresc forța și frecvența inimii și sunt esențiali pentru dezvoltarea sistemului nervos.
 
 ? S 2 p58 I
-@ Monica
-» „Am slăbit fără să țin dietă, transpir mult și inima îmi bate repede.”
-!+ lupa | Gâtul e umflat în partea anterioară; globii oculari sunt ușor proeminenți.
-!- stetoscop | Plămânii se aud normal.
-!- intrebare | Monica spune că doarme bine și nu are dureri.
-Ce hormoni sunt secretați în exces la Monica și ce efect explică slăbirea ei?
-+ tiroxina și triiodotironina, care cresc metabolismul bazal și consumul de energie
-- calcitonina, care crește metabolismul bazal
-- insulina, care scade consumul de energie
-- tiroxina, care scade forța și frecvența inimii
-- aldosteronul, care reține apa
-= Hormonii tiroidieni cresc metabolismul bazal și consumul de energie și cresc forța și frecvența contracțiilor inimii. În hiperfuncția tiroidiană metabolismul bazal crește cu până la 100%, iar în unele forme apare și exoftalmia.
+@ Monica, 34 de ani, contabilă
+» „Am slăbit cinci kilograme într-o lună, sunt agitată și mi se pare că ochii mi-au ieșit în afară.”
+!- stetoscop | Inima Monicăi bate repede.
+!+ analize | Tiroxina și triiodotironina sunt mult crescute, iar TSH e scăzut.
+!- microscop | Frotiul de sânge al Monicăi e normal.
+Ce explică slăbirea Monicăi?
++ excesul de tiroxină și triiodotironină, care cresc metabolismul bazal și consumul de energie
+- lipsa de insulină
+- excesul de aldosteron
+- lipsa de cortizol
+- excesul de melatonină
+= Hormonii tiroidieni cresc metabolismul bazal și consumul de energie. În hiperfuncția tiroidiană metabolismul bazal crește cu până la 100%, iar în unele forme apare și exoftalmia.
 
 ? S 2 p58 R
-@ Doamna Elena, 68 de ani, pensionară
-» „Îmi e frig tot timpul, mi-a căzut părul, am pielea uscată și m-am îngrășat, deși mănânc puțin.”
-! analize | Hormoni tiroidieni scăzuți; metabolism bazal scăzut.
-! lupa | Fața și pleoapele sunt umflate, pielea e aspră.
-Ce afecțiune are doamna Elena?
-+ mixedemul
+@ Doamna Viorica, 59 de ani, vânzătoare
+» „Mi-e frig și vara, mi-a căzut părul, pielea mi s-a uscat și m-am îngrășat.”
+! lupa | Fața și pleoapele doamnei Viorica sunt umflate; vorbește rar și pare somnoroasă.
+Ce problemă are doamna Viorica?
++ mixedemul, hipotiroidismul adultului
 - cretinismul
-- boala Basedow-Graves
-- acromegalia
-- sindromul Cushing
-= Mixedemul e hipotiroidismul adultului: metabolism scăzut, senzație de frig, piele uscată, căderea părului, letargie și creștere în greutate. Se tratează cu hormoni de substituție.
-
-? S 2 p58 Q
-@ Fratele
-» „Bunica din satul de munte are gâtul umflat de ani de zile, la fel și vecinele ei.”
-! intrebare | Afli că în sat se folosește sare obișnuită, neiodată, iar apa are puțin iod.
-Ce afecțiune a tiroidei, legată de regiunile sărace în iod, se previne cu sare iodată?
-+ gușa endemică
-- diabetul insipid
-- gigantismul
+- gușa toxică
 - boala Conn
 - acromegalia
-= Iodul intră în hormonii tiroidieni, prin iodarea tirozinei din tireoglobulină. Gușa endemică este o creștere a glandei, de obicei cu hipofuncție. Substanțele gușogene din alimente și apă produc hipertrofia glandei numai în regiunile sărace în iod.
+= Mixedemul e hipotiroidismul adultului: metabolism scăzut, senzație de frig, piele uscată, căderea părului, letargie și creștere în greutate. Se tratează cu hormoni de substituție.
 
-? K 3 p58 G
-@ Cristina, 45 de ani, asistentă medicală
-» „Un nou-născut din salon are tiroida leneșă, iar mama lui întreabă ce se poate întâmpla dacă nu e tratat.”
-! analize | Hormoni tiroidieni scăzuți la testul nou-născutului.
-Muffy spune: „La copilul mic, hipofuncția tiroidiană încetinește dezvoltarea somatică și psihică. Metabolismul bazal crește. Hormonii tiroidieni nu au niciun rol în sistemul nervos.” Ce îi spui CORECT Cristinei?
+? S 2 p58 D
+@ Domnul Mircea, 66 de ani, pescar
+» „Am o umflătură mare pe gât de ani de zile. În satul meu de munte mulți au la fel.”
+! intrebare | Domnul Mircea spune că în sat nimeni nu folosea sare iodată.
+Ce problemă are domnul Mircea și cum se putea preveni?
++ gușa endemică, legată de regiunile sărace în iod; se previne cu sare iodată
+- acromegalia; se previne cu insulină
+- diabetul insipid; se previne cu apă multă
+- nanismul; se previne cu calciu
+- boala Addison; se previne cu sare de mare
+= Iodul intră în hormonii tiroidieni. Gușa endemică este o creștere a glandei, de obicei cu hipofuncție. Substanțele gușogene din alimente și apă produc hipertrofia glandei numai în regiunile sărace în iod, de aceea sarea iodată o previne.
+
+? K 3 p58 D
+@ Doamna Carmen, 38 de ani, farmacistă
+» „Sunt însărcinată în trei luni și analizele mi-au ieșit cu tiroida leneșă. Mi-e frică pentru sarcină.”
+! intrebare | Doamna Carmen îți arată buletinul: hormonii tiroidieni sunt scăzuți.
+Ce este adevărat despre efectele hormonilor tiroidieni, pe care trebuie să-i corectezi la doamna Carmen?
 + la copilul mic, hipofuncția tiroidiană încetinește dezvoltarea somatică și psihică, putând ajunge la cretinism
 + hormonii tiroidieni stimulează diferențierea neuronală, dezvoltarea sinapselor și mielinizarea
++ la adult, hipofuncția tiroidiană scade atenția și memoria
 - în hipofuncția tiroidiană metabolismul bazal crește
-- hormonii tiroidieni nu au niciun rol în sistemul nervos
-= Muffy a greșit de două ori: în hipofuncție metabolismul bazal scade, iar hormonii tiroidieni sunt esențiali pentru sistemul nervos, unde stimulează diferențierea neuronală și mielinizarea. De aceea lipsa lor la copilul mic afectează și dezvoltarea psihică.
+= Hormonii tiroidieni sunt esențiali pentru sistemul nervos, unde stimulează diferențierea neuronală și mielinizarea. De aceea lipsa lor la copilul mic afectează și dezvoltarea psihică. În hipofuncție metabolismul bazal scade.
 
 ## Paratiroidele și calciul
 ? S 2 p59 R
-@ Andrei, 24 de ani, curier
-» „După operația de tiroidă a mamei mele, i se strâng mâinile în crampe și îi amorțesc buzele.”
-! analize | Calciul plasmatic este foarte scăzut.
-! intrebare | Chirurgul a spus că s-au scos accidental niște glande mici de pe spatele tiroidei.
-Ce hormon îi lipsește mamei lui Andrei și ce face el în mod normal?
+@ Doamna Viorica, 59 de ani, vânzătoare
+» „De la operația de tiroidă îmi furnică buzele și degetele și am crampe în mâini.”
+! lupa | Când strângi manșeta tensiometrului pe braț, mâna doamnei Viorica se contractă ca o gheară.
+Ce hormon îi lipsește doamnei Viorica și ce face el în mod normal?
 + parathormonul, care crește calciul din sânge prin os, intestin și rinichi
 - calcitonina, care crește calciul din sânge
-- parathormonul, care scade calciul din sânge
-- tiroxina, care fixează calciul în oase
-- aldosteronul, care reabsoarbe calciul
-= Parathormonul crește calcemia: activează osteoclastele, crește absorbția intestinală a calciului și reabsorbția lui în rinichi. Fără paratiroide, calciul plasmatic scade mult. Calcitonina are efect invers, hipocalcemiant.
+- insulina, care scade glicemia
+- tiroxina, care crește calciul
+- aldosteronul, care reține calciul
+= Parathormonul crește calcemia: activează osteoclastele, crește absorbția intestinală a calciului și reabsorbția lui în rinichi. Fără paratiroide, calciul scade și apar crampe. Calcitonina are efect invers, hipocalcemiant.
 
 ? K 3 p59 L
-@ Ana, 27 de ani, laborantă
-» „Un pacient are oase fragile și pietre la rinichi. Fac o schemă ca să-i explic medicului ce se întâmplă.”
-! analize | Hormonul paratiroidian (PTH) e crescut; calcemia e crescută, fosfatemia e scăzută.
-Ce mecanisme ale PTH trebuie să pună Ana în schemă?
-+ activează osteoclastele
+@ Domnul Gheorghe, 61 de ani, bucătar
+» „Am avut pietre la rinichi de două ori și mi-am rupt încheietura la o căzătură ușoară.”
+! analize | Calciul din sânge e crescut, fosfații scăzuți, parathormonul crescut.
+Ce este adevărat despre parathormonul (PTH) în exces la domnul Gheorghe?
++ activează osteoclastele, care scot calciul din os
 + crește absorbția intestinală a calciului
-- stimulează reabsorbția tubulară a fosfaților
-- stimulează secreția de calcitonină
++ calciul mult în sânge inhibă, în mod normal, secreția de PTH
+- crește reabsorbția fosfaților în rinichi
 = PTH crește calciul din sânge prin os (osteoclaste), intestin și rinichi, și inhibă reabsorbția fosfaților, deci fosfatemia scade. Calciul mult în sânge inhibă la rândul lui secreția de PTH.
 
-? S 2 p58 Q
-@ Bunicul Petre, 75 de ani
-» „Am osteoporoză și medicul vrea să-mi dea un tratament cu un hormon care «pune» calciul înapoi în oase.”
-! analize | Calciul din oase este scăzut.
-! intrebare | Medicul a spus că hormonul e făcut în mod normal de tiroidă, dar nu de celulele care fac tiroxina.
+? S 2 p58 D
+@ Domnul Petre, 75 de ani, pensionar
+» „Mi s-au subțiat oasele și m-am micșorat cu câțiva centimetri.”
+! intrebare | Domnul Petre spune că i s-a recomandat un tratament cu un hormon care ajută la fixarea calciului în oase.
 Ce celule secretă în mod normal hormonul care fixează calciul în oase?
 + celulele parafoliculare „C”, din tiroidă și paratiroide
-- celulele foliculare tiroidiene, care fac tiroxină
-- celulele principale ale paratiroidelor
 - celulele beta din pancreas
-- medulosuprarenala
+- celulele foliculare care fac tiroxina
+- celulele din medulosuprarenală
+- celulele din neurohipofiză
 = Calcitonina e secretată de celulele „C” din tiroidă și paratiroide. Este hipocalcemiantă, ajută la fixarea calciului în oase, iar stimulul secreției ei este hipercalcemia.
 
 ? S 3 p58 D
 @ Domnul Paul, 63 de ani, grădinar
-» „Mă dor oasele și am făcut pietre la rinichi. Endocrinologul zice că e de la niște glande mici de lângă tiroidă.”
-! analize | Fișa: hipersecreție de parathormon; calciu crescut în sânge și în urină.
-Unde se află glandele care secretă parathormonul domnului Paul?
-+ sunt patru glande mici, câte două pe fața posterioară a lobilor tiroidieni
-- sunt două glande, pe polul superior al rinichilor
-- este o glandă unică, pe șaua turcească
-- sunt situate în istmul tiroidian, în foliculi cu coloid
-- sunt în mediastin, înapoia sternului
-= Paratiroidele sunt patru glande mici, câte două pe fața posterioară a lobilor tiroidieni. Celulele lor principale secretă parathormonul, iar celulele parafoliculare secretă calcitonina.
+» „Trebuie să mă operez de tiroidă și mi-e frică să nu rămân cu crampe după.”
+! intrebare | Domnul Paul a auzit că după operație unii pacienți au calciul scăzut.
+Ce glande trebuie să ferească chirurgul, ca domnul Paul să nu rămână fără parathormon?
++ cele patru paratiroide, câte două pe fața posterioară a lobilor tiroidieni
+- epifiza, aflată în spatele tiroidei
+- timusul, aflat în lobii tiroidieni
+- suprarenalele, aflate pe tiroidă
+- o singură paratiroidă, în istmul tiroidian
+= Paratiroidele sunt patru glande mici, câte două pe fața posterioară a lobilor tiroidieni. Celulele lor principale secretă parathormonul, care menține calciul din sânge.
 
 ## Pancreasul endocrin
-? S 2 p59 Q
+? S 2 p59 D
 @ Domnul Ion, 72 de ani, fost miner
-» „Am diabet de zece ani și îmi fac insulină zilnic. Nepoata zice că fără un român aș fi murit de mult.”
-! intrebare | Nepoata a citit că un medic român a obținut primul extractul pancreatic care scădea glicemia.
-Cine a descoperit primul insulina?
-+ Nicolae C. Paulescu, în 1921
-- Grigore T. Popa, în 1930
-- F.G. Banting și J.J.R. Macleod, în 1921
-- Unna Fielding
-- Pavlov
-= Insulina a fost descoperită prima dată de Nicolae C. Paulescu, în 1921. Banting și Macleod au primit Premiul Nobel în 1923 pentru redescoperirea ei.
+» „Mănânc mult, dar slăbesc întruna și beau apă toată ziua.”
+! intrebare | Domnul Ion spune că a slăbit opt kilograme în două luni.
+Pancreasul domnului Ion nu mai secretă insulină. De ce slăbește, deși mănâncă mult?
++ insulina e singurul hormon anabolizant pentru toate metabolismele intermediare, deci fără ea nu se mai depozitează nimic
+- insulina crește glicemia
+- lipsa insulinei oprește digestia în stomac
+- insulina e secretată de ficat
+- lipsa insulinei scade setea
+= Insulina, descoperită prima dată de Nicolae C. Paulescu în 1921, este singurul hormon hipoglicemiant și singurul hormon anabolizant pentru toate metabolismele intermediare. Fără ea, corpul nu depozitează glucoza, grăsimile și proteinele, ci le consumă.
 
-? S 2 p59 R
+? S 2 p59 D
 @ Mihai, 30 de ani, maratonist
-» „După o farfurie mare de paste înaintea cursei am fost amețit, dar ceasul meu de glicemie arată că totul a revenit singur la normal.”
-! analize | Glicemia a crescut după masă și a coborât la normal în două ore.
+» „După o masă mare cu paste, glicemia mi-a crescut, dar după două ore era iar normală.”
+! intrebare | Mihai și-a măsurat singur glicemia: 150 mg/dl la 30 de minute după masă și 95 mg/dl la două ore.
 Ce hormon i-a readus lui Mihai glicemia la normal?
 + insulina, singurul hormon hipoglicemiant
 - glucagonul
 - adrenalina
 - cortizolul
-- hormonii tiroidieni
-= Insulina este singurul hormon hipoglicemiant și singurul hormon anabolizant pentru toate metabolismele intermediare. Glucagonul, adrenalina, cortizolul și hormonii tiroidieni cresc glicemia.
+- tiroxina
+= Insulina este singurul hormon hipoglicemiant. Glucagonul, adrenalina, cortizolul și hormonii tiroidieni cresc glicemia.
 
 ? S 2 p59 L
-@ Ana, 27 de ani, laborantă
-» „Un pacient cu diabet nu mai produce aproape deloc un hormon. Am un preparat de insule Langerhans de la un om sănătos, pentru comparație.”
-! microscop | Majoritatea celulelor (60–70%) sunt de un tip, iar circa 20% de alt tip.
-Ce secretă celulele cele mai numeroase din insula sănătoasă?
-+ insulină (celulele beta)
-- glucagon (celulele alfa)
-- calcitonină
-- somatomedine
-- gastrină
-= În insulele Langerhans celulele beta (60–70%) secretă insulină, iar celulele alfa (circa 20%) secretă glucagon.
+@ Domnul Costel, 55 de ani, tâmplar
+» „Îmi e sete tot timpul și mi s-a încețoșat vederea.”
+! analize | Glicemie mare; insulina foarte scăzută, glucagonul normal.
+Ce celule ale pancreasului domnului Costel nu mai lucrează?
++ celulele beta, cele mai numeroase din insulele Langerhans
+- celulele alfa, care secretă glucagon
+- celulele care secretă enzime digestive
+- celulele parafoliculare „C”
+- celulele din medulosuprarenală
+= În insulele Langerhans celulele beta (60–70%) secretă insulină, iar celulele alfa (circa 20%) secretă glucagon. La domnul Costel glucagonul e normal, dar insulina lipsește.
 
-? K 2 p60 D
-@ Bunicul Petre, 75 de ani
-» „Urinez des, chiar și noaptea, beau multă apă și tot slăbesc, deși mănânc mult.”
-! analize | Glicemie crescută la determinări repetate; glucoză în urină.
-Ce semne de diabet zaharat are bunicul?
+? K 2 p60 L
+@ Domnul Petre, 75 de ani, pensionar
+» „Beau apă toată ziua, merg des la toaletă și mi-e foame mereu.”
+! analize | Glicemie mare la trei măsurători; glucoză în urină.
+Ce semne de diabet zaharat are domnul Petre?
 + hiperglicemie
 + glicozurie
 + poliurie și polidipsie
 + polifagie
-= Diabetul zaharat, deficitul de insulină, are hiperglicemie la determinări repetate, glicozurie, poliurie, polidipsie și polifagie. Hipoglicemia severă apare în excesul de insulină.
+= Diabetul zaharat, deficitul de insulină, are hiperglicemie la determinări repetate, glicozurie, poliurie (urinează mult), polidipsie (bea mult) și polifagie (mănâncă mult).
 
-? K 2 p60 G
+? K 2 p60 D
 @ Ioana, 35 de ani, profesoară de sport
-» „Alerg dimineața nemâncată și nu amețesc deloc. Glicemia îmi rămâne normală, deși n-am mâncat de 12 ore.”
-! analize | Glicemie normală înainte și după alergare; un hormon pancreatic e crescut.
-Muffy îi explică: „Atunci lucrează mai ales glucagonul. Glucagonul stimulează glicogenoliza, gluconeogeneza și lipoliza. Crește forța de contracție a inimii. Stimulează secreția gastrică.” Ce îi spui CORECT Ioanei despre glucagon?
-+ glucagonul stimulează glicogenoliza și gluconeogeneza
+» „Am alergat două ore pe nemâncate și totuși nu am leșinat. Cum de am avut energie?”
+! intrebare | Ioana spune că la final era doar flămândă, fără amețeli.
+Glucagonul Ioanei a ținut glicemia sus. Ce este adevărat despre el?
++ stimulează glicogenoliza și gluconeogeneza
 + stimulează lipoliza
++ stimulează secreția biliară
 - stimulează secreția gastrică
-- este hipoglicemiant
-= Glucagonul crește glicemia și stimulează secreția biliară, dar scade secreția gastrică. Insulina este singurul hormon hipoglicemiant.
+= Glucagonul crește glicemia: stimulează glicogenoliza, gluconeogeneza și lipoliza. Stimulează secreția biliară, dar scade secreția gastrică.
 
 ? S 2 p60 I
-@ Fratele
-» „Prietenul meu cu diabet a amețit, a transpirat și era să leșine după ce și-a făcut insulina și n-a mâncat.”
-!- stetoscop | Inima prietenului bate repede.
-!- lupa | Prietenul e palid și transpirat.
-!+ analize | Glicemia este foarte mică, sub limita normală.
-Ce i s-a întâmplat prietenului Fratelui?
+@ Domnul Ion, 72 de ani, fost miner
+» „Mi-am făcut insulina și am sărit peste masă. Acum transpir rece, tremur și mă ia cu amețeală.”
+!- stetoscop | Inima domnului Ion bate repede.
+!+ analize | Glicemia domnului Ion e foarte mică, 45 mg/dl.
+!- microscop | Pe frotiul de sânge nu se vede nimic deosebit.
+Ce i s-a întâmplat domnului Ion?
 + hipoglicemie severă, care poate compromite funcția sistemului nervos
-- hiperglicemie și glicozurie
-- diabet insipid
-- creșterea în lungime a oaselor
-- hipercalcemie
-= Excesul de insulină scade mult glicemia, iar sistemul nervos, care depinde de glucoză, este afectat primul. De aceea prietenul a amețit.
+- hiperglicemie severă
+- lipsă de aldosteron
+- exces de calcitonină
+- lipsă de ADH
+= Excesul de insulină scade mult glicemia, iar sistemul nervos, care depinde de glucoză, este afectat primul. De aceea domnul Ion amețește și tremură; are nevoie imediat de zahăr.
 
 ## Timusul și epifiza
-? S 2 p60 Q
+? S 2 p60 L
 @ Sofia, 8 ani
-» „Am răcit de trei ori iarna asta, iar doctorul a pomenit de o glandă din piept care la copii e mare.”
-! intrebare | Doctorul a zis că glanda e în spatele sternului și se micșorează la adulți.
-Ce îi explici Sofiei despre glanda din piept?
-+ este glandă endocrină până la pubertate și organ limfatic central, unde se formează limfocitele T
-- crește continuu toată viața
-- secretă insulină
-- se află în cutia craniană
-- dispare complet imediat după naștere
-= Timusul e retrosternal, are rol endocrin până la pubertate și apoi involuează, fără să dispară complet. În el, celulele stem venite din măduva hematogenă devin limfocite T.
+» „Am tușit și mi-au făcut o radiografie la piept. Mama s-a speriat de o umbră mare de după stern.”
+! analize | Radiografia: plămâni curați; în spatele sternului, o glandă mare, cu aspect normal pentru vârsta Sofiei.
+Ce este umbra de pe radiografia Sofiei?
++ timusul, glandă endocrină până la pubertate și organ limfatic central, unde se formează limfocitele T
+- tiroida, mărită de lipsa de iod
+- epifiza, aflată în piept
+- o suprarenală
+- pancreasul endocrin
+= Timusul e retrosternal, are rol endocrin până la pubertate și apoi involuează, fără să dispară complet. La un copil e mare și normal. În el, celulele stem venite din măduva hematogenă devin limfocite T.
 
-? K 3 p60 G
+? K 3 p60 D
 @ Cristina, 45 de ani, asistentă medicală
-» „Un copil are o glandă mare în piept și primește tratament cu steroizi. Mama lui e îngrijorată.”
-! analize | Radiografia arată timusul mărit.
-Muffy spune: „Extractele de timus frânează dezvoltarea gonadelor, stimulează mineralizarea osoasă și opresc mitozele. Funcțiile timusului sunt stimulate puternic de hormonii steroizi.” Ce îi spui CORECT Cristinei?
-+ stimulează mineralizarea osoasă
-+ au efecte de oprire a mitozelor
-- funcțiile timusului sunt stimulate de hormonii steroizi
-- timusul secretă melatonină
-= Hormonii steroizi blochează puternic funcțiile timusului și îi produc involuția. Melatonina e secretată de epifiză.
+» „Iau cortizon de câteva luni pentru alergie și răcesc din orice.”
+! intrebare | Cristina spune că a avut patru răceli de la începutul tratamentului.
+Cortizonul i-a redus Cristinei timusul. Ce este adevărat despre timus?
++ extractele de timus stimulează mineralizarea osoasă
++ extractele de timus au efecte de oprire a mitozelor
+- funcțiile timusului sunt stimulate puternic de hormonii steroizi
+- timusul dispare complet după pubertate
+= Hormonii steroizi blochează puternic funcțiile timusului și îi produc involuția, de aceea Cristina are mai puțină apărare. Extractele de timus stimulează mineralizarea osoasă și opresc mitozele. După pubertate timusul involuează, dar nu dispare complet.
 
 ? S 2 p60 I
 @ Domnul Vasile, 58 de ani, șofer de autobuz
-» „Lucrez în tura de noapte și dorm ziua cu lumina aprinsă. Nu mai pot adormi și mă trezesc obosit.”
-!- analize | Hemoleucogramă normală.
-!+ intrebare | Afli că doarme fără draperii, în camera luminată, și că problemele au început odată cu tura de noapte.
-!- lupa | Domnul Vasile are cearcăne, dar ochii sunt sănătoși.
-Ce face lumina aprinsă cu melatonina domnului Vasile?
+» „Conduc în tura de noapte și ziua nu reușesc să dorm, deși sunt obosit.”
+!- stetoscop | Tensiunea domnului Vasile e puțin crescută, de la oboseală.
+!+ intrebare | Domnul Vasile doarme ziua cu lumina din cameră aprinsă și perdelele trase doar pe jumătate.
+!- microscop | Pe frotiul de sânge al domnului Vasile celulele arată obișnuit.
+Ce face lumina din cameră cu melatonina domnului Vasile?
 + lumina reduce secreția de melatonină, iar la întuneric secreția crește
 - lumina crește secreția de melatonină
-- lumina oprește secreția de insulină
-- întunericul oprește secreția de melatonină
-- lumina nu influențează epifiza
-= Stimulii luminoși reduc secreția de melatonină, iar la întuneric ea crește și frânează funcția gonadelor. Epifiza mai secretă și vasotocină, cu acțiune anti-LH.
+- melatonina nu depinde de lumină
+- melatonina e secretată de timus
+- melatonina e secretată doar ziua
+= Stimulii luminoși reduc secreția de melatonină, iar la întuneric ea crește. Ca să doarmă ziua, domnul Vasile are nevoie de o cameră întunecată.
 
-? S 2 p60 D
+? S 2 p60 L
 @ Tudor, 16 ani, elev
-» „Am dureri de cap și pe RMN medicul mi-a arătat o glandă mică, cu calcificări, în mijlocul creierului.”
-! analize | RMN: glandă de mărimea unui bob de mazăre, între tuberculii cvadrigemeni superiori.
-Ce glandă i-a arătat medicul lui Tudor?
+» „Am dureri de cap dimineața și mi-au făcut un RMN.”
+! analize | RMN: o glandă mică între tuberculii cvadrigemeni superiori, cu câteva depuneri de calciu, normale.
+Ce glandă vede medicul pe RMN-ul lui Tudor?
 + epifiza (glanda pineală)
 - hipofiza
 - timusul
 - tiroida
 - suprarenala
-= Epifiza se află între tuberculii cvadrigemeni superiori și face parte din epitalamus, cu care formează un sistem neurosecretor.
+= Epifiza se află între tuberculii cvadrigemeni superiori și face parte din epitalamus, cu care formează un sistem neurosecretor. Ea secretă melatonină.
 
 ## Disfuncții endocrine
-? S 3 p54 R
-@ Doamna Rodica, 50 de ani, croitoreasă
-» „Un văr de-al meu de 45 de ani pare că a îmbătrânit brusc: are mai multă grăsime pe burtă, mai puțini mușchi și obosește repede.”
-! analize | Hormonul de creștere (STH) este scăzut; ceilalți hormoni hipofizari sunt normali.
-Ce porțiune a hipofizei secretă hormonul de creștere care lipsește vărului?
+? S 3 p54 D
+@ Ilie, 10 ani, elev
+» „Am primit tratament cu un hormon pentru creștere și am crescut deja 4 centimetri.”
+! intrebare | Ilie îți arată fișa: înainte de tratament, hormonul de creștere era foarte scăzut, iar restul hormonilor hipofizari normali.
+Ce porțiune a hipofizei lui Ilie secreta prea puțin hormon de creștere?
 + adenohipofiza (lobul anterior)
 - neurohipofiza (lobul posterior)
 - lobul intermediar
-- hipotalamusul anterior, prin tija pituitară
+- hipotalamusul
 - epifiza
 = Lobul anterior, cel mai dezvoltat (75%), face parte din adenohipofiză și secretă STH, prolactina și hormonii glandulotropi. Neurohipofiza doar eliberează vasopresina și oxitocina, secretate de hipotalamus.
 
-? S 3 p57 Q
-@ Monica
-» „O verișoară de 7 ani are deja voce groasă și păr mult pe corp.”
-! analize | Hormonii de tip androgen sunt crescuți; sursa nu sunt gonadele, ci glandele de deasupra rinichilor.
-Ce hormoni ai suprarenalei sunt în exces la verișoara Monicăi?
+? S 3 p57 L
+@ Andreea, 19 ani, studentă
+» „Îmi crește păr pe față și pe piept, ca la un băiat, iar vocea mi s-a îngroșat.”
+! analize | Androgenii produși de suprarenale sunt mult crescuți; ovarele sunt normale.
+Ce hormoni ai suprarenalelor sunt în exces la Andreea?
 + sexosteroizii androgeni, din corticosuprarenală
-- catecolaminele, din medulosuprarenală
-- mineralocorticoizii, care îngroașă vocea
-- hormonul melanocitostimulant
+- adrenalina, din medulosuprarenală
+- aldosteronul
 - calcitonina
-= Corticosuprarenala secretă și sexosteroizi: androgeni și estrogeni. Androgenii determină, la băieți, creșterea bărbii, dezvoltarea laringelui și îngroșarea vocii. În exces, la o fetiță dau semne masculine timpurii.
+- prolactina
+= Corticosuprarenala secretă și sexosteroizi: androgeni și estrogeni. Androgenii determină creșterea bărbii, dezvoltarea laringelui și îngroșarea vocii. În exces, la o femeie dau semne masculine.
 
-? K 2 p62 Q
-@ Domnul Ion, 72 de ani, fost miner
-» „Mă simt obosit de luni de zile și medicul mi-a dat cinci trimiteri pentru analize hormonale. Pe fiecare am notat ce glandă cred că se verifică.”
-! intrebare | Domnul Ion îți arată foaia cu notițele lui.
-Notițele domnului Ion: prolactina – adenohipofiza; aldosteronul – corticosuprarenala; glucagonul – pancreasul endocrin; melatonina – timusul; vasopresina – adenohipofiza. Ce a notat corect?
-+ aldosteronul – corticosuprarenala
-+ glucagonul – pancreasul endocrin
-- melatonina – timusul
-- vasopresina – adenohipofiza
-= Melatonina e secretată de epifiză, iar vasopresina e eliberată de neurohipofiză. Celelalte asocieri sunt corecte.
+? S 2 p56 D
+@ Alexandra, 29 de ani, pianistă
+» „Am contracții de zece ore, dar sunt slabe și nașterea nu înaintează.”
+! intrebare | Alexandra e la termen; medicul vrea să-i dea un hormon care întărește contracțiile.
+Ce hormon, eliberat din neurohipofiză, contractă uterul la naștere?
++ oxitocina
+- prolactina
+- STH
+- aldosteronul
+- glucagonul
+= Oxitocina stimulează contracția musculaturii netede a uterului gravid, mai ales la travaliu, și expulzia laptelui. Prolactina stimulează producerea laptelui.
 
 ## Hipofiza și legăturile cu hipotalamusul
-? S 2 p55 O
-@ Cristina, 45 de ani, asistentă medicală
-» „Un pacient operat la hipofiză urinează foarte mult de când i s-a secționat tija pituitară.”
-! analize | Hormonul antidiuretic din sânge e scăzut.
-Etape: 1 – ADH este eliberat în circulație din neurohipofiză; 2 – ADH este secretat de neuronii din hipotalamusul anterior; 3 – ADH coboară prin tractul hipotalamo-hipofizar, prin tija pituitară. Ce drum face ADH-ul în mod normal, în ordine?
-+ 2 – 3 – 1
-- 1 – 2 – 3
-- 3 – 2 – 1
-- 2 – 1 – 3
-- 1 – 3 – 2
-= ADH și oxitocina sunt produse de neuronii din hipotalamusul anterior (neurosecreție), coboară prin axonii lor, prin tija pituitară, și sunt eliberate în sânge din neurohipofiză.
+? S 2 p55 L
+@ Domnul Mircea, 66 de ani, pescar
+» „De la căzătura din barcă urinez întruna și mi-e mereu sete.”
+! analize | RMN: tija care leagă hipotalamusul de hipofiză e ruptă; hipotalamusul e intact.
+De ce ruperea tijei i-a oprit domnului Mircea ADH-ul, deși hipotalamusul e intact?
++ ADH e produs în hipotalamusul anterior și coboară prin axoni, prin tija pituitară, până la neurohipofiză, de unde intră în sânge
+- ADH e produs în adenohipofiză
+- ADH e produs în rinichi
+- ADH ajunge la hipofiză prin sistemul port
+- tija nu are nicio legătură cu ADH
+= ADH și oxitocina sunt produse de neuronii din hipotalamusul anterior (neurosecreție), coboară prin axonii lor, prin tija pituitară, și sunt eliberate în sânge din neurohipofiză. Dacă tija e ruptă, hormonul nu mai ajunge în sânge.
 
 ## Pancreasul endocrin
-? S 2 p59 O
-@ Mama
-» „Am mâncat un cozonac întreg și m-am simțit somnoroasă, dar glicemia de după două ore a fost bună.”
-! analize | Glicemie: crescută la o oră după masă, normală la două ore.
-Etape: 1 – glicemia revine la normal; 2 – crește glicemia după masă; 3 – celulele beta secretă insulină; 4 – crește transportul de glucoză în mușchi și țesutul adipos și se sintetizează glicogen. Ce se petrece în corpul Mamei, în ordine?
-+ 2 – 3 – 4 – 1
-- 3 – 2 – 4 – 1
-- 2 – 4 – 3 – 1
-- 2 – 3 – 1 – 4
-- 4 – 2 – 3 – 1
+? S 2 p59 L
+@ Domnul Costel, 55 de ani, tâmplar
+» „La testul cu apă îndulcită, glicemia mi-a scăzut abia după trei ore.”
+! analize | Glicemia crește după băutura dulce și coboară încet, deși insulina e prezentă.
+Ce face insulina, în mod normal, ca să coboare glicemia după masă?
++ crește intrarea glucozei în mușchi și în țesutul adipos și stimulează formarea glicogenului
+- scoate glucoza din mușchi în sânge
+- stimulează glicogenoliza în ficat
+- elimină glucoza prin plămâni
+- transformă glucoza în calciu
 = După masă glicemia crește, celulele beta secretă insulină, iar insulina crește intrarea glucozei în mușchi și în țesutul adipos și stimulează glicogenogeneza. Astfel glicemia coboară la normal.
 
 ? K 3 p59 L
-@ Ana, 27 de ani, laborantă
-» „Un pacient cu diabet are ficatul mărit, cu grăsime. Medicul vrea să știe ce efecte lipsesc fără insulină.”
-! laborator | Analiza probei de ficat: rezerva de zahăr a ficatului e foarte mică.
-Ce efecte are insulina, în mod normal, la nivelul ficatului?
+@ Domnul Dorin, 45 de ani, avocat
+» „Am glicemia mare de ani de zile, iar ecografia arată ficatul mărit.”
+! analize | Insulina e scăzută; ficatul e mărit.
+Ce efecte are insulina, în mod normal, la nivelul ficatului domnului Dorin?
 + crește glicogenogeneza
 + scade gluconeogeneza
 + crește lipogeneza
@@ -701,55 +684,55 @@ Ce efecte are insulina, în mod normal, la nivelul ficatului?
 = Insulina e hormonul „depozitării”: în ficat crește formarea de glicogen și de grăsimi și scade gluconeogeneza și proteoliza. Glicogenoliza e stimulată de glucagon și adrenalină.
 
 ## Paratiroidele și calciul
-? S 2 p59 O
-@ Bunicul Petre, 75 de ani
-» „Am luat prea multă vitamina D și acum am calciul mare în sânge. Medicul zice că organismul o să-l corecteze singur.”
-! analize | Calciu crescut în sânge; PTH scăzut.
-Etape: 1 – calcemia scade; 2 – crește calcemia; 3 – celulele „C” secretă calcitonină, iar secreția de PTH este inhibată. Ce se petrece în corpul bunicului, în ordine?
-+ 2 – 3 – 1
-- 3 – 2 – 1
-- 1 – 3 – 2
-- 2 – 1 – 3
-- 3 – 1 – 2
+? S 2 p59 D
+@ Doamna Lucia, 71 de ani, pensionară
+» „Am luat de trei ori doza de calciu din greșeală și acum mi-e greață.”
+! intrebare | Doamna Lucia îți arată cutia: a luat trei comprimate de calciu în loc de unul, trei zile la rând.
+Cum încearcă, în mod normal, corpul doamnei Lucia să scadă calciul din sânge?
++ celulele „C” secretă calcitonină, iar secreția de PTH este inhibată
+- crește secreția de PTH
+- crește secreția de insulină
+- celulele beta secretă calcitonină
+- crește secreția de aldosteron
 = Hipercalcemia stimulează secreția de calcitonină și inhibă secreția de PTH. Calcitonina ajută la fixarea calciului în oase, iar calcemia scade.
 
 ## Glandele suprarenale
-? K 3 p57 L
-@ Ana, 27 de ani, laborantă
-» „Am injectat adrenalină unui animal de laborator, pentru un studiu despre stres. I s-a zbârlit blana și a devenit palid.”
-! laborator | Pielea e palidă, mușchii primesc mai mult sânge, blana e zbârlită.
-Ce efecte ale adrenalinei notează Ana?
-+ dilatarea vaselor musculare și contracția celor din piele și viscere
-+ contracția mușchilor erectori ai firului de păr
-- contracția musculaturii netede a tubului digestiv și relaxarea sfincterelor
-- scăderea glicemiei
-= Adrenalina acționează ca simpaticul: midriază, sânge mai mult spre mușchi, piloerecție. Pe tubul digestiv relaxează pereții și contractă sfincterele, iar glicemia crește.
+? K 3 p57 R
+@ Ștefan, 17 ani, handbalist
+» „Înainte să bat penaltiul, mi s-a făcut pielea de găină și m-am albit la față.”
+! lupa | Pe brațele lui Ștefan firele de păr stau ridicate, iar pielea e palidă.
+Adrenalina a lucrat în corpul lui Ștefan. Ce efecte are ea?
++ dilată vasele mușchilor și contractă vasele din piele și viscere
++ contractă mușchii erectori ai firului de păr
+- contractă pupila
+- scade glicemia
+= Adrenalina acționează ca simpaticul: midriază, sânge mai mult spre mușchi și mai puțin în piele (paloarea), piloerecție. Pe tubul digestiv relaxează pereții și contractă sfincterele, iar glicemia crește.
 
 ? S 2 p56 I
 @ Luca, 12 ani, jucător de fotbal
-» „Am căzut rău la meci și m-a durut, dar am mai jucat 10 minute fără să simt aproape nimic.”
-!- lupa | Doar o julitură.
-!+ analize | În sânge, doi hormoni ai suprarenalei sunt crescuți imediat după meci.
-!- stetoscop | Inima bate repede după meci.
+» „Am căzut urât la meci și, deși nu m-am lovit grav, tremur și sunt agitat de o oră.”
+!- stetoscop | Inima lui Luca bate repede, regulat.
+!+ analize | Adrenalina și cortizolul sunt crescute.
+!- microscop | Frotiul de sânge al lui Luca arată celule normale.
 De ce i-au crescut lui Luca adrenalina și cortizolul?
-+ în stres: încordare neuropsihică, emoții, traumatisme, frig sau căldură excesivă
-- doar în somn profund
-- doar după mese bogate în glucide
-- doar la întuneric
-- doar în lipsa iodului
++ suprarenalele sunt stimulate în stres: emoții, încordare, traumatisme, frig sau căldură excesivă
+- pentru că a mâncat prea mult zahăr
+- pentru că îi lipsește iodul
+- pentru că doarme prea mult
+- pentru că i-a scăzut calciul
 = Corticosuprarenala și medulosuprarenala sunt stimulate în stres. Hormonii lor ajută organismul să se adapteze la agresiuni interne și externe.
 
 ## Tiroida
 ? S 2 p58 I
 @ Ioana, 35 de ani, profesoară de sport
-» „În ultima vreme uit lucruri și mă concentrez greu la ore.”
-!- stetoscop | Puls rar.
-!- intrebare | Ioana spune că doarme suficient și nu are griji deosebite.
-!+ analize | Hormoni tiroidieni scăzuți; TSH crescut.
+» „Uit totul, nu mă pot concentra la ore și sunt mereu obosită.”
+!- stetoscop | Inima Ioanei bate rar.
+!+ analize | Hormonii tiroidieni sunt scăzuți.
+!- microscop | Frotiul de sânge al Ioanei e normal.
 Ce legătură are tiroida Ioanei cu problemele ei de concentrare?
-+ diminuarea atenției, a memoriei și a capacității de învățare
-- cretinism
-- creșterea metabolismului bazal cu 100%
-- exoftalmie
-- gigantism
++ la adult, hipofuncția tiroidiană scade atenția, memoria și capacitatea de învățare
+- la adult, hipofuncția tiroidiană duce la cretinism
+- hipofuncția tiroidiană crește metabolismul bazal
+- hormonii tiroidieni nu au niciun rol în sistemul nervos
+- excesul de tiroxină o face somnoroasă
 = La adult, hipofuncția tiroidiană scade doar atenția, memoria și capacitatea de învățare. La copilul mic poate duce la cretinism, iar hipertiroidismul crește metabolismul bazal.
