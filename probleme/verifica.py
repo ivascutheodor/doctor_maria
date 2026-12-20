@@ -28,7 +28,7 @@ TIPURI = ("simplu", "grupat", "calcul")
 # Biologie (Theo, 20.12.2026): fiecare caz pornește de la o problemă reală, Maria caută singură
 # 1-2 indicii, nimic nu se dă de la început, iar niciun indiciu nu conține răspunsul.
 # capitolele de biologie rescrise deja după regulile noi (în curs: restul urmează)
-CAPITOLE_NOI = {"bio_06_digestia_si_absorbtia", "bio_04_glandele_endocrine", "bio_05_miscarea", "bio_01_alcatuirea_corpului_uman"}
+CAPITOLE_NOI = {"bio_06_digestia_si_absorbtia", "bio_04_glandele_endocrine", "bio_05_miscarea", "bio_01_alcatuirea_corpului_uman", "bio_03_analizatorii"}
 FORMATE_BIO = {k: (0, 0) if k == "alege_investigatia" else (1, 2) for k in FORMATE}
 PRAG_SCURGERE = 0.5   # cât din cuvintele răspunsului corect poate apărea într-un indiciu
 CUVINTE_GOALE = set("si sau de la in cu pe din un una o e este sunt ca care nu se al ale a lui ei "
