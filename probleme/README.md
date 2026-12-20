@@ -103,6 +103,12 @@ Unelte / tools (`unealta`): `stetoscop`, `termometru`, `intrebare`, `lupa`, `ana
 La chimie predomină `dosarul_pacientului`, `intrebarea_pacientului`, `pune_in_ordine` și `laboratorul`; toate cele 7 apar în fiecare capitol.
 Chemistry mostly uses those four formats, but all 7 appear in every chapter.
 
+**Biologia (clinica) folosește doar 4 formate:** `consultatie_rapida`, `alege_investigatia`, `dosarul_pacientului` (la biologie: pacientul *povestește*, unealta `intrebare`, fără document) și `laboratorul`. Formatul se alege după unealta primului indiciu (lupă / stetoscop / termometru → rapidă, întrebare → dosar, microscop / analize → laborator). `intrebarea_pacientului`, `muffy_a_gresit` și `pune_in_ordine` nu se folosesc la biologie, pentru că duc la lecții recitate, nu la consultații.
+Biology (the clinic) uses only those 4 formats; the other three led to recited lessons instead of real visits.
+
+**Standardul „Doamna Rodica” (biologie):** fiecare pacient vine pentru că ceva nu e în regulă cu **propriul** corp și vrea să fie ajutat (ex. „Mi s-au umflat încheieturile degetelor și mă dor când cos.”). Întrebarea e despre problema acelui om: cauza, ce e afectat sau ce trebuie făcut. Interzis: povești despre alt pacient / un coleg / o rudă, pacienți care vin după explicații („am uitat ce mi-a explicat doctorul”), întrebări despre manual, clasificări, definiții sau denumiri, Muffy care recită lecția. `verifica.py` respinge aceste tipare.
+The "Doamna Rodica" standard: every patient comes with a problem in their own body and wants it fixed; the question is about that problem. No third-person stories, no lecture-seeking patients, no textbook/classification/definition questions.
+
 ---
 
 ## 4. Reguli anti-tipar (pentru joc) / Anti-pattern rules (for the game)
@@ -132,7 +138,7 @@ Correct letters are already balanced in every chapter.
 
 - Fiecare capitol e împărțit în pachete de **10 cazuri** (câmpul `pachet`); doar ultimul poate fi mai mic. La început e deblocat doar pachetul 1.
 - **Pachetul 1 e cel blând**: mai ales dificultate 1–2, cel mult un caz greu, și atinge cât mai multe subteme ale capitolului. Pachetele următoare merg mai în profunzime și devin treptat mai grele.
-- Fiecare pachet e amestecat de unul singur: același format de cel mult 3 ori (`alege_investigatia` de cel mult 2), aceeași subtemă de cel mult 3 ori, același pacient de cel mult 2 ori, litere corecte echilibrate.
+- Fiecare pachet e amestecat de unul singur: același format de cel mult 3 ori (la biologie 4, fiindcă are doar 4 formate) (`alege_investigatia` de cel mult 2), aceeași subtemă de cel mult 3 ori, același pacient de cel mult 2 ori, litere corecte echilibrate.
 - **Un pachet e terminat** când toate cele 10 cazuri au fost rezolvate corect măcar o dată (a doua încercare, cu ajutorul lui Muffy, e în regulă). Atunci se deblochează următorul pachet al capitolului.
 - **Contorul** = cazuri corecte din prima / cazuri deblocate. Exemplu: termină pachetul 1 cu 7 din prima → `7/10`; se deblochează pachetul 2 → `7/20`. Cazurile greșite din prima nu urcă contorul și revin mai târziu ca „control”.
 - În pachet, ordinea e aleatorie la afișare (seed pe zi), iar pachetele din capitole diferite se intercalează (regulile din §4 rămân valabile).
