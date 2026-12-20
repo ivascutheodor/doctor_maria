@@ -14,6 +14,9 @@ Every problem is a **patient case**: a patient comes with a complaint, Dr. Maria
 
 Questions follow the 2026 UMF "Carol Davila" admission test: every question has exactly one correct letter. *Complement simplu* = pick 1 of 5; *complement grupat* = judge four numbered statements and pick the code above.
 
+**Biologie, de la Theo (20.12.2026):** pacientul vine cu o problemă reală (o durere, o lovitură, un simptom), nu cu o întrebare de manual. Nimic nu se arată de la început: Maria apasă pe 1–2 unelte ca să afle ceva, iar niciun indiciu nu conține cuvintele răspunsului corect (`verifica.py` respinge un indiciu care conține jumătate din cuvintele răspunsului, cu excepția unui buletin care le conține și pe cele greșite). Apoi urmează întrebarea A–E, ca la examen. Chimia va fi mutată în laborator și păstrează deocamdată vechile reguli.
+**Biology:** the patient brings a real problem, nothing is shown up front, Maria taps 1–2 tools, and no clue contains the answer's words. Chemistry moves to the lab later and keeps the old rules for now.
+
 Conținutul respectă tematica oficială 2026: din manualul de biologie **nu** se folosesc „Noțiuni elementare de igienă și patologie”, „Disfuncții endocrine” (p. 61), lucrările practice, temele și autoevaluarea. Când povestea pacientului pomenește o boală, întrebarea cere tot un fapt de anatomie sau fiziologie din programă.
 Content follows the official 2026 syllabus: no hygiene/pathology sections, no p. 61 endocrine disorders, no lab practicals. A sick patient can be the story, but the question asks an in-syllabus fact.
 
@@ -68,10 +71,10 @@ Un caz / one case:
 | `dificultate` | 1–3 | 1 ușor, 2 mediu, 3 greu | easy / medium / hard |
 | `format` | text | unul din cele 7 formate (vezi §3) | one of 7 formats (see §3) |
 | `pacient` | text | cine vine la cabinet (Mama, Fratele, Monica, alții) | the patient |
-| `plangere` | text | plângerea, în cuvinte de zi cu zi; nu dă răspunsul | complaint in everyday words; never names the answer |
-| `indicii` | listă | 0–2 pași de examinare `{"unealta","text"}` | 0–2 examination steps |
+| `plangere` | text | plângerea, în cuvinte de zi cu zi: un simptom sau o pățanie, niciodată doar o întrebare de teorie; nu dă răspunsul | a symptom or mishap in everyday words, never just a theory question; never names the answer |
+| `indicii` | listă | pași de examinare `{"unealta","text"}`: la biologie 1–2 (Maria trebuie să caute), la chimie 0–2 | examination steps: 1–2 in biology, 0–2 in chemistry |
 | `investigatii` | listă / null | doar la `alege_investigatia`: 3 × `{"unealta","text","util"}`, exact 1 `util: true` | only for that format: 3 options, exactly one useful |
-| `document` | obiect / null | doar la `dosarul_pacientului`: `{"tip","text"}` (buletin, fișă, etichetă, schemă) | only for that format: what the patient brings |
+| `document` | obiect / null | doar la chimie, la `dosarul_pacientului`: `{"tip","text"}`. La biologie e mereu null: buletinul sau fișa pacientului apare abia ca rezultat al unei unelte | chemistry only; in biology the patient's paper appears only as a tool result |
 | `enunt` | text | întrebarea | the question |
 | `variante` | obiect | `A`–`E`, 5 variante distincte; la `grupat` e cheia fixă A–E de mai sus | 5 distinct options; for `grupat` the fixed A–E key |
 | `afirmatii` | obiect | doar la `grupat`: `"1"`–`"4"`, cele patru afirmații | only for `grupat`: the four statements |

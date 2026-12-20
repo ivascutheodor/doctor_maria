@@ -27,8 +27,6 @@ TIPAR_GRUPAT = {"A": [[1, 2, 3]], "B": [[1, 3]], "C": [[2, 4]], "D": [[4]], "E":
 TIPURI = ("simplu", "grupat", "calcul")
 # Biologie (Theo, 20.12.2026): fiecare caz pornește de la o problemă reală, Maria caută singură
 # 1-2 indicii, nimic nu se dă de la început, iar niciun indiciu nu conține răspunsul.
-# capitolele de biologie rescrise deja după regulile noi (în curs: restul urmează)
-CAPITOLE_NOI = {"bio_06_digestia_si_absorbtia"}
 FORMATE_BIO = {k: (0, 0) if k == "alege_investigatia" else (1, 2) for k in FORMATE}
 PRAG_SCURGERE = 0.5   # cât din cuvintele răspunsului corect poate apărea într-un indiciu
 CUVINTE_GOALE = set("si sau de la in cu pe din un una o e este sunt ca care nu se al ale a lui ei "
@@ -117,7 +115,7 @@ def verifica_fisier(cale, ids, erori):
         if p["dificultate"] not in (1, 2, 3):
             err(f"{pid}: dificultate invalidă")
         fmt = p["format"]
-        bio = cap in CAPITOLE_NOI
+        bio = doc["materie"] == "biologie"
         if fmt not in FORMATE:
             err(f"{pid}: format necunoscut {fmt}")
         else:
