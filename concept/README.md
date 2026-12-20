@@ -23,3 +23,10 @@ There is no perspective: things far away are the same size as things close by.
 That's why games like Hay Day use it: every tile, chair and tree can be drawn once
 and reused anywhere on the grid. Objects are drawn back to front (smaller `x + y`
 first), so nearer things cover farther ones ("painter's algorithm").
+
+## Design notes
+
+- **Theo's hairstyle (decided by Theo, 2026-12-20):** all three versions are used.
+  Theo appears with **long curly hair about 75% of the time**. The other ~25% are
+  "easter eggs": he shows up with the **medium** or the **buzz cut** hair instead.
+- **Muffy is a girl:** use feminine Romanian forms (e.g. „asistenta clinicii”).
