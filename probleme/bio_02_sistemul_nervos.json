@@ -171,7 +171,7 @@
    ],
    "explicatie_muffy": "Ganglionul spinal are neuroni pseudounipolari: o singură prelungire care se împarte în „T”, cu o ramură spre periferie și una spre măduvă. Neuronii bipolari au două prelungiri care pleacă din poli opuși.",
    "pagina": 13,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio02-005",
@@ -214,7 +214,7 @@
    ],
    "explicatie_muffy": "Neuronii bipolari se află în ganglionii Corti și Scarpa, în retină și în mucoasa olfactivă. Coarnele anterioare au neuroni multipolari, iar ganglionul spinal are neuroni pseudounipolari.",
    "pagina": 13,
-   "pachet": 6
+   "pachet": 3
   },
   {
    "id": "bio02-006",
@@ -276,7 +276,7 @@
    ],
    "explicatie_muffy": "Axonul este o prelungire unică și poate ajunge la un metru, de exemplu de la măduvă până la degetele piciorului. Dendritele sunt de obicei scurte și ramificate.",
    "pagina": 14,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio02-008",
@@ -317,7 +317,7 @@
    ],
    "explicatie_muffy": "Muffy s-a contrazis: axonul duce impulsul de la corpul neuronului spre periferie (celulifug). Dendritele aduc impulsul spre corp (celulipet). Axonul se termină cu ramificații și butoni terminali.",
    "pagina": 14,
-   "pachet": 7
+   "pachet": 6
   },
   {
    "id": "bio02-009",
@@ -515,7 +515,7 @@
    ],
    "explicatie_muffy": "Nevrogliile susțin, hrănesc și protejează neuronii, unele formează mielina, iar microglia fagocitează. Pentru că se divid, din ele pot apărea tumorile SNC. Nu au neurofibrile și nici corpi Nissl.",
    "pagina": 15,
-   "pachet": 7
+   "pachet": 6
   },
   {
    "id": "bio02-014",
@@ -550,7 +550,7 @@
    ],
    "explicatie_muffy": "Mielina izolează axonul, deci potențialul apare doar la nodurile Ranvier și „sare” de la unul la altul. Astfel impulsul atinge circa 100 m/s, față de circa 10 m/s în fibrele fără mielină.",
    "pagina": 15,
-   "pachet": 3
+   "pachet": 2
   },
   {
    "id": "bio02-015",
@@ -803,7 +803,7 @@
    ],
    "explicatie_muffy": "Când o sinapsă e stimulată des și repede, rezervele de mediator se golesc și transmiterea slăbește. Este un mecanism de protecție împotriva suprastimulării.",
    "pagina": 16,
-   "pachet": 8
+   "pachet": 7
   },
   {
    "id": "bio02-022",
@@ -941,7 +941,7 @@
    ],
    "explicatie_muffy": "Receptorii fazici se adaptează repede, așa că după câteva minute nu mai simți mirosul. Receptorii tonici, ca cei vizuali, au o activitate relativ constantă cât timp durează stimulul.",
    "pagina": 18,
-   "pachet": 8
+   "pachet": 6
   },
   {
    "id": "bio02-026",
@@ -1060,7 +1060,7 @@
    ],
    "explicatie_muffy": "Sub L2 măduva se termină cu conul medular și filum terminale. În jurul lor coboară nervii lombari și sacrali, aproape verticali, formând coada de cal. De aceea puncția se face sub L2.",
    "pagina": 19,
-   "pachet": 4
+   "pachet": 5
   },
   {
    "id": "bio02-029",
@@ -1322,7 +1322,7 @@
    ],
    "explicatie_muffy": "La această cale protoneuronul trimite axonul direct în cordonul posterior, iar încrucișarea are loc în bulb, după deutoneuron. Fasciculul cuneat există doar în măduva toracală superioară și cervicală.",
    "pagina": 21,
-   "pachet": 9
+   "pachet": 8
   },
   {
    "id": "bio02-036",
@@ -1353,7 +1353,7 @@
    ],
    "explicatie_muffy": "Fasciculul spinocerebelos dorsal (direct) rămâne de aceeași parte și intră prin pedunculul inferior. Cel ventral (încrucișat) urcă până în mezencefal și intră prin pedunculul superior.",
    "pagina": 21,
-   "pachet": 7
+   "pachet": 8
   },
   {
    "id": "bio02-037",
@@ -1601,7 +1601,7 @@
    ],
    "explicatie_muffy": "Fibrele motorii ies prin rădăcina anterioară, iar cele senzitive intră prin rădăcina posterioară, unde se află ganglionul spinal. După ce rădăcinile se unesc, trunchiul nervului devine mixt.",
    "pagina": 23,
-   "pachet": 7
+   "pachet": 6
   },
   {
    "id": "bio02-044",
@@ -1709,7 +1709,7 @@
    ],
    "explicatie_muffy": "Lovirea tendonului întinde mușchiul, iar fusurile neuromusculare trimit impulsul la măduvă. Există o singură sinapsă, între neuronul senzitiv și cel motor. Aceste reflexe mențin tonusul și poziția corpului.",
    "pagina": 24,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio02-047",
@@ -1752,7 +1752,7 @@
    ],
    "explicatie_muffy": "Retragerea mâinii de la durere e un reflex nociceptiv, de apărare. Receptorii sunt mai ales terminații libere din piele, centrul are mai mulți neuroni, iar efectorul e un mușchi flexor.",
    "pagina": 25,
-   "pachet": 5
+   "pachet": 4
   },
   {
    "id": "bio02-048",
@@ -1814,7 +1814,7 @@
    ],
    "explicatie_muffy": "Impulsul pornește de la receptor (terminațiile libere din piele), merge pe calea aferentă (dendritele neuronilor din ganglionul spinal) la centrii din măduvă, apoi pe calea eferentă (axonii motori) la efector, mușchiul flexor.",
    "pagina": 25,
-   "pachet": 6
+   "pachet": 5
   },
   {
    "id": "bio02-050",
@@ -1857,7 +1857,7 @@
    ],
    "explicatie_muffy": "Măduva are centrii unor reflexe vegetative: vasomotorii, sudorale, pupilodilatatoare, cardioacceleratoare, de micțiune, de defecație și sexuale. Deglutiția și voma au centrii în trunchiul cerebral.",
    "pagina": 25,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio02-051",
@@ -1972,7 +1972,7 @@
    ],
    "explicatie_muffy": "Parasimpaticul cranian folosește nervii III, VII, IX și X. Trigemenul e nerv mixt, dar nu are fibre parasimpatice proprii.",
    "pagina": 26,
-   "pachet": 9
+   "pachet": 5
   },
   {
    "id": "bio02-054",
@@ -2049,7 +2049,7 @@
    ],
    "explicatie_muffy": "Abducensul inervează dreptul extern, care rotește ochiul în afară. Trohlearul inervează oblicul superior, iar oculomotorul ceilalți mușchi ai ochiului și ridicătorul pleoapei.",
    "pagina": 27,
-   "pachet": 6
+   "pachet": 8
   },
   {
    "id": "bio02-056",
@@ -2157,7 +2157,7 @@
    ],
    "explicatie_muffy": "Glosofaringianul trimite fibre parasimpatice, din nucleul salivator inferior, la parotidă. Facialul inervează glandele lacrimale, submandibulare și sublinguale.",
    "pagina": 28,
-   "pachet": 4
+   "pachet": 3
   },
   {
    "id": "bio02-059",
@@ -2229,7 +2229,7 @@
    ],
    "explicatie_muffy": "Nervii cranieni aparțin SNP, dar nu sunt aranjați segment cu segment și nu au cele două rădăcini tipice. Unii au fibre parasimpatice (III, VII, IX, X).",
    "pagina": 26,
-   "pachet": 6
+   "pachet": 7
   },
   {
    "id": "bio02-061",
@@ -2374,7 +2374,7 @@
    ],
    "explicatie_muffy": "Lobul anterior corespunde paleocerebelului, cel posterior neocerebelului, iar lobul floculonodular arhicerebelului.",
    "pagina": 29,
-   "pachet": 8
+   "pachet": 7
   },
   {
    "id": "bio02-065",
@@ -2440,7 +2440,7 @@
    ],
    "explicatie_muffy": "Hipotalamusul este centrul superior care coordonează metabolismul, secreția endocrină, termoreglarea, foamea, setea, sațietatea și ritmul somn–veghe.",
    "pagina": 30,
-   "pachet": 5
+   "pachet": 6
   },
   {
    "id": "bio02-067",
@@ -2471,7 +2471,7 @@
    ],
    "explicatie_muffy": "Diencefalul are talamus, metatalamus (releu vizual și auditiv), hipotalamus și epitalamus. Epitalamusul conține epifiza. Hipofiza e legată de hipotalamus.",
    "pagina": 30,
-   "pachet": 3
+   "pachet": 9
   },
   {
    "id": "bio02-068",
@@ -2542,7 +2542,7 @@
    ],
    "explicatie_muffy": "Pe fața medială se văd șanțul corpului calos și scizura calcarină. Șanțul olfactiv și girii orbitali sunt pe fața bazală, iar fisura laterală pe fața laterală.",
    "pagina": 30,
-   "pachet": 5
+   "pachet": 6
   },
   {
    "id": "bio02-070",
@@ -2666,7 +2666,7 @@
    ],
    "explicatie_muffy": "Greșeala e la final: activitatea nervoasă superioară ține de neocortex, care are șase straturi. Paleocortexul se ocupă de emoții și instincte.",
    "pagina": 31,
-   "pachet": 3
+   "pachet": 4
   },
   {
    "id": "bio02-073",
@@ -2709,7 +2709,7 @@
    ],
    "explicatie_muffy": "Pavlov a arătat patru condiții: asociere, precesiune (clopoțelul întâi, mâncarea apoi), dominanță și repetare. Dacă mâncarea vine înaintea clopoțelului, precesiunea nu e respectată.",
    "pagina": 31,
-   "pachet": 8
+   "pachet": 9
   },
   {
    "id": "bio02-074",
@@ -2740,7 +2740,7 @@
    ],
    "explicatie_muffy": "Reflexele condiționate sunt învățate și se închid în cortex. Dacă stimulul condițional nu mai e întărit de cel absolut, apare inhibiția de stingere.",
    "pagina": 32,
-   "pachet": 6
+   "pachet": 8
   },
   {
    "id": "bio02-075",
@@ -2812,7 +2812,7 @@
    ],
    "explicatie_muffy": "Parasimpaticul are un etaj cranian (trunchiul cerebral, prin nervii III, VII, IX, X) și unul sacral (S2–S4). Coarnele laterale toracale conțin centrii simpatici.",
    "pagina": 33,
-   "pachet": 2
+   "pachet": 3
   },
   {
    "id": "bio02-077",
@@ -2895,7 +2895,7 @@
    ],
    "explicatie_muffy": "Tabelul e corect. În ganglioni ambele sisteme folosesc acetilcolina, iar la organ simpaticul eliberează de obicei noradrenalină. Există și câteva fibre simpatice care eliberează acetilcolină sau alte substanțe. Sinapsele cu acetilcolină se numesc colinergice.",
    "pagina": 33,
-   "pachet": 5
+   "pachet": 7
   },
   {
    "id": "bio02-079",
@@ -2973,7 +2973,7 @@
    ],
    "explicatie_muffy": "Parasimpaticul e sistemul de „odihnă și digestie”: mioză, motilitate intestinală crescută, bronhoconstricție și golirea vezicii. Glicogenoliza hepatică e stimulată de simpatic.",
    "pagina": 35,
-   "pachet": 8
+   "pachet": 6
   },
   {
    "id": "bio02-081",
@@ -3004,7 +3004,7 @@
    ],
    "explicatie_muffy": "Câteva structuri au doar inervație simpatică: medulosuprarenala, glandele sudoripare, mușchii firelor de păr și majoritatea vaselor. Pe ele simpaticul le reglează crescând sau scăzând stimularea.",
    "pagina": 34,
-   "pachet": 6
+   "pachet": 5
   },
   {
    "id": "bio02-082",
@@ -3143,7 +3143,7 @@
    ],
    "explicatie_muffy": "Măduva e învelită de trei meninge: dura mater, fibroasă, la exterior, arahnoida și pia mater, conjunctivo-vasculară, lipită de măduvă. Lichidul cefalorahidian circulă între arahnoidă și pia mater. Între dură și os e spațiul epidural.",
    "pagina": 19,
-   "pachet": 6
+   "pachet": 8
   },
   {
    "id": "bio02-086",
