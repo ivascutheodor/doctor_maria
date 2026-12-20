@@ -7,19 +7,22 @@
 ## Alcătuirea sistemului digestiv
 ? S 1 p74 O
 @ Sofia, 8 ani
-» „Unde se duce mărul după ce îl înghit?”
-Organe: 1 – stomacul; 2 – esofagul; 3 – intestinul gros; 4 – faringele; 5 – intestinul subțire. Prin ce organe trece bucata de măr a Sofiei, în ordine, după cavitatea bucală?
+» „Am înghițit un sâmbure de cireașă acum o zi și mama zice că «iese singur». Dar pe unde trece?”
+! lupa | Sofia nu are nicio durere; abdomenul e moale.
+! intrebare | Afli că sâmburele a fost înghițit întreg, fără să se înece.
+Organe: 1 – stomacul; 2 – esofagul; 3 – intestinul gros; 4 – faringele; 5 – intestinul subțire. Prin ce organe trece sâmburele Sofiei, în ordine, după cavitatea bucală?
 + 4 – 2 – 1 – 5 – 3
 - 2 – 4 – 1 – 5 – 3
 - 4 – 1 – 2 – 5 – 3
 - 4 – 2 – 5 – 1 – 3
 - 4 – 2 – 1 – 3 – 5
-= Din gură alimentul trece în faringe, esofag, stomac, intestinul subțire (duoden, jejun, ileon) și intestinul gros (cec, colon, rect).
+= Sâmburele nu se digeră, deci parcurge tot tubul digestiv: faringe, esofag, stomac, intestinul subțire (duoden, jejun, ileon) și intestinul gros (cec, colon, rect), apoi iese.
 
 ? K 2 p74 G
 @ Tudor, 16 ani, elev
-» „La endoscopie mi-au luat o probă din duoden. E aproape de fund, nu?”
-Muffy îl liniștește: „Duodenul face parte din intestinul gros, lângă cec.” Ce îi spui CORECT lui Tudor despre locul de unde s-a luat proba?
+» „Am arsuri sub coaste după masă de două luni. La endoscopie mi-au luat o probă de țesut chiar de după stomac.”
+! intrebare | Tudor îți arată biletul: „Biopsie prelevată la 3 cm după pilor.”
+Muffy îl liniștește: „Proba s-a luat din duoden, care face parte din intestinul gros, lângă cec.” Ce îi spui CORECT lui Tudor despre locul de unde s-a luat proba?
 + duodenul este prima porțiune a intestinului subțire
 + după duoden urmează jejunul și ileonul
 - duodenul face parte din intestinul gros
@@ -28,9 +31,10 @@ Muffy îl liniștește: „Duodenul face parte din intestinul gros, lângă cec.
 
 ? K 2 p75 D
 @ Monica
-» „Mi s-a făcut o ecografie de abdomen. Care dintre organele astea ajută la digestie?”
-& buletinul ecografiei | Ficat: normal. Vezică biliară: normală. Pancreas: normal. Splină: normală. Rinichi: normali.
-Ce afirmații despre organele din buletinul Monicăi sunt corecte?
+» „Mă doare în partea dreaptă, sub coaste, după mâncăruri grase. Mi s-a făcut o ecografie.”
+! analize | Ecografie: ficat normal, vezică biliară normală, pancreas normal, splină normală, rinichi normali.
+! intrebare | Monica spune că durerea apare la o oră după cartofi prăjiți sau friptură.
+Monica vrea să știe care dintre organele de pe buletin au legătură cu digestia grăsimilor. Ce afirmații sunt corecte?
 + ficatul este o glandă anexă a tubului digestiv și produce bila
 - vezica biliară produce bila
 - splina este o glandă anexă a tubului digestiv
@@ -39,8 +43,10 @@ Ce afirmații despre organele din buletinul Monicăi sunt corecte?
 
 ? S 1 p74 Q
 @ Fratele
-» „Când mănânc și râd, uneori îmi intră mâncarea pe nas. De ce?”
-Ce segment, comun căilor digestivă și respiratorie, i-a permis mâncării Fratelui să ajungă spre nas?
+» „Am râs cu gura plină la masă și mi-a ieșit supa pe nas. M-a usturat tot nasul.”
+! lupa | În narine sunt urme de supă; mucoasa nazală e ușor roșie.
+! intrebare | Afli că supa a ieșit pe nas în timp ce încerca să înghită și să râdă deodată.
+Prin ce segment, comun căilor digestivă și respiratorie, a ajuns supa Fratelui spre nas?
 + faringele
 - esofagul
 - laringele
@@ -51,9 +57,9 @@ Ce segment, comun căilor digestivă și respiratorie, i-a permis mâncării Fra
 ## Digestia bucală
 ? K 2 p75 R
 @ Bunicul Petre, 75 de ani
-» „Mi-au căzut dinții din spate și înghit bucăți mari. Contează?”
-! lupa | Lipsesc molarii; alimentele sunt înghițite aproape nemestecate.
-Ce pierde bunicul Petre pentru că nu mai mestecă bine?
+» „Mi-au căzut dinții din spate și de atunci mâncarea nu mai are gust ca înainte, iar burta mă doare după masă.”
+! lupa | Lipsesc molarii; bucățile de mâncare sunt înghițite mari, aproape întregi.
+Ce a pierdut bunicul Petre pentru că nu mai poate mesteca bine?
 + fragmentarea alimentelor, care mărește suprafața pe care lucrează enzimele
 + o parte din contactul cu receptorii gustativi și eliberarea substanțelor odorante
 - absorbția lipidelor, care are loc în gură
@@ -62,8 +68,10 @@ Ce pierde bunicul Petre pentru că nu mai mestecă bine?
 
 ? S 2 p75 Q
 @ Mama
-» „Mestec fără să mă gândesc, dar pot și să mă opresc când vreau. Cum e posibil?”
-Ce explică ce simte Mama?
+» „Mestec gumă toată ziua la birou și uneori îmi mușc obrazul fără să-mi dau seama.”
+! intrebare | Mama spune că, dacă se concentrează, își poate opri mestecatul oricând.
+! lupa | Pe mucoasa obrazului se vede o mică rană de mușcătură.
+Ce explică faptul că Mama mestecă fără să se gândească, dar se poate și opri voit?
 + masticația e un reflex involuntar coordonat din trunchiul cerebral, care poate fi și controlat voluntar
 - masticația e un act exclusiv voluntar, comandat din cerebel
 - masticația e un reflex cu centrul în măduva sacrală
@@ -73,9 +81,10 @@ Ce explică ce simte Mama?
 
 ? S 3 p75 D
 @ Domnul Vasile, 58 de ani, șofer de autobuz
-» „Mi se usucă gura des. Mi-au făcut analiza salivei.”
-& buletinul salivei | Volum: 400 mL/zi. Apă: 99,5%. Amilază: prezentă. Mucină: prezentă. Lizozim: prezent. K+: concentrație mai mare decât în plasmă.
-Ce valoare din buletinul domnului Vasile iese din ce e normal după manual?
+» „Mi se usucă gura toată ziua. Trebuie să beau apă la fiecare stație ca să pot vorbi cu călătorii.”
+! lupa | Mucoasa bucală e uscată, limba lipicioasă.
+! analize | Salivă: volum 400 mL/zi; apă 99,5%; amilază prezentă; mucină prezentă; lizozim prezent; K+ peste nivelul din plasmă.
+Ce valoare din analiza domnului Vasile iese din ce e normal după manual?
 + volumul de 400 mL/zi
 - procentul de apă de 99,5%
 - prezența amilazei
@@ -85,7 +94,9 @@ Ce valoare din buletinul domnului Vasile iese din ce e normal după manual?
 
 ? K 3 p75 G
 @ Bunica Ana, 80 de ani
-» „Am foarte puțină salivă de când sunt bătrână. Ce pierd?”
+» „De când am 80 de ani am gura mereu uscată. Mâncarea nu mai are gust, iar gingiile se inflamează des.”
+! lupa | Mucoasa bucală e uscată; gingiile sunt roșii pe alocuri.
+! intrebare | Bunica spune că bea apă, dar gura se usucă iar repede.
 Muffy spune: „Bunica nu va mai digera proteinele în gură.” Ce ar putea pierde CORECT bunica Ana dacă are prea puțină salivă?
 + apărarea bactericidă dată de lizozim
 + o parte din senzația de gust, pentru că saliva dizolvă substanțele cu gust
@@ -95,9 +106,9 @@ Muffy spune: „Bunica nu va mai digera proteinele în gură.” Ce ar putea pie
 
 ? S 2 p75 I
 @ Fratele
-» „Dacă mestec mult pâinea, devine dulce. Pe bune!”
+» „Pâinea mi se face dulce în gură dacă o țin mult. Mama zice că am stricat ceva la dinți.”
 !- lupa | Dinții și limba Fratelui arată normal.
-!+ laborator | Testul cu iod pe pâine mestecată mult: culoarea albastră dispare treptat.
+!+ laborator | Testul cu iod pe pâinea mestecată mult: culoarea albastră dispare treptat.
 !- analize | Glicemia Fratelui e normală.
 Ce se petrece în gura Fratelui de devine dulce pâinea?
 + amilaza salivară hidrolizează amidonul preparat în trepte, până la maltoză
@@ -109,8 +120,9 @@ Ce se petrece în gura Fratelui de devine dulce pâinea?
 
 ? S 3 p75 O
 @ Fratele
-» „Când mestec mult o bucată de pâine, devine dulce. Ce se întâmplă cu amidonul?”
-Etape: 1 – amilaza salivară este inactivată în stomac de pH-ul scăzut; 2 – amidonul preparat din pâine ajunge în gură; 3 – amilaza salivară îl hidrolizează în trepte până la maltoză; 4 – bolul este înghițit. În ce ordine?
+» „Am ținut pâinea în gură un minut și s-a făcut dulce, dar după ce am înghițit-o parcă «s-a oprit» ceva.”
+! laborator | Testul cu iod: albastrul se pierde treptat în gură; în sucul gastric acid, enzima din salivă nu mai lucrează.
+Etape: 1 – amilaza salivară este inactivată în stomac de pH-ul scăzut; 2 – amidonul preparat din pâine ajunge în gură; 3 – amilaza salivară îl hidrolizează în trepte până la maltoză; 4 – bolul este înghițit. În ce ordine se petrec, pentru pâinea Fratelui?
 + 2 – 3 – 4 – 1
 - 3 – 2 – 4 – 1
 - 2 – 4 – 3 – 1
@@ -120,9 +132,10 @@ Etape: 1 – amilaza salivară este inactivată în stomac de pH-ul scăzut; 2 �
 
 ? S 3 p75 L
 @ Ana, 27 de ani, laborantă
-» „Analizez saliva unui pacient. Ce substanțe organice ar trebui să găsesc?”
-! laborator | Proba are 99,5% apă și 0,5% reziduu uscat.
-Care sunt principalele substanțe organice din saliva pacientului Anei?
+» „Un pacient se plânge că i se strică dinții și i se inflamează gura des. Mi-a adus o probă de salivă.”
+! laborator | Proba are 99,5% apă și 0,5% reziduu uscat; se caută substanțele organice normale.
+! intrebare | Pacientul spune că are gura des uscată și ia medicamente care îi scad saliva.
+Ce substanțe organice ar trebui să găsească Ana într-o salivă normală?
 + amilaza salivară, mucina și lizozimul
 - pepsina, HCl și factorul intrinsec
 - tripsina, lipaza și amilaza pancreatică
@@ -133,7 +146,9 @@ Care sunt principalele substanțe organice din saliva pacientului Anei?
 ## Deglutiția
 ? S 2 p76 O
 @ Mama
-» „Când înghit o pastilă o simt cum coboară. Ce se întâmplă, pas cu pas?”
+» „Am înghițit o pastilă mare și am simțit-o cum coboară încet, ca un nod, până în piept.”
+! intrebare | Mama spune că a împins-o cu limba, apoi „a plecat singură”.
+! stetoscop | Respirația e normală; nu a ajuns nimic în căile respiratorii.
 Etape: 1 – timpul esofagian, cu peristaltism; 2 – timpul bucal, voluntar; 3 – timpul faringian, automat, de 1–2 secunde. În ce ordine se petrec timpii înghițirii pastilei?
 + 2 – 3 – 1
 - 3 – 2 – 1
@@ -144,8 +159,10 @@ Etape: 1 – timpul esofagian, cu peristaltism; 2 – timpul bucal, voluntar; 3 
 
 ? S 2 p76 Q
 @ Sofia, 8 ani
-» „De ce nu pot să respir și să înghit în același timp?”
-Ce face corpul Sofiei cu respirația cât timp înghite?
+» „Am încercat să beau un pahar de suc dintr-o suflare și am rămas fără aer. Am crezut că mă sufoc.”
+! intrebare | Afli că a înghițit de multe ori la rând, fără pauză.
+! stetoscop | Plămânii se aud curați; respirația a revenit la normal.
+De ce a rămas Sofia fără aer cât timp a înghițit?
 + centrul deglutiției inhibă centrul respirator bulbar, oprind respirația în orice punct al ciclului
 - respirația se accelerează în timpul înghițirii
 - respirația nu are legătură cu înghițitul
@@ -155,7 +172,8 @@ Ce face corpul Sofiei cu respirația cât timp înghite?
 
 ? K 3 p76 G
 @ Domnul Paul, 63 de ani, grădinar
-» „Am mâncat întins pe canapea și mâncarea tot a coborât. Cum?”
+» „Am fost bolnav, am stat la pat o săptămână și am mâncat culcat. Mi-era frică să nu-mi rămână mâncarea în gât.”
+! intrebare | Domnul Paul spune că mâncarea a coborât de fiecare dată, deși stătea întins.
 Muffy explică: „Esofagul împinge mâncarea prin peristaltism. Peristaltismul primar e pornit de înghițire și e coordonat vagal. Dacă rămâne mâncare în esofag, apare peristaltismul secundar, coordonat de sistemul nervos enteric. Unda de relaxare vine după contracție.” Ce afirmații CORECTE îi explică domnului Paul de ce mâncarea a coborât?
 + peristaltismul primar e coordonat vagal
 + alimentele rămase în esofag declanșează peristaltismul secundar, coordonat de sistemul nervos enteric
@@ -165,8 +183,9 @@ Muffy explică: „Esofagul împinge mâncarea prin peristaltism. Peristaltismul
 
 ? S 2 p76 R
 @ Domnul Vasile, 58 de ani, șofer de autobuz
-» „După o masă mare și când mă aplec, simt că-mi urcă acid în gât.”
-! intrebare | Afli că senzația apare după mese mari, mai ales când se apleacă.
+» „După o masă mare și când mă aplec, simt cum îmi urcă ceva acru și fierbinte în gât.”
+! intrebare | Afli că senzația apare după mese mari, mai ales când se apleacă sau se culcă imediat.
+! lupa | Gâtul e ușor roșu; în rest, nimic deosebit.
 Ce structură ar trebui, în mod normal, să împiedice urcarea conținutului din stomac al domnului Vasile?
 + musculatura circulară îngroșată din ultimii 2–5 cm ai esofagului, care funcționează ca un sfincter
 - sfincterul piloric
@@ -178,10 +197,10 @@ Ce structură ar trebui, în mod normal, să împiedice urcarea conținutului di
 ## Digestia gastrică
 ? K 2 p77 I
 @ Mama
-» „După masa de Crăciun simt stomacul plin ca o minge.”
+» „După masa de Crăciun am stomacul plin ca o minge și mă tot frământă.”
 !- intrebare | Mama spune că a mâncat sarmale, friptură și cozonac.
 !- lupa | Pielea abdomenului e normală.
-!+ stetoscop | Se aud zgomotele stomacului care amestecă alimentele.
+!+ stetoscop | Se aud zgomote ritmice în partea de sus a abdomenului, ca o frământare.
 Ce face acum stomacul Mamei cu masa de Crăciun?
 + stochează alimentele, relaxându-se receptiv
 + le amestecă cu secrețiile gastrice
@@ -191,8 +210,9 @@ Ce face acum stomacul Mamei cu masa de Crăciun?
 
 ? S 2 p77 R
 @ Radu, 42 de ani, zidar
-» „Simt cum mi se «frământă» mâncarea în stomac.”
-! intrebare | Afli că mâncarea pare să meargă înainte și înapoi.
+» „După prânz simt cum mi se «frământă» mâncarea în stomac și mă incomodează la lucru.”
+! intrebare | Afli că mâncarea pare să meargă înainte și înapoi, nu doar în jos.
+! stetoscop | Se aud zgomote ritmice în epigastru.
 Ce mișcare a stomacului simte Radu?
 + retropulsia: chimul e împins spre pilorul închis și se întoarce
 - peristaltismul secundar al esofagului
@@ -203,8 +223,9 @@ Ce mișcare a stomacului simte Radu?
 
 ? K 2 p77 D
 @ Bunicul Petre, 75 de ani
-» „Doctorul mi-a luat o probă mică din fundul stomacului. Ce celule are acolo?”
-& rezultatul biopsiei | Prelevat: fundul gastric. Se observă glande oxintice normale.
+» „Am anemie și mi-au făcut o biopsie din fundul stomacului ca să vadă dacă de acolo e problema.”
+! analize | Rezultatul biopsiei: fundul gastric, glande oxintice normale.
+! intrebare | Bunicul spune că medicul l-a întrebat dacă absoarbe bine vitamina B12.
 Ce pot secreta celulele din proba bunicului Petre?
 + HCl
 + factor intrinsec
@@ -214,9 +235,10 @@ Ce pot secreta celulele din proba bunicului Petre?
 
 ? K 3 p77 R
 @ Monica
-» „Am citit că acidul din stomac e doar rău. Aș vrea să nu mai am deloc.”
-! intrebare | Îi explici ce rol are HCl înainte să tragă concluzii.
-Ce ar pierde Monica dacă stomacul ei n-ar mai face deloc HCl?
+» „Iau de un an pastile care opresc tot acidul din stomac. De atunci digerez greu carnea și am obosit, cu anemie.”
+! intrebare | Monica spune că le ia din proprie inițiativă, fără control medical.
+! analize | Fierul din sânge este scăzut.
+Ce a pierdut Monica pentru că stomacul ei aproape nu mai face HCl?
 + activarea pepsinogenului și pH-ul potrivit pentru pepsină
 + reducerea Fe3+ la Fe2+, mai ușor de absorbit
 - emulsionarea grăsimilor
@@ -225,8 +247,10 @@ Ce ar pierde Monica dacă stomacul ei n-ar mai face deloc HCl?
 
 ? S 2 p77 Q
 @ Fratele
-» „Dacă stomacul are acid atât de tare, de ce nu se digeră singur?”
-Ce îl protejează pe Fratele de autodigestia stomacului?
+» „Am vărsat și a ieșit ceva foarte acru, care m-a ars în gât. Dacă stomacul are așa ceva înăuntru, de ce nu se arde singur?”
+! intrebare | Fratele spune că nu are nicio durere de stomac, doar gâtul îl ustură după vomă.
+! lupa | Mucoasa faringelui e roșie, iritată.
+Ce protejează stomacul Fratelui de propriul suc gastric?
 + mucusul, o glicoproteină cu rol de protecție mecanică și chimică
 - labfermentul
 - lipaza gastrică
@@ -236,7 +260,7 @@ Ce îl protejează pe Fratele de autodigestia stomacului?
 
 ? S 2 p77 L
 @ Ana, 27 de ani, laborantă
-» „Am pus o proteină cu pepsinogen la pH neutru și nu s-a întâmplat nimic. Apoi am adăugat HCl și a început digestia.”
+» „Un pacient digeră greu carnea. Am pus proteina cu pepsinogen la pH neutru și nu s-a întâmplat nimic. Apoi am adăugat HCl și a început digestia.”
 ! laborator | La pH neutru: fără digestie; după HCl (pH în jur de 2): proteina începe să fie scindată.
 De ce a pornit digestia abia după ce Ana a adăugat HCl?
 + pepsinogenul e activat de HCl, iar pepsina lucrează în mediu acid (pH 1,8–3,5)
@@ -248,7 +272,9 @@ De ce a pornit digestia abia după ce Ana a adăugat HCl?
 
 ? S 2 p77 Q
 @ Ioana, 35 de ani, profesoară de sport
-» „Bebelușul meu varsă uneori lapte «brânzit». E ceva în neregulă?”
+» „Bebelușul meu de 3 luni varsă uneori lapte «brânzit», cu cocoloașe albe.”
+! lupa | Bebelușul e vioi și crește normal; în vomă sunt cocoloașe albe de lapte închegat.
+! intrebare | Afli că bebelușul se hrănește numai cu lapte.
 Ce i s-a întâmplat laptelui în stomacul bebelușului Ioanei?
 + labfermentul, prezent doar la sugar, a transformat cazeinogenul în paracazeinat de calciu, în prezența Ca2+
 - pepsina a transformat lactoza în glucoză
@@ -273,7 +299,8 @@ De ce a ajuns alcoolul atât de repede în sângele domnului Paul?
 
 ? K 2 p77 G
 @ Fratele
-» „Când miros sarmalele, simt cum «arde» stomacul de foame.”
+» „Când miros sarmalele, simt cum mă «arde» stomacul de foame, chiar înainte să mănânc.”
+! intrebare | Afli că arsura apare doar cât timp se gătește, la mirosul mâncării.
 Muffy explică: „Secreția de HCl e stimulată de acetilcolină, eliberată de nervi, și de gastrină. Somatostatina ar frâna-o. Gastrina scade forța contracțiilor stomacului.” Ce afirmații CORECTE explică ce simte Fratele?
 + gastrina stimulează secreția de HCl
 + somatostatina inhibă secreția de HCl
@@ -284,8 +311,9 @@ Muffy explică: „Secreția de HCl e stimulată de acetilcolină, eliberată de
 ## Intestinul subțire: motilitate și sucul pancreatic
 ? S 2 p78 R
 @ Mihai, 30 de ani, maratonist
-» „Am mâncat la prânz și abia seara simt că mâncarea a ajuns mai jos.”
-! intrebare | Afli că se referă la trecerea prin intestinul subțire.
+» „Am mâncat la prânz paste înainte de alergare și abia seara am simțit că se mișcă mâncarea în burta de jos.”
+! intrebare | Afli că se referă la drumul prin intestinul subțire, după stomac.
+! stetoscop | Zgomote intestinale normale.
 Cam cât îi trebuie prânzului lui Mihai să ajungă de la pilor la valva ileocecală?
 + 3–5 ore
 - 1–2 secunde
@@ -296,8 +324,8 @@ Cam cât îi trebuie prânzului lui Mihai să ajungă de la pilor la valva ileoc
 
 ? K 2 p78 D
 @ Domnul Paul, 63 de ani, grădinar
-» „Mi-au înregistrat mișcările intestinului. Ce înseamnă rezultatul?”
-& înregistrarea de motilitate | Contracții care fragmentează chimul de 8–12 ori pe minut; unde care avansează spre colon cu 0,5–2 cm/s, mai repede în porțiunea de început.
+» „Am balonări după masă. Mi-au înregistrat mișcările intestinului și vreau să știu dacă e ceva în neregulă.”
+! analize | Înregistrarea: contracții inelare, locale, care taie conținutul în bucăți de 8–12 ori pe minut; unde care avansează spre colon cu 0,5–2 cm/s, mai repede la început.
 Ce arată înregistrarea despre intestinul subțire al domnului Paul?
 + contracțiile segmentare amestecă chimul de 8–12 ori pe minut
 + undele peristaltice împing chimul spre colon
@@ -307,9 +335,9 @@ Ce arată înregistrarea despre intestinul subțire al domnului Paul?
 
 ? S 2 p78 I
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „Cum de nu-mi arde intestinul acidul venit din stomac?”
+» „Am luat de mai multe ori medicamente pentru stomac și m-am temut că acidul îmi ajunge în intestin. Dar n-am nicio problemă acolo.”
 !- intrebare | Doamna Rodica spune că nu are arsuri și digeră bine.
-!+ analize | Sucul pancreatic conține foarte mult HCO3-.
+!+ analize | Sucul pancreatic recoltat are un pH alcalin, în jur de 8.
 !- lupa | Doamna Rodica arată bine; abdomenul nu e umflat.
 Ce neutralizează aciditatea chimului în intestinul doamnei Rodica?
 + bicarbonatul (HCO3-) secretat de celulele ductale ale pancreasului
@@ -321,7 +349,8 @@ Ce neutralizează aciditatea chimului în intestinul doamnei Rodica?
 
 ? S 3 p78 O
 @ Fratele
-» „Dacă pancreasul face enzime care digeră proteinele, de ce nu se digeră singur?”
+» „Unchiul meu a avut o inflamație gravă a pancreasului; doctorul a zis că «pancreasul s-a digerat singur». Mie de ce nu mi se întâmplă?”
+! intrebare | Fratele e sănătos; îl interesează cum se apără pancreasul în mod normal.
 Etape: 1 – tripsina transformă chimotripsinogenul în chimotripsină; 2 – pancreasul secretă tripsinogen și chimotripsinogen inactive; 3 – în intestin, enterokinaza transformă tripsinogenul în tripsină. În ce ordine se activează enzimele, ca pancreasul Fratelui să fie protejat?
 + 2 – 3 – 1
 - 3 – 2 – 1
@@ -332,7 +361,9 @@ Etape: 1 – tripsina transformă chimotripsinogenul în chimotripsină; 2 – p
 
 ? K 3 p78 G
 @ Mihai, 30 de ani, maratonist
-» „Am mâncat cartofi și salată de varză. Ce face pancreasul cu ele?”
+» „După cartofi cu multă salată de varză am balonare, iar în scaun văd bucăți de varză nedigerată.”
+! lupa | Abdomenul e ușor balonat, moale, nedureros.
+! intrebare | Afli că bucățile de cartof nu apar în scaun, doar cele de varză.
 Muffy spune: „Amilaza pancreatică, secretată activă, digeră amidonul din cartofi. Ea digeră și celuloza din varză. Lipazele pancreatice sunt și ele secretate active.” Ce afirmații sunt CORECTE pentru masa lui Mihai?
 + amilaza pancreatică se secretă activă
 + amidonul din cartofi e hidrolizat de amilaza pancreatică până la dizaharide
@@ -342,9 +373,9 @@ Muffy spune: „Amilaza pancreatică, secretată activă, digeră amidonul din c
 
 ? S 2 p78 R
 @ Fratele
-» „Mâncarea are ADN. Ce se întâmplă cu el în burta mea?”
-! intrebare | Îi amintești ce enzime produc acinii pancreatici.
-Ce enzime pancreatice vor digera acizii nucleici din mâncarea Fratelui?
+» „Am mâncat icre de pește și m-am speriat: am citit că au mult ADN. Îmi rămâne în corp?”
+! intrebare | Fratele e sănătos și digeră bine.
+Ce enzime pancreatice digeră acizii nucleici din mâncarea Fratelui?
 + nucleazele
 - peptidazele
 - lipazele
@@ -355,8 +386,10 @@ Ce enzime pancreatice vor digera acizii nucleici din mâncarea Fratelui?
 ## Secreția biliară
 ? S 2 p78 Q
 @ Mama
-» „Dacă n-aș mai avea vezică biliară, n-aș mai avea deloc bilă?”
-Ce îi răspunzi Mamei?
+» „O colegă și-a scos vezica biliară și acum nu mai îndrăznește să mănânce nimic gras. Și pe mine mă înțeapă uneori sub coaste după friptură.”
+! analize | Ecografia Mamei: vezica biliară și ficatul arată normal.
+! intrebare | Colega Mamei a fost operată acum o lună și se simte bine.
+Ce îi poate spune Mama colegei despre bila ei după operație?
 + bila ar fi produsă în continuare de ficat; vezica biliară doar o depozitează între mese
 - nu, bila se formează doar în vezica biliară
 - bila se formează în pancreas, deci nu contează
@@ -366,7 +399,9 @@ Ce îi răspunzi Mamei?
 
 ? S 2 p78 O
 @ Monica
-» „Am mâncat o friptură grasă. Cum ajunge bila la ea?”
+» „După o friptură grasă simt o durere surdă sub coastele din dreapta, cam la o jumătate de oră după masă.”
+! intrebare | Monica spune că după mâncăruri slabe nu o doare.
+! lupa | Abdomenul e moale; durerea e în hipocondrul drept.
 Etape: 1 – vezica biliară se contractă și sfincterul Oddi se relaxează; 2 – grăsimile digerate parțial ajung în duoden; 3 – mucoasa duodenală eliberează colecistokinină; 4 – bila ajunge în duoden. Ce se întâmplă, în ordine, după friptura Monicăi?
 + 2 – 3 – 1 – 4
 - 3 – 2 – 1 – 4
@@ -377,8 +412,8 @@ Etape: 1 – vezica biliară se contractă și sfincterul Oddi se relaxează; 2 
 
 ? K 3 p78 D
 @ Doamna Elena, 68 de ani, pensionară
-» „Pe analiza bilei scrie «enzime digestive: absente». E o greșeală a laboratorului?”
-& buletinul analizei | Acizi și săruri biliare, bilirubină și biliverdină, lecitină, colesterol, electroliți. Enzime digestive: absente.
+» „Digerez greu grăsimile și medicul mi-a analizat bila. Pe buletin scrie că lipsesc enzimele; cred că laboratorul a greșit.”
+! analize | Bila: acizi și săruri biliare, bilirubină și biliverdină, lecitină, colesterol, electroliți, apă.
 Ce afirmații despre buletinul doamnei Elena sunt corecte?
 + nu e o greșeală: bila nu conține enzime digestive
 + acizii biliari sunt sintetizați în hepatocite din colesterol
@@ -388,7 +423,9 @@ Ce afirmații despre buletinul doamnei Elena sunt corecte?
 
 ? K 3 p78 G
 @ Doamna Elena, 68 de ani, pensionară
-» „Medicul mi-a spus că un calcul îmi poate bloca drumul bilei. Ce s-ar întâmpla cu grăsimile din mâncare?”
+» „Am o piatră care îmi blochează drumul bilei. De atunci scaunele sunt deschise la culoare și lucioase, grase.”
+! lupa | Scaunul e decolorat și are aspect gras.
+! intrebare | Afli că doamna Elena mănâncă la fel ca înainte.
 Muffy spune: „Fără săruri biliare grăsimile nu mai sunt emulsionate. S-ar pierde prin fecale 40% din lipidele mâncate. Sărurile biliare se reabsorb activ în duoden.” Ce afirmații sunt CORECTE pentru situația doamnei Elena?
 + grăsimile n-ar mai fi emulsionate bine de sărurile biliare
 + s-ar pierde prin fecale în jur de 40% din lipidele ingerate
@@ -398,8 +435,8 @@ Muffy spune: „Fără săruri biliare grăsimile nu mai sunt emulsionate. S-ar 
 
 ? S 2 p79 L
 @ Ana, 27 de ani, laborantă
-» „Am pus o hârtie de filtru cu apă și una cu bilă deasupra uleiului. Uleiul a urcat doar în cea cu bilă.”
-! laborator | În eprubeta cu ulei, apă și bilă, după agitare, emulsia rămâne stabilă; fără bilă, se separă repede.
+» „Un pacient nu are bilă în intestin și elimină grăsimea nedigerată. Am pus ulei în două eprubete, una cu apă și una cu bilă, și le-am agitat.”
+! laborator | În eprubeta cu bilă, picăturile fine de ulei rămân amestecate mult timp; în cea cu apă, uleiul se adună repede deasupra.
 Ce a demonstrat Ana?
 + bila emulsionează grăsimile în picături fine, stabile, fără a le digera chimic
 - bila digeră grăsimile cu enzime proprii
@@ -411,9 +448,10 @@ Ce a demonstrat Ana?
 ## Secreția intestinală și acțiunea enzimelor
 ? S 2 p79 R
 @ Ioana, 35 de ani, profesoară de sport
-» „Când beau lapte simt balonare.”
-! intrebare | Afli că se simte așa doar după lapte.
-Ce enzimă trebuie să lucreze zahărul din laptele Ioanei și ce produși rezultă?
+» „Ori de câte ori beau lapte am balonare și gaze, după o oră.”
+! intrebare | Afli că se simte așa doar după lapte, nu și după pâine sau fructe.
+! lupa | Abdomenul e balonat, dar moale.
+Ce enzimă trebuie să descompună zahărul din laptele Ioanei și ce produși rezultă?
 + lactaza, care descompune lactoza în glucoză și galactoză
 - zaharaza, care o descompune în glucoză și fructoză
 - maltaza, care o descompune în două molecule de glucoză
@@ -423,20 +461,22 @@ Ce enzimă trebuie să lucreze zahărul din laptele Ioanei și ce produși rezul
 
 ? S 2 p79 D
 @ Domnul Vasile, 58 de ani, șofer de autobuz
-» „Mi-au luat o probă din duoden. Scrie că are glande Brunner. La ce-mi folosesc?”
-& rezultatul biopsiei | Duoden: glande Brunner normale, care secretă mucus.
-La ce îi folosesc domnului Vasile glandele Brunner?
-+ mucusul lor protejează mucoasa duodenului de HCl venit din stomac
-- secretă tripsinogen
-- produc bila
-- absorb grăsimile
-- secretă gastrină
+» „Am făcut arsuri la stomac ani de zile și medicul se mira că duodenul meu e totuși întreg.”
+! analize | Biopsie din duoden: mucoasă intactă; glandele din submucoasă secretă un lichid vâscos.
+! intrebare | Domnul Vasile spune că acidul i-a ajuns des în duoden.
+Ce l-a ajutat pe domnul Vasile să-și protejeze duodenul de HCl?
++ mucusul secretat de glandele Brunner, care apără mucoasa de HCl
+- tripsinogenul secretat de glandele Brunner
+- bila produsă de glandele Brunner
+- gastrina secretată de glandele Brunner
+- grăsimile absorbite de glandele Brunner
 = Glandele Brunner din duoden și criptele Lieberkühn secretă mucus, care protejează mucoasa intestinală de agresiunea HCl.
 
 ? S 2 p80 L
 @ Sofia, 8 ani
-» „Am mâncat tort cu zahăr. În ce se transformă zahărul în burta mea?”
-! laborator | Zahărul obișnuit este zaharoza; ea e digerată de zaharaza de pe marginea în perie a enterocitelor.
+» „Am mâncat jumătate de tort și m-a durut burta. Mama zice că «tot zahărul ăla merge în sânge».”
+! intrebare | Afli că tortul era făcut cu zahăr obișnuit, nu cu lapte.
+! analize | Glicemia, măsurată după tort, este crescută.
 Ce molecule ajung să fie absorbite din zahărul din tortul Sofiei?
 + glucoză și fructoză
 - glucoză și galactoză
@@ -447,7 +487,8 @@ Ce molecule ajung să fie absorbite din zahărul din tortul Sofiei?
 
 ? K 3 p80 G
 @ Fratele
-» „Am mâncat un sandviș cu pâine, șuncă și unt. Unde începe digestia fiecăruia?”
+» „Am mâncat un sandviș cu pâine, șuncă și unt și am avut arsuri; vreau să știu unde se digeră fiecare, ca să știu ce să evit.”
+! intrebare | Afli că arsurile apar la stomac, imediat după masă.
 Muffy spune: „Amidonul din pâine începe să fie digerat în gură. Proteinele din șuncă încep în stomac, cu pepsina. Grăsimile din unt sunt digerate în intestin de tripsină.” Ce afirmații sunt CORECTE pentru sandvișul Fratelui?
 + proteinele din șuncă încep să fie digerate în stomac de pepsină, care digeră 20–30% din ele
 + lipaza gastrică poate hidroliza grăsimile deja emulsionate
@@ -458,8 +499,10 @@ Muffy spune: „Amidonul din pâine începe să fie digerat în gură. Proteinel
 ## Absorbția intestinală
 ? K 2 p80 Q
 @ Fratele
-» „De ce se absoarbe totul în intestinul subțire și nu în stomac?”
-Ce face intestinul subțire al Fratelui potrivit pentru absorbție?
+» „Bunicului i-au scos o bucată lungă de intestin subțire. Acum slăbește, deși mănâncă mult.”
+! intrebare | Fratele spune că stomacul bunicului e întreg, doar intestinul e mai scurt.
+! analize | Bunicul are lipsă de mai mulți nutrienți în sânge.
+De ce contează atât de mult intestinul subțire pentru absorbție?
 + suprafața foarte mare de contact a mucoasei
 + peretele foarte subțire pe care îl străbat moleculele
 + rețeaua bogată de vase a vilozităților
@@ -468,9 +511,9 @@ Ce face intestinul subțire al Fratelui potrivit pentru absorbție?
 
 ? S 2 p80 I
 @ Mihai, 30 de ani, maratonist
-» „Beau băuturi cu glucoză la cursă. Cum intră glucoza în sângele meu?”
+» „La cursă am băut băuturi cu glucoză. Doar când le bei cu puțină sare ajută. Cum vine asta?”
 !- analize | Glicemia crește la 20 de minute după băutură.
-!+ intrebare | Îi amintești că glucoza și galactoza folosesc un transportor comun, legat de Na.
+!+ intrebare | Afli că pe etichetă scrie: glucoză și clorură de sodiu.
 !- stetoscop | Puls de sportiv, 54 de bătăi pe minut.
 Cum intră glucoza din băutura lui Mihai în celulele intestinului?
 + printr-un transport activ Na-dependent
@@ -482,9 +525,10 @@ Cum intră glucoza din băutura lui Mihai în celulele intestinului?
 
 ? S 2 p80 R
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „Mănânc multe legume, dar fibrele ies cum au intrat.”
+» „Mănânc multe legume crude și văd bucăți de salată nedigerate în scaun. Mi-e teamă că am o problemă.”
 ! intrebare | Afli că mănâncă multe salate și legume crude.
-De ce nu digeră doamna Rodica celuloza din legume?
+! lupa | Abdomenul e moale, nedureros; doamna Rodica e bine hrănită.
+De ce nu digeră doamna Rodica fibrele din legume?
 + în tubul digestiv uman nu există enzime pentru celuloză
 - celuloza e distrusă de HCl în stomac
 - celuloza se absoarbe direct în stomac
@@ -494,9 +538,10 @@ De ce nu digeră doamna Rodica celuloza din legume?
 
 ? S 2 p81 L
 @ Mihai, 30 de ani, maratonist
-» „Cântăresc 60 kg. De câte proteine am nevoie pe zi?”
+» „Am slăbit și obosesc la antrenamente. Cântăresc 60 kg și mănânc foarte puțină carne și ouă.”
+! intrebare | Afli că mănâncă în special paste și fructe.
 ! laborator | Manualul dă un necesar de 0,5–0,7 g proteine/kg corp pe zi.
-Ce cantitate de proteine pe zi corespunde lui Mihai?
+De câte proteine pe zi are nevoie Mihai, după manual?
 + 30–42 g
 - 3–4,2 g
 - 60–70 g
@@ -506,8 +551,9 @@ Ce cantitate de proteine pe zi corespunde lui Mihai?
 
 ? K 3 p81 D
 @ Andrei, 24 de ani, vânzător de fructe
-» „Am mâncat cartofi prăjiți. Am o schemă cu drumul grăsimilor, dar nu o înțeleg.”
-& schema | Emulsionare cu săruri biliare → hidroliza trigliceridelor → micelii mixte → absorbție → chilomicroni în enterocit → chiliferul central.
+» „Am mâncat cartofi prăjiți și după o oră am văzut, la analize, sângele ca laptele, tulbure.”
+! analize | Plasma recoltată după masa grasă e tulbure, lăptoasă; după 6 ore redevine clară.
+! intrebare | Andrei spune că a mâncat o porție mare de cartofi prăjiți.
 Ce afirmații descriu corect drumul grăsimilor din cartofii lui Andrei?
 + grăsimile se absorb prin difuziune pasivă
 + în enterocit se formează chilomicroni, care trec în chiliferul central
@@ -517,8 +563,9 @@ Ce afirmații descriu corect drumul grăsimilor din cartofii lui Andrei?
 
 ? S 3 p81 O
 @ Monica
-» „Cum ajunge untul de pe pâine până în limfă?”
-Etape: 1 – acizii grași și monogliceridele intră în micelii mixte; 2 – sărurile biliare emulsionează grăsimea; 3 – în enterocit se formează chilomicroni, care trec în chiliferul central; 4 – lipaza hidrolizează trigliceridele. În ce ordine se petrec etapele pentru untul Monicăi?
+» „Mi-au făcut o operație în abdomen și mi-a curs din tubul de dren un lichid alb ca laptele după ce am mâncat pâine cu unt.”
+! lupa | Lichidul din tub e alb, lăptos, mai ales după mesele cu grăsimi.
+Etape: 1 – acizii grași și monogliceridele intră în micelii mixte; 2 – sărurile biliare emulsionează grăsimea; 3 – în enterocit se formează chilomicroni, care trec în limfă; 4 – lipaza hidrolizează trigliceridele. În ce ordine se petrec etapele pentru untul Monicăi?
 + 2 – 4 – 1 – 3
 - 4 – 2 – 1 – 3
 - 2 – 1 – 4 – 3
@@ -528,7 +575,9 @@ Etape: 1 – acizii grași și monogliceridele intră în micelii mixte; 2 – s
 
 ? K 2 p81 G
 @ Bunicul Petre, 75 de ani
-» „Medicul mi-a zis că am nevoie de vitamina D ca să-mi rețin calciul. Ce legătură are?”
+» „Am oasele fragile și ies rar din casă. Medicul mi-a zis că am nevoie de vitamina D ca să-mi rețin calciul.”
+! analize | Calciul și vitamina D din sânge sunt scăzute.
+! intrebare | Bunicul spune că mănâncă aproape fără grăsimi, de frica colesterolului.
 Muffy spune: „Calciul se absoarbe cu un transportor activat de vitamina D. Vitaminele A, D, K, E se absorb împreună cu grăsimile. Fierul se absoarbe mai ușor ca Fe3+. Vitamina C scade absorbția fierului.” Ce afirmații sunt CORECTE pentru bunicul Petre?
 + calciul se absoarbe cu ajutorul unui transportor activat de vitamina D
 + vitamina D, fiind liposolubilă, se absoarbe împreună cu lipidele, în micelii
@@ -538,7 +587,9 @@ Muffy spune: „Calciul se absoarbe cu un transportor activat de vitamina D. Vit
 
 ? S 2 p81 Q
 @ Fratele
-» „După o masă foarte sărată mi-e sete și parcă «trag» apa din mine.”
+» „Am mâncat chipsuri foarte sărate și apoi am avut diaree apoasă și o sete îngrozitoare.”
+! intrebare | Afli că a mâncat o pungă mare de chipsuri, aproape fără să bea apă.
+! lupa | Buzele sunt uscate, limba la fel.
 Cum se mișcă apa în intestinul subțire al Fratelui?
 + pasiv, izoosmotic, după gradientul osmotic creat de electroliți și nutrimente
 - activ, consumând ATP, indiferent de sare
@@ -550,8 +601,9 @@ Cum se mișcă apa în intestinul subțire al Fratelui?
 ## Intestinul gros și defecația
 ? S 2 p81 R
 @ Domnul Vasile, 58 de ani, șofer de autobuz
-» „Am scaune moi de câteva zile.”
-! intrebare | Îi amintești rolurile celor două jumătăți ale colonului.
+» „Am scaune moi, apoase, de câteva zile, și mă simt slăbit.”
+! intrebare | Afli că mâncarea trece prin intestin mult mai repede decât de obicei.
+! lupa | Mucoasa bucală e ușor uscată.
 Ce funcție a colonului domnului Vasile nu se face bine dacă scaunele sunt prea moi?
 + absorbția apei și a electroliților, în jumătatea proximală a colonului
 - depozitarea materiilor fecale, în jumătatea proximală
@@ -562,8 +614,8 @@ Ce funcție a colonului domnului Vasile nu se face bine dacă scaunele sunt prea
 
 ? S 2 p81 D
 @ Doamna Elena, 68 de ani, pensionară
-» „Medicul mi-a scris un bilanț de lichide al intestinului. Cât ar trebui să pierd prin scaun?”
-& bilanțul medicului | Chim intrat în colon: 1 500 mL/zi. Colonul absoarbe cea mai mare parte a apei.
+» „Am diaree și medicul mi-a spus să număr cât lichid pierd pe zi prin scaun. Nu știu ce e normal.”
+! analize | Bilanțul medicului: chim intrat în colon 1 500 mL/zi; acum se pierd prin scaun aproape 1 000 mL/zi.
 Ce volum se pierde normal prin fecale?
 + 80–200 mL
 - 1 000–1 500 mL
@@ -574,7 +626,9 @@ Ce volum se pierde normal prin fecale?
 
 ? S 2 p82 Q
 @ Mama
-» „Imediat după micul dejun simt nevoia să merg la toaletă. De ce tocmai atunci?”
+» „Imediat după micul dejun trebuie să fug la toaletă și am întârziat de trei ori la serviciu.”
+! intrebare | Afli că se întâmplă de obicei în prima oră după masa de dimineață.
+! stetoscop | Zgomote intestinale normale.
 Ce mișcări ale colonului Mamei apar mai ales după micul dejun?
 + mișcările în masă, un peristaltism modificat
 - haustrațiile de amestec
@@ -585,8 +639,10 @@ Ce mișcări ale colonului Mamei apar mai ales după micul dejun?
 
 ? S 3 p82 G
 @ Domnul Paul, 63 de ani, grădinar
-» „Analizele arată că pierd puțin potasiu prin scaun. E normal?”
-Muffy spune: „Nu e normal: colonul doar absoarbe potasiu și nu e controlat de niciun hormon.” Ce îi spui CORECT domnului Paul?
+» „Am diaree de o săptămână și analizele arată că mi-a scăzut potasiul. Mi-e teamă că e o boală de rinichi.”
+! analize | Potasiul din sânge e ușor scăzut; rinichii funcționează normal.
+! intrebare | Afli că pierde zilnic mult lichid prin scaun.
+Muffy spune: „Potasiul n-are legătură cu colonul: colonul doar absoarbe potasiu și nu e controlat de niciun hormon.” Ce îi spui CORECT domnului Paul?
 + e normal: colonul absoarbe sodiul și clorul rămase și secretă potasiu, sub controlul aldosteronului
 - colonul absoarbe potasiul și secretă sodiul
 - colonul nu are nicio legătură cu electroliții
@@ -596,7 +652,8 @@ Muffy spune: „Nu e normal: colonul doar absoarbe potasiu și nu e controlat de
 
 ? S 2 p82 O
 @ Sofia, 8 ani
-» „Simt că trebuie să merg la baie, dar pot să mai aștept puțin. Cum așa?”
+» „La școală simt că trebuie să merg la baie, dar mai pot aștepta până la pauză. Uneori mă doare burta dacă aștept mult.”
+! intrebare | Sofia spune că poate „ține” voit câteva minute.
 Etape: 1 – se relaxează sfincterele anale, iar cel extern, striat, e sub controlul Sofiei; 2 – mișcările în masă împing fecalele în rect, apărând dorința de defecație; 3 – se contractă musculatura netedă a colonului distal și a rectului. În ce ordine se petrece defecația la Sofia?
 + 2 – 3 – 1
 - 3 – 2 – 1
@@ -607,8 +664,8 @@ Etape: 1 – se relaxează sfincterele anale, iar cel extern, striat, e sub cont
 
 ? S 2 p81 L
 @ Ana, 27 de ani, laborantă
-» „La microscop, pe peretele colonului unui preparat văd niște «buzunare».”
-! microscop | Peretele colonului are proeminențe ca niște saci.
+» „Un pacient are scaune mici, fragmentate, ca niște bile. Pe radiografia cu substanță de contrast, colonul arată ciudat.”
+! microscop | Peretele colonului are proeminențe ca niște saci, separate de contracții inelare.
 Ce vede Ana pe colon?
 + haustre, formate prin contracțiile combinate ale musculaturii circulare și longitudinale
 - vilozități intestinale
@@ -620,8 +677,9 @@ Ce vede Ana pe colon?
 ## Noțiuni de igienă și patologie
 ? K 2 p75 R
 @ Sofia, 8 ani
-» „Mă doare o măsea și nu mai mestec bine pe partea aia.”
+» „Mă doare o măsea și nu mai mestec bine pe partea aia. Gura mi-e lipicioasă și mă ustură la mâncare fierbinte.”
 ! lupa | Pe un molar se vede o eroziune a smalțului.
+! intrebare | Sofia spune că pe partea dureroasă abia îi curge salivă.
 Ce rol are saliva Sofiei în gură?
 + protejează mucoasa bucală, răcind alimentele fierbinți și diluând HCl sau bila regurgitate
 + începe digestia amidonului preparat
@@ -633,7 +691,7 @@ Ce rol are saliva Sofiei în gură?
 @ Luca, 12 ani, jucător de fotbal
 » „Mă doare gâtul tare când înghit. Am băut apă cu gheață după meci.”
 !- termometru | 37,8 °C: febra arată o inflamație, dar nu și unde.
-!+ lupa | Mucoasa faringelui este roșie; fiecare înghițitură îl doare.
+!+ lupa | Mucoasa din fundul gurii, în spatele vălului palatin, este roșie; durerea apare la fiecare înghițitură.
 !- stetoscop | Plămânii se aud curați.
 Ce se întâmplă în timpul faringian al deglutiției, care îl doare pe Luca?
 + contracții faringiene automate, inițiate din trunchiul cerebral, împing bolul spre esofag și împiedică pătrunderea lui în trahee
@@ -645,8 +703,9 @@ Ce se întâmplă în timpul faringian al deglutiției, care îl doare pe Luca?
 
 ? S 2 p82 D
 @ Monica
-» „Am avut febră și diaree după o salată de la un fast-food. Am fișa de la medic.”
-& fișa medicului | „Inflamație intestinală infecțioasă; pierderi mari de apă și electroliți prin scaun.”
+» „Am avut febră și diaree apoasă după o salată de la un fast-food. Merg la toaletă de zece ori pe zi.”
+! intrebare | Monica îți arată fișa: „Inflamație intestinală infecțioasă; pierderi mari prin scaun.”
+! lupa | Buze uscate, ochi ușor înfundați.
 Ce rol al intestinului gros nu mai funcționează bine la Monica?
 + absorbția apei, a sodiului și a clorului rămase din chim
 - digestia proteinelor cu pepsină
@@ -657,8 +716,9 @@ Ce rol al intestinului gros nu mai funcționează bine la Monica?
 
 ? S 2 p78 R
 @ Mama
-» „Mi-am făcut o ecografie de control și doctorul a văzut ceva «ca niște pietricele» în vezica biliară.”
+» „Mi-am făcut o ecografie de control și doctorul a văzut ceva «ca niște pietricele» în vezica biliară. Acum mă doare după mâncare grasă.”
 ! analize | Ecografia arată calculi în vezica biliară; ficatul este normal.
+! intrebare | Durerea apare la o jumătate de oră după mesele grase.
 Ce rol are în mod normal vezica biliară a Mamei?
 + depozitează bila produsă de ficat și o golește în duoden când musculatura ei se contractă și sfincterul Oddi se relaxează
 - produce bila
@@ -669,7 +729,8 @@ Ce rol are în mod normal vezica biliară a Mamei?
 
 ? S 3 p78 Q
 @ Domnul Paul, 63 de ani, grădinar
-» „Un prieten bea mult de ani de zile și acum are pancreasul inflamat. Ce face pancreasul?”
+» „Un prieten bea mult de ani de zile și acum are dureri groaznice în burtă, iar medicul zice că i s-a inflamat pancreasul.”
+! intrebare | Domnul Paul spune că medicul a vorbit despre „enzime care se activează unde nu trebuie”.
 Ce îi spui corect domnului Paul despre enzimele pancreasului?
 + tripsina și chimotripsina sunt secretate inactive; tripsinogenul este activat de enterokinază
 - toate enzimele pancreatice sunt secretate active, inclusiv tripsina
@@ -680,8 +741,10 @@ Ce îi spui corect domnului Paul despre enzimele pancreasului?
 
 ? S 2 p79 G
 @ Domnul Ion, 72 de ani, fost miner
-» „Pe fișa mea scrie că ficatul meu e bolnav. Ce face ficatul pentru digestie?”
-Muffy spune: „Ficatul produce sucul pancreatic.” Ce îi spui CORECT domnului Ion?
+» „Am ficatul bolnav de mulți ani. Acum digerez foarte greu mâncărurile grase.”
+! analize | Analizele arată o funcție a ficatului scăzută; pancreasul și vezica biliară sunt normale.
+! intrebare | Afli că după grăsimi are scaune grase și balonare.
+Muffy spune: „Asta e pentru că ficatul produce sucul pancreatic.” Ce îi spui CORECT domnului Ion?
 + hepatocitele produc bila; acizii biliari sunt sintetizați din colesterol
 - ficatul produce sucul pancreatic
 - ficatul depozitează bila între mese
@@ -691,7 +754,7 @@ Muffy spune: „Ficatul produce sucul pancreatic.” Ce îi spui CORECT domnului
 
 ? S 2 p82 I
 @ Doamna Elena, 68 de ani, pensionară
-» „Merg greu la toaletă de câteva luni.”
+» „Merg greu la toaletă de câteva luni și am burta mereu tare.”
 !- lupa | Abdomenul doamnei Elena e moale și nu doare la apăsare.
 !+ intrebare | Afli că de obicei amână mersul la toaletă, deși simte nevoia.
 !- analize | Analizele de sânge sunt normale.
@@ -705,9 +768,10 @@ Ce inițiază, în mod normal, dorința de defecație a doamnei Elena?
 
 ? S 2 p75 R
 @ Tudor, 16 ani, elev
-» „Am răni albe în toată gura și mă ustură când mănânc.”
+» „Am răni albe în toată gura și mă ustură când mănânc. A început după ce am luat antibiotice și am avut gura foarte uscată.”
 ! lupa | Toată mucoasa orală este inflamată.
-Ce substanță din saliva lui Tudor are rol bactericid?
+! intrebare | Tudor spune că săptămâna trecută abia avea salivă.
+Ce substanță din saliva lui Tudor apără în mod normal gura de bacterii?
 + lizozimul
 - mucina
 - amilaza salivară
@@ -717,9 +781,10 @@ Ce substanță din saliva lui Tudor are rol bactericid?
 
 ? S 3 p80 L
 @ Ana, 27 de ani, laborantă
-» „Am analizat o bucată de carne. Ce se întâmplă cu proteinele ei în tubul digestiv?”
-! laborator | Carnea conține mult azot, deci multe proteine.
-Unde începe și unde se termină digestia proteinelor din carne?
+» „Un pacient vede bucăți de carne nedigerate în scaun. Am analizat ce rămâne din carnea pe care o mănâncă.”
+! laborator | Proba de carne nedigerată conține mult azot, adică proteine.
+! intrebare | Pacientul are stomacul operat parțial și digeră greu.
+Unde începe și unde se termină, în mod normal, digestia proteinelor din carne?
 + începe în stomac, cu pepsina, și continuă în intestin, cu enzimele pancreatice și intestinale
 - începe în gură, cu amilaza salivară
 - se face doar în stomac
