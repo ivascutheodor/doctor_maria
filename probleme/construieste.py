@@ -67,8 +67,6 @@ FORMATE = {
 # La biologie (Theo, 20.12.2026): nimic nu se dă de la început. Fiecare caz are 1-2 pași de
 # examinare, iar documentul pacientului apare doar ca rezultat al unei unelte, nu separat.
 # Biology: every case needs 1-2 examination steps and no up-front document.
-# capitolele de biologie rescrise deja după regulile noi (în curs: restul urmează)
-CAPITOLE_NOI = {"bio_06_digestia_si_absorbtia", "bio_04_glandele_endocrine", "bio_05_miscarea", "bio_01_alcatuirea_corpului_uman", "bio_03_analizatorii"}
 FORMATE_BIO = {k: (v[0], 0, 0) if k == "I" else (v[0], 1, 2) for k, v in FORMATE.items()}
 
 
@@ -163,7 +161,7 @@ def aseaza(meta, probleme):
                 sys.exit(f"{loc}: tip {p['tip']} cu {nc} corecte, trebuie exact 1")
         if not p["explicatie"] or not p["pacient"] or not p["plangere"] or not p["enunt"]:
             sys.exit(f"{loc}: lipsește pacientul, plângerea, enunțul sau explicația")
-        bio = meta.get("chapter") in CAPITOLE_NOI
+        bio = meta.get("materie") == "biologie"
         fnume, imin, imax = (FORMATE_BIO if bio else FORMATE)[p["format"]]
         if not imin <= len(p["indicii"]) <= imax:
             sys.exit(f"{loc}: formatul {fnume} cere {imin}-{imax} indicii, are {len(p['indicii'])}")
