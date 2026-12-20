@@ -8,8 +8,8 @@
 ? S 1 p4 R
 @ Mama
 » „Am cărat sacoșele de la piață și acum mă strânge ceva în față, la gât, când înghit.”
-! lupa | Palpezi regiunea anterioară a gâtului: simți laringele și, sub el, o glandă moale, în formă de fluture.
-Ce organ ai palpat, care se află la nivelul gâtului?
+! lupa | Palpezi partea din față a gâtului: simți laringele și, sub el, o formațiune moale, cu doi lobi uniți la mijloc, care urcă atunci când Mama înghite.
+Ce organ ai palpat?
 + tiroida
 - diafragma
 - pericardul
@@ -19,7 +19,9 @@ Ce organ ai palpat, care se află la nivelul gâtului?
 
 ? S 1 p4 Q
 @ Fratele
-» „Când trag aer adânc în piept, simt cum burta mi se umflă. De ce? Doar plămânii sunt în piept!”
+» „Am alergat și acum, când trag aer adânc, mă înțeapă sub coaste, iar burta mi se umflă la fiecare inspir.”
+! lupa | La fiecare inspir, abdomenul se bombează ușor.
+! stetoscop | Plămânii se aud normal.
 Ce structură, coborând la inspir, îi umflă Fratelui burta?
 + diafragma, un mușchi
 - diafragma perineală
@@ -30,7 +32,8 @@ Ce structură, coborând la inspir, îi umflă Fratelui burta?
 
 ? K 2 p4 G
 @ Luca, 12 ani, jucător de fotbal
-» „M-a lovit mingea în coapsă și mă doare până la gleznă.”
+» „M-a lovit mingea în coapsă și acum mă doare tot piciorul, până la gleznă.”
+! lupa | Vânătaie mare pe fața anterioară a coapsei; genunchiul și glezna se mișcă normal.
 Muffy îi explică lui Luca: „Membrul tău inferior se leagă de trunchi prin centura scapulară. Porțiunea liberă are trei segmente: coapsa, gamba și piciorul. Trunchiul are torace, abdomen și pelvis.” Care afirmații ale lui Muffy sunt CORECTE?
 + porțiunea liberă a membrului inferior are trei segmente: coapsa, gamba și piciorul
 + trunchiul este format din torace, abdomen și pelvis
@@ -42,7 +45,7 @@ Muffy îi explică lui Luca: „Membrul tău inferior se leagă de trunchi prin 
 @ Monica
 » „Mă doare sub coaste, în dreapta, sus, mai ales după masă.”
 !- analize | Hemoleucogramă normală; analizele nu arată unde o doare.
-!+ lupa | Arată cu degetul zona: abdomenul superior, lateral dreapta, chiar sub rebordul costal.
+!+ lupa | Monica arată cu degetul zona: abdomenul de sus, lateral dreapta, chiar sub marginea coastelor.
 !- intrebare | Monica spune doar că „o doare burta”, fără să arate locul.
 În ce regiune abdominală o doare pe Monica?
 + hipocondrul drept
@@ -54,8 +57,8 @@ Muffy îi explică lui Luca: „Membrul tău inferior se leagă de trunchi prin 
 
 ? K 3 p4 D
 @ Domnul Vasile, 58 de ani, șofer de autobuz
-» „Am adus planșa de la ecografie, nu înțeleg ce scrie pe ea.”
-& planșă anatomică | Desenul arată trunchiul în vedere anterioară, cu cavitățile colorate diferit: mediastinul, cavitățile pleurale, cavitatea pericardială, cavitatea abdominală și cavitatea pelviană.
+» „Am dureri în piept când respir adânc și mi s-a făcut o ecografie. Nu înțeleg ce scrie pe planșă.”
+! analize | Planșa arată trunchiul din față, cu cavitățile colorate diferit: mediastinul, cavitățile pleurale, cavitatea pericardială, cavitatea abdominală și cavitatea pelviană.
 Care dintre cavitățile colorate pe planșa domnului Vasile se află în torace?
 + mediastinul
 + cavitatea pleurală
@@ -65,8 +68,8 @@ Care dintre cavitățile colorate pe planșa domnului Vasile se află în torace
 
 ? S 1 p4 R
 @ Sofia, 8 ani
-» „Mă doare capul, aici, la frunte și la nas.”
-! lupa | Sofia arată fața, nu partea de sus a capului unde e cutia craniană.
+» „Am căzut cu fața pe gheață și mă doare la nas și la pomeți.”
+! lupa | Umflături pe nas și pe pomeți; fruntea și creștetul sunt neatinse.
 Ce parte a capului o doare pe Sofia?
 + viscerocraniului
 - neurocraniului
@@ -78,8 +81,8 @@ Ce parte a capului o doare pe Sofia?
 ## Axe și planuri
 ? S 2 p5 D
 @ Bianca, 19 ani, balerină
-» „Am făcut un RMN la genunchi, iar medicul a scris ceva despre o secțiune care împarte corpul în față și spate.”
-& bilet de la radiolog | „Secțiuni realizate într-un plan paralel cu fruntea, care trece prin axul longitudinal și axul transversal.”
+» „Mă doare genunchiul după o săritură. Am făcut un RMN, iar medicul a scris ceva despre o secțiune care împarte corpul în față și spate.”
+! analize | Biletul radiologului: secțiuni realizate într-un plan paralel cu fruntea.
 Ce plan descrie radiologul?
 + planul frontal, care împarte corpul într-o parte anterioară (ventrală) și una posterioară (dorsală)
 - planul sagital, care împarte corpul în stânga și dreapta
@@ -90,7 +93,8 @@ Ce plan descrie radiologul?
 
 ? K 2 p5 G
 @ Domnul Ion, 72 de ani, fost miner
-» „La CT mi-au făcut secțiuni «transversale» și «frontale». Ce înseamnă?”
+» „Am dureri de cap și mi-au făcut un CT cu secțiuni «transversale» și «frontale». Nu știu cum să le citesc.”
+! analize | Pe CT, prima serie de imagini taie capul orizontal, de sus în jos; a doua, paralel cu fruntea.
 Muffy îi explică: „Planul transversal trece prin axul sagital și axul transversal, împarte corpul în cranial și caudal și se mai numește planul metameriei. Planul medio-sagital este planul simetriei bilaterale. Planul frontal trece prin axul sagital.” Ce afirmație din explicația dată domnului Ion este GREȘITĂ?
 + planul frontal trece prin axul sagital
 - planul transversal trece prin axul sagital și axul transversal
@@ -100,8 +104,9 @@ Muffy îi explică: „Planul transversal trece prin axul sagital și axul trans
 
 ? S 1 p4 Q
 @ Tudor, 16 ani, elev
-» „La sport profesorul mi-a zis să-mi țin «axul longitudinal» drept. Care e ăla?”
-Ce îi explici lui Tudor despre axul pe care trebuie să-l țină drept?
+» „Mă doare spatele după ore întregi la calculator, iar profesorul de sport zice că stau strâmb.”
+! lupa | Când stă în picioare, capul și trunchiul lui Tudor sunt aplecate înainte.
+Ce îi explici lui Tudor despre axul longitudinal, pe care trebuie să-l țină drept?
 + este vertical la om și are un pol cranial și unul caudal
 - este orizontal, cu un pol stâng și unul drept
 - corespunde grosimii corpului
@@ -112,8 +117,8 @@ Ce îi explici lui Tudor despre axul pe care trebuie să-l țină drept?
 ## Nomenclatura anatomică
 ? S 1 p5 R
 @ Andrei, 24 de ani, curier
-» „Mi-am prins degetele în ușa dubei.”
-! lupa | Leziunea e la vârful degetelor, cel mai departe de umăr.
+» „Mi-am prins degetele în ușa dubei și s-au învinețit vârfurile.”
+! lupa | Leziunea e la vârful degetelor; mâna și antebrațul sunt neatinse.
 Cum descrii, în termeni anatomici, poziția leziunii pe membru?
 + distală, adică mai îndepărtată de centura de care se leagă membrul
 - proximală, adică aproape de centură
@@ -124,8 +129,8 @@ Cum descrii, în termeni anatomici, poziția leziunii pe membru?
 
 ? K 2 p5 I
 @ Domnul Paul, 63 de ani, grădinar
-» „Am călcat pe o greblă și m-am lovit și la mână de un spin.”
-!+ lupa | O înțepătură în talpă și o zgârietură în palmă.
+» „Am călcat pe o greblă și m-am înțepat și la mână într-un spin de trandafir.”
+!+ lupa | O înțepătură în partea de jos a piciorului, pe care calcă, și o zgârietură în interiorul mâinii.
 !- intrebare | Domnul Paul îți povestește cum s-a întâmplat, dar încă nu ți-a arătat rănile.
 !- analize | Glicemie normală.
 Cum descrii corect localizarea leziunilor? Alege termenii potriviți.
@@ -138,8 +143,8 @@ Cum descrii corect localizarea leziunilor? Alege termenii potriviți.
 ## Celula: formă, dimensiuni, nucleu
 ? K 2 p5 D
 @ Ana, 27 de ani, laborantă
-» „Am măsurat câteva celule pe lamele mele. Unele valori mi se par ciudate.”
-& măsurătorile Anei | hematie – 7,5 μ; ovul – 150–200 μ; fibră musculară striată – 5–15 cm; o celulă obișnuită – 2–3 μ; nucleul ei – 50–100 μ
+» „Un pacient are anemie, iar eu am măsurat câteva celule pe lamele lui. Unele valori mi se par ciudate.”
+! microscop | Măsurătorile Anei: hematie – 7,5 μ; ovul – 150–200 μ; fibră musculară striată – 5–15 cm; o celulă obișnuită – 2–3 μ; nucleul ei – 50–100 μ.
 Care măsurători ale Anei se potrivesc cu valorile din manual?
 + ovulul – 150–200 μ
 + fibra musculară striată – 5–15 cm
@@ -149,8 +154,8 @@ Care măsurători ale Anei se potrivesc cu valorile din manual?
 
 ? S 2 p7 L
 @ Ana, 27 de ani, laborantă
-» „Am trei preparate la microscop și trebuie să le etichetez după numărul de nuclei.”
-! microscop | Preparatul 1: celule de ficat, multe cu doi nuclei. Preparatul 2: celule fără nucleu, roșii. Preparatul 3: fibre lungi cu mulți nuclei.
+» „Un pacient are o boală de ficat și i s-a făcut o biopsie. Am trei preparate la microscop și trebuie să le etichetez.”
+! microscop | Preparatul 1: celule poligonale mari, multe cu doi nuclei, din proba pacientului. Preparatul 2: celule fără nucleu, roșii. Preparatul 3: fibre lungi cu mulți nuclei.
 Ce celule sunt în preparatul 1?
 + hepatocite (celule binucleate)
 - hematii adulte (celule anucleate)
@@ -161,8 +166,9 @@ Ce celule sunt în preparatul 1?
 
 ? S 2 p5 Q
 @ Sofia, 8 ani
-» „La școală am văzut o poză cu o celulă de grăsime. De ce e rotundă ca o bilă, nu ca o stea?”
-Ce explicație îi dai Sofiei?
+» „M-am îngrășat iarna asta și la școală am văzut o poză cu celule de grăsime, rotunde ca niște bile.”
+! intrebare | Sofia întreabă de ce celulele de grăsime nu au prelungiri, ca neuronii din aceeași carte.
+Ce explicație îi dai Sofiei despre forma celulelor de grăsime?
 + inițial toate celulele sunt globuloase; unele, cum sunt celulele adipoase, își păstrează forma globuloasă
 - celulele adipoase sunt stelate, ca neuronii
 - celulele adipoase sunt fusiforme, ca fibrele musculare netede
@@ -172,7 +178,8 @@ Ce explicație îi dai Sofiei?
 
 ? K 2 p7 G
 @ Doamna Elena, 68 de ani, pensionară
-» „Fiica mea zice că nucleul e «creierul celulei». E adevărat?”
+» „Am o anemie de la lipsa de vitamina B12, iar medicul a zis că nucleul celulelor mele nu se divide bine.”
+! analize | Hematiile sunt mari și puține.
 Muffy completează: „Nucleul conține materialul genetic și controlează metabolismul celular. E mereu în centrul celulei. Are de obicei forma celulei.” Ce afirmații ale lui Muffy sunt CORECTE?
 + nucleul conține materialul genetic și controlează metabolismul celular
 + nucleul are, de obicei, forma celulei
@@ -182,8 +189,8 @@ Muffy completează: „Nucleul conține materialul genetic și controlează meta
 
 ? S 3 p8 D
 @ Ana, 27 de ani, laborantă
-» „Am primit o descriere de la microscopul electronic și nu știu ce structură e.”
-& notă de laborator | „Structură dublă, poroasă. Foița externă are ribozomi și se continuă cu citomembranele reticulului endoplasmatic. Între foițe există un spațiu.”
+» „Un pacient are o boală genetică și am primit o descriere de la microscopul electronic a unei structuri din celulele lui.”
+! microscop | Structură dublă, cu pori. Foița externă are ribozomi și se continuă cu reticulul endoplasmatic. Între foițe există un spațiu.
 Ce structură descrie nota?
 + membrana nucleară
 - membrana mitocondrială internă
@@ -195,7 +202,8 @@ Ce structură descrie nota?
 ## Membrana celulară
 ? S 2 p6 Q
 @ Tudor, 16 ani, elev
-» „Profa a zis că membrana celulei e un «mozaic fluid». Ce mozaic?”
+» „Un medicament nu mi-a făcut efect, iar farmacistul a zis că «n-a trecut de membrana celulei». Profa ne-a zis că membrana e un «mozaic fluid».”
+! intrebare | Tudor spune că pe desenul din caiet proteinele sunt împrăștiate neregulat printre lipide.
 De ce se numește așa modelul membranei?
 + pentru că proteinele nu sunt distribuite uniform în stratul lipidic
 - pentru că membrana e formată doar din glucide fluide
@@ -206,7 +214,8 @@ De ce se numește așa modelul membranei?
 
 ? K 2 p6 G
 @ Cristina, 45 de ani, asistentă medicală
-» „Le explic pacienților de ce unele medicamente intră greu în celulă. Mă ajuți?”
+» „Un pacient întreabă de ce un medicament pe bază de sare trebuie injectat, iar unul gras trece singur prin piele.”
+! intrebare | Medicamentul care trece singur e solubil în grăsimi; celălalt se dizolvă doar în apă.
 Muffy spune: „Membrana e făcută mai ales din fosfolipide și proteine. Miezul ei hidrofob oprește ionii și moleculele hidrosolubile. Glucidele de pe fața externă sunt încărcate pozitiv. Proteinele sunt doar pe fața internă.” Ce le poate spune Cristina CORECT pacienților?
 + membrana e alcătuită în principal din fosfolipide și proteine
 + miezul hidrofob restricționează trecerea ionilor și a moleculelor hidrosolubile
@@ -217,8 +226,8 @@ Muffy spune: „Membrana e făcută mai ales din fosfolipide și proteine. Miezu
 ## Citoplasma și organitele
 ? S 1 p7 R
 @ Mama
-» „Mă simt fără energie de când am fost răcită.”
-! intrebare | Îi explici că energia celulei (ATP) se produce printr-un proces numit fosforilare oxidativă.
+» „Mă simt fără energie de când am fost răcită, iar medicul zice că celulele mele «nu ard bine» combustibilul.”
+! intrebare | Mama doarme bine și mănâncă normal, dar obosește la orice efort.
 În ce organit al celulelor Mamei se produce ATP-ul prin fosforilare oxidativă?
 + în mitocondrii
 - în ribozomi
@@ -229,9 +238,9 @@ Muffy spune: „Membrana e făcută mai ales din fosfolipide și proteine. Miezu
 
 ? S 2 p7 I
 @ Radu, 42 de ani, zidar
-» „Mi-am tăiat mâna și s-a infectat puțin. Cum «mănâncă» globulele albe microbii?”
+» „Mi-am tăiat mâna și s-a infectat puțin. Medicul zice că globulele albe «mănâncă» microbii.”
 !- termometru | 37,4 °C: o febră ușoară arată că organismul luptă cu infecția, dar nu și cum.
-!+ microscop | Pe frotiu se văd leucocite cu prelungiri temporare care înglobează bacterii, iar în citoplasma lor sunt multe vezicule cu enzime.
+!+ microscop | Pe frotiu se văd leucocite cu prelungiri temporare care înconjoară bacterii, iar în citoplasma lor sunt multe vezicule mici.
 !- lupa | Tăietura e roșie și umflată, cu puțin puroi.
 Ce organite cu enzime hidrolitice permit leucocitelor să digere bacteriile înglobate?
 + lizozomii
@@ -243,9 +252,9 @@ Ce organite cu enzime hidrolitice permit leucocitelor să digere bacteriile îng
 
 ? K 2 p7 D
 @ Ana, 27 de ani, laborantă
-» „Am o fișă cu organitele unei celule nervoase și una cu ale unei celule hepatice. Ceva lipsește la neuron.”
-& fișă de laborator | Neuron: mitocondrii, ribozomi, reticul endoplasmatic, corpi Nissl, neurofibrile; centrozom: ABSENT. Hepatocit: mitocondrii, ribozomi, reticul endoplasmatic, centrozom PREZENT.
-Ce poți concluziona despre centrozom din această fișă și din manual?
+» „Un pacient și-a lezat un nerv și medicul i-a spus că neuronii nu se refac prin diviziune, dar ficatul da. Am comparat celulele.”
+! microscop | Celula nervoasă: mitocondrii, ribozomi, reticul endoplasmatic, corpi Nissl, neurofibrile; o structură de lângă nucleu, prezentă în hepatocit, aici nu se vede.
+Ce poți concluziona despre centrozom din această comparație și din manual?
 + are rol în diviziunea celulară
 + lipsește în neuroni, ceea ce explică de ce neuronul nu se divide
 + este format din doi centrioli orientați perpendicular unul pe celălalt
@@ -254,7 +263,8 @@ Ce poți concluziona despre centrozom din această fișă și din manual?
 
 ? S 2 p5 O
 @ Doamna Elena, 68 de ani, pensionară
-» „Am rezultatul biopsiei de ficat, dar rândurile sunt amestecate și nu înțeleg nimic.”
+» „Am avut ficatul mărit și mi-au făcut o biopsie. Am rezultatul, dar rândurile sunt amestecate și nu înțeleg nimic.”
+! analize | Raportul descrie proba de la nivelul moleculelor până la organ, dar rândurile sunt în dezordine.
 Rândurile din raport: 1 – țesut hepatic; 2 – mitocondrii; 3 – fragment din ficat (organ); 4 – hepatocite; 5 – proteine (macromolecule). În ce ordine le aranjezi pentru doamna Elena, de la simplu la complex?
 + 5 – 2 – 4 – 1 – 3
 - 2 – 5 – 4 – 1 – 3
@@ -265,8 +275,8 @@ Rândurile din raport: 1 – țesut hepatic; 2 – mitocondrii; 3 – fragment d
 
 ? S 2 p7 R
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „Am citit că pancreasul face multe proteine pentru digestie. Unde le fabrică celula?”
-! microscop | Pe micrografie, celulele pancreatice au foarte mult reticul endoplasmatic acoperit cu granule mici.
+» „Digerez greu de când am avut o inflamație de pancreas. Medicul zice că celulele lui fac mai puține proteine.”
+! microscop | Pe micrografie, celulele pancreatice au foarte multe cisterne membranoase, acoperite cu granule mici.
 Ce organit le permite celulelor pancreasului doamnei Rodica să facă atâtea proteine?
 + reticul endoplasmatic rugos (ergastoplasma)
 - reticul endoplasmatic neted
@@ -277,8 +287,8 @@ Ce organit le permite celulelor pancreasului doamnei Rodica să facă atâtea pr
 
 ? K 3 p7 L
 @ Ana, 27 de ani, laborantă
-» „Trebuie să sortez lamele după organitele specifice. Ce caut?”
-! microscop | Lama I: fibră musculară cu elemente contractile în sarcoplasmă. Lama II: neuron cu granule în corpul celular și o rețea fină în prelungiri.
+» „Un pacient are slăbiciune musculară și amorțeli. Am primit două biopsii și trebuie să caut organitele care nu există în orice celulă.”
+! microscop | Lama I: fibră musculară cu filamente contractile în sarcoplasmă. Lama II: neuron cu granule în corpul celular și o rețea fină în prelungiri.
 Care dintre următoarele sunt organite specifice (prezente doar în anumite celule)?
 + miofibrilele
 + neurofibrilele
@@ -288,7 +298,8 @@ Care dintre următoarele sunt organite specifice (prezente doar în anumite celu
 
 ? S 2 p7 Q
 @ Fratele
-» „Ai zis că în neuron sunt «corpi tigroizi». Sunt dungi ca la tigru? Ce fac?”
+» „Bunicul a avut o lovitură la cap, iar medicul a zis că în neuronii lui au scăzut «corpii tigroizi». Sună ca la tigru!”
+! intrebare | Fratele spune că medicul a explicat că, din cauza asta, neuronii fac mai puține proteine.
 Ce sunt corpii Nissl?
 + echivalenți ai ergastoplasmei (RE rugos) pentru celula nervoasă
 - organite contractile
@@ -299,8 +310,9 @@ Ce sunt corpii Nissl?
 
 ? S 2 p7 G
 @ Sofia, 8 ani
-» „Ce e înăuntrul unei celule? Apă sau jeleu?”
-Muffy îi spune: „Citoplasma e un sistem coloidal în care mediul de dispersie este ansamblul miceliilor, iar faza dispersată este apa.” Ce îi spui CORECT Sofiei?
+» „M-am tăiat la deget și a ieșit un pic de lichid lipicios, nu doar sânge. Mama zice că e «din celule».”
+! lupa | O tăietură mică, cu puțin lichid clar, vâscos, pe margini.
+Muffy îi spune: „Citoplasma e un sistem coloidal în care mediul de dispersie este ansamblul miceliilor, iar faza dispersată este apa.” Ce îi spui CORECT Sofiei despre citoplasmă?
 + mediul de dispersie este apa, iar faza dispersată este ansamblul miceliilor coloidale
 - mediul de dispersie și faza dispersată sunt ambele apa
 - miceliile sunt imobile, iar apa e faza dispersată
@@ -311,9 +323,9 @@ Muffy îi spune: „Citoplasma e un sistem coloidal în care mediul de dispersie
 ## Prelungiri celulare
 ? K 2 p7 D
 @ Domnul Vasile, 58 de ani, șofer de autobuz
-» „Medicul a scris că am epiteliul intestinal și cel bronșic în regulă. Ce au ele special?”
-& fișă de consult | „Mucoasa intestinală: microvili prezenți. Mucoasa traheei: cili funcționali.”
-Ce au special celulele din mucoasele domnului Vasile?
+» „Am diaree și tuse de o săptămână, iar medicul a scris că mucoasa intestinului și cea a traheei sunt totuși în regulă.”
+! analize | Fișa de consult: la intestin, celulele au margine în perie; la trahee, celulele au prelungiri mobile, care mătură mucusul.
+Ce au special celulele domnului Vasile și altele asemănătoare?
 + microvili – epiteliul tubilor renali
 + cili – epiteliul mucoasei traheei
 - pseudopode – epiteliul traheal
@@ -323,7 +335,9 @@ Ce au special celulele din mucoasele domnului Vasile?
 ## Transportul transmembranar
 ? S 2 p9 Q
 @ Fratele
-» „După fotbal am băut un litru de apă. Cum intră apa în celulele mele?”
+» „Am jucat fotbal la căldură și aveam amețeli și buze uscate. După ce am băut un litru de apă mi-a trecut.”
+! lupa | Buze uscate, piele caldă.
+! intrebare | Afli că a transpirat mult și nu a băut nimic două ore.
 Cum trece apa băută de Fratele, prin osmoză, dintr-o parte în alta a membranei?
 + din soluția mai diluată în soluția mai concentrată, prin membrana semipermeabilă
 - din soluția mai concentrată în cea mai diluată
@@ -334,11 +348,11 @@ Cum trece apa băută de Fratele, prin osmoză, dintr-o parte în alta a membran
 
 ? S 2 p8 I
 @ Mihai, 30 de ani, maratonist
-» „La alergare mușchii mei consumă multă glucoză. Cum intră glucoza în celule fără ATP?”
+» „La ultimul kilometru mi s-au tăiat picioarele. Mi-a trecut după ce am băut o băutură cu zahăr.”
 !- stetoscop | Puls de sportiv, rar și regulat.
 !- analize | Glicemia după alergare: 85 mg/dl, normală.
-!+ intrebare | Îl întrebi ce știe despre glucoză: e o moleculă polară, mare, care nu trece prin bistratul lipidic și intră în celulă conform gradientului de concentrație.
-Ce mecanism de transport descriu datele?
+!+ intrebare | Afli că glucoza din băutură e o moleculă mare, polară, care nu trece prin lipidele membranei și intră în celule spre locul unde e mai puțină.
+Cum intră glucoza în celulele mușchilor lui Mihai?
 + difuziunea facilitată, cu proteină transportoare și fără consum de energie
 - difuziunea simplă prin bistratul lipidic
 - osmoza
@@ -348,7 +362,8 @@ Ce mecanism de transport descriu datele?
 
 ? K 3 p8 G
 @ Cristina, 45 de ani, asistentă medicală
-» „Vreau să explic pacienților de ce unele substanțe trec ușor prin membrană.”
+» „Un pacient are o boală de rinichi și ureea i-a crescut în sânge. Întreabă cum trece ea dintr-o celulă în alta.”
+! analize | Uree crescută în sânge.
 Muffy enumeră: „Prin difuziune simplă trec O2, hormonii steroizi, ureea, glucoza și ionii, liberi, prin bistrat.” Ce substanțe a enumerat Muffy CORECT?
 + hormonii steroizi
 + ureea
@@ -358,8 +373,8 @@ Muffy enumeră: „Prin difuziune simplă trec O2, hormonii steroizi, ureea, glu
 
 ? K 2 p9 D
 @ Ana, 27 de ani, laborantă
-» „Am un grafic din experimentul de azi: viteza transportului crește, apoi se oprește la un maxim.”
-& grafic de laborator | Viteza de transport a unei substanțe crește odată cu concentrația, apoi rămâne constantă la un platou. Când se adaugă o moleculă asemănătoare, viteza scade.
+» „Un pacient cu glicemie foarte mare elimină zahăr în urină. Am făcut un experiment ca să înțeleg de ce rinichiul «nu mai face față».”
+! laborator | Viteza de transport a unei substanțe crește odată cu concentrația, apoi rămâne constantă la un platou. Când se adaugă o moleculă asemănătoare, viteza scade.
 Ce proprietăți ale transportului mediat de proteine transportoare arată graficul?
 + este saturabil (există un transport maxim)
 + poate apărea competiția între molecule pentru același transportor
@@ -369,8 +384,9 @@ Ce proprietăți ale transportului mediat de proteine transportoare arată grafi
 
 ? K 2 p9 R
 @ Ioana, 35 de ani, profesoară de sport
-» „Am citit că celulele își «vând» energia ca să mute ioni. Care transporturi costă ATP?”
-! intrebare | Îi explici că transportul pasiv nu cere energie, iar cel activ cere ATP.
+» „Am crampe după ore lungi de sport la căldură. Am citit că unele transporturi din celule costă energie.”
+! intrebare | Ioana spune că a mâncat puțin în ziua aceea.
+! analize | Ionograma e normală.
 Care transporturi din celulele Ioanei NU costă energie (sunt pasive)?
 + difuziunea
 + osmoza
@@ -380,7 +396,8 @@ Care transporturi din celulele Ioanei NU costă energie (sunt pasive)?
 
 ? S 3 p9 O
 @ Radu, 42 de ani, zidar
-» „Dacă o celulă «înghite» o bacterie, cum face, pas cu pas?”
+» „M-am tăiat la mână și rana s-a infectat. Medicul zice că celulele mele «înghit» bacteriile.”
+! microscop | Pe frotiu, membrana unei celule albe înconjoară o bacterie.
 Pașii endocitozei: 1 – materialul ajunge în interiorul celulei; 2 – membrana celulară se invaginează în jurul materialului; 3 – se formează o veziculă care închide materialul. Care este ordinea corectă?
 + 2 – 3 – 1
 - 1 – 2 – 3
@@ -392,8 +409,9 @@ Pașii endocitozei: 1 – materialul ajunge în interiorul celulei; 2 – membra
 ## Potențialul de membrană
 ? S 2 p9 R
 @ Mihai, 30 de ani, maratonist
-» „Transpir mult și am auzit că pierd sodiu și potasiu. Contează pentru celule?”
-! analize | Ionograma e normală. Îi explici că o pompă din membrană menține concentrațiile ionilor.
+» „Transpir mult la curse și uneori am crampe. Am auzit că pierd sodiu și potasiu.”
+! analize | Ionograma e normală.
+! intrebare | Mihai spune că bea doar apă simplă la cursele lungi.
 Cum lucrează pompa care ține sodiul și potasiul la locul lor în celulele lui Mihai?
 + 3 Na+ scoși din celulă la 2 K+ introduși
 - 2 Na+ scoși la 3 K+ introduși
@@ -404,8 +422,8 @@ Cum lucrează pompa care ține sodiul și potasiul la locul lor în celulele lui
 
 ? S 2 p9 D
 @ Ana, 27 de ani, laborantă
-» „Am măsurat potențialul unei celule în repaus și nu știu dacă valoarea e normală.”
-& foaie de înregistrare | Celulă nestimulată. Potențial măsurat: interiorul negativ față de exterior, valoare stabilă.
+» „Un pacient are slăbiciune musculară. Am măsurat potențialul unei celule a lui în repaus și nu știu dacă valoarea e normală.”
+! laborator | Celulă nestimulată: interiorul e negativ față de exterior; valoarea e stabilă.
 Ce valoare este normală pentru potențialul membranar de repaus?
 + între –65 mV și –85 mV
 - +40 mV
@@ -416,7 +434,8 @@ Ce valoare este normală pentru potențialul membranar de repaus?
 
 ? S 2 p10 O
 @ Monica
-» „Îmi imaginez impulsul nervos ca un val, dar nu țin minte ordinea fazelor.”
+» „Am lovit cotul de masă și m-a «curentat» până în degete. Medicul zice că am stimulat un nerv.”
+! lupa | Cotul nu e umflat; furnicăturile au trecut după câteva secunde.
 Fazele potențialului de acțiune: 1 – ies ionii de K+ (repolarizare); 2 – stimulul atinge potențialul prag; 3 – intră ionii de Na+ (depolarizare); 4 – potențialul revine spre valoarea de repaus. Care este ordinea corectă?
 + 2 – 3 – 1 – 4
 - 3 – 2 – 1 – 4
@@ -427,7 +446,8 @@ Fazele potențialului de acțiune: 1 – ies ionii de K+ (repolarizare); 2 – s
 
 ? S 2 p10 Q
 @ Luca, 12 ani, jucător de fotbal
-» „Dacă dau mai tare în minge, mingea zboară mai departe. Dacă stimulezi mai tare un nerv, impulsul e mai mare?”
+» „M-am lovit ușor la cot și m-a «curentat» la fel de tare ca atunci când am căzut pe el.”
+! intrebare | Luca spune că o atingere foarte ușoară nu l-a curentat deloc.
 Ce îi răspunzi, pe baza legii „tot sau nimic”?
 + nu; un stimul supraliminar nu produce un răspuns mai amplu decât stimulul prag, iar unul subliminar nu produce nimic
 - da, impulsul crește proporțional cu stimulul
@@ -438,7 +458,8 @@ Ce îi răspunzi, pe baza legii „tot sau nimic”?
 
 ? K 3 p10 G
 @ Luca, 12 ani, jucător de fotbal
-» „Antrenorul zice că un nerv nu poate trimite impulsuri oricât de repede. De ce?”
+» „Am avut amorțeli la picior după ce am stat turcește, iar antrenorul zice că un nerv nu poate trimite impulsuri oricât de repede.”
+! intrebare | Luca spune că amorțeala a trecut după ce s-a ridicat.
 Muffy îi explică: „În perioada refractară absolută nu obții niciun potențial nou, oricât de puternic e stimulul, din cauza inactivării canalelor de Na+. În perioada refractară relativă poți obține un potențial nou cu un stimul mai puternic, iar acesta are amplitudine mai mare decât normal.” Ce îi explici CORECT lui Luca?
 + în perioada refractară absolută nu se obține un nou potențial de acțiune, indiferent de stimul
 + în perioada refractară relativă un stimul suficient de puternic poate iniția un nou potențial
@@ -448,8 +469,9 @@ Muffy îi explică: „În perioada refractară absolută nu obții niciun poten
 
 ? K 3 p9 R
 @ Doamna Elena, 68 de ani, pensionară
-» „Cum poate o celulă să fie «încărcată electric»? Nu e o baterie!”
-! intrebare | Îi explici că sarcinile sunt distribuite inegal de o parte și de alta a membranei.
+» „Am palpitații și medicul mi-a făcut o electrocardiogramă. Zice că celulele mele sunt «încărcate electric».”
+! analize | EKG normal.
+! intrebare | Doamna Elena nu înțelege cum poate o celulă să fie ca o baterie.
 Ce contribuie la apariția potențialului de membrană?
 + permeabilitatea selectivă a membranei
 + moleculele nedifuzibile încărcate negativ din interiorul celulei
@@ -460,7 +482,8 @@ Ce contribuie la apariția potențialului de membrană?
 ## Proprietățile speciale ale celulei
 ? K 2 p10 Q
 @ Fratele
-» „Mușchii mei se strâng, iar glandele fac salivă. Cum se numesc «superputerile» astea ale celulelor?”
+» „După ce am mâncat lămâie mi-a lăcrimat gura și am strâns din buze. Medicul zice că celulele mele au «superputeri».”
+! intrebare | Fratele a simțit gustul acru, apoi i-a curs salivă și și-a strâns buzele.
 Care sunt proprietățile speciale ale celulelor?
 + contractilitatea
 - osmoza
@@ -470,9 +493,9 @@ Care sunt proprietățile speciale ale celulelor?
 
 ? S 2 p10 I
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „Am o glandă care trimite ce produce direct în sânge. Cum se numește secreția asta?”
+» „Am o glandă bolnavă pe gât și medicul zice că produsul ei nu mai ajunge în sânge cum trebuie.”
 !- intrebare | Doamna Rodica nu știe cum se numește glanda; știe doar că „e pe gât”.
-!+ analize | Hormonul produs de glandă se găsește în sânge, nu într-un canal spre exterior.
+!+ analize | Substanța produsă de glandă se găsește în sânge; glanda nu are niciun canal spre exterior.
 !- microscop | Pe un frotiu de sânge se văd hematii și leucocite normale.
 Cum se numește secreția prin care celula „exportă” substanțe în mediul intern?
 + secreție endocrină
@@ -485,9 +508,9 @@ Cum se numește secreția prin care celula „exportă” substanțe în mediul 
 ## Țesuturile
 ? S 2 p11 I
 @ Domnul Vasile, 58 de ani, șofer de autobuz
-» „Tușesc de la praf, dar mucusul iese repede din gât.”
+» „Tușesc de la praf după curse, dar mucusul iese repede din gât.”
 !- stetoscop | Câteva zgomote ușoare la respirație, de la praf.
-!+ microscop | Pe frotiul din trahee se văd celule cilindrice cu cili, care par așezate pe mai multe rânduri, dar toate ating membrana bazală.
+!+ microscop | Pe frotiul din trahee se văd celule înalte, cu prelungiri mobile, care par așezate pe mai multe rânduri, dar toate ating membrana bazală.
 !- intrebare | Domnul Vasile spune că tușește mai ales după cursele pe drumuri prăfuite.
 Ce epiteliu din traheea domnului Vasile îi scoate mucusul cu praf?
 + pseudostratificat cilindric ciliat
@@ -499,8 +522,8 @@ Ce epiteliu din traheea domnului Vasile îi scoate mucusul cu praf?
 
 ? K 2 p11 D
 @ Mama
-» „M-am zgâriat la mână și am o rană și în gură, de la o coajă de pâine. Ce țesut s-a rupt?”
-& schemă din manual | Epitelii pluristratificate: pavimentos keratinizat (epiderma), pavimentos nekeratinizat (mucoasa bucală); epiteliu simplu pavimentos (tunica internă a vaselor); epiteliu de tranziție (uroteliul).
+» „M-am zgâriat la mână cu o sârmă și m-am tăiat și în gură, de la o coajă de pâine. Ambele răni mă ustură.”
+! lupa | Pe mână, pielea are un strat superficial cornos; în gură, mucoasa e umedă, fără strat cornos.
 Alege asocierile corecte țesut – localizare.
 + epiteliu pluristratificat pavimentos keratinizat – epiderma
 + epiteliu pluristratificat pavimentos nekeratinizat – mucoasa bucală
@@ -510,7 +533,8 @@ Alege asocierile corecte țesut – localizare.
 
 ? K 3 p11 G
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „Am trimiteri pentru analize la pancreas, tiroidă, hipofiză și ovare. Ce fel de glande sunt?”
+» „Am trimiteri pentru analize la pancreas, tiroidă, hipofiză și ovare, pentru că am oboseală și cicluri neregulate.”
+! analize | Medicul a cerut hormonii mai multor glande.
 Muffy îi explică: „Pancreasul, testiculul și ovarul sunt glande mixte. Tiroida e endocrină de tip folicular. Adenohipofiza e o glandă mixtă.” Ce i-a spus Muffy CORECT doamnei Rodica?
 + pancreasul este glandă mixtă
 + testiculul și ovarul sunt glande mixte
@@ -520,8 +544,8 @@ Muffy îi explică: „Pancreasul, testiculul și ovarul sunt glande mixte. Tiro
 
 ? S 2 p11 R
 @ Luca, 12 ani, jucător de fotbal
-» „M-am răsucit și mă doare genunchiul, în interior, la «pernuța» dintre oase.”
-! lupa | Durere pe linia articulară, unde se află meniscul.
+» „M-am răsucit la fotbal și mă doare genunchiul în interior, iar uneori se «blochează».”
+! lupa | Durere pe linia articulară, unde se află pernuța dintre femur și tibie.
 Ce țesut s-a lezat în genunchiul lui Luca?
 + cartilaj fibros
 - cartilaj hialin
@@ -532,7 +556,8 @@ Ce țesut s-a lezat în genunchiul lui Luca?
 
 ? K 2 p11 Q
 @ Sofia, 8 ani
-» „De ce urechea mea se îndoaie și revine, dar coasta nu?”
+» „M-am lovit la ureche și la coastă la joacă. Urechea s-a îndoit și și-a revenit, dar coasta mă doare.”
+! lupa | Partea de sus a urechii se îndoaie și revine; durere în față, unde coasta se leagă de stern.
 Ce îi explici CORECT Sofiei despre cartilajele din corpul ei?
 + cartilaj elastic – pavilionul urechii
 + cartilaj hialin – cartilajele costale
@@ -542,9 +567,9 @@ Ce îi explici CORECT Sofiei despre cartilajele din corpul ei?
 
 ? S 2 p11 I
 @ Bunicul Petre, 75 de ani
-» „Doctorul a zis că osul meu din capătul femurului e «spongios». E bolnav?”
+» „Am căzut și doctorul a zis că osul de la capătul femurului e «spongios». M-am speriat, e bolnav?”
 !- analize | Calciul din sânge este normal.
-!+ lupa | Pe radiografie, capetele femurului au structură trabeculară, iar corpul osului e compact.
+!+ lupa | Pe radiografie, capetele femurului au un aspect de burete, cu lame fine, iar corpul osului e dens și omogen.
 !- intrebare | Bunicul spune că nu-l doare piciorul; s-a speriat doar de cuvânt.
 E normal ce a văzut doctorul la femurul bunicului? Unde se găsește osul spongios?
 + în epifizele oaselor lungi și în interiorul oaselor scurte și late
@@ -556,8 +581,8 @@ E normal ce a văzut doctorul la femurul bunicului? Unde se găsește osul spong
 
 ? S 2 p11 D
 @ Andrei, 24 de ani, curier
-» „Am avut o infecție în gât și mi s-au umflat ganglionii. Medicul a desenat ceva despre «scheletul» lor.”
-& desenul medicului | „Ganglion limfatic: stromă de țesut conjunctiv moale, cu rețea fină de fibre și celule. Același tip de țesut se găsește și în splină.”
+» „Am avut o infecție în gât și mi s-au umflat ganglionii de la gât. Medicul mi-a desenat cum arată pe dinăuntru.”
+! analize | Desenul medicului: ganglion cu o stromă moale, cu rețea fină de fibre și celule. Același tip de țesut se găsește și în splină.
 Ce țesut conjunctiv descrie desenul?
 + țesut conjunctiv reticulat
 - țesut fibros
@@ -568,8 +593,9 @@ Ce țesut conjunctiv descrie desenul?
 
 ? K 2 p11 R
 @ Bianca, 19 ani, balerină
-» „Simt cum inima îmi bate repede după repetiție, iar mușchii picioarelor tremură.”
+» „După repetiție simt cum inima îmi bate repede, iar mușchii picioarelor tremură de oboseală.”
 ! stetoscop | Bătăi cardiace regulate, mai rapide după efort.
+! lupa | Mușchii coapselor sunt încordați.
 Ce țesuturi musculare lucrează în corpul Biancăi pe scenă?
 + mușchii picioarelor ei sunt din țesut muscular striat
 + inima ei bate datorită țesutului muscular striat de tip cardiac
@@ -579,8 +605,8 @@ Ce țesuturi musculare lucrează în corpul Biancăi pe scenă?
 
 ? S 1 p11 L
 @ Ana, 27 de ani, laborantă
-» „Am o lamă cu o picătură de sânge. Șeful zice că e tot un țesut. Ce fel?”
-! microscop | Celule (elemente figurate) într-o substanță intercelulară lichidă.
+» „Un pacient are anemie și am o lamă cu o picătură de sânge de-a lui. Șeful zice că sângele e tot un țesut.”
+! microscop | Celule roșii și albe care plutesc într-un lichid.
 Cum este clasificat sângele în manual?
 + țesut conjunctiv fluid
 - epiteliu de acoperire
@@ -591,7 +617,7 @@ Cum este clasificat sângele în manual?
 
 ? S 2 p11 L
 @ Tudor, 16 ani, elev
-» „La lucrarea practică am privit la microscop celulele din obraz. Erau turtite și așezate în mai multe straturi.”
+» „Mă ustură obrazul pe dinăuntru, pentru că mi-l tot mușc. La lucrarea practică am privit celule din obraz la microscop.”
 ! microscop | Celule plate, poligonale, suprapuse în mai multe straturi, fără strat cornos la suprafață.
 Ce tip de epiteliu căptușește mucoasa obrazului lui Tudor?
 + epiteliu pluristratificat pavimentos nekeratinizat
@@ -603,7 +629,8 @@ Ce tip de epiteliu căptușește mucoasa obrazului lui Tudor?
 
 ? S 3 p11 Q
 @ Mama
-» „De ce pielea mea nu se desface în celule când o frec cu prosopul?”
+» „Am pielea uscată și crăpată iarna, dar nu se desface în celule când o frec cu prosopul.”
+! lupa | Pielea e uscată, dar celulele stratului de suprafață stau strâns lipite între ele.
 Cum se numește substanța intercelulară, foarte puțină, care ține lipite celulele epiteliului Mamei?
 + substanță de ciment
 - substanță fundamentală
@@ -614,7 +641,8 @@ Cum se numește substanța intercelulară, foarte puțină, care ține lipite ce
 
 ? S 2 p11 G
 @ Cristina, 45 de ani, asistentă medicală
-» „Un pacient m-a întrebat din ce e făcut creierul, la nivel de celule.”
+» „Un pacient cu o tumoră pe creier m-a întrebat dacă tumora e din neuroni.”
+! analize | Biopsia arată că tumora pacientului vine din celule care susțin neuronii.
 Muffy spune: „Țesutul nervos e format doar din neuroni.” Ce îi răspunde CORECT Cristina pacientului?
 + țesutul nervos este format din neuroni și nevroglie (celule gliale)
 - țesutul nervos este format din neuroni și miofibrile
@@ -626,7 +654,8 @@ Muffy spune: „Țesutul nervos e format doar din neuroni.” Ce îi răspunde C
 ## Celula: formă, dimensiuni, nucleu
 ? S 2 p7 O
 @ Ana, 27 de ani, laborantă
-» „Împing o micropipetă din citoplasmă spre centrul nucleului. Prin ce trec?”
+» „Un pacient are o boală genetică și trebuie să-i recoltez material din centrul nucleului unei celule, cu o micropipetă.”
+! microscop | În centrul nucleului se vede un corpuscul mai dens.
 Componentele nucleului: 1 – nucleolul; 2 – membrana nucleară; 3 – nucleoplasma (carioplasma). Prin ce structuri trece micropipeta Anei, în ordine?
 + 2 – 3 – 1
 - 1 – 2 – 3
@@ -638,7 +667,8 @@ Componentele nucleului: 1 – nucleolul; 2 – membrana nucleară; 3 – nucleop
 ## Transportul transmembranar
 ? S 3 p9 O
 @ Cristina, 45 de ani, asistentă medicală
-» „Am pus o celulă într-o soluție mai concentrată decât ea. Ce se întâmplă, pe rând?”
+» „Un pacient deshidratat are celulele «zbârcite» la microscop. Am pus celule sănătoase într-o soluție mai concentrată, ca să înțeleg.”
+! microscop | După câteva minute, celulele sunt mai mici și au marginea încrețită.
 Etapele: 1 – celula își micșorează volumul; 2 – apa iese din celulă prin osmoză; 3 – se creează o diferență de concentrație între celulă și soluție. Care este ordinea corectă?
 + 3 – 2 – 1
 - 2 – 3 – 1
@@ -649,7 +679,7 @@ Etapele: 1 – celula își micșorează volumul; 2 – apa iese din celulă pri
 
 ? K 3 p9 L
 @ Ana, 27 de ani, laborantă
-» „Am trei eprubete cu hematii în soluții diferite. Ce o să văd în fiecare?”
+» „Unui pacient i s-a dat din greșeală o perfuzie greșită. Am pus hematii în trei soluții diferite ca să văd ce se poate întâmpla.”
 ! microscop | Eprubeta I: soluție mult mai diluată decât citoplasma. Eprubeta II: soluție izotonă. Eprubeta III: soluție mult mai concentrată.
 Ce se întâmplă cu hematiile? Alege afirmațiile corecte.
 + în eprubeta I apa intră în hematii și acestea se umflă
@@ -660,11 +690,11 @@ Ce se întâmplă cu hematiile? Alege afirmațiile corecte.
 
 ? S 3 p9 I
 @ Mihai, 30 de ani, maratonist
-» „Am citit că glucoza intră în celulele intestinului odată cu sodiul. Cum se cheamă asta?”
+» „Am avut diaree la cursă și medicul mi-a dat o soluție cu sare și zahăr. Zice că zahărul intră doar «împreună» cu sarea.”
 !- analize | Glicemia după cursă: 90 mg/dl.
 !- microscop | Pe o biopsie intestinală se văd microvilii, dar nu și cum trece glucoza prin membrană.
-!+ intrebare | Îți amintești că Na+ intră în celulă după gradient, iar energia acestei mișcări „trage” glucoza împreună cu el, cu ajutorul aceleiași proteine.
-Ce tip de transport este acesta?
+!+ intrebare | Afli că sodiul intră în celula intestinului spre partea unde e mai puțin, iar energia acestei mișcări aduce și glucoza, prin aceeași proteină.
+Ce tip de transport e folosit de soluția lui Mihai?
 + transport activ secundar (cotransport)
 - transport activ primar (pompă)
 - difuziune simplă
@@ -675,7 +705,8 @@ Ce tip de transport este acesta?
 ## Potențialul de membrană
 ? S 2 p10 O
 @ Ana, 27 de ani, laborantă
-» „Am stimulat un neuron și am notat valorile pe hârtie, dar le-am amestecat.”
+» „Un pacient are amorțeli. Am stimulat un neuron de-al lui și am notat valorile pe hârtie, dar le-am amestecat.”
+! laborator | Înregistrarea durează câteva milisecunde: o creștere bruscă, apoi o revenire.
 Valorile notate de Ana: 1 – aproximativ +35 mV; 2 – potențialul de repaus (în jur de –70 mV); 3 – potențialul prag; 4 – din nou aproape de valoarea de repaus. În ce ordine le-a înregistrat Ana?
 + 2 – 3 – 1 – 4
 - 3 – 2 – 1 – 4
@@ -686,7 +717,7 @@ Valorile notate de Ana: 1 – aproximativ +35 mV; 2 – potențialul de repaus (
 
 ? K 2 p9 L
 @ Ana, 27 de ani, laborantă
-» „Trebuie să notez unde sunt mai mulți ioni de sodiu și de potasiu într-o celulă în repaus.”
+» „Un pacient are crampe și ionii din sânge i-au ieșit modificați. Trebuie să notez cum sunt, normal, sodiul și potasiul într-o celulă în repaus.”
 ! analize | Măsurătoarea arată concentrații foarte diferite ale acestor ioni de o parte și de alta a membranei.
 Ce afirmații despre celula în repaus sunt corecte?
 + concentrația de Na+ este mai mare în exteriorul celulei
@@ -698,7 +729,7 @@ Ce afirmații despre celula în repaus sunt corecte?
 ## Prelungiri celulare
 ? S 2 p7 I
 @ Bunicul Petre, 75 de ani
-» „Mă interesează cum se curăță plămânii de praf. Am fumat o viață.”
+» „Am fumat o viață și tușesc dimineața. M-am lăsat acum 5 ani și tusea a scăzut.”
 !- stetoscop | Câteva zgomote ușoare la bazele plămânilor, ca la un fost fumător.
 !- intrebare | Bunicul spune că a fumat 40 de ani și s-a lăsat acum 5 ani.
 !+ microscop | Pe celulele mucoasei respiratorii se văd prelungiri fine, numeroase, care se mișcă ritmic.

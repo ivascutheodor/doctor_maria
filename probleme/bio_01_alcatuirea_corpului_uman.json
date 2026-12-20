@@ -28,12 +28,12 @@
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Palpezi regiunea anterioară a gâtului: simți laringele și, sub el, o glandă moale, în formă de fluture."
+     "text": "Palpezi partea din față a gâtului: simți laringele și, sub el, o formațiune moale, cu doi lobi uniți la mijloc, care urcă atunci când Mama înghite."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce organ ai palpat, care se află la nivelul gâtului?",
+   "enunt": "Ce organ ai palpat?",
    "variante": {
     "A": "ficatul",
     "B": "tiroida",
@@ -55,8 +55,17 @@
    "dificultate": 1,
    "format": "intrebarea_pacientului",
    "pacient": "Fratele",
-   "plangere": "„Când trag aer adânc în piept, simt cum burta mi se umflă. De ce? Doar plămânii sunt în piept!”",
-   "indicii": [],
+   "plangere": "„Am alergat și acum, când trag aer adânc, mă înțeapă sub coaste, iar burta mi se umflă la fiecare inspir.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "La fiecare inspir, abdomenul se bombează ușor."
+    },
+    {
+     "unealta": "stetoscop",
+     "text": "Plămânii se aud normal."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce structură, coborând la inspir, îi umflă Fratelui burta?",
@@ -81,8 +90,13 @@
    "dificultate": 2,
    "format": "muffy_a_gresit",
    "pacient": "Luca, 12 ani, jucător de fotbal",
-   "plangere": "„M-a lovit mingea în coapsă și mă doare până la gleznă.”",
-   "indicii": [],
+   "plangere": "„M-a lovit mingea în coapsă și acum mă doare tot piciorul, până la gleznă.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Vânătaie mare pe fața anterioară a coapsei; genunchiul și glezna se mișcă normal."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy îi explică lui Luca: „Membrul tău inferior se leagă de trunchi prin centura scapulară. Porțiunea liberă are trei segmente: coapsa, gamba și piciorul. Trunchiul are torace, abdomen și pelvis.” Care afirmații ale lui Muffy sunt CORECTE?",
@@ -127,7 +141,7 @@
     },
     {
      "unealta": "lupa",
-     "text": "Arată cu degetul zona: abdomenul superior, lateral dreapta, chiar sub rebordul costal.",
+     "text": "Monica arată cu degetul zona: abdomenul de sus, lateral dreapta, chiar sub marginea coastelor.",
      "util": true
     },
     {
@@ -159,13 +173,15 @@
    "dificultate": 3,
    "format": "dosarul_pacientului",
    "pacient": "Domnul Vasile, 58 de ani, șofer de autobuz",
-   "plangere": "„Am adus planșa de la ecografie, nu înțeleg ce scrie pe ea.”",
-   "indicii": [],
+   "plangere": "„Am dureri în piept când respir adânc și mi s-a făcut o ecografie. Nu înțeleg ce scrie pe planșă.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Planșa arată trunchiul din față, cu cavitățile colorate diferit: mediastinul, cavitățile pleurale, cavitatea pericardială, cavitatea abdominală și cavitatea pelviană."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "planșă anatomică",
-    "text": "Desenul arată trunchiul în vedere anterioară, cu cavitățile colorate diferit: mediastinul, cavitățile pleurale, cavitatea pericardială, cavitatea abdominală și cavitatea pelviană."
-   },
+   "document": null,
    "enunt": "Care dintre cavitățile colorate pe planșa domnului Vasile se află în torace?",
    "afirmatii": {
     "1": "mediastinul",
@@ -199,11 +215,11 @@
    "dificultate": 1,
    "format": "consultatie_rapida",
    "pacient": "Sofia, 8 ani",
-   "plangere": "„Mă doare capul, aici, la frunte și la nas.”",
+   "plangere": "„Am căzut cu fața pe gheață și mă doare la nas și la pomeți.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Sofia arată fața, nu partea de sus a capului unde e cutia craniană."
+     "text": "Umflături pe nas și pe pomeți; fruntea și creștetul sunt neatinse."
     }
    ],
    "investigatii": null,
@@ -230,13 +246,15 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Bianca, 19 ani, balerină",
-   "plangere": "„Am făcut un RMN la genunchi, iar medicul a scris ceva despre o secțiune care împarte corpul în față și spate.”",
-   "indicii": [],
+   "plangere": "„Mă doare genunchiul după o săritură. Am făcut un RMN, iar medicul a scris ceva despre o secțiune care împarte corpul în față și spate.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Biletul radiologului: secțiuni realizate într-un plan paralel cu fruntea."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "bilet de la radiolog",
-    "text": "„Secțiuni realizate într-un plan paralel cu fruntea, care trece prin axul longitudinal și axul transversal.”"
-   },
+   "document": null,
    "enunt": "Ce plan descrie radiologul?",
    "variante": {
     "A": "planul metameriei",
@@ -259,8 +277,13 @@
    "dificultate": 2,
    "format": "muffy_a_gresit",
    "pacient": "Domnul Ion, 72 de ani, fost miner",
-   "plangere": "„La CT mi-au făcut secțiuni «transversale» și «frontale». Ce înseamnă?”",
-   "indicii": [],
+   "plangere": "„Am dureri de cap și mi-au făcut un CT cu secțiuni «transversale» și «frontale». Nu știu cum să le citesc.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Pe CT, prima serie de imagini taie capul orizontal, de sus în jos; a doua, paralel cu fruntea."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy îi explică: „Planul transversal trece prin axul sagital și axul transversal, împarte corpul în cranial și caudal și se mai numește planul metameriei. Planul medio-sagital este planul simetriei bilaterale. Planul frontal trece prin axul sagital.” Ce afirmație din explicația dată domnului Ion este GREȘITĂ?",
@@ -294,11 +317,16 @@
    "dificultate": 1,
    "format": "intrebarea_pacientului",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„La sport profesorul mi-a zis să-mi țin «axul longitudinal» drept. Care e ăla?”",
-   "indicii": [],
+   "plangere": "„Mă doare spatele după ore întregi la calculator, iar profesorul de sport zice că stau strâmb.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Când stă în picioare, capul și trunchiul lui Tudor sunt aplecate înainte."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce îi explici lui Tudor despre axul pe care trebuie să-l țină drept?",
+   "enunt": "Ce îi explici lui Tudor despre axul longitudinal, pe care trebuie să-l țină drept?",
    "variante": {
     "A": "este axul lățimii corpului",
     "B": "are un pol anterior și unul posterior",
@@ -320,11 +348,11 @@
    "dificultate": 1,
    "format": "consultatie_rapida",
    "pacient": "Andrei, 24 de ani, curier",
-   "plangere": "„Mi-am prins degetele în ușa dubei.”",
+   "plangere": "„Mi-am prins degetele în ușa dubei și s-au învinețit vârfurile.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Leziunea e la vârful degetelor, cel mai departe de umăr."
+     "text": "Leziunea e la vârful degetelor; mâna și antebrațul sunt neatinse."
     }
    ],
    "investigatii": null,
@@ -351,12 +379,12 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Domnul Paul, 63 de ani, grădinar",
-   "plangere": "„Am călcat pe o greblă și m-am lovit și la mână de un spin.”",
+   "plangere": "„Am călcat pe o greblă și m-am înțepat și la mână într-un spin de trandafir.”",
    "indicii": [],
    "investigatii": [
     {
      "unealta": "lupa",
-     "text": "O înțepătură în talpă și o zgârietură în palmă.",
+     "text": "O înțepătură în partea de jos a piciorului, pe care calcă, și o zgârietură în interiorul mâinii.",
      "util": true
     },
     {
@@ -402,13 +430,15 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am măsurat câteva celule pe lamele mele. Unele valori mi se par ciudate.”",
-   "indicii": [],
+   "plangere": "„Un pacient are anemie, iar eu am măsurat câteva celule pe lamele lui. Unele valori mi se par ciudate.”",
+   "indicii": [
+    {
+     "unealta": "microscop",
+     "text": "Măsurătorile Anei: hematie – 7,5 μ; ovul – 150–200 μ; fibră musculară striată – 5–15 cm; o celulă obișnuită – 2–3 μ; nucleul ei – 50–100 μ."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "măsurătorile Anei",
-    "text": "hematie – 7,5 μ; ovul – 150–200 μ; fibră musculară striată – 5–15 cm; o celulă obișnuită – 2–3 μ; nucleul ei – 50–100 μ"
-   },
+   "document": null,
    "enunt": "Care măsurători ale Anei se potrivesc cu valorile din manual?",
    "afirmatii": {
     "1": "ovulul – 150–200 μ",
@@ -441,11 +471,11 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am trei preparate la microscop și trebuie să le etichetez după numărul de nuclei.”",
+   "plangere": "„Un pacient are o boală de ficat și i s-a făcut o biopsie. Am trei preparate la microscop și trebuie să le etichetez.”",
    "indicii": [
     {
      "unealta": "microscop",
-     "text": "Preparatul 1: celule de ficat, multe cu doi nuclei. Preparatul 2: celule fără nucleu, roșii. Preparatul 3: fibre lungi cu mulți nuclei."
+     "text": "Preparatul 1: celule poligonale mari, multe cu doi nuclei, din proba pacientului. Preparatul 2: celule fără nucleu, roșii. Preparatul 3: fibre lungi cu mulți nuclei."
     }
    ],
    "investigatii": null,
@@ -472,11 +502,16 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Sofia, 8 ani",
-   "plangere": "„La școală am văzut o poză cu o celulă de grăsime. De ce e rotundă ca o bilă, nu ca o stea?”",
-   "indicii": [],
+   "plangere": "„M-am îngrășat iarna asta și la școală am văzut o poză cu celule de grăsime, rotunde ca niște bile.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Sofia întreabă de ce celulele de grăsime nu au prelungiri, ca neuronii din aceeași carte."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce explicație îi dai Sofiei?",
+   "enunt": "Ce explicație îi dai Sofiei despre forma celulelor de grăsime?",
    "variante": {
     "A": "celulele adipoase sunt fusiforme, ca fibrele musculare netede",
     "B": "forma celulelor nu are legătură cu funcția lor",
@@ -498,8 +533,13 @@
    "dificultate": 2,
    "format": "muffy_a_gresit",
    "pacient": "Doamna Elena, 68 de ani, pensionară",
-   "plangere": "„Fiica mea zice că nucleul e «creierul celulei». E adevărat?”",
-   "indicii": [],
+   "plangere": "„Am o anemie de la lipsa de vitamina B12, iar medicul a zis că nucleul celulelor mele nu se divide bine.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Hematiile sunt mari și puține."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy completează: „Nucleul conține materialul genetic și controlează metabolismul celular. E mereu în centrul celulei. Are de obicei forma celulei.” Ce afirmații ale lui Muffy sunt CORECTE?",
@@ -534,13 +574,15 @@
    "dificultate": 3,
    "format": "dosarul_pacientului",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am primit o descriere de la microscopul electronic și nu știu ce structură e.”",
-   "indicii": [],
+   "plangere": "„Un pacient are o boală genetică și am primit o descriere de la microscopul electronic a unei structuri din celulele lui.”",
+   "indicii": [
+    {
+     "unealta": "microscop",
+     "text": "Structură dublă, cu pori. Foița externă are ribozomi și se continuă cu reticulul endoplasmatic. Între foițe există un spațiu."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "notă de laborator",
-    "text": "„Structură dublă, poroasă. Foița externă are ribozomi și se continuă cu citomembranele reticulului endoplasmatic. Între foițe există un spațiu.”"
-   },
+   "document": null,
    "enunt": "Ce structură descrie nota?",
    "variante": {
     "A": "membrana nucleară",
@@ -563,8 +605,13 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Profa a zis că membrana celulei e un «mozaic fluid». Ce mozaic?”",
-   "indicii": [],
+   "plangere": "„Un medicament nu mi-a făcut efect, iar farmacistul a zis că «n-a trecut de membrana celulei». Profa ne-a zis că membrana e un «mozaic fluid».”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Tudor spune că pe desenul din caiet proteinele sunt împrăștiate neregulat printre lipide."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "De ce se numește așa modelul membranei?",
@@ -589,8 +636,13 @@
    "dificultate": 2,
    "format": "muffy_a_gresit",
    "pacient": "Cristina, 45 de ani, asistentă medicală",
-   "plangere": "„Le explic pacienților de ce unele medicamente intră greu în celulă. Mă ajuți?”",
-   "indicii": [],
+   "plangere": "„Un pacient întreabă de ce un medicament pe bază de sare trebuie injectat, iar unul gras trece singur prin piele.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Medicamentul care trece singur e solubil în grăsimi; celălalt se dizolvă doar în apă."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy spune: „Membrana e făcută mai ales din fosfolipide și proteine. Miezul ei hidrofob oprește ionii și moleculele hidrosolubile. Glucidele de pe fața externă sunt încărcate pozitiv. Proteinele sunt doar pe fața internă.” Ce le poate spune Cristina CORECT pacienților?",
@@ -625,11 +677,11 @@
    "dificultate": 1,
    "format": "consultatie_rapida",
    "pacient": "Mama",
-   "plangere": "„Mă simt fără energie de când am fost răcită.”",
+   "plangere": "„Mă simt fără energie de când am fost răcită, iar medicul zice că celulele mele «nu ard bine» combustibilul.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Îi explici că energia celulei (ATP) se produce printr-un proces numit fosforilare oxidativă."
+     "text": "Mama doarme bine și mănâncă normal, dar obosește la orice efort."
     }
    ],
    "investigatii": null,
@@ -656,7 +708,7 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Radu, 42 de ani, zidar",
-   "plangere": "„Mi-am tăiat mâna și s-a infectat puțin. Cum «mănâncă» globulele albe microbii?”",
+   "plangere": "„Mi-am tăiat mâna și s-a infectat puțin. Medicul zice că globulele albe «mănâncă» microbii.”",
    "indicii": [],
    "investigatii": [
     {
@@ -666,7 +718,7 @@
     },
     {
      "unealta": "microscop",
-     "text": "Pe frotiu se văd leucocite cu prelungiri temporare care înglobează bacterii, iar în citoplasma lor sunt multe vezicule cu enzime.",
+     "text": "Pe frotiu se văd leucocite cu prelungiri temporare care înconjoară bacterii, iar în citoplasma lor sunt multe vezicule mici.",
      "util": true
     },
     {
@@ -698,14 +750,16 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am o fișă cu organitele unei celule nervoase și una cu ale unei celule hepatice. Ceva lipsește la neuron.”",
-   "indicii": [],
+   "plangere": "„Un pacient și-a lezat un nerv și medicul i-a spus că neuronii nu se refac prin diviziune, dar ficatul da. Am comparat celulele.”",
+   "indicii": [
+    {
+     "unealta": "microscop",
+     "text": "Celula nervoasă: mitocondrii, ribozomi, reticul endoplasmatic, corpi Nissl, neurofibrile; o structură de lângă nucleu, prezentă în hepatocit, aici nu se vede."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "fișă de laborator",
-    "text": "Neuron: mitocondrii, ribozomi, reticul endoplasmatic, corpi Nissl, neurofibrile; centrozom: ABSENT. Hepatocit: mitocondrii, ribozomi, reticul endoplasmatic, centrozom PREZENT."
-   },
-   "enunt": "Ce poți concluziona despre centrozom din această fișă și din manual?",
+   "document": null,
+   "enunt": "Ce poți concluziona despre centrozom din această comparație și din manual?",
    "afirmatii": {
     "1": "are rol în diviziunea celulară",
     "2": "lipsește în neuroni, ceea ce explică de ce neuronul nu se divide",
@@ -739,8 +793,13 @@
    "dificultate": 2,
    "format": "pune_in_ordine",
    "pacient": "Doamna Elena, 68 de ani, pensionară",
-   "plangere": "„Am rezultatul biopsiei de ficat, dar rândurile sunt amestecate și nu înțeleg nimic.”",
-   "indicii": [],
+   "plangere": "„Am avut ficatul mărit și mi-au făcut o biopsie. Am rezultatul, dar rândurile sunt amestecate și nu înțeleg nimic.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Raportul descrie proba de la nivelul moleculelor până la organ, dar rândurile sunt în dezordine."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Rândurile din raport: 1 – țesut hepatic; 2 – mitocondrii; 3 – fragment din ficat (organ); 4 – hepatocite; 5 – proteine (macromolecule). În ce ordine le aranjezi pentru doamna Elena, de la simplu la complex?",
@@ -765,11 +824,11 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Doamna Rodica, 50 de ani, croitoreasă",
-   "plangere": "„Am citit că pancreasul face multe proteine pentru digestie. Unde le fabrică celula?”",
+   "plangere": "„Digerez greu de când am avut o inflamație de pancreas. Medicul zice că celulele lui fac mai puține proteine.”",
    "indicii": [
     {
      "unealta": "microscop",
-     "text": "Pe micrografie, celulele pancreatice au foarte mult reticul endoplasmatic acoperit cu granule mici."
+     "text": "Pe micrografie, celulele pancreatice au foarte multe cisterne membranoase, acoperite cu granule mici."
     }
    ],
    "investigatii": null,
@@ -796,11 +855,11 @@
    "dificultate": 3,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Trebuie să sortez lamele după organitele specifice. Ce caut?”",
+   "plangere": "„Un pacient are slăbiciune musculară și amorțeli. Am primit două biopsii și trebuie să caut organitele care nu există în orice celulă.”",
    "indicii": [
     {
      "unealta": "microscop",
-     "text": "Lama I: fibră musculară cu elemente contractile în sarcoplasmă. Lama II: neuron cu granule în corpul celular și o rețea fină în prelungiri."
+     "text": "Lama I: fibră musculară cu filamente contractile în sarcoplasmă. Lama II: neuron cu granule în corpul celular și o rețea fină în prelungiri."
     }
    ],
    "investigatii": null,
@@ -838,8 +897,13 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Fratele",
-   "plangere": "„Ai zis că în neuron sunt «corpi tigroizi». Sunt dungi ca la tigru? Ce fac?”",
-   "indicii": [],
+   "plangere": "„Bunicul a avut o lovitură la cap, iar medicul a zis că în neuronii lui au scăzut «corpii tigroizi». Sună ca la tigru!”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Fratele spune că medicul a explicat că, din cauza asta, neuronii fac mai puține proteine."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce sunt corpii Nissl?",
@@ -864,11 +928,16 @@
    "dificultate": 2,
    "format": "muffy_a_gresit",
    "pacient": "Sofia, 8 ani",
-   "plangere": "„Ce e înăuntrul unei celule? Apă sau jeleu?”",
-   "indicii": [],
+   "plangere": "„M-am tăiat la deget și a ieșit un pic de lichid lipicios, nu doar sânge. Mama zice că e «din celule».”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "O tăietură mică, cu puțin lichid clar, vâscos, pe margini."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy îi spune: „Citoplasma e un sistem coloidal în care mediul de dispersie este ansamblul miceliilor, iar faza dispersată este apa.” Ce îi spui CORECT Sofiei?",
+   "enunt": "Muffy îi spune: „Citoplasma e un sistem coloidal în care mediul de dispersie este ansamblul miceliilor, iar faza dispersată este apa.” Ce îi spui CORECT Sofiei despre citoplasmă?",
    "variante": {
     "A": "citoplasma nu este un sistem coloidal",
     "B": "miceliile sunt imobile, iar apa e faza dispersată",
@@ -890,14 +959,16 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Domnul Vasile, 58 de ani, șofer de autobuz",
-   "plangere": "„Medicul a scris că am epiteliul intestinal și cel bronșic în regulă. Ce au ele special?”",
-   "indicii": [],
+   "plangere": "„Am diaree și tuse de o săptămână, iar medicul a scris că mucoasa intestinului și cea a traheei sunt totuși în regulă.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Fișa de consult: la intestin, celulele au margine în perie; la trahee, celulele au prelungiri mobile, care mătură mucusul."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "fișă de consult",
-    "text": "„Mucoasa intestinală: microvili prezenți. Mucoasa traheei: cili funcționali.”"
-   },
-   "enunt": "Ce au special celulele din mucoasele domnului Vasile?",
+   "document": null,
+   "enunt": "Ce au special celulele domnului Vasile și altele asemănătoare?",
    "afirmatii": {
     "1": "microvili – epiteliul tubilor renali",
     "2": "pseudopode – epiteliul traheal",
@@ -929,8 +1000,17 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Fratele",
-   "plangere": "„După fotbal am băut un litru de apă. Cum intră apa în celulele mele?”",
-   "indicii": [],
+   "plangere": "„Am jucat fotbal la căldură și aveam amețeli și buze uscate. După ce am băut un litru de apă mi-a trecut.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Buze uscate, piele caldă."
+    },
+    {
+     "unealta": "intrebare",
+     "text": "Afli că a transpirat mult și nu a băut nimic două ore."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Cum trece apa băută de Fratele, prin osmoză, dintr-o parte în alta a membranei?",
@@ -955,7 +1035,7 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Mihai, 30 de ani, maratonist",
-   "plangere": "„La alergare mușchii mei consumă multă glucoză. Cum intră glucoza în celule fără ATP?”",
+   "plangere": "„La ultimul kilometru mi s-au tăiat picioarele. Mi-a trecut după ce am băut o băutură cu zahăr.”",
    "indicii": [],
    "investigatii": [
     {
@@ -970,12 +1050,12 @@
     },
     {
      "unealta": "intrebare",
-     "text": "Îl întrebi ce știe despre glucoză: e o moleculă polară, mare, care nu trece prin bistratul lipidic și intră în celulă conform gradientului de concentrație.",
+     "text": "Afli că glucoza din băutură e o moleculă mare, polară, care nu trece prin lipidele membranei și intră în celule spre locul unde e mai puțină.",
      "util": true
     }
    ],
    "document": null,
-   "enunt": "Ce mecanism de transport descriu datele?",
+   "enunt": "Cum intră glucoza în celulele mușchilor lui Mihai?",
    "variante": {
     "A": "osmoza",
     "B": "transportul activ primar",
@@ -997,8 +1077,13 @@
    "dificultate": 3,
    "format": "muffy_a_gresit",
    "pacient": "Cristina, 45 de ani, asistentă medicală",
-   "plangere": "„Vreau să explic pacienților de ce unele substanțe trec ușor prin membrană.”",
-   "indicii": [],
+   "plangere": "„Un pacient are o boală de rinichi și ureea i-a crescut în sânge. Întreabă cum trece ea dintr-o celulă în alta.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Uree crescută în sânge."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy enumeră: „Prin difuziune simplă trec O2, hormonii steroizi, ureea, glucoza și ionii, liberi, prin bistrat.” Ce substanțe a enumerat Muffy CORECT?",
@@ -1033,13 +1118,15 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am un grafic din experimentul de azi: viteza transportului crește, apoi se oprește la un maxim.”",
-   "indicii": [],
+   "plangere": "„Un pacient cu glicemie foarte mare elimină zahăr în urină. Am făcut un experiment ca să înțeleg de ce rinichiul «nu mai face față».”",
+   "indicii": [
+    {
+     "unealta": "laborator",
+     "text": "Viteza de transport a unei substanțe crește odată cu concentrația, apoi rămâne constantă la un platou. Când se adaugă o moleculă asemănătoare, viteza scade."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "grafic de laborator",
-    "text": "Viteza de transport a unei substanțe crește odată cu concentrația, apoi rămâne constantă la un platou. Când se adaugă o moleculă asemănătoare, viteza scade."
-   },
+   "document": null,
    "enunt": "Ce proprietăți ale transportului mediat de proteine transportoare arată graficul?",
    "afirmatii": {
     "1": "este saturabil (există un transport maxim)",
@@ -1072,11 +1159,15 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Ioana, 35 de ani, profesoară de sport",
-   "plangere": "„Am citit că celulele își «vând» energia ca să mute ioni. Care transporturi costă ATP?”",
+   "plangere": "„Am crampe după ore lungi de sport la căldură. Am citit că unele transporturi din celule costă energie.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Îi explici că transportul pasiv nu cere energie, iar cel activ cere ATP."
+     "text": "Ioana spune că a mâncat puțin în ziua aceea."
+    },
+    {
+     "unealta": "analize",
+     "text": "Ionograma e normală."
     }
    ],
    "investigatii": null,
@@ -1114,8 +1205,13 @@
    "dificultate": 3,
    "format": "pune_in_ordine",
    "pacient": "Radu, 42 de ani, zidar",
-   "plangere": "„Dacă o celulă «înghite» o bacterie, cum face, pas cu pas?”",
-   "indicii": [],
+   "plangere": "„M-am tăiat la mână și rana s-a infectat. Medicul zice că celulele mele «înghit» bacteriile.”",
+   "indicii": [
+    {
+     "unealta": "microscop",
+     "text": "Pe frotiu, membrana unei celule albe înconjoară o bacterie."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Pașii endocitozei: 1 – materialul ajunge în interiorul celulei; 2 – membrana celulară se invaginează în jurul materialului; 3 – se formează o veziculă care închide materialul. Care este ordinea corectă?",
@@ -1140,11 +1236,15 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Mihai, 30 de ani, maratonist",
-   "plangere": "„Transpir mult și am auzit că pierd sodiu și potasiu. Contează pentru celule?”",
+   "plangere": "„Transpir mult la curse și uneori am crampe. Am auzit că pierd sodiu și potasiu.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Ionograma e normală. Îi explici că o pompă din membrană menține concentrațiile ionilor."
+     "text": "Ionograma e normală."
+    },
+    {
+     "unealta": "intrebare",
+     "text": "Mihai spune că bea doar apă simplă la cursele lungi."
     }
    ],
    "investigatii": null,
@@ -1171,13 +1271,15 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am măsurat potențialul unei celule în repaus și nu știu dacă valoarea e normală.”",
-   "indicii": [],
+   "plangere": "„Un pacient are slăbiciune musculară. Am măsurat potențialul unei celule a lui în repaus și nu știu dacă valoarea e normală.”",
+   "indicii": [
+    {
+     "unealta": "laborator",
+     "text": "Celulă nestimulată: interiorul e negativ față de exterior; valoarea e stabilă."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "foaie de înregistrare",
-    "text": "Celulă nestimulată. Potențial măsurat: interiorul negativ față de exterior, valoare stabilă."
-   },
+   "document": null,
    "enunt": "Ce valoare este normală pentru potențialul membranar de repaus?",
    "variante": {
     "A": "între +65 și +85 mV",
@@ -1200,8 +1302,13 @@
    "dificultate": 2,
    "format": "pune_in_ordine",
    "pacient": "Monica",
-   "plangere": "„Îmi imaginez impulsul nervos ca un val, dar nu țin minte ordinea fazelor.”",
-   "indicii": [],
+   "plangere": "„Am lovit cotul de masă și m-a «curentat» până în degete. Medicul zice că am stimulat un nerv.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Cotul nu e umflat; furnicăturile au trecut după câteva secunde."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Fazele potențialului de acțiune: 1 – ies ionii de K+ (repolarizare); 2 – stimulul atinge potențialul prag; 3 – intră ionii de Na+ (depolarizare); 4 – potențialul revine spre valoarea de repaus. Care este ordinea corectă?",
@@ -1226,8 +1333,13 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Luca, 12 ani, jucător de fotbal",
-   "plangere": "„Dacă dau mai tare în minge, mingea zboară mai departe. Dacă stimulezi mai tare un nerv, impulsul e mai mare?”",
-   "indicii": [],
+   "plangere": "„M-am lovit ușor la cot și m-a «curentat» la fel de tare ca atunci când am căzut pe el.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Luca spune că o atingere foarte ușoară nu l-a curentat deloc."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce îi răspunzi, pe baza legii „tot sau nimic”?",
@@ -1252,8 +1364,13 @@
    "dificultate": 3,
    "format": "muffy_a_gresit",
    "pacient": "Luca, 12 ani, jucător de fotbal",
-   "plangere": "„Antrenorul zice că un nerv nu poate trimite impulsuri oricât de repede. De ce?”",
-   "indicii": [],
+   "plangere": "„Am avut amorțeli la picior după ce am stat turcește, iar antrenorul zice că un nerv nu poate trimite impulsuri oricât de repede.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Luca spune că amorțeala a trecut după ce s-a ridicat."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy îi explică: „În perioada refractară absolută nu obții niciun potențial nou, oricât de puternic e stimulul, din cauza inactivării canalelor de Na+. În perioada refractară relativă poți obține un potențial nou cu un stimul mai puternic, iar acesta are amplitudine mai mare decât normal.” Ce îi explici CORECT lui Luca?",
@@ -1288,11 +1405,15 @@
    "dificultate": 3,
    "format": "consultatie_rapida",
    "pacient": "Doamna Elena, 68 de ani, pensionară",
-   "plangere": "„Cum poate o celulă să fie «încărcată electric»? Nu e o baterie!”",
+   "plangere": "„Am palpitații și medicul mi-a făcut o electrocardiogramă. Zice că celulele mele sunt «încărcate electric».”",
    "indicii": [
     {
+     "unealta": "analize",
+     "text": "EKG normal."
+    },
+    {
      "unealta": "intrebare",
-     "text": "Îi explici că sarcinile sunt distribuite inegal de o parte și de alta a membranei."
+     "text": "Doamna Elena nu înțelege cum poate o celulă să fie ca o baterie."
     }
    ],
    "investigatii": null,
@@ -1329,8 +1450,13 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Fratele",
-   "plangere": "„Mușchii mei se strâng, iar glandele fac salivă. Cum se numesc «superputerile» astea ale celulelor?”",
-   "indicii": [],
+   "plangere": "„După ce am mâncat lămâie mi-a lăcrimat gura și am strâns din buze. Medicul zice că celulele mele au «superputeri».”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Fratele a simțit gustul acru, apoi i-a curs salivă și și-a strâns buzele."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Care sunt proprietățile speciale ale celulelor?",
@@ -1364,7 +1490,7 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Doamna Rodica, 50 de ani, croitoreasă",
-   "plangere": "„Am o glandă care trimite ce produce direct în sânge. Cum se numește secreția asta?”",
+   "plangere": "„Am o glandă bolnavă pe gât și medicul zice că produsul ei nu mai ajunge în sânge cum trebuie.”",
    "indicii": [],
    "investigatii": [
     {
@@ -1374,7 +1500,7 @@
     },
     {
      "unealta": "analize",
-     "text": "Hormonul produs de glandă se găsește în sânge, nu într-un canal spre exterior.",
+     "text": "Substanța produsă de glandă se găsește în sânge; glanda nu are niciun canal spre exterior.",
      "util": true
     },
     {
@@ -1406,7 +1532,7 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Domnul Vasile, 58 de ani, șofer de autobuz",
-   "plangere": "„Tușesc de la praf, dar mucusul iese repede din gât.”",
+   "plangere": "„Tușesc de la praf după curse, dar mucusul iese repede din gât.”",
    "indicii": [],
    "investigatii": [
     {
@@ -1416,7 +1542,7 @@
     },
     {
      "unealta": "microscop",
-     "text": "Pe frotiul din trahee se văd celule cilindrice cu cili, care par așezate pe mai multe rânduri, dar toate ating membrana bazală.",
+     "text": "Pe frotiul din trahee se văd celule înalte, cu prelungiri mobile, care par așezate pe mai multe rânduri, dar toate ating membrana bazală.",
      "util": true
     },
     {
@@ -1448,13 +1574,15 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Mama",
-   "plangere": "„M-am zgâriat la mână și am o rană și în gură, de la o coajă de pâine. Ce țesut s-a rupt?”",
-   "indicii": [],
+   "plangere": "„M-am zgâriat la mână cu o sârmă și m-am tăiat și în gură, de la o coajă de pâine. Ambele răni mă ustură.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Pe mână, pielea are un strat superficial cornos; în gură, mucoasa e umedă, fără strat cornos."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "schemă din manual",
-    "text": "Epitelii pluristratificate: pavimentos keratinizat (epiderma), pavimentos nekeratinizat (mucoasa bucală); epiteliu simplu pavimentos (tunica internă a vaselor); epiteliu de tranziție (uroteliul)."
-   },
+   "document": null,
    "enunt": "Alege asocierile corecte țesut – localizare.",
    "afirmatii": {
     "1": "epiteliu pluristratificat pavimentos keratinizat – epiderma",
@@ -1488,8 +1616,13 @@
    "dificultate": 3,
    "format": "muffy_a_gresit",
    "pacient": "Doamna Rodica, 50 de ani, croitoreasă",
-   "plangere": "„Am trimiteri pentru analize la pancreas, tiroidă, hipofiză și ovare. Ce fel de glande sunt?”",
-   "indicii": [],
+   "plangere": "„Am trimiteri pentru analize la pancreas, tiroidă, hipofiză și ovare, pentru că am oboseală și cicluri neregulate.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Medicul a cerut hormonii mai multor glande."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy îi explică: „Pancreasul, testiculul și ovarul sunt glande mixte. Tiroida e endocrină de tip folicular. Adenohipofiza e o glandă mixtă.” Ce i-a spus Muffy CORECT doamnei Rodica?",
@@ -1524,11 +1657,11 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Luca, 12 ani, jucător de fotbal",
-   "plangere": "„M-am răsucit și mă doare genunchiul, în interior, la «pernuța» dintre oase.”",
+   "plangere": "„M-am răsucit la fotbal și mă doare genunchiul în interior, iar uneori se «blochează».”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Durere pe linia articulară, unde se află meniscul."
+     "text": "Durere pe linia articulară, unde se află pernuța dintre femur și tibie."
     }
    ],
    "investigatii": null,
@@ -1555,8 +1688,13 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Sofia, 8 ani",
-   "plangere": "„De ce urechea mea se îndoaie și revine, dar coasta nu?”",
-   "indicii": [],
+   "plangere": "„M-am lovit la ureche și la coastă la joacă. Urechea s-a îndoit și și-a revenit, dar coasta mă doare.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Partea de sus a urechii se îndoaie și revine; durere în față, unde coasta se leagă de stern."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce îi explici CORECT Sofiei despre cartilajele din corpul ei?",
@@ -1591,7 +1729,7 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Bunicul Petre, 75 de ani",
-   "plangere": "„Doctorul a zis că osul meu din capătul femurului e «spongios». E bolnav?”",
+   "plangere": "„Am căzut și doctorul a zis că osul de la capătul femurului e «spongios». M-am speriat, e bolnav?”",
    "indicii": [],
    "investigatii": [
     {
@@ -1601,7 +1739,7 @@
     },
     {
      "unealta": "lupa",
-     "text": "Pe radiografie, capetele femurului au structură trabeculară, iar corpul osului e compact.",
+     "text": "Pe radiografie, capetele femurului au un aspect de burete, cu lame fine, iar corpul osului e dens și omogen.",
      "util": true
     },
     {
@@ -1633,13 +1771,15 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Andrei, 24 de ani, curier",
-   "plangere": "„Am avut o infecție în gât și mi s-au umflat ganglionii. Medicul a desenat ceva despre «scheletul» lor.”",
-   "indicii": [],
+   "plangere": "„Am avut o infecție în gât și mi s-au umflat ganglionii de la gât. Medicul mi-a desenat cum arată pe dinăuntru.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Desenul medicului: ganglion cu o stromă moale, cu rețea fină de fibre și celule. Același tip de țesut se găsește și în splină."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "desenul medicului",
-    "text": "„Ganglion limfatic: stromă de țesut conjunctiv moale, cu rețea fină de fibre și celule. Același tip de țesut se găsește și în splină.”"
-   },
+   "document": null,
    "enunt": "Ce țesut conjunctiv descrie desenul?",
    "variante": {
     "A": "țesut elastic",
@@ -1662,11 +1802,15 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Bianca, 19 ani, balerină",
-   "plangere": "„Simt cum inima îmi bate repede după repetiție, iar mușchii picioarelor tremură.”",
+   "plangere": "„După repetiție simt cum inima îmi bate repede, iar mușchii picioarelor tremură de oboseală.”",
    "indicii": [
     {
      "unealta": "stetoscop",
      "text": "Bătăi cardiace regulate, mai rapide după efort."
+    },
+    {
+     "unealta": "lupa",
+     "text": "Mușchii coapselor sunt încordați."
     }
    ],
    "investigatii": null,
@@ -1703,11 +1847,11 @@
    "dificultate": 1,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am o lamă cu o picătură de sânge. Șeful zice că e tot un țesut. Ce fel?”",
+   "plangere": "„Un pacient are anemie și am o lamă cu o picătură de sânge de-a lui. Șeful zice că sângele e tot un țesut.”",
    "indicii": [
     {
      "unealta": "microscop",
-     "text": "Celule (elemente figurate) într-o substanță intercelulară lichidă."
+     "text": "Celule roșii și albe care plutesc într-un lichid."
     }
    ],
    "investigatii": null,
@@ -1734,7 +1878,7 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„La lucrarea practică am privit la microscop celulele din obraz. Erau turtite și așezate în mai multe straturi.”",
+   "plangere": "„Mă ustură obrazul pe dinăuntru, pentru că mi-l tot mușc. La lucrarea practică am privit celule din obraz la microscop.”",
    "indicii": [
     {
      "unealta": "microscop",
@@ -1765,8 +1909,13 @@
    "dificultate": 3,
    "format": "intrebarea_pacientului",
    "pacient": "Mama",
-   "plangere": "„De ce pielea mea nu se desface în celule când o frec cu prosopul?”",
-   "indicii": [],
+   "plangere": "„Am pielea uscată și crăpată iarna, dar nu se desface în celule când o frec cu prosopul.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Pielea e uscată, dar celulele stratului de suprafață stau strâns lipite între ele."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Cum se numește substanța intercelulară, foarte puțină, care ține lipite celulele epiteliului Mamei?",
@@ -1791,8 +1940,13 @@
    "dificultate": 2,
    "format": "muffy_a_gresit",
    "pacient": "Cristina, 45 de ani, asistentă medicală",
-   "plangere": "„Un pacient m-a întrebat din ce e făcut creierul, la nivel de celule.”",
-   "indicii": [],
+   "plangere": "„Un pacient cu o tumoră pe creier m-a întrebat dacă tumora e din neuroni.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Biopsia arată că tumora pacientului vine din celule care susțin neuronii."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy spune: „Țesutul nervos e format doar din neuroni.” Ce îi răspunde CORECT Cristina pacientului?",
@@ -1817,8 +1971,13 @@
    "dificultate": 2,
    "format": "pune_in_ordine",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Împing o micropipetă din citoplasmă spre centrul nucleului. Prin ce trec?”",
-   "indicii": [],
+   "plangere": "„Un pacient are o boală genetică și trebuie să-i recoltez material din centrul nucleului unei celule, cu o micropipetă.”",
+   "indicii": [
+    {
+     "unealta": "microscop",
+     "text": "În centrul nucleului se vede un corpuscul mai dens."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Componentele nucleului: 1 – nucleolul; 2 – membrana nucleară; 3 – nucleoplasma (carioplasma). Prin ce structuri trece micropipeta Anei, în ordine?",
@@ -1843,8 +2002,13 @@
    "dificultate": 3,
    "format": "pune_in_ordine",
    "pacient": "Cristina, 45 de ani, asistentă medicală",
-   "plangere": "„Am pus o celulă într-o soluție mai concentrată decât ea. Ce se întâmplă, pe rând?”",
-   "indicii": [],
+   "plangere": "„Un pacient deshidratat are celulele «zbârcite» la microscop. Am pus celule sănătoase într-o soluție mai concentrată, ca să înțeleg.”",
+   "indicii": [
+    {
+     "unealta": "microscop",
+     "text": "După câteva minute, celulele sunt mai mici și au marginea încrețită."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Etapele: 1 – celula își micșorează volumul; 2 – apa iese din celulă prin osmoză; 3 – se creează o diferență de concentrație între celulă și soluție. Care este ordinea corectă?",
@@ -1869,7 +2033,7 @@
    "dificultate": 3,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am trei eprubete cu hematii în soluții diferite. Ce o să văd în fiecare?”",
+   "plangere": "„Unui pacient i s-a dat din greșeală o perfuzie greșită. Am pus hematii în trei soluții diferite ca să văd ce se poate întâmpla.”",
    "indicii": [
     {
      "unealta": "microscop",
@@ -1910,7 +2074,7 @@
    "dificultate": 3,
    "format": "alege_investigatia",
    "pacient": "Mihai, 30 de ani, maratonist",
-   "plangere": "„Am citit că glucoza intră în celulele intestinului odată cu sodiul. Cum se cheamă asta?”",
+   "plangere": "„Am avut diaree la cursă și medicul mi-a dat o soluție cu sare și zahăr. Zice că zahărul intră doar «împreună» cu sarea.”",
    "indicii": [],
    "investigatii": [
     {
@@ -1925,12 +2089,12 @@
     },
     {
      "unealta": "intrebare",
-     "text": "Îți amintești că Na+ intră în celulă după gradient, iar energia acestei mișcări „trage” glucoza împreună cu el, cu ajutorul aceleiași proteine.",
+     "text": "Afli că sodiul intră în celula intestinului spre partea unde e mai puțin, iar energia acestei mișcări aduce și glucoza, prin aceeași proteină.",
      "util": true
     }
    ],
    "document": null,
-   "enunt": "Ce tip de transport este acesta?",
+   "enunt": "Ce tip de transport e folosit de soluția lui Mihai?",
    "variante": {
     "A": "transport activ primar (pompă)",
     "B": "transport activ secundar (cotransport)",
@@ -1952,8 +2116,13 @@
    "dificultate": 2,
    "format": "pune_in_ordine",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am stimulat un neuron și am notat valorile pe hârtie, dar le-am amestecat.”",
-   "indicii": [],
+   "plangere": "„Un pacient are amorțeli. Am stimulat un neuron de-al lui și am notat valorile pe hârtie, dar le-am amestecat.”",
+   "indicii": [
+    {
+     "unealta": "laborator",
+     "text": "Înregistrarea durează câteva milisecunde: o creștere bruscă, apoi o revenire."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Valorile notate de Ana: 1 – aproximativ +35 mV; 2 – potențialul de repaus (în jur de –70 mV); 3 – potențialul prag; 4 – din nou aproape de valoarea de repaus. În ce ordine le-a înregistrat Ana?",
@@ -1978,7 +2147,7 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Trebuie să notez unde sunt mai mulți ioni de sodiu și de potasiu într-o celulă în repaus.”",
+   "plangere": "„Un pacient are crampe și ionii din sânge i-au ieșit modificați. Trebuie să notez cum sunt, normal, sodiul și potasiul într-o celulă în repaus.”",
    "indicii": [
     {
      "unealta": "analize",
@@ -2018,7 +2187,7 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Bunicul Petre, 75 de ani",
-   "plangere": "„Mă interesează cum se curăță plămânii de praf. Am fumat o viață.”",
+   "plangere": "„Am fumat o viață și tușesc dimineața. M-am lăsat acum 5 ani și tusea a scăzut.”",
    "indicii": [],
    "investigatii": [
     {
