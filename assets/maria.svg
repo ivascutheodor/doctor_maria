@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="170 120 440 800" font-family="Nunito, 'Trebuchet MS', 'DejaVu Sans', sans-serif">
+  <!-- Dr. Maria: character concept, same cute style as Muffy.
+       Long wavy dark-brown hair with lighter ends, brown eyes, warm skin,
+       soft smile, gold coin pendant, white doctor's coat. -->
+  <defs>
+    <radialGradient id="bg" cx="40%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#fff8ef"/><stop offset="1" stop-color="#f3e6d8"/>
+    </radialGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e261c"/><stop offset="0.5" stop-color="#53321f"/><stop offset="1" stop-color="#a8744a"/>
+    </linearGradient>
+    <linearGradient id="hairFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a2d20"/><stop offset="0.55" stop-color="#5e3a25"/><stop offset="1" stop-color="#b3804f"/>
+    </linearGradient>
+    <radialGradient id="iris" cx="50%" cy="60%" r="60%">
+      <stop offset="0" stop-color="#8a5a34"/><stop offset="0.6" stop-color="#4f2f1c"/><stop offset="1" stop-color="#2a1810"/>
+    </radialGradient>
+    <linearGradient id="coat" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="0.7" stop-color="#f6f6f8"/><stop offset="1" stop-color="#e2e4ea"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7d7bf"/><stop offset="1" stop-color="#f0c6a8"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <ellipse cx="390" cy="896" rx="170" ry="22" fill="#6b5a6e" opacity="0.25" filter="url(#soft)"/>
+
+  <!-- HAIR, back layer: long, wavy, lighter at the ends (ombré like in the photos) -->
+  <path d="M390,158 C262,158 216,240 222,340 C226,430 192,500 200,580 C206,640 238,676 276,668 C296,690 330,680 340,660 L440,660 C450,680 484,690 504,668 C542,676 574,640 580,580 C588,500 554,430 558,340 C564,240 518,158 390,158 Z"
+        fill="url(#hair)" stroke="#2f1c14" stroke-width="4"/>
+  <g stroke="#c89566" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.55">
+    <path d="M232,470 q-14,40 4,80 q14,30 -2,70"/><path d="M548,470 q14,40 -4,80 q-14,30 2,70"/>
+  </g>
+
+  <!-- LEGS and shoes -->
+  <rect x="342" y="800" width="40" height="80" rx="14" fill="#4b5675"/>
+  <rect x="398" y="800" width="40" height="80" rx="14" fill="#435070"/>
+  <path d="M326,882 C326,864 342,860 362,862 C378,862 386,870 386,884 Z" fill="#ffffff" stroke="#5f5f6b" stroke-width="4"/>
+  <path d="M394,884 C394,870 402,862 418,862 C438,860 454,864 454,882 Z" fill="#ffffff" stroke="#5f5f6b" stroke-width="4"/>
+  <path d="M332,880 h50 M398,880 h50" stroke="#ee9fac" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- NECK -->
+  <rect x="366" y="410" width="48" height="70" rx="18" fill="#ebbd9f"/>
+
+  <!-- WHITE DOCTOR'S COAT -->
+  <path d="M312,468 C276,478 262,510 258,556 L238,816 C300,838 480,838 542,816 L522,556 C518,510 504,478 468,468 L428,462 L390,548 L352,462 Z"
+        fill="url(#coat)" stroke="#5f5f6b" stroke-width="4" stroke-linejoin="round"/>
+  <!-- the soft yellow sweater under the coat (from the photo) -->
+  <path d="M352,462 L390,548 L428,462 C414,476 366,476 352,462 Z" fill="#f4e8a8"/>
+  <path d="M366,470 Q390,486 414,470" stroke="#e3d38c" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- gold coin pendant -->
+  <path d="M372,474 L390,512 L408,474" stroke="#d9ae4a" stroke-width="2" fill="none"/>
+  <circle cx="390" cy="518" r="10" fill="#f0c95c" stroke="#c99a35" stroke-width="2.5"/>
+  <circle cx="390" cy="518" r="5" fill="none" stroke="#c99a35" stroke-width="1.5"/>
+  <!-- lapels -->
+  <path d="M352,462 L390,548 L358,540 L332,486 Z" fill="#eef0f4" stroke="#5f5f6b" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M428,462 L390,548 L422,540 L448,486 Z" fill="#e6e8ee" stroke="#5f5f6b" stroke-width="3" stroke-linejoin="round"/>
+  <!-- placket and buttons -->
+  <path d="M390,548 L390,830" stroke="#cfd2da" stroke-width="3"/>
+  <circle cx="400" cy="600" r="5" fill="#cfd2da"/><circle cx="400" cy="660" r="5" fill="#cfd2da"/><circle cx="400" cy="720" r="5" fill="#cfd2da"/>
+  <!-- pockets -->
+  <path d="M262,740 h58 v40 q-29,10 -58,0 Z" fill="none" stroke="#cfd2da" stroke-width="3"/>
+  <path d="M460,740 h58 v40 q-29,10 -58,0 Z" fill="none" stroke="#cfd2da" stroke-width="3"/>
+  <!-- name badge -->
+  <rect x="466" y="728" width="58" height="24" rx="6" fill="#8fd0c0" stroke="#5f9e90" stroke-width="2"/>
+  <text x="495" y="745" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">Dr. Maria</text>
+
+  <!-- STETHOSCOPE (rose, so it doesn't look like Muffy's blue one) -->
+  <path d="M352,470 C338,520 340,580 350,628" stroke="#e07d8e" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M428,470 C442,516 440,560 430,600" stroke="#e07d8e" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <circle cx="428" cy="612" r="15" fill="#dfe3ea" stroke="#8a93a0" stroke-width="4"/>
+  <circle cx="424" cy="607" r="3.5" fill="#ffffff"/>
+
+  <!-- ARMS (white sleeves) -->
+  <path d="M300,486 C276,540 284,620 318,684" stroke="#5f5f6b" stroke-width="58" fill="none" stroke-linecap="round"/>
+  <path d="M300,486 C276,540 284,620 318,684" stroke="#f7f7f9" stroke-width="50" fill="none" stroke-linecap="round"/>
+  <path d="M480,486 C504,540 496,620 462,684" stroke="#5f5f6b" stroke-width="58" fill="none" stroke-linecap="round"/>
+  <path d="M480,486 C504,540 496,620 462,684" stroke="#e8eaef" stroke-width="50" fill="none" stroke-linecap="round"/>
+
+  <!-- HAIR, front strands falling over the shoulders -->
+  <path d="M276,300 C252,380 262,470 252,556 C246,604 262,636 284,646 C296,600 306,520 302,440 C298,380 304,334 316,296 Z" fill="url(#hairFront)" stroke="#2f1c14" stroke-width="3"/>
+  <path d="M504,300 C528,380 518,470 528,556 C534,604 518,636 496,646 C484,600 474,520 478,440 C482,380 476,334 464,296 Z" fill="url(#hairFront)" stroke="#2f1c14" stroke-width="3"/>
+
+  <!-- CLIPBOARD held with both hands -->
+  <g transform="rotate(-5 390 700)">
+    <rect x="322" y="612" width="136" height="168" rx="12" fill="#8fd0c0" stroke="#4f8e80" stroke-width="4"/>
+    <rect x="336" y="632" width="108" height="136" rx="4" fill="#ffffff"/>
+    <rect x="364" y="602" width="52" height="22" rx="6" fill="#c9ced6" stroke="#8a93a0" stroke-width="3"/>
+    <path d="M390,700 C366,684 370,660 384,664 C388,665 390,670 390,672 C390,670 392,665 396,664 C410,660 414,684 390,700 Z" fill="#e06b75"/>
+    <path d="M350,716 h80 M350,732 h64 M350,748 h72" stroke="#c8c3cf" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- hands -->
+  <ellipse cx="324" cy="694" rx="20" ry="18" fill="url(#skin)" stroke="#c99a80" stroke-width="3"/>
+  <ellipse cx="458" cy="684" rx="20" ry="18" fill="url(#skin)" stroke="#c99a80" stroke-width="3"/>
+
+  <!-- HEAD -->
+  <path d="M272,300 C272,214 326,192 390,192 C454,192 508,214 508,300 C508,374 460,428 390,430 C320,428 272,374 272,300 Z" fill="url(#skin)" stroke="#c99a80" stroke-width="4"/>
+  <!-- eyebrows: thick and dark, like hers -->
+  <path d="M316,280 Q342,264 370,276" stroke="#3a2418" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <path d="M410,276 Q438,264 464,280" stroke="#3a2418" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <!-- eyes: big brown, sparkly -->
+  <ellipse cx="344" cy="320" rx="21" ry="27" fill="url(#iris)"/>
+  <ellipse cx="436" cy="320" rx="21" ry="27" fill="url(#iris)"/>
+  <circle cx="336" cy="309" r="7.5" fill="#ffffff"/><circle cx="352" cy="332" r="3.5" fill="#ffffff"/>
+  <circle cx="428" cy="309" r="7.5" fill="#ffffff"/><circle cx="444" cy="332" r="3.5" fill="#ffffff"/>
+  <path d="M318,304 Q344,284 370,302" stroke="#2a1810" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M410,302 Q436,284 462,304" stroke="#2a1810" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M320,304 l-8,-6 M460,304 l8,-6" stroke="#2a1810" stroke-width="4" stroke-linecap="round"/>
+  <!-- nose, blush, soft smile -->
+  <path d="M384,354 q6,7 12,0" stroke="#cf9378" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="312" cy="362" rx="22" ry="11" fill="#f2a3b2" opacity="0.45"/>
+  <ellipse cx="468" cy="362" rx="22" ry="11" fill="#f2a3b2" opacity="0.45"/>
+  <path d="M368,380 Q390,398 412,380 Q390,390 368,380 Z" fill="#d9707f" stroke="#b8566a" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- HAIR, top: side part with a soft swoop over the forehead -->
+  <path d="M268,310 C262,212 318,166 392,166 C466,166 520,212 512,310 C500,256 466,222 414,214 C408,236 384,250 356,258 C322,268 288,282 268,310 Z"
+        fill="url(#hairFront)" stroke="#2f1c14" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M380,180 C350,190 320,212 300,250" stroke="#7a4e32" stroke-width="3" fill="none" opacity="0.7"/>
+  <!-- Christmas touch: a little red bow clip -->
+  <g transform="translate(470,236) rotate(20)">
+    <path d="M0,0 L-18,-11 L-18,11 Z M0,0 L18,-11 L18,11 Z" fill="#d9535f" stroke="#a83a46" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="5" fill="#f6c859"/>
+  </g>
+</svg>
