@@ -765,8 +765,8 @@ Ce afirmații despre piesa Anei sunt corecte?
 
 ? S 2 p29 Q
 @ Fratele
-» „Bunicul meu a avut un accident vascular în spatele capului și acum se clatină, obosește repede și are mușchii moi.”
-! lupa | Bunicul stă greu în picioare; mușchii sunt flasci.
+» „Vecinul nostru a avut un accident vascular în spatele capului și acum se clatină, obosește repede și are mușchii moi.”
+! intrebare | Fratele spune că vecinul stă greu în picioare și are mușchii moi.
 Ce simptome apar când lipsește funcția cerebelului?
 + astenie, astazie și atonie
 - paralizie definitivă a tuturor mușchilor

@@ -499,9 +499,9 @@ Muffy spune: „Amidonul din pâine începe să fie digerat în gură. Proteinel
 ## Absorbția intestinală
 ? K 2 p80 Q
 @ Fratele
-» „Bunicului i-au scos o bucată lungă de intestin subțire. Acum slăbește, deși mănâncă mult.”
-! intrebare | Fratele spune că stomacul bunicului e întreg, doar intestinul e mai scurt.
-! analize | Bunicul are lipsă de mai mulți nutrienți în sânge.
+» „Unui vecin i-au scos o bucată lungă de intestin subțire. Acum slăbește, deși mănâncă mult.”
+! intrebare | Fratele spune că stomacul vecinului e întreg, doar intestinul e mai scurt.
+! analize | Vecinul are lipsă de mai mulți nutrienți în sânge.
 De ce contează atât de mult intestinul subțire pentru absorbție?
 + suprafața foarte mare de contact a mucoasei
 + peretele foarte subțire pe care îl străbat moleculele
