@@ -12,6 +12,7 @@ import { portret } from "./pacienti.js";
 import { el, $, asteapta, ICOANE, actualizeazaContoare } from "./ui.js";
 import { alege } from "./aleator.js";
 import { initLaborator, deschideLaborator, probeAsteapta, probaDinCapitol } from "./laborator.js";
+import { ascunde, IESIRE_BULA } from "./miscare.js";
 
 const joc = $("#joc");
 let bulaTimer = null;
@@ -23,7 +24,7 @@ function spune(text, ms = 4200) {
   nou.append(el("p", {}, text));
   b.replaceWith(nou);
   clearTimeout(bulaTimer);
-  if (ms) bulaTimer = setTimeout(() => (nou.hidden = true), ms);
+  if (ms) bulaTimer = setTimeout(() => ascunde(nou, IESIRE_BULA), ms);
 }
 
 // ---------- the round buttons on the edges ----------
@@ -58,7 +59,9 @@ function actualizeazaInsigna() {
   for (const [id, n] of [["#b-sala", s().zi?.coada.length || 0], ["#b-laborator", probeAsteapta()]]) {
     const btn = $(id);
     if (!btn) continue;
-    btn.querySelector(".insigna")?.remove();
+    const veche = btn.querySelector(".insigna");
+    if (veche?.textContent === String(n)) continue;   // unchanged: don't replay its pop
+    veche?.remove();
     if (n) btn.append(el("span", { class: "insigna" }, n));
   }
 }
@@ -66,14 +69,27 @@ function actualizeazaInsigna() {
 // ---------- panels ----------
 function panou(titlu, sub, ...continut) {
   const p = $("#panou");
+  // already open (e.g. "call one more patient"): swap the content, don't replay the opening
+  p.classList.toggle("deja", !p.hidden);
   p.replaceChildren(el("div", { class: "foaie" },
     el("button", { class: "inchide", "aria-label": "Închide", onclick: inchidePanou }, "×"),
     el("h2", {}, titlu),
     sub && el("p", { class: "sub" }, sub),
     ...continut));
+  // each card/book gets its place in line (--i), so CSS can make them arrive one by one
+  p.querySelectorAll(".pacienti, .carti").forEach((lista) =>
+    [...lista.children].forEach((c, i) => c.style.setProperty("--i", i)));
   p.hidden = false;
 }
-function inchidePanou() { $("#panou").hidden = true; }
+function inchidePanou() {
+  const p = $("#panou");
+  if (p.hidden) return;
+  // the sheet sinks while the veil fades: two animations started in the same frame
+  const foaie = p.querySelector(".foaie");
+  foaie?.animate([{ transform: "none", opacity: 1 }, { transform: "translateY(2rem) scale(0.97)", opacity: 0 }],
+    { duration: 200, easing: "cubic-bezier(.4, 0, 1, 1)", fill: "forwards" });
+  ascunde(p, [{ opacity: 1 }, { opacity: 0 }], 220);
+}
 $("#panou").addEventListener("click", (e) => { if (e.target.id === "panou") inchidePanou(); });
 
 function incepeVizita(item) {
@@ -180,7 +196,7 @@ async function porneste() {
 }
 
 async function trezeste() {
-  $("#indemn").hidden = true;
+  ascunde($("#indemn"), [{ opacity: 1 }, { opacity: 0 }], 300);
   joc.classList.remove("noapte");
   joc.classList.add("zi");
   await asteapta(1000);

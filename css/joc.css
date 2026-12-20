@@ -82,7 +82,15 @@ button { font: inherit; color: inherit; touch-action: manipulation; cursor: poin
   height: min(100%, calc((100vw - 2 * 7.5rem) * 945 / 1200));
   aspect-ratio: 1200 / 945;
   transform: translate(-50%, -50%);
+  transition: transform 0.6s cubic-bezier(.25, .8, .3, 1), opacity 0.6s ease;
 }
+/* waking up: the room was "zoomed in" a little at night and settles back.
+   Only transform changes, so the GPU just rescales a picture it already has.
+   "backwards" means the animation holds its first frame before it starts and lets
+   go when it ends, so it never fights the lab's transition afterwards. */
+.noapte #scena { transform: translate(-50%, -50%) scale(1.06); }
+.zi #scena { animation: trezire 2.2s cubic-bezier(.3, .7, .3, 1) backwards; }
+@keyframes trezire { from { transform: translate(-50%, -50%) scale(1.06); } }
 .strat { position: absolute; inset: 0; width: 100%; height: 100%; }
 #camera svg { width: 100%; height: 100%; display: block; }
 
@@ -134,8 +142,14 @@ button { font: inherit; color: inherit; touch-action: manipulation; cursor: poin
   80%  { transform: translate(-50%, 4%) scale(1.04, 0.94); }
   100% { transform: translate(-50%, 0) scale(1); opacity: 1; }
 }
-.zi #muffy.asezata { animation: none; cursor: pointer; }
-.zi #muffy.asezata.miau { animation: miau 0.5s ease; }
+/* Standing still, the characters "breathe": a slow, tiny stretch, so the picture
+   never looks frozen. This animates the separate "scale" property, not "transform",
+   so it adds on top of the hops and squashes (which use transform) instead of
+   replacing them. Each character breathes at its own pace, so they never move in sync. */
+@keyframes respira-corp { 50% { scale: 1.012 1.025; } }
+.zi #muffy.asezata { animation: respira-corp 3.2s ease-in-out infinite; cursor: pointer; }
+.zi #muffy.asezata.miau { animation: miau 0.5s ease, respira-corp 3.2s ease-in-out infinite; }
+.zi #maria { transform-origin: 50% 100%; animation: respira-corp 4.1s ease-in-out -1.3s infinite; }
 @keyframes miau {
   30% { transform: translateX(-50%) scale(1.06, 0.92); }
   60% { transform: translateX(-50%) translateY(-6%) scale(0.97, 1.05); }
@@ -170,16 +184,25 @@ button { font: inherit; color: inherit; touch-action: manipulation; cursor: poin
   transform: translateX(-50%);
   margin: 0; padding: 0.6rem 1.2rem; border-radius: 2rem;
   background: rgba(255, 255, 255, 0.14); color: #e8ecff; font-weight: 700;
-  animation: respira 2.4s ease-in-out infinite;
+  /* two animations at once: rise in once, then "breathe" forever */
+  animation: urca-centrat 0.7s cubic-bezier(.2, .8, .3, 1) both, respira 2.4s ease-in-out 0.7s infinite;
 }
 @keyframes respira { 50% { opacity: 0.45; } }
+/* elements centred with translateX(-50%) must keep it in every keyframe,
+   otherwise they jump sideways while animating */
+@keyframes urca-centrat {
+  from { transform: translate(-50%, 1.5rem); opacity: 0; }
+  to { transform: translate(-50%, 0); opacity: 1; }
+}
 
 /* ---------- counters ---------- */
 #contoare {
   position: absolute; z-index: 30;
   top: calc(0.7rem + var(--sus)); right: calc(1rem + var(--dr));
   display: flex; gap: 0.6rem;
+  animation: coboara 0.6s cubic-bezier(.2, .8, .3, 1) both;
 }
+@keyframes coboara { from { transform: translateY(-150%); opacity: 0; } }
 .contor {
   display: flex; align-items: center; gap: 0.4rem;
   background: rgba(255, 253, 248, 0.94);
@@ -188,8 +211,11 @@ button { font: inherit; color: inherit; touch-action: manipulation; cursor: poin
   font-weight: 900; font-size: 1.15rem; font-variant-numeric: tabular-nums;
 }
 .contor svg { width: 1.9rem; height: 1.9rem; }
-.contor.creste { animation: creste 0.6s ease; }
-@keyframes creste { 40% { transform: scale(1.18); } }
+.contor.creste { animation: creste 0.6s cubic-bezier(.3, 1.4, .5, 1); }
+.contor.creste svg { animation: rasuceste 0.6s ease-out; }
+@keyframes creste { 35% { transform: scale(1.18); } }
+/* the coin turns once on its vertical axis when money lands */
+@keyframes rasuceste { from { transform: rotateY(0); } to { transform: rotateY(360deg); } }
 
 /* ---------- round edge buttons ---------- */
 .butoane {
@@ -212,10 +238,12 @@ button { font: inherit; color: inherit; touch-action: manipulation; cursor: poin
   background: radial-gradient(circle at 35% 30%, #ffffff, #f4ede2);
   border: 0.22rem solid var(--menta);
   box-shadow: var(--umbra), inset 0 -4px 0 rgba(0, 0, 0, 0.06);
-  transition: transform 0.12s ease;
+  /* let go: spring back with a tiny overshoot */
+  transition: transform 0.35s cubic-bezier(.3, 1.6, .5, 1);
 }
 .buton-rotund svg { width: 62%; height: 62%; }
-.buton-rotund:active .cerc { transform: scale(0.9); }
+/* press: shrink at once (a fast transition), so the finger feels the tap */
+.buton-rotund:active .cerc { transform: scale(0.88); transition-duration: 0.08s; }
 .buton-rotund.inchis .cerc { border-color: #c9c3d6; filter: saturate(0.6); }
 .buton-rotund .lacat {
   position: absolute; top: 3.3rem; right: 1.1rem;
@@ -229,6 +257,7 @@ button { font: inherit; color: inherit; touch-action: manipulation; cursor: poin
   background: #ee6f86; color: #fff; font-size: 0.95rem; font-weight: 900;
   display: grid; place-items: center; padding: 0 0.35rem;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  animation: apare 0.4s cubic-bezier(.3, 1.6, .5, 1) both;
 }
 @keyframes intra { from { transform: scale(0.3); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 
@@ -237,10 +266,14 @@ button { font: inherit; color: inherit; touch-action: manipulation; cursor: poin
   position: absolute; inset: 0; z-index: 20;
   display: grid; place-items: center;
   padding: calc(4.2rem + var(--sus)) 1rem calc(1rem + var(--jos));
-  background: rgba(20, 24, 56, 0.35);
-  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  /* a plain see-through veil. (A blur behind the panel looked nice, but blurring the
+     whole screen every frame of the fade is the most expensive thing a browser can do.) */
+  background: rgba(20, 24, 56, 0.5);
   animation: estompare 0.25s ease both;
 }
+/* the panel was already open and only its content changed: no new fade */
+.panou.deja { animation: none; }
+.panou.deja .foaie { animation: none; }
 @keyframes estompare { from { opacity: 0; } }
 .foaie {
   position: relative;
@@ -250,8 +283,12 @@ button { font: inherit; color: inherit; touch-action: manipulation; cursor: poin
   border-radius: 1.6rem;
   padding: 1.4rem 1.8rem 1.8rem;
   box-shadow: 0 20px 60px rgba(10, 12, 40, 0.45);
-  animation: apare 0.35s cubic-bezier(.3, 1.3, .5, 1) both;
+  animation: ridica 0.42s cubic-bezier(.2, .9, .3, 1.05) both;
 }
+@keyframes ridica { from { transform: translateY(3rem) scale(0.96); opacity: 0; } }
+/* cards and books arrive one after another ("stagger"): each waits a little longer */
+.pacienti > *, .carti > * { animation: ridica 0.4s cubic-bezier(.2, .9, .3, 1) both; animation-delay: calc(0.12s + var(--i, 0) * 0.045s); }
+.foaie > :not(.inchide, h2, .sub) { animation: estompare 0.3s ease both; }
 .foaie h2 { margin: 0 0 0.2rem; font-size: 1.7rem; font-weight: 900; color: #4a7f74; }
 .foaie .sub { margin: 0 0 1.2rem; color: var(--text-slab); font-weight: 600; }
 .inchide {
@@ -259,16 +296,17 @@ button { font: inherit; color: inherit; touch-action: manipulation; cursor: poin
   width: 2.8rem; height: 2.8rem; border-radius: 50%; border: 0;
   background: #efe6da; font-size: 1.4rem; font-weight: 900;
 }
-.inchide:active { transform: scale(0.92); }
+.inchide { transition: transform 0.3s cubic-bezier(.3, 1.6, .5, 1); }
+.inchide:active { transform: scale(0.85) rotate(-10deg); transition-duration: 0.08s; }
 
 .pacienti { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; }
 .card-pacient {
   display: flex; align-items: center; gap: 0.9rem; text-align: left;
   background: var(--hartie); border: 0.18rem solid #f0e5d6; border-radius: 1.2rem;
   padding: 0.8rem; box-shadow: 0 3px 0 #efe3d2;
-  transition: transform 0.12s ease;
+  transition: transform 0.3s cubic-bezier(.3, 1.5, .5, 1);
 }
-.card-pacient:active { transform: scale(0.97); }
+.card-pacient:active { transform: scale(0.96); transition-duration: 0.08s; }
 .card-pacient .poza { width: 4.6rem; height: 5rem; flex: none; }
 .card-pacient b { display: block; font-size: 1.15rem; }
 .card-pacient small { color: var(--text-slab); font-weight: 600; }
@@ -287,9 +325,10 @@ button { font: inherit; color: inherit; touch-action: manipulation; cursor: poin
   font-weight: 800; font-size: 1.05rem;
   background: var(--menta-inchis); color: #fff;
   box-shadow: 0 4px 0 #377a6c;
-  transition: transform 0.1s ease, box-shadow 0.1s ease;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, opacity 0.25s ease;
 }
 .buton:active { transform: translateY(3px); box-shadow: 0 1px 0 #377a6c; }
+.buton.secundar:active { box-shadow: 0 1px 0 #dccfbe; }
 .buton.secundar { background: #efe6da; color: var(--text); box-shadow: 0 4px 0 #dccfbe; }
 .buton:disabled { opacity: 0.45; }
 
@@ -306,7 +345,13 @@ button { font: inherit; color: inherit; touch-action: manipulation; cursor: poin
 .carte small { color: var(--text-slab); font-weight: 600; }
 .carte .scor { font-size: 1.5rem; font-weight: 900; color: #4a7f74; text-align: right; font-variant-numeric: tabular-nums; }
 .bara { height: 0.45rem; border-radius: 1rem; background: #f0e6d8; margin-top: 0.4rem; overflow: hidden; }
-.bara i { display: block; height: 100%; background: var(--culoare, var(--menta)); border-radius: 1rem; }
+.bara i {
+  display: block; height: 100%; background: var(--culoare, var(--menta)); border-radius: 1rem;
+  /* the bar fills from the left when the journal opens: scaleX, not width, so no relayout */
+  transform-origin: 0 50%;
+  animation: umple 0.9s cubic-bezier(.2, .8, .3, 1) both; animation-delay: calc(0.3s + var(--i, 0) * 0.045s);
+}
+@keyframes umple { from { transform: scaleX(0); } }
 .carte .buton { grid-column: 2 / 4; padding: 0.5rem 0.9rem; font-size: 0.9rem; justify-self: start; }
 
 /* ---------- the patient visit ---------- */
@@ -321,6 +366,24 @@ button { font: inherit; color: inherit; touch-action: manipulation; cursor: poin
   gap: 0 1.4rem;
   padding: calc(0.8rem + var(--sus)) calc(1.2rem + var(--dr)) calc(0.8rem + var(--jos)) calc(1.2rem + var(--st));
   animation: estompare 0.3s ease both;
+}
+/* opening a visit: the background fades, then the patient's side slides in from the
+   left and the chart from the right, a moment apart, like the room assembling itself */
+.vizita > header { animation: estompare 0.3s ease 0.1s both; }
+.vizita > .stanga { animation: din-stanga 0.5s cubic-bezier(.2, .8, .3, 1) 0.05s both; }
+.vizita > .fisa { animation: din-dreapta 0.5s cubic-bezier(.2, .8, .3, 1) 0.12s both; }
+/* "next patient": the screen stays, only the people and the chart change */
+.vizita.urmator { animation: none; }
+@keyframes din-stanga { from { transform: translateX(-2.5rem); opacity: 0; } }
+@keyframes din-dreapta { from { transform: translateX(2.5rem); opacity: 0; } }
+/* the patient walks in: slides over with a little bob, two steps */
+.vizita .stanga .poza { animation: intra-pacient 0.75s cubic-bezier(.25, .8, .35, 1) 0.1s both; }
+@keyframes intra-pacient {
+  0% { transform: translateX(-60%); opacity: 0; }
+  30% { transform: translateX(-35%) translateY(-4%); opacity: 1; }
+  55% { transform: translateX(-15%) translateY(0); }
+  78% { transform: translateX(-4%) translateY(-2.5%); }
+  100% { transform: none; }
 }
 .vizita header { grid-column: 1 / 3; display: flex; align-items: center; gap: 0.8rem; margin-bottom: 0.6rem; padding-right: 15rem; }
 .vizita header .buton { padding: 0.55rem 1rem; font-size: 0.95rem; }
@@ -351,25 +414,31 @@ button { font: inherit; color: inherit; touch-action: manipulation; cursor: poin
   scroll-behavior: smooth;
 }
 .fisa h3 { margin: 0 0 0.6rem; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-slab); }
-.fisa section { padding-bottom: 1.1rem; margin-bottom: 1.1rem; border-bottom: 2px dashed #efe4d4; animation: apare 0.3s ease both; }
+.fisa section { padding-bottom: 1.1rem; margin-bottom: 1.1rem; border-bottom: 2px dashed #efe4d4; animation: coboara-putin 0.45s cubic-bezier(.2, .8, .3, 1) both; }
 .fisa section:last-child { border-bottom: 0; }
 .unelte { display: flex; flex-wrap: wrap; gap: 0.7rem; }
 .unealta {
   display: flex; align-items: center; gap: 0.6rem;
   border: 0.16rem solid #dfeee9; background: #f3faf7; border-radius: 1rem;
   padding: 0.55rem 1rem 0.55rem 0.6rem; font-weight: 800; text-align: left;
-  transition: transform 0.1s ease;
+  transition: transform 0.3s cubic-bezier(.3, 1.5, .5, 1), opacity 0.4s ease;
 }
-.unealta:active { transform: scale(0.96); }
+.unealta:active { transform: scale(0.94); transition-duration: 0.08s; }
 .unealta svg { width: 2.2rem; height: 2.2rem; flex: none; }
 .unealta.folosita { opacity: 0.55; }
+/* the tool "does its job": the icon wiggles once when it is used */
+.unealta.folosita svg, .unealta.neutila svg { animation: foloseste 0.5s ease; }
+@keyframes foloseste { 25% { transform: rotate(-14deg) scale(1.15); } 60% { transform: rotate(8deg); } }
 .unealta.neutila { opacity: 0.5; border-color: #eee3d6; background: #faf5ee; }
 .indiciu {
   display: flex; gap: 0.7rem; align-items: flex-start;
   margin-top: 0.7rem; padding: 0.7rem 0.9rem; border-radius: 0.9rem;
   background: #f1f8f5; font-weight: 600; line-height: 1.4;
-  animation: apare 0.3s ease both;
+  /* the finding slides down out of the tool row */
+  animation: coboara-putin 0.4s cubic-bezier(.2, .8, .3, 1) both;
+  transform-origin: 50% 0;
 }
+@keyframes coboara-putin { from { transform: translateY(-0.8rem) scale(0.97); opacity: 0; } }
 .indiciu svg { width: 1.8rem; height: 1.8rem; flex: none; }
 .indiciu.neutil { background: #faf5ee; color: var(--text-slab); }
 .document {
@@ -398,9 +467,18 @@ button { font: inherit; color: inherit; touch-action: manipulation; cursor: poin
   border: 0.18rem solid #efe5d8; background: #fff; border-radius: 1rem;
   padding: 0.65rem 0.9rem; font-weight: 700; font-size: 1.02rem; line-height: 1.35;
   min-height: 3.4rem;
-  transition: transform 0.1s ease, border-color 0.15s ease, background 0.15s ease;
+  transition: transform 0.25s cubic-bezier(.3, 1.5, .5, 1), border-color 0.2s ease, background-color 0.2s ease, color 0.3s ease;
 }
-.varianta:active { transform: scale(0.985); }
+.varianta:active { transform: scale(0.975); transition-duration: 0.08s; }
+.varianta .litera { transition: background-color 0.2s ease, color 0.2s ease; }
+/* picking an answer: its letter pops */
+.varianta.aleasa .litera { animation: apasa 0.35s cubic-bezier(.3, 1.6, .5, 1); }
+@keyframes apasa { 40% { transform: scale(1.25); } }
+/* the right answer glows once and its letter turns into a tick */
+.varianta.corecta { animation: bine 0.7s cubic-bezier(.3, 1.4, .5, 1); }
+@keyframes bine { 30% { transform: scale(1.03); } }
+.varianta.corecta .litera { font-size: 0; }
+.varianta.corecta .litera::after { content: "✓"; font-size: 1.1rem; animation: apare 0.4s cubic-bezier(.3, 1.6, .5, 1) both; }
 .varianta .litera {
   flex: none; width: 2rem; height: 2rem; border-radius: 50%;
   display: grid; place-items: center; font-weight: 900;
@@ -414,6 +492,21 @@ button { font: inherit; color: inherit; touch-action: manipulation; cursor: poin
 .varianta.corecta .litera { background: #6cbf8f; color: #fff; }
 .varianta:disabled { cursor: default; }
 .actiuni { display: flex; gap: 0.8rem; flex-wrap: wrap; margin-top: 1rem; }
+/* Muffy in the visit reacts: a happy hop for a right answer, a thoughtful tilt for a wrong one */
+.asistenta img { transform-origin: 50% 100%; animation: respira-corp 3.2s ease-in-out infinite; }
+.vizita .stanga .poza svg { transform-origin: 50% 100%; animation: respira-corp 3.7s ease-in-out 0.9s infinite; }
+.asistenta img.hop { animation: hop 0.7s cubic-bezier(.3, .7, .4, 1), respira-corp 3.2s ease-in-out infinite; }
+.asistenta img.hmm { animation: hmm 0.9s ease-in-out, respira-corp 3.2s ease-in-out infinite; }
+@keyframes hop {
+  20% { transform: scale(1.08, 0.9); }
+  50% { transform: translateY(-22%) scale(0.95, 1.06); }
+  80% { transform: translateY(0) scale(1.05, 0.95); }
+}
+@keyframes hmm { 30%, 70% { transform: rotate(-8deg); } }
+.confetti {
+  position: absolute; z-index: 41; width: 0.7rem; height: 1rem; border-radius: 0.2rem;
+  pointer-events: none; will-change: transform, opacity;
+}
 .explicatie {
   background: #fff6e6; border-radius: 1rem; padding: 0.9rem 1.1rem; line-height: 1.45; font-weight: 600;
 }
@@ -422,20 +515,33 @@ button { font: inherit; color: inherit; touch-action: manipulation; cursor: poin
   position: absolute; z-index: 40; pointer-events: none;
   font-size: 1.8rem; font-weight: 900; color: #c9901c;
   text-shadow: 0 2px 0 #fff, 0 0 12px #fff;
-  animation: zboara 1.3s cubic-bezier(.4, 0, .6, 1) forwards;
+  animation: eticheta-castig 1.2s cubic-bezier(.2, .8, .3, 1) both;
+  will-change: transform, opacity;   /* tells the browser early: give this its own GPU layer */
 }
-@keyframes zboara {
-  0% { transform: translate(0, 0) scale(0.6); opacity: 0; }
-  20% { transform: translate(0, -20px) scale(1.2); opacity: 1; }
-  100% { transform: translate(var(--dx), var(--dy)) scale(0.6); opacity: 0.2; }
+@keyframes eticheta-castig {
+  0% { transform: translate(-50%, -50%) scale(0.5); opacity: 0; }
+  20% { transform: translate(-50%, -90%) scale(1.15); opacity: 1; }
+  70% { transform: translate(-50%, -140%) scale(1); opacity: 1; }
+  100% { transform: translate(-50%, -180%) scale(1); opacity: 0; }
 }
+/* a coin (or heart) flying to its counter: the outer box moves sideways, the inner up */
+.banut-zbor {
+  position: absolute; z-index: 40; width: 2rem; height: 2rem; margin: -1rem 0 0 -1rem;
+  pointer-events: none;
+}
+.banut-zbor > div { width: 100%; height: 100%; will-change: transform, opacity; }
+.banut-zbor svg { width: 100%; height: 100%; display: block; }
+/* each landing coin gives the counter a small nudge */
+.contor.primeste { animation: primeste 0.18s ease-out; }
+@keyframes primeste { 50% { transform: scale(1.08); } }
 .toast {
   position: absolute; z-index: 45; left: 50%; top: calc(1rem + var(--sus));
   transform: translateX(-50%);
   background: #4a7f74; color: #fff; font-weight: 800; padding: 0.8rem 1.4rem; border-radius: 1.2rem;
-  box-shadow: var(--umbra); animation: apare 0.4s ease both;
+  box-shadow: var(--umbra); animation: toast-intra 0.5s cubic-bezier(.2, .9, .3, 1.1) both;
   max-width: 70vw; text-align: center;
 }
+@keyframes toast-intra { from { transform: translate(-50%, -150%); opacity: 0; } to { transform: translate(-50%, 0); opacity: 1; } }
 
 /* portrait: ask to turn the iPad */
 #roteste { display: none; }
@@ -448,6 +554,17 @@ button { font: inherit; color: inherit; touch-action: manipulation; cursor: poin
 
 /* someone who asked their iPad for less motion gets calm fades instead of hops */
 @media (prefers-reduced-motion: reduce) {
-  #joc::before, #joc::after, .bec, #indemn { animation: none; }
-  .zi #muffy { animation: none; transform: translateX(-50%); }
+  #joc::before, #joc::after, .bec { animation: none; }
+  .zi #muffy { animation: estompare 0.4s ease both; transform: translateX(-50%); }
+  .noapte #scena { transform: translate(-50%, -50%); }
+  /* everything else: keep the fades, drop the movement. The trick: every animation
+     becomes a short plain fade, and transitions are almost instant. */
+  *, *::before, *::after { transition-duration: 0.01s !important; }
+  #indemn, #contoare, .foaie, .pacienti > *, .carti > *, .vizita > .stanga, .vizita > .fisa,
+  .vizita .stanga .poza, .indiciu, .fisa section, .toast, .insigna, .buton-rotund, .bula {
+    animation: estompare 0.25s ease both !important;
+  }
+  #indemn, .toast { transform: translateX(-50%); }
+  .bara i, .varianta.aleasa .litera, .varianta.corecta, .unealta svg, .contor.creste, .contor.creste svg,
+  .asistenta img, .vizita .stanga .poza svg, .zi #maria, .zi #muffy.asezata, .castig { animation: none !important; }
 }

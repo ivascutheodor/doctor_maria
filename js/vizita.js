@@ -8,6 +8,7 @@ import { caz, capitol, numePacient, eMultiplu, eGrupat, inregistreaza, coada, lo
 import { rng, amesteca, alege, azi } from "./aleator.js";
 import { portret } from "./pacienti.js";
 import { el, $, ICOANE, UNELTE, icoanaUnealta, actualizeazaContoare, zboaraCastig, toast } from "./ui.js";
+import { ascunde, anim, schimba, scutura, confetti, USOR } from "./miscare.js";
 
 const INTRO = {
   consultatie_rapida: "Hai să vedem ce putem afla. Folosește unealta de mai jos!",
@@ -57,7 +58,7 @@ const CU_AJUTOR = "Nu-i nimic, așa se învață. Data viitoare o știi sigur! �
 
 const laIesire = {};   // what to do when a visit closes, per room (refresh that room)
 
-export function deschideVizita(item, { laInchidere } = {}) {
+export function deschideVizita(item, { laInchidere, urmator = false } = {}) {
   const p = caz(item.id);
   if (!p) return;
   const loc = locCaz(p);
@@ -74,6 +75,7 @@ export function deschideVizita(item, { laInchidere } = {}) {
   radacina.replaceChildren();
   radacina.hidden = false;
   radacina.classList.toggle("in-lab", lab);
+  radacina.classList.toggle("urmator", urmator);   // next patient: keep the screen, swap the people
 
   // ----- left column: the patient (or, in the lab, the sample) and Muffy -----
   const poza = el("div", { class: "poza", html: lab ? ICOANE.proba : portret(nume, "ingrijorat") });
@@ -100,17 +102,26 @@ export function deschideVizita(item, { laInchidere } = {}) {
   const fisa = el("div", { class: "fisa" });
   radacina.append(fisa);
 
+  // Muffy reacts with her whole body: "hop" (happy) or "hmm" (thinking)
+  const imgMuffy = radacina.querySelector(".asistenta img");
+  function reactie(cls) {
+    imgMuffy.classList.remove("hop", "hmm");
+    void imgMuffy.offsetWidth;
+    imgMuffy.classList.add(cls);
+  }
   function muffy(text) {
     const nou = el("div", { class: "bula" }, el("p", {}, text));
     bulaMuffyRef.replaceWith(nou);
     bulaMuffyRef = nou;
   }
-  function adauga(sectiune, deruleaza = true) {
+  function adauga(sectiune, deruleaza = true, dupaMs = 0) {
     fisa.append(sectiune);
     if (!deruleaza) return;
     // scroll the card just enough to show the new part, without hiding what came
-    // before more than needed (scrollIntoView would also scroll the whole screen)
-    requestAnimationFrame(() => {
+    // before more than needed (scrollIntoView would also scroll the whole screen).
+    // dupaMs: wait a moment first, so what just happened on screen can be seen.
+    const ruleaza = dupaMs ? (f) => setTimeout(f, dupaMs) : requestAnimationFrame;
+    ruleaza(() => {
       const sus = sectiune.getBoundingClientRect().top - fisa.getBoundingClientRect().top;
       const jos = sus + sectiune.offsetHeight;
       if (jos > fisa.clientHeight) {
@@ -150,6 +161,7 @@ export function deschideVizita(item, { laInchidere } = {}) {
           b.classList.add("neutila");
           rezultate.append(el("div", { class: "indiciu neutil", html: icoanaUnealta(inv.unealta) }, el("span", {}, inv.text)));
           muffy("Hmm, asta nu ne ajută prea mult aici. Mai încearcă!");
+          reactie("hmm");
         }
       });
       unelte.append(b);
@@ -219,8 +231,10 @@ export function deschideVizita(item, { laInchidere } = {}) {
           alese.delete(l);
           butoane[i].classList.remove("aleasa");
           butoane[i].classList.add("nu");
+          scutura(butoane[i]);            // a little "no" shake, then it stays dimmed
         }
       });
+      reactie("hmm");
       verifica.disabled = alese.size === 0;
       muffy(multiplu
         ? `Nu chiar. Mai gândește-te o dată: pot fi una sau mai multe variante corecte. Uite pagina ${p.pagina} din manual, dacă vrei.`
@@ -246,17 +260,23 @@ export function deschideVizita(item, { laInchidere } = {}) {
         b.disabled = true;
         if (corecte.has(ordine[i])) { b.classList.remove("nu"); b.classList.add("corecta"); }
       });
-      verifica.remove();
+      // the Check button folds away instead of vanishing
+      ascunde(verifica, [{ opacity: 1, transform: "none" }, { opacity: 0, transform: "scale(0.8)" }], 180).then(() => verifica.remove());
 
       const castig = inregistreaza(p, rezultat, item.control);
-      if (lab) {
-        poza.classList.add("lamurita");
-        plangere.textContent = rezultat === "cuAjutor" ? "Proba e lămurită. Data viitoare o rezolvi singură!" : "Proba e lămurită! ✨";
-      } else {
-        poza.innerHTML = portret(nume, "vesel");
-        plangere.textContent = item.control ? "„Mulțumesc! Mă simt mult mai bine.”" : "„Mulțumesc, doamna doctor!”";
-      }
+      const multumire = lab
+        ? (rezultat === "cuAjutor" ? "Proba e lămurită. Data viitoare o rezolvi singură!" : "Proba e lămurită! ✨")
+        : (item.control ? "„Mulțumesc! Mă simt mult mai bine.”" : "„Mulțumesc, doamna doctor!”");
+      // the face and the words change with a quick flip, not a jump cut
+      if (lab) poza.classList.add("lamurita");
+      else schimba(poza, () => (poza.innerHTML = portret(nume, "vesel")));
+      schimba(plangere, () => (plangere.textContent = multumire));
       muffy(rezultat === "prima" ? alege(BRAVO, Math.random) : rezultat === "aDoua" ? alege(BRAVO_A_DOUA, Math.random) : CU_AJUTOR);
+      const prima = butoane.find((b, i) => corecte.has(ordine[i]));
+      if (rezultat !== "cuAjutor") {
+        reactie("hop");
+        if (prima) confetti(prima.getBoundingClientRect(), rezultat === "prima" ? 26 : 14);
+      }
 
       const urmatorul = coada(loc).coada[0];
       const final = el("section", {},
@@ -269,18 +289,21 @@ export function deschideVizita(item, { laInchidere } = {}) {
           el("p", { style: "margin:0 0 .5rem" }, p.explicatie_muffy),
           el("b", {}, `📖 ${cap.titlu}, pagina ${p.pagina} din manual`)),
         el("div", { class: "actiuni" },
-          urmatorul && el("button", { class: "buton", onclick: () => deschideVizita(urmatorul) }, T.urmatorul),
+          urmatorul && el("button", { class: "buton", onclick: () => urmatorulPacient(urmatorul) }, T.urmatorul),
           el("button", { class: urmatorul ? "buton secundar" : "buton", onclick: inchide }, T.inchide)),
       );
-      adauga(final);
+      // the tick, the confetti and the coins get a moment before the chart scrolls on
+      adauga(final, true, 1100);
 
-      // rewards fly up to the counters
-      const deLa = final.getBoundingClientRect();
+      // rewards fly from the right answer up to the counters; the number rolls up
+      // when the last coin lands
       setTimeout(() => {
-        if (castig.banuti) zboaraCastig(`+${castig.banuti}`, deLa, "c-banuti");
-        if (castig.inimioare) setTimeout(() => zboaraCastig(`+${castig.inimioare} ❤`, deLa, "c-inimioare"), 250);
-        setTimeout(() => actualizeazaContoare(true), 1100);
-      }, 400);
+        const deLa = (prima || fisa).getBoundingClientRect();
+        Promise.all([
+          castig.banuti && zboaraCastig(`+${castig.banuti}`, deLa, "c-banuti"),
+          castig.inimioare && zboaraCastig(`+${castig.inimioare}`, deLa, "c-inimioare", 250),
+        ]).then(() => actualizeazaContoare(true));
+      }, 300);
       for (const pn of castig.pacheteNoi) {
         setTimeout(() => toast(`Ai terminat un pachet! Muffy a deblocat 10 cazuri noi la „${pn.titlu}”. 🎁`, 5000), 1600);
       }
@@ -288,8 +311,22 @@ export function deschideVizita(item, { laInchidere } = {}) {
   }
 }
 
-function inchideVizita(loc) {
-  $("#vizita").hidden = true;
-  $("#vizita").replaceChildren();
+// The patient walks out to the right and the chart slides away, then the next one comes in.
+async function urmatorulPacient(item) {
+  const r = $("#vizita");
+  r.style.pointerEvents = "none";
+  await Promise.all([
+    anim(r.querySelector(".stanga"), [{ transform: "none", opacity: 1 }, { transform: "translateX(3rem)", opacity: 0 }], 260, USOR.iesire),
+    anim(r.querySelector(".fisa"), [{ transform: "none", opacity: 1 }, { transform: "translateY(1.5rem)", opacity: 0 }], 260, USOR.iesire),
+  ]);
+  r.style.pointerEvents = "";
+  deschideVizita(item, { urmator: true });
+}
+
+async function inchideVizita(loc) {
+  const r = $("#vizita");
+  // the clinic is already there underneath: start its welcome-back while the visit fades
   if (laIesire[loc]) laIesire[loc]();
+  await ascunde(r, [{ opacity: 1, transform: "none" }, { opacity: 0, transform: "scale(1.03)" }], 260);
+  r.replaceChildren();
 }

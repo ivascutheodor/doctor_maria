@@ -11,10 +11,12 @@ import { caz, numePacient, coada, pregatesteZiua, cheamaInca } from "./cazuri.js
 import { deschideVizita } from "./vizita.js";
 import { el, $, asteapta, ICOANE, actualizeazaContoare } from "./ui.js";
 import { alege, rng } from "./aleator.js";
+import { ascunde, IESIRE_BULA } from "./miscare.js";
 
 let ajutor = null;          // helpers lent by main.js: panou(), inchidePanou(), jurnal(), laIesire()
 let svgIncarcat = false;
 let bulaTimer = null;
+const peBanc = new Set();   // samples already standing on the bench (only new ones drop in)
 
 // where the day's samples stand on the bench, in % of the room picture
 const LOCURI_BANC = [
@@ -41,7 +43,7 @@ function spune(text, ms = 4200) {
   nou.append(el("p", {}, text));
   b.replaceWith(nou);
   clearTimeout(bulaTimer);
-  if (ms) bulaTimer = setTimeout(() => (nou.hidden = true), ms);
+  if (ms) bulaTimer = setTimeout(() => ascunde(nou, IESIRE_BULA), ms);
 }
 
 export const probeAsteapta = () => coada("laborator")?.coada.length || 0;
@@ -105,6 +107,8 @@ function deseneazaProbe() {
   const banc = $("#probe-banc");
   banc.replaceChildren();
   const lista = coada("laborator").coada;
+  const acum = new Set();
+  let noi = 0;
   lista.slice(0, LOCURI_BANC.length).forEach((item, i) => {
     const p = caz(item.id);
     const { nume } = numePacient(p);
@@ -113,11 +117,16 @@ function deseneazaProbe() {
       el("span", { class: "sticla", html: ICOANE.proba }));
     b.style.left = `${LOCURI_BANC[i].left}%`;
     b.style.top = `${LOCURI_BANC[i].top}%`;
-    b.style.animationDelay = `${-i * 0.7}s`;
+    b.style.setProperty("--bob", `${-i * 0.7}s`);
+    acum.add(item.id);
+    if (peBanc.has(item.id)) b.classList.add("deja");     // was there before: no drop-in
+    else b.style.setProperty("--i", noi++);
     b.querySelector(".sticla").style.setProperty("--lichid", alege(LICHIDE, rng(p.id)));
     b.addEventListener("click", () => incepe(item));
     banc.append(b);
   });
+  peBanc.clear();
+  acum.forEach((id) => peBanc.add(id));
   // badge on the "Probe" button
   const btn = $("#bl-probe");
   if (btn) {
