@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <!-- viewport-fit=cover: draw under the rounded corners; the CSS keeps buttons in the safe area -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <!-- these make "Add to Home Screen" open the game full-screen, like an app -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Clinica lui Muffy">
+  <meta name="theme-color" content="#1c2246">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
+  <link rel="icon" href="assets/icon-192.png">
+  <title>Clinica lui Muffy</title>
+  <link rel="stylesheet" href="css/joc.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <div id="joc">
+    <!-- the clinic: layers stacked on top of each other, back to front -->
+    <div id="scena">
+      <div id="camera" class="strat"></div>
+      <img id="muffy-doarme" class="strat" src="assets/muffy_doarme.svg" alt="">
+      <img id="maria" src="assets/maria.svg" alt="Dr. Maria">
+      <img id="muffy" src="assets/muffy.svg" alt="Muffy">
+      <div id="bula" class="bula" hidden><p></p></div>
+    </div>
+
+    <div id="noapte"></div>
+
+    <div id="contoare" hidden>
+      <div class="contor" id="c-banuti" aria-label="bănuți">
+        <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="#f6c859" stroke="#c99a35" stroke-width="3"/><circle cx="20" cy="20" r="11" fill="none" stroke="#e0ac3a" stroke-width="2"/><path d="M20,13 l2,5 5,.5 -4,3.5 1.2,5 -4.2,-2.7 -4.2,2.7 1.2,-5 -4,-3.5 5,-.5Z" fill="#fff3c4"/></svg>
+        <span>0</span>
+      </div>
+      <div class="contor" id="c-inimioare" aria-label="inimioare">
+        <svg viewBox="0 0 40 40"><path d="M20,34 C6,24 3,16 6,10 C9,4 17,4 20,11 C23,4 31,4 34,10 C37,16 34,24 20,34Z" fill="#ee6f86" stroke="#c94d65" stroke-width="3" stroke-linejoin="round"/><ellipse cx="13" cy="12" rx="3" ry="2" fill="#fff" opacity=".7"/></svg>
+        <span>0</span>
+      </div>
+    </div>
+
+    <nav id="butoane-stanga" class="butoane" hidden></nav>
+    <nav id="butoane-dreapta" class="butoane" hidden></nav>
+
+    <p id="indemn" hidden>Atinge ecranul ca s-o trezești pe Muffy</p>
+
+    <!-- panels that open over the clinic -->
+    <section id="panou" class="panou" hidden></section>
+    <section id="vizita" class="vizita" hidden></section>
+
+    <div id="roteste"><p>Întoarce iPad-ul pe orizontală 🙂</p></div>
+  </div>
+</body>
+</html>

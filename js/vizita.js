@@ -1,0 +1,246 @@
+// One patient visit: complaint → examination → diagnosis → Muffy explains → reward.
+//
+// The visit is a small "state machine": it is always in exactly one step
+// (examinare, intrebare, rezultat), and each tap moves it forward. Writing it this
+// way keeps the rules simple: in each step only that step's buttons do anything.
+
+import { caz, capitol, numePacient, eMultiplu, inregistreaza } from "./cazuri.js";
+import { rng, amesteca, alege, azi } from "./aleator.js";
+import { portret } from "./pacienti.js";
+import { el, $, ICOANE, UNELTE, icoanaUnealta, actualizeazaContoare, zboaraCastig, toast } from "./ui.js";
+import { s } from "./stare.js";
+
+const INTRO = {
+  consultatie_rapida: "Hai să vedem ce putem afla. Folosește unealta de mai jos!",
+  alege_investigatia: "Ce investigație alegem? Una singură ne ajută cu adevărat.",
+  dosarul_pacientului: "A adus un document. Citește-l cu atenție!",
+  intrebarea_pacientului: "Ce întrebare bună! Tu ce zici?",
+  muffy_a_gresit: "Hmm, cred că m-am cam încurcat... Mă corectezi tu?",
+  pune_in_ordine: "Aici contează ordinea. Pas cu pas!",
+  laboratorul: "La treabă în laborator! Ia o foaie și un creion dacă ai nevoie.",
+};
+const BRAVO = [
+  "Bravo, Dr. Maria! 🎉",
+  "Exact! Ai ochi de doctor adevărat.",
+  "Perfect! Sunt tare mândră de tine. 🐾",
+  "Da! Pacientul e pe mâini bune.",
+];
+const BRAVO_A_DOUA = ["Asta e! Ai reușit. 💛", "Gata, ai prins-o! Bravo! 🐾"];
+const CU_AJUTOR = "Nu-i nimic, așa se învață. Data viitoare o știi sigur! 💛";
+
+let laIesire = null;   // what to do when the visit closes (refresh the clinic)
+
+export function deschideVizita(item, { laInchidere } = {}) {
+  if (laInchidere) laIesire = laInchidere;
+  const p = caz(item.id);
+  if (!p) return;
+  const cap = capitol(p.capitol);
+  const { nume, detalii } = numePacient(p);
+  const r = rng(`${azi()}:${p.id}`);
+  const multiplu = eMultiplu(p);
+
+  const radacina = $("#vizita");
+  radacina.replaceChildren();
+  radacina.hidden = false;
+
+  // ----- left column: the patient and Muffy -----
+  const poza = el("div", { class: "poza", html: portret(nume, "ingrijorat") });
+  const plangere = el("div", { class: "plangere" }, p.plangere);
+  const bulaMuffy = el("div", { class: "bula" }, el("p"));
+  // Muffy's bubble is replaced (not edited) each time she talks, so its pop-in animation replays
+  let bulaMuffyRef = bulaMuffy;
+
+  radacina.append(
+    el("header", {},
+      el("button", { class: "buton secundar", onclick: inchide }, "‹ Înapoi în clinică"),
+      el("span", { class: `eticheta ${p.materie}` }, cap.titlu),
+      item.control && el("span", { class: "eticheta control" }, "Control"),
+    ),
+    el("div", { class: "stanga" },
+      poza,
+      el("h2", {}, nume),
+      detalii && el("p", { class: "detalii" }, detalii),
+      plangere,
+      el("div", { class: "asistenta" }, el("img", { src: "assets/muffy.svg", alt: "Muffy" }), bulaMuffy),
+    ),
+  );
+  const fisa = el("div", { class: "fisa" });
+  radacina.append(fisa);
+
+  function muffy(text) {
+    const nou = el("div", { class: "bula" }, el("p", {}, text));
+    bulaMuffyRef.replaceWith(nou);
+    bulaMuffyRef = nou;
+  }
+  function adauga(sectiune, deruleaza = true) {
+    fisa.append(sectiune);
+    if (!deruleaza) return;
+    // scroll the card just enough to show the new part, without hiding what came
+    // before more than needed (scrollIntoView would also scroll the whole screen)
+    requestAnimationFrame(() => {
+      const sus = sectiune.getBoundingClientRect().top - fisa.getBoundingClientRect().top;
+      const jos = sus + sectiune.offsetHeight;
+      if (jos > fisa.clientHeight) {
+        fisa.scrollTo({ top: fisa.scrollTop + Math.min(sus - 16, jos - fisa.clientHeight + 24), behavior: "smooth" });
+      }
+    });
+  }
+
+  muffy(item.control ? `${nume} a revenit la control. Îți amintești cazul?` : INTRO[p.format] || "Hai să vedem!");
+
+  // ----- step 1: what the patient brought -----
+  if (p.document) {
+    fisa.append(el("section", {},
+      el("h3", {}, "Documentul pacientului"),
+      el("div", { class: "document" }, el("span", { class: "tip" }, p.document.tip), p.document.text),
+    ));
+  }
+
+  // ----- step 2: examination -----
+  if (p.format === "alege_investigatia" && p.investigatii?.length) {
+    const sec = el("section", {}, el("h3", {}, "Alege o investigație"));
+    const unelte = el("div", { class: "unelte" });
+    const rezultate = el("div");
+    for (const inv of amesteca(p.investigatii, r)) {
+      const b = el("button", { class: "unealta", html: icoanaUnealta(inv.unealta) });
+      b.append(UNELTE[inv.unealta] || inv.unealta);
+      b.addEventListener("click", () => {
+        if (b.disabled) return;
+        b.disabled = true;
+        if (inv.util) {
+          unelte.querySelectorAll("button").forEach((x) => (x.disabled = true));
+          b.classList.add("folosita");
+          rezultate.append(el("div", { class: "indiciu", html: icoanaUnealta(inv.unealta) }, el("span", {}, inv.text)));
+          muffy("Exact asta ne trebuia! Acum putem pune diagnosticul.");
+          intrebare();
+        } else {
+          b.classList.add("neutila");
+          rezultate.append(el("div", { class: "indiciu neutil", html: icoanaUnealta(inv.unealta) }, el("span", {}, inv.text)));
+          muffy("Hmm, asta nu ne ajută prea mult aici. Mai încearcă!");
+        }
+      });
+      unelte.append(b);
+    }
+    sec.append(unelte, rezultate);
+    adauga(sec);
+  } else if (p.indicii?.length) {
+    const sec = el("section", {}, el("h3", {}, "Examinare"));
+    const unelte = el("div", { class: "unelte" });
+    const rezultate = el("div");
+    let ramase = p.indicii.length;
+    for (const ind of p.indicii) {
+      const b = el("button", { class: "unealta", html: icoanaUnealta(ind.unealta) });
+      b.append(UNELTE[ind.unealta] || ind.unealta);
+      b.addEventListener("click", () => {
+        if (b.disabled) return;
+        b.disabled = true;
+        b.classList.add("folosita");
+        rezultate.append(el("div", { class: "indiciu", html: icoanaUnealta(ind.unealta) }, el("span", {}, ind.text)));
+        if (--ramase === 0) intrebare();
+      });
+      unelte.append(b);
+    }
+    sec.append(unelte, rezultate);
+    adauga(sec);
+  } else {
+    intrebare(false);   // nothing to examine: the question is there from the start
+  }
+
+  // ----- step 3: the question -----
+  function intrebare(deruleaza = true) {
+    // shuffle the options, then give them new letters A, B, C... in the new order
+    const ordine = amesteca(Object.keys(p.variante), r);
+    const corecte = new Set(p.corecte);
+    const alese = new Set();
+    let incercari = 0;
+
+    const verifica = el("button", { class: "buton", disabled: true }, "Verifică");
+    const butoane = ordine.map((litera, i) => {
+      const b = el("button", { class: "varianta" },
+        el("span", { class: "litera" }, String.fromCharCode(65 + i)),
+        el("span", {}, p.variante[litera]));
+      b.addEventListener("click", () => {
+        if (b.disabled) return;
+        if (!multiplu) {
+          alese.clear();
+          butoane.forEach((x) => x.classList.remove("aleasa"));
+        }
+        if (alese.has(litera)) { alese.delete(litera); b.classList.remove("aleasa"); }
+        else { alese.add(litera); b.classList.add("aleasa"); }
+        verifica.disabled = alese.size === 0;
+      });
+      return b;
+    });
+
+    verifica.addEventListener("click", () => {
+      const bine = alese.size === corecte.size && [...alese].every((l) => corecte.has(l));
+      if (bine) return gata(incercari === 0 ? "prima" : "aDoua");
+      incercari++;
+      if (incercari >= 2) return gata("cuAjutor");
+      // first miss: gently set aside the wrong picks, keep the right ones, try again
+      ordine.forEach((l, i) => {
+        if (alese.has(l) && !corecte.has(l)) {
+          alese.delete(l);
+          butoane[i].classList.remove("aleasa");
+          butoane[i].classList.add("nu");
+        }
+      });
+      verifica.disabled = alese.size === 0;
+      muffy(multiplu
+        ? `Nu chiar. Mai gândește-te o dată: pot fi una sau mai multe variante corecte. Uite pagina ${p.pagina} din manual, dacă vrei.`
+        : `Nu chiar. Mai gândește-te o dată, ai timp. Dacă vrei, e la pagina ${p.pagina} din manual.`);
+    });
+
+    const sec = el("section", {},
+      el("h3", {}, "Diagnosticul"),
+      el("p", { class: "enunt" }, p.enunt),
+      el("p", { class: "cerinta" }, multiplu ? "Alege toate variantele corecte." : "Alege o singură variantă."),
+      el("div", { class: "variante" }, butoane),
+      el("div", { class: "actiuni" }, verifica),
+    );
+    adauga(sec, deruleaza);
+
+    // ----- step 4: result, explanation, reward -----
+    function gata(rezultat) {
+      butoane.forEach((b, i) => {
+        b.disabled = true;
+        if (corecte.has(ordine[i])) { b.classList.remove("nu"); b.classList.add("corecta"); }
+      });
+      verifica.remove();
+
+      const castig = inregistreaza(p, rezultat, item.control);
+      poza.innerHTML = portret(nume, "vesel");
+      plangere.textContent = item.control ? "„Mulțumesc! Mă simt mult mai bine.”" : "„Mulțumesc, doamna doctor!”";
+      muffy(rezultat === "prima" ? alege(BRAVO, Math.random) : rezultat === "aDoua" ? alege(BRAVO_A_DOUA, Math.random) : CU_AJUTOR);
+
+      const urmatorul = s().zi.coada[0];
+      const final = el("section", {},
+        el("h3", {}, "Muffy explică"),
+        el("div", { class: "explicatie" },
+          el("p", { style: "margin:0 0 .5rem" }, p.explicatie_muffy),
+          el("b", {}, `📖 ${cap.titlu}, pagina ${p.pagina} din manual`)),
+        el("div", { class: "actiuni" },
+          urmatorul && el("button", { class: "buton", onclick: () => deschideVizita(urmatorul) }, "Următorul pacient ›"),
+          el("button", { class: urmatorul ? "buton secundar" : "buton", onclick: inchide }, "Înapoi în clinică")),
+      );
+      adauga(final);
+
+      // rewards fly up to the counters
+      const deLa = final.getBoundingClientRect();
+      setTimeout(() => {
+        if (castig.banuti) zboaraCastig(`+${castig.banuti}`, deLa, "c-banuti");
+        if (castig.inimioare) setTimeout(() => zboaraCastig(`+${castig.inimioare} ❤`, deLa, "c-inimioare"), 250);
+        setTimeout(() => actualizeazaContoare(true), 1100);
+      }, 400);
+      for (const pn of castig.pacheteNoi) {
+        setTimeout(() => toast(`Ai terminat un pachet! Muffy a deblocat 10 cazuri noi la „${pn.titlu}”. 🎁`, 5000), 1600);
+      }
+    }
+  }
+}
+
+function inchide() {
+  $("#vizita").hidden = true;
+  $("#vizita").replaceChildren();
+  if (laIesire) laIesire();
+}
