@@ -64,7 +64,7 @@
    ],
    "explicatie_muffy": "Au aceeași formulă moleculară, dar fac parte din clase diferite (alchină și alcadienă), deci sunt izomeri de funcțiune.",
    "pagina": 65,
-   "pachet": 1
+   "pachet": 3
   },
   {
    "id": "chim04-003",
@@ -100,7 +100,7 @@
   {
    "id": "chim04-004",
    "subtema": "Definiție, denumire, clasificare",
-   "tip": "multiplu",
+   "tip": "grupat",
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Ana, 27 de ani, laborantă",
@@ -109,21 +109,29 @@
    "investigatii": null,
    "document": {
     "tip": "formulele de pe flacoane",
-    "text": "A: CH2=C=CH2. B: CH2=CH–CH=CH2. C: CH2=CH–CH2–CH=CH2. D: CH2=C(CH3)–CH=CH2."
+    "text": "I: CH2=C=CH2. II: CH2=CH–CH=CH2. III: CH2=CH–CH2–CH=CH2. IV: CH2=C(CH3)–CH=CH2."
    },
    "enunt": "Cum sortează Ana corect flacoanele?",
+   "afirmatii": {
+    "1": "I are duble legături cumulate (propadienă, alenă)",
+    "2": "II are duble legături conjugate (1,3-butadienă)",
+    "3": "III are duble legături izolate (1,4-pentadienă)",
+    "4": "III este o alcadienă conjugată"
+   },
+   "afirmatii_corecte": [
+    1,
+    2,
+    3
+   ],
    "variante": {
-    "A": "C este o alcadienă conjugată",
-    "B": "B are duble legături conjugate (1,3-butadienă)",
-    "C": "C are duble legături izolate (1,4-pentadienă)",
-    "D": "D este izoprenul, o alcadienă conjugată",
-    "E": "A are duble legături cumulate (propadienă, alenă)"
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "B",
-    "C",
-    "D",
-    "E"
+    "A"
    ],
    "explicatie_muffy": "Cumulate înseamnă că dublele legături pleacă de la același carbon, conjugate că sunt separate de o legătură simplă, iar izolate că sunt separate de mai multe legături simple.",
    "pagina": 65,
@@ -147,14 +155,14 @@
    "document": null,
    "enunt": "Ce nume IUPAC scrie Ana pe flacon?",
    "variante": {
-    "A": "3-metil-1,3-butadienă",
-    "B": "izopentenă",
-    "C": "2-metil-1,3-butadienă (izopren)",
-    "D": "2-metil-2-butenă",
-    "E": "2-metil-1,3-pentadienă"
+    "A": "2-metil-2-butenă",
+    "B": "3-metil-1,3-butadienă",
+    "C": "2-metil-1,3-pentadienă",
+    "D": "izopentenă",
+    "E": "2-metil-1,3-butadienă (izopren)"
    },
    "corecte": [
-    "C"
+    "E"
    ],
    "explicatie_muffy": "Numerotăm astfel încât dublele legături să primească indici minimi, apoi ramificația: grupa metil e pe C2. Denumirea uzuală e izopren.",
    "pagina": 65,
@@ -173,14 +181,14 @@
    "document": null,
    "enunt": "Compuși: 1 – CH2=CH–CH2–CH=CH2; 2 – CH2=C=CH2; 3 – CH2=CH–CH=CH2. În ce ordine îi pune Cristina, de la dublele legături cele mai apropiate la cele mai depărtate?",
    "variante": {
-    "A": "3 – 1 – 2",
+    "A": "3 – 2 – 1",
     "B": "2 – 1 – 3",
-    "C": "3 – 2 – 1",
-    "D": "1 – 3 – 2",
-    "E": "2 – 3 – 1"
+    "C": "2 – 3 – 1",
+    "D": "3 – 1 – 2",
+    "E": "1 – 3 – 2"
    },
    "corecte": [
-    "E"
+    "C"
    ],
    "explicatie_muffy": "În propadienă dublele legături sunt cumulate, în 1,3-butadienă conjugate (separate de o legătură simplă), iar în 1,4-pentadienă izolate.",
    "pagina": 65,
@@ -199,18 +207,18 @@
    "document": null,
    "enunt": "Câte legături π are o moleculă de izopren?",
    "variante": {
-    "A": "2",
-    "B": "niciuna",
-    "C": "1",
-    "D": "3",
-    "E": "4"
+    "A": "1",
+    "B": "4",
+    "C": "3",
+    "D": "2",
+    "E": "niciuna"
    },
    "corecte": [
-    "A"
+    "D"
    ],
    "explicatie_muffy": "Fiecare dublă legătură are o legătură σ și una π, deci o alcadienă, cu două duble legături, are două legături π.",
    "pagina": 66,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "chim04-008",
@@ -230,23 +238,23 @@
    "document": null,
    "enunt": "Câte substanțe aciclice pot fi în butelia Anei?",
    "variante": {
-    "A": "3",
-    "B": "4: 1-butina, 2-butina, 1,2-butadiena și 1,3-butadiena",
-    "C": "2: doar 1-butina și 2-butina",
-    "D": "6",
-    "E": "2: doar 1,2- și 1,3-butadiena"
+    "A": "6",
+    "B": "2: doar 1,2- și 1,3-butadiena",
+    "C": "3",
+    "D": "2: doar 1-butina și 2-butina",
+    "E": "4: 1-butina, 2-butina, 1,2-butadiena și 1,3-butadiena"
    },
    "corecte": [
-    "B"
+    "E"
    ],
    "explicatie_muffy": "Formula CnH2n-2 corespunde atât alchinelor, cât și alcadienelor. Pentru C4H6 sunt două alchine și două alcadiene.",
    "pagina": 65,
-   "pachet": 3
+   "pachet": 4
   },
   {
    "id": "chim04-009",
    "subtema": "Reacții de adiție",
-   "tip": "multiplu",
+   "tip": "grupat",
    "dificultate": 3,
    "format": "muffy_a_gresit",
    "pacient": "Bianca, 34 de ani, tehnician într-un laborator de sinteză",
@@ -255,17 +263,25 @@
    "investigatii": null,
    "document": null,
    "enunt": "Muffy îi spune: „Bromul se adiționează în pozițiile 1,4 și 3,4. Produsul majoritar, 90%, este 1,4-dibromo-2-butena. În exces de brom se formează 1,2,3,4-tetrabromobutan. Produsul majoritar este 3,4-dibromo-1-butena.” Ce îi spui CORECT Biancăi?",
+   "afirmatii": {
+    "1": "produsul majoritar este 3,4-dibromo-1-butena",
+    "2": "adiția are loc în pozițiile 1,4 și 3,4",
+    "3": "adiția 1,4 dă un compus fără dublă legătură",
+    "4": "1,4-dibromo-2-butena se formează în proporție de 90%"
+   },
+   "afirmatii_corecte": [
+    2,
+    4
+   ],
    "variante": {
-    "A": "produsul majoritar este 3,4-dibromo-1-butena",
-    "B": "adiția 1,4 dă un compus fără dublă legătură",
-    "C": "1,4-dibromo-2-butena se formează în proporție de 90%",
-    "D": "cu exces de brom se formează 1,2,3,4-tetrabromobutan",
-    "E": "adiția are loc în pozițiile 1,4 și 3,4"
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "C",
-    "D",
-    "E"
+    "C"
    ],
    "explicatie_muffy": "Adiția 1,4 (90%) mută dubla legătură la mijloc, formând 1,4-dibromo-2-butena. Adiția 3,4 dă doar 10% 3,4-dibromo-1-butenă.",
    "pagina": 66,
@@ -289,14 +305,14 @@
    "document": null,
    "enunt": "Ce produs principal are Elisa în balon?",
    "variante": {
-    "A": "BrCH2–CH=CH–CH2Br (1,4-dibromo-2-butena)",
-    "B": "CH2=CH–CHBr–CH2Br (3,4-dibromo-1-butena)",
-    "C": "CH3–CHBr–CHBr–CH3",
+    "A": "CH3–CHBr–CHBr–CH3",
+    "B": "BrCH2–CH=CH–CH2Br (1,4-dibromo-2-butena)",
+    "C": "CH2Br–CHBr–CHBr–CH2Br",
     "D": "CH2Br–CH2–CH2–CH2Br",
-    "E": "CH2Br–CHBr–CHBr–CH2Br"
+    "E": "CH2=CH–CHBr–CH2Br (3,4-dibromo-1-butena)"
    },
    "corecte": [
-    "A"
+    "B"
    ],
    "explicatie_muffy": "La alcadienele conjugate predomină adiția 1,4: bromul se fixează la capete, iar dubla legătură trece între C2 și C3.",
    "pagina": 66,
@@ -320,14 +336,14 @@
    "document": null,
    "enunt": "Ce masă de 1,4-dibromo-2-butenă obține Ana?",
    "variante": {
-    "A": "96,3 g",
-    "B": "214 g",
-    "C": "107 g",
-    "D": "10,7 g",
-    "E": "48,15 g"
+    "A": "48,15 g",
+    "B": "10,7 g",
+    "C": "214 g",
+    "D": "96,3 g",
+    "E": "107 g"
    },
    "corecte": [
-    "A"
+    "D"
    ],
    "explicatie_muffy": "90% din 0,5 mol înseamnă 0,45 mol de derivat 1,4: 0,45 × 214 = 96,3 g.",
    "pagina": 66,
@@ -351,14 +367,14 @@
    "document": null,
    "enunt": "Ce masă de brom consumă Radu?",
    "variante": {
-    "A": "16 g",
+    "A": "32 g",
     "B": "8 g",
-    "C": "64 g",
-    "D": "54 g",
-    "E": "32 g"
+    "C": "16 g",
+    "D": "64 g",
+    "E": "54 g"
    },
    "corecte": [
-    "E"
+    "A"
    ],
    "explicatie_muffy": "5,4 g de butadienă înseamnă 0,1 mol, care adiționează 0,2 mol de Br2: 0,2 × 160 = 32 g.",
    "pagina": 66,
@@ -382,14 +398,14 @@
    "document": null,
    "enunt": "Ce volum de H2 (c.n.) îi trebuie lui Ștefan?",
    "variante": {
-    "A": "4,48 L",
-    "B": "22,4 L",
-    "C": "2,24 L",
+    "A": "22,4 L",
+    "B": "4,48 L",
+    "C": "0,56 L",
     "D": "1,12 L",
-    "E": "0,56 L"
+    "E": "2,24 L"
    },
    "corecte": [
-    "C"
+    "E"
    ],
    "explicatie_muffy": "2,7 g înseamnă 0,05 mol de butadienă; cu două duble legături, consumă 0,1 mol de H2, adică 2,24 L. Produsul este butanul.",
    "pagina": 65,
@@ -408,14 +424,14 @@
    "document": null,
    "enunt": "Ce reacții poate face fabrica lui Mihai cu butadiena?",
    "variante": {
-    "A": "doar reacții de ardere",
-    "B": "doar reacții de substituție",
-    "C": "nu reacționează deloc",
-    "D": "toate reacțiile alchenelor: adiție, oxidare, polimerizare, plus copolimerizare",
-    "E": "doar reacții de izomerizare"
+    "A": "doar reacții de substituție",
+    "B": "doar reacții de ardere",
+    "C": "toate reacțiile alchenelor: adiție, oxidare, polimerizare, plus copolimerizare",
+    "D": "doar reacții de izomerizare",
+    "E": "nu reacționează deloc"
    },
    "corecte": [
-    "D"
+    "C"
    ],
    "explicatie_muffy": "Având două duble legături, alcadienele dau reacțiile alchenelor. Caracteristice sunt adiția și polimerizarea, iar pentru cauciucuri sintetice este importantă copolimerizarea.",
    "pagina": 66,
@@ -439,18 +455,18 @@
    "document": null,
    "enunt": "Ce structură are polibutadiena din fabrica lui Radu?",
    "variante": {
-    "A": "–(CH2–C≡C–CH2)n–",
+    "A": "–(CH2–CH2)n–",
     "B": "–(CH2–CH=CH–CH2)n–, formată prin adiții 1,4",
     "C": "–(CH=CH)n–",
     "D": "–(CH2–CH(CH=CH2))n–, formată doar prin adiții 1,2",
-    "E": "–(CH2–CH2)n–"
+    "E": "–(CH2–C≡C–CH2)n–"
    },
    "corecte": [
     "B"
    ],
    "explicatie_muffy": "Alcadienele conjugate polimerizează prin adiții 1,4 și formează macromolecule filiforme, cu câte o dublă legătură în fiecare unitate. Adițiile 1,2 dau polimeri ramificați, fără importanță industrială.",
    "pagina": 66,
-   "pachet": 4
+   "pachet": 3
   },
   {
    "id": "chim04-016",
@@ -470,14 +486,14 @@
    "document": null,
    "enunt": "Ce masă molară are cauciucul lui Radu?",
    "variante": {
-    "A": "5 400 g/mol",
-    "B": "540 000 g/mol",
+    "A": "540 000 g/mol",
+    "B": "1 054 g/mol",
     "C": "108 000 g/mol",
-    "D": "1 054 g/mol",
-    "E": "54 000 g/mol"
+    "D": "54 000 g/mol",
+    "E": "5 400 g/mol"
    },
    "corecte": [
-    "E"
+    "D"
    ],
    "explicatie_muffy": "Masa molară a polimerului este gradul de polimerizare înmulțit cu masa monomerului: 1 000 × 54 = 54 000 g/mol.",
    "pagina": 70,
@@ -501,18 +517,18 @@
    "document": null,
    "enunt": "Ce procent de carbon are cauciucul lui Radu?",
    "variante": {
-    "A": "92,31%",
+    "A": "80,00%",
     "B": "88,89%",
-    "C": "80,00%",
-    "D": "85,71%",
-    "E": "11,11%"
+    "C": "92,31%",
+    "D": "11,11%",
+    "E": "85,71%"
    },
    "corecte": [
     "B"
    ],
    "explicatie_muffy": "Compoziția polimerului e aceeași cu a monomerului: 48 / 54 × 100 = 88,89% C, iar restul de 11,11% e hidrogen.",
    "pagina": 70,
-   "pachet": 3
+   "pachet": 2
   },
   {
    "id": "chim04-018",
@@ -532,18 +548,18 @@
    "document": null,
    "enunt": "Ce masă de cauciuc obține fabrica lui Ștefan?",
    "variante": {
-    "A": "200 kg",
-    "B": "20 kg",
+    "A": "20 kg",
+    "B": "160 kg",
     "C": "180 kg",
-    "D": "160 kg",
-    "E": "190 kg"
+    "D": "190 kg",
+    "E": "200 kg"
    },
    "corecte": [
     "C"
    ],
    "explicatie_muffy": "Polimerizează 90% din 200 kg, adică 180 kg de izopren, din care se obțin 180 kg de poliizopren.",
    "pagina": 70,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "chim04-019",
@@ -563,14 +579,14 @@
    "document": null,
    "enunt": "Ce grad de polimerizare are poliizoprenul Anei?",
    "variante": {
-    "A": "2 000",
+    "A": "200",
     "B": "1 000",
     "C": "1 360",
     "D": "2 500",
-    "E": "200"
+    "E": "2 000"
    },
    "corecte": [
-    "A"
+    "E"
    ],
    "explicatie_muffy": "n = 136 000 / 68 = 2 000.",
    "pagina": 70,
@@ -594,18 +610,18 @@
    "document": null,
    "enunt": "Ce scrie Bianca pe flacon?",
    "variante": {
-    "A": "2,3-dimetil-1,3-butadiena, C6H10",
-    "B": "1,3-pentadiena, C5H8",
-    "C": "1,3-butadiena, C4H6",
-    "D": "izoprenul, C5H8",
-    "E": "propadiena, C3H4"
+    "A": "izoprenul, C5H8",
+    "B": "propadiena, C3H4",
+    "C": "2,3-dimetil-1,3-butadiena, C6H10",
+    "D": "1,3-pentadiena, C5H8",
+    "E": "1,3-butadiena, C4H6"
    },
    "corecte": [
-    "D"
+    "A"
    ],
    "explicatie_muffy": "M = 2,429 × 28 ≈ 68 g/mol, iar 14n – 2 = 68 dă n = 5. Singura alcadienă conjugată C5H8 cu catenă ramificată este 2-metil-1,3-butadiena (izoprenul).",
    "pagina": 70,
-   "pachet": 2
+   "pachet": 3
   },
   {
    "id": "chim04-021",
@@ -625,14 +641,14 @@
    "document": null,
    "enunt": "Ce formulă are alcadiena Anei?",
    "variante": {
-    "A": "C5H10",
-    "B": "C5H8",
-    "C": "C3H4",
+    "A": "C4H6",
+    "B": "C3H4",
+    "C": "C5H8",
     "D": "C6H10",
-    "E": "C4H6"
+    "E": "C5H10"
    },
    "corecte": [
-    "B"
+    "C"
    ],
    "explicatie_muffy": "Raportul atomic C:H = 15/12 : 2/1 = 1,25 : 2 = 5 : 8, deci formula este C5H8, care corespunde formulei CnH2n-2.",
    "pagina": 70,
@@ -656,14 +672,14 @@
    "document": null,
    "enunt": "Ce grad de polimerizare are neoprenul lui Radu?",
    "variante": {
-    "A": "500",
-    "B": "885",
-    "C": "1 000",
-    "D": "1 500",
-    "E": "2 000"
+    "A": "1 000",
+    "B": "1 500",
+    "C": "885",
+    "D": "2 000",
+    "E": "500"
    },
    "corecte": [
-    "C"
+    "A"
    ],
    "explicatie_muffy": "M(C4H5Cl) = 48 + 5 + 35,5 = 88,5 g/mol. n = 88 500 / 88,5 = 1 000. Procentul de clor din polimer este 40,11%.",
    "pagina": 70,
@@ -685,14 +701,14 @@
    },
    "enunt": "Ce substanță se obține din sucul alb din articolul Monicăi?",
    "variante": {
-    "A": "poliizoprenul, (C5H8)n, în forma cis",
-    "B": "policlorura de vinil",
+    "A": "polietena",
+    "B": "poliizoprenul, (C5H8)n, în forma cis",
     "C": "poliizoprenul în forma trans",
-    "D": "polibutadiena",
-    "E": "polietena"
+    "D": "policlorura de vinil",
+    "E": "polibutadiena"
    },
    "corecte": [
-    "A"
+    "B"
    ],
    "explicatie_muffy": "Cauciucul natural este cis-poliizopren, aflat ca dispersie coloidală în latexul plantelor tropicale, mai ales Hevea brasiliensis.",
    "pagina": 67,
@@ -712,13 +728,13 @@
    "enunt": "Ce îi spui doamnei Elena despre gutaperca ei?",
    "variante": {
     "A": "polietena de presiune joasă",
-    "B": "forma cis a poliizoprenului, foarte elastică",
-    "C": "un cauciuc sintetic din cloropren",
-    "D": "ebonita",
-    "E": "forma trans a poliizoprenului, un compus natural sfărâmicios și lipsit de elasticitate"
+    "B": "un cauciuc sintetic din cloropren",
+    "C": "forma cis a poliizoprenului, foarte elastică",
+    "D": "forma trans a poliizoprenului, un compus natural sfărâmicios și lipsit de elasticitate",
+    "E": "ebonita"
    },
    "corecte": [
-    "E"
+    "D"
    ],
    "explicatie_muffy": "Gutaperca e trans-poliizopren, extras din planta Palaquium. Spre deosebire de cauciucul natural (cis), e sfărâmicioasă și fără elasticitate.",
    "pagina": 67,
@@ -727,7 +743,7 @@
   {
    "id": "chim04-025",
    "subtema": "Cauciucul natural",
-   "tip": "multiplu",
+   "tip": "grupat",
    "dificultate": 2,
    "format": "muffy_a_gresit",
    "pacient": "Luca, 12 ani, jucător de fotbal",
@@ -736,21 +752,29 @@
    "investigatii": null,
    "document": null,
    "enunt": "Muffy spune: „Cauciucul brut e elastic între 0 și 30 °C. Peste 30 °C se înmoaie și devine lipicios. Sub 0 °C devine casant. Cauciucul brut e solubil în apă.” Ce îi spui CORECT lui Luca despre o minge din cauciuc brut?",
+   "afirmatii": {
+    "1": "cauciucul natural brut e solubil în apă",
+    "2": "cauciucul natural brut e elastic între 0 și 30 °C",
+    "3": "sub acțiunea oxigenului devine mai elastic",
+    "4": "sub 0 °C cristalizează și devine casant"
+   },
+   "afirmatii_corecte": [
+    2,
+    4
+   ],
    "variante": {
-    "A": "sub 0 °C cristalizează și devine casant",
-    "B": "sub acțiunea oxigenului devine mai elastic",
-    "C": "cauciucul natural brut e solubil în apă",
-    "D": "peste 30 °C se înmoaie și devine lipicios",
-    "E": "cauciucul natural brut e elastic între 0 și 30 °C"
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "A",
-    "D",
-    "E"
+    "C"
    ],
    "explicatie_muffy": "Cauciucul brut e insolubil în apă, alcool și acetonă, dar solubil în benzen, benzină și CS2. Sub acțiunea oxigenului „îmbătrânește” și devine sfărâmicios.",
    "pagina": 68,
-   "pachet": 3
+   "pachet": 2
   },
   {
    "id": "chim04-026",
@@ -781,14 +805,14 @@
    "document": null,
    "enunt": "Ce tratament au primit anvelopele lui Andrei și ce efect are?",
    "variante": {
-    "A": "hidrogenarea, care rupe legăturile duble",
-    "B": "cracarea, care scurtează macromoleculele",
-    "C": "vulcanizarea, care formează punți C–S–S–C și lărgește domeniul de elasticitate la –70...+140 °C",
-    "D": "polimerizarea, care formează polietena",
-    "E": "arderea, care îndepărtează impuritățile"
+    "A": "arderea, care îndepărtează impuritățile",
+    "B": "hidrogenarea, care rupe legăturile duble",
+    "C": "polimerizarea, care formează polietena",
+    "D": "cracarea, care scurtează macromoleculele",
+    "E": "vulcanizarea, care formează punți C–S–S–C și lărgește domeniul de elasticitate la –70...+140 °C"
    },
    "corecte": [
-    "C"
+    "E"
    ],
    "explicatie_muffy": "Vulcanizarea leagă macromoleculele prin punți de sulf. Cauciucul devine rezistent la rupere, insolubil în hidrocarburi și elastic între –70 și +140 °C.",
    "pagina": 68,
@@ -812,14 +836,14 @@
    "document": null,
    "enunt": "Ce masă de sulf pune Andrei?",
    "variante": {
-    "A": "3 g",
-    "B": "30 g",
-    "C": "0,3 g",
-    "D": "33 g",
-    "E": "300 g"
+    "A": "30 g",
+    "B": "0,3 g",
+    "C": "300 g",
+    "D": "3 g",
+    "E": "33 g"
    },
    "corecte": [
-    "B"
+    "A"
    ],
    "explicatie_muffy": "3% din 1 000 g înseamnă 30 g de sulf, în intervalul 0,5–5% folosit la vulcanizarea obișnuită.",
    "pagina": 68,
@@ -843,9 +867,9 @@
    "document": null,
    "enunt": "Din ce material e comutatorul lui Mihai?",
    "variante": {
-    "A": "gutaperca",
-    "B": "cauciucul natural brut",
-    "C": "cauciucul butadien-stirenic",
+    "A": "cauciucul natural brut",
+    "B": "cauciucul butadien-stirenic",
+    "C": "gutaperca",
     "D": "ebonita, obținută prin vulcanizare cu 25–40% sulf",
     "E": "prenandezul"
    },
@@ -872,18 +896,18 @@
    },
    "enunt": "De ce merge adezivul domnului Paul, făcut cu benzină?",
    "variante": {
-    "A": "cauciucul natural e solubil în benzină, benzen și sulfură de carbon",
-    "B": "benzina vulcanizează cauciucul",
+    "A": "benzina vulcanizează cauciucul",
+    "B": "cauciucul natural e solubil în benzină, benzen și sulfură de carbon",
     "C": "cauciucul e solubil în apă",
-    "D": "cauciucul e solubil în acetonă și alcool",
-    "E": "cauciucul reacționează chimic cu benzina"
+    "D": "cauciucul reacționează chimic cu benzina",
+    "E": "cauciucul e solubil în acetonă și alcool"
    },
    "corecte": [
-    "A"
+    "B"
    ],
    "explicatie_muffy": "Cauciucul natural brut e insolubil în apă, alcool și acetonă, dar se dizolvă în benzină. Soluția lui în benzină este adezivul numit prenandez.",
    "pagina": 68,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "chim04-030",
@@ -898,14 +922,14 @@
    "document": null,
    "enunt": "Ce îi răspunzi Monicăi?",
    "variante": {
-    "A": "cauciucul natural e toxic",
-    "B": "cauciucul natural nu e elastic",
-    "C": "cauciucul sintetic nu poate fi vulcanizat",
-    "D": "producția de cauciuc natural nu mai făcea față cerințelor pieței",
-    "E": "cauciucul natural e mai scump decât aurul"
+    "A": "cauciucul natural nu e elastic",
+    "B": "cauciucul sintetic nu poate fi vulcanizat",
+    "C": "cauciucul natural e toxic",
+    "D": "cauciucul natural e mai scump decât aurul",
+    "E": "producția de cauciuc natural nu mai făcea față cerințelor pieței"
    },
    "corecte": [
-    "D"
+    "E"
    ],
    "explicatie_muffy": "Cererea de cauciuc a crescut foarte mult, iar cel sintetic, cu proprietăți asemănătoare, poate fi prelucrat și vulcanizat la fel.",
    "pagina": 68,
@@ -927,11 +951,11 @@
    },
    "enunt": "Ce îi spui corect lui Andrei despre anvelopa lui?",
    "variante": {
-    "A": "este un cauciuc policloroprenic, rezistent la oxidare",
+    "A": "este insolubil în alcani și se folosește la furtunuri pentru petrol",
     "B": "este un cauciuc butadien-stirenic, cel mai potrivit pentru anvelope",
-    "C": "este forma trans a poliizoprenului",
+    "C": "este un cauciuc policloroprenic, rezistent la oxidare",
     "D": "este cauciucul natural",
-    "E": "este insolubil în alcani și se folosește la furtunuri pentru petrol"
+    "E": "este forma trans a poliizoprenului"
    },
    "corecte": [
     "B"
@@ -969,14 +993,14 @@
    "document": null,
    "enunt": "De ce nu se dizolvă furtunul domnului Vasile în benzină?",
    "variante": {
-    "A": "nu conține azot",
-    "B": "este solubil în benzină",
+    "A": "este solubil în benzină",
+    "B": "este cauciuc natural",
     "C": "este cel mai ieftin cauciuc",
-    "D": "este cauciuc natural",
-    "E": "este insolubil în alcani"
+    "D": "este insolubil în alcani",
+    "E": "nu conține azot"
    },
    "corecte": [
-    "E"
+    "D"
    ],
    "explicatie_muffy": "Copolimerul butadien-acrilonitrilic (Buna N, S.K.N.) are rezistență mecanică și chimică bună și e insolubil în alcani, de aceea se folosește la furtunuri pentru produse petroliere.",
    "pagina": 69,
@@ -985,7 +1009,7 @@
   {
    "id": "chim04-033",
    "subtema": "Cauciucul sintetic și copolimerizarea",
-   "tip": "multiplu",
+   "tip": "grupat",
    "dificultate": 2,
    "format": "muffy_a_gresit",
    "pacient": "Radu, 42 de ani, tehnolog la o fabrică de cauciuc",
@@ -994,17 +1018,25 @@
    "investigatii": null,
    "document": null,
    "enunt": "Muffy îi spune: „Copolimerizarea este polimerizarea concomitentă a două tipuri diferite de monomeri. Copolimerii au proprietăți identice cu ale amestecului celor doi polimeri. Buna N se obține din butadienă și acrilonitril. Copolimerizarea e importantă în industria elastomerilor.” Ce îi spui CORECT lui Radu?",
+   "afirmatii": {
+    "1": "copolimerii au proprietăți identice cu ale amestecului celor doi polimeri",
+    "2": "copolimerizarea este polimerizarea concomitentă a doi monomeri diferiți",
+    "3": "copolimerizarea folosește un singur tip de monomer",
+    "4": "copolimerizarea e deosebit de importantă în industria elastomerilor"
+   },
+   "afirmatii_corecte": [
+    2,
+    4
+   ],
    "variante": {
-    "A": "copolimerizarea folosește un singur tip de monomer",
-    "B": "copolimerizarea e deosebit de importantă în industria elastomerilor",
-    "C": "Buna N se obține prin copolimerizarea butadienei cu acrilonitrilul",
-    "D": "copolimerizarea este polimerizarea concomitentă a doi monomeri diferiți",
-    "E": "copolimerii au proprietăți identice cu ale amestecului celor doi polimeri"
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "B",
-    "C",
-    "D"
+    "C"
    ],
    "explicatie_muffy": "Copolimerii au proprietăți diferite atât de ale polimerilor separați, cât și de ale amestecului lor. Monomerii se pot repartiza în lanț simetric sau întâmplător.",
    "pagina": 69,
@@ -1029,10 +1061,10 @@
    "enunt": "Ce raport molar butadienă : acrilonitril are cauciucul lui Ștefan?",
    "variante": {
     "A": "2 : 1",
-    "B": "1 : 2",
-    "C": "1 : 1",
-    "D": "3 : 1",
-    "E": "4 : 1"
+    "B": "4 : 1",
+    "C": "1 : 2",
+    "D": "1 : 1",
+    "E": "3 : 1"
    },
    "corecte": [
     "A"
@@ -1044,7 +1076,7 @@
   {
    "id": "chim04-035",
    "subtema": "Cauciucul sintetic și copolimerizarea",
-   "tip": "multiplu",
+   "tip": "grupat",
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Monica",
@@ -1056,17 +1088,25 @@
     "text": "Anvelope; furtunuri; garnituri; încălțăminte; jucării; izolarea cablurilor."
    },
    "enunt": "Ce poate scrie Monica corect în lista ei?",
+   "afirmatii": {
+    "1": "cauciucul sintetic nu poate fi vulcanizat",
+    "2": "industria de anvelope folosește mai mult de jumătate din producția mondială de cauciuc",
+    "3": "cauciucul sintetic nu se folosește în industria auto",
+    "4": "cauciucul sintetic se folosește la furtunuri, garnituri și benzi transportoare"
+   },
+   "afirmatii_corecte": [
+    2,
+    4
+   ],
    "variante": {
-    "A": "industria de anvelope folosește mai mult de jumătate din producția mondială de cauciuc",
-    "B": "cauciucul sintetic nu poate fi vulcanizat",
-    "C": "cauciucul sintetic se folosește la furtunuri, garnituri și benzi transportoare",
-    "D": "cauciucul sintetic nu se folosește în industria auto",
-    "E": "se folosește și la încălțăminte, articole biomedicale și jucării"
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "A",
-    "C",
-    "E"
+    "C"
    ],
    "explicatie_muffy": "Cauciucul sintetic se folosește aproape peste tot. Cel mai mare consumator e industria de anvelope, iar cauciucul sintetic poate fi prelucrat și vulcanizat la fel ca cel natural.",
    "pagina": 69,
@@ -1090,8 +1130,8 @@
    "document": null,
    "enunt": "Ce masă de butadienă obține Radu?",
    "variante": {
-    "A": "27 g",
-    "B": "54 g",
+    "A": "54 g",
+    "B": "27 g",
     "C": "108 g",
     "D": "86,4 g",
     "E": "43,2 g"
@@ -1116,14 +1156,14 @@
    "document": null,
    "enunt": "Etape: 1 – vulcanizarea cu sulf, la 130–140 °C; 2 – recoltarea latexului din Hevea brasiliensis; 3 – obținerea cauciucului brut, poliizopren; 4 – confecționarea obiectului elastic și rezistent. Ce drum face cauciucul până la mingea lui Luca, în ordine?",
    "variante": {
-    "A": "2 – 1 – 3 – 4",
-    "B": "2 – 3 – 4 – 1",
-    "C": "3 – 2 – 1 – 4",
-    "D": "2 – 3 – 1 – 4",
-    "E": "1 – 2 – 3 – 4"
+    "A": "2 – 3 – 1 – 4",
+    "B": "1 – 2 – 3 – 4",
+    "C": "2 – 3 – 4 – 1",
+    "D": "2 – 1 – 3 – 4",
+    "E": "3 – 2 – 1 – 4"
    },
    "corecte": [
-    "D"
+    "A"
    ],
    "explicatie_muffy": "Din latex se obține cauciucul brut (cis-poliizopren), care se vulcanizează ca să fie elastic pe un domeniu larg de temperatură. Abia apoi devine un obiect rezistent.",
    "pagina": 67,

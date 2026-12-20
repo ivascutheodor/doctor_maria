@@ -22,6 +22,9 @@ MINIM = {"bio_02_sistemul_nervos": 60, "bio_03_analizatorii": 60}
 MINIM_BIO, MINIM_CHIM = 40, 35
 MARIME_PACHET = 10
 MAX_TERMOMETRU = 1  # pe capitol, ca investigație greșită
+# Cheia complementului grupat, ca în caietele UMF „Carol Davila”: litera -> afirmațiile corecte
+TIPAR_GRUPAT = {"A": [[1, 2, 3]], "B": [[1, 3]], "C": [[2, 4]], "D": [[4]], "E": [[1, 2, 3, 4], []]}
+TIPURI = ("simplu", "grupat", "calcul")
 
 
 def verifica_fisier(cale, ids, erori):
@@ -55,10 +58,18 @@ def verifica_fisier(cale, ids, erori):
         c = p["corecte"]
         if not c or any(x not in LITERE for x in c) or len(set(c)) != len(c):
             err(f"{pid}: corecte invalide {c}")
-        if p["tip"] in ("simplu", "calcul") and len(c) != 1:
-            err(f"{pid}: {p['tip']} trebuie să aibă exact 1 corect")
-        if p["tip"] == "multiplu" and not 1 <= len(c) <= 4:
-            err(f"{pid}: multiplu cu {len(c)} corecte")
+        if p["tip"] not in TIPURI:
+            err(f"{pid}: tip necunoscut {p['tip']}")
+        if len(c) != 1:  # la UMF fiecare întrebare are un singur răspuns corect
+            err(f"{pid}: trebuie exact 1 literă corectă, are {c}")
+        if p["tip"] == "grupat":
+            af = p.get("afirmatii") or {}
+            if sorted(af) != ["1", "2", "3", "4"] or len(set(af.values())) != 4 or any(not v.strip() for v in af.values()):
+                err(f"{pid}: complementul grupat cere 4 afirmații distincte, numerotate 1-4")
+            if c and p.get("afirmatii_corecte") not in TIPAR_GRUPAT.get(c[0], []):
+                err(f"{pid}: afirmațiile corecte {p.get('afirmatii_corecte')} nu se potrivesc cu litera {c[0]}")
+        elif "afirmatii" in p:
+            err(f"{pid}: afirmații numerotate doar la complementul grupat")
         if p["dificultate"] not in (1, 2, 3):
             err(f"{pid}: dificultate invalidă")
         fmt = p["format"]

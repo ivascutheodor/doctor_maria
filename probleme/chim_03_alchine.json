@@ -165,7 +165,7 @@
   {
    "id": "chim03-006",
    "subtema": "Structura alchinelor",
-   "tip": "multiplu",
+   "tip": "grupat",
    "dificultate": 3,
    "format": "muffy_a_gresit",
    "pacient": "Cristina, 45 de ani, profesoară de chimie",
@@ -174,17 +174,25 @@
    "investigatii": null,
    "document": null,
    "enunt": "Muffy spune: „Legătura triplă are o legătură σ și două legături π. Carbonul din tripla legătură formează legături σ la 180°. Lungimea legăturii triple este 1,204 Å. În jurul legăturii triple rotația este liberă.” Ce poate păstra Cristina CORECT în rezumat?",
+   "afirmatii": {
+    "1": "legătura triplă are o legătură σ și două legături π",
+    "2": "în jurul legăturii triple rotația este liberă",
+    "3": "lungimea legăturii triple C≡C este 1,204 Å",
+    "4": "cele două legături π sunt în același plan"
+   },
+   "afirmatii_corecte": [
+    1,
+    3
+   ],
    "variante": {
-    "A": "carbonul din tripla legătură formează legături σ la 180° una de alta",
-    "B": "cele două legături π sunt în același plan",
-    "C": "lungimea legăturii triple C≡C este 1,204 Å",
-    "D": "legătura triplă are o legătură σ și două legături π",
-    "E": "în jurul legăturii triple rotația este liberă"
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "A",
-    "C",
-    "D"
+    "B"
    ],
    "explicatie_muffy": "Planurile celor două legături π sunt perpendiculare între ele și pe legătura σ, ceea ce face imposibilă rotația liberă în jurul legăturii triple.",
    "pagina": 56,
@@ -203,14 +211,14 @@
    "document": null,
    "enunt": "De ce au atomii de H din acetilena lui Radu caracter slab acid?",
    "variante": {
-    "A": "legătura C≡C este ionică",
-    "B": "legătura C–H a carbonului triplu legat este polară, cu polul pozitiv la hidrogen",
-    "C": "atomii de H sunt legați de oxigen",
+    "A": "acetilena conține grupa –COOH",
+    "B": "legătura C≡C este ionică",
+    "C": "legătura C–H a carbonului triplu legat este polară, cu polul pozitiv la hidrogen",
     "D": "acetilena se dizolvă complet în apă și eliberează HCl",
-    "E": "acetilena conține grupa –COOH"
+    "E": "atomii de H sunt legați de oxigen"
    },
    "corecte": [
-    "B"
+    "C"
    ],
    "explicatie_muffy": "Cele două legături π fac legătura ≡C–H polară, cu Hδ+ și Cδ-. De aceea acești hidrogeni pot fi înlocuiți cu ioni de metal, formând acetiluri.",
    "pagina": 56,
@@ -232,11 +240,11 @@
     "A": "3 – 2 – 1",
     "B": "1 – 3 – 2",
     "C": "1 – 2 – 3",
-    "D": "2 – 1 – 3",
-    "E": "3 – 1 – 2"
+    "D": "3 – 1 – 2",
+    "E": "2 – 1 – 3"
    },
    "corecte": [
-    "E"
+    "D"
    ],
    "explicatie_muffy": "Cu cât legătura are mai multe perechi de electroni, cu atât e mai scurtă: triplă (1,204 Å) < dublă (1,33 Å) < simplă (1,54 Å).",
    "pagina": 56,
@@ -260,14 +268,14 @@
    "document": null,
    "enunt": "Câte alchine izomere C5H8 trebuie să caute Ana?",
    "variante": {
-    "A": "3: 1-pentina, 2-pentina și 3-metil-1-butina",
-    "B": "1",
+    "A": "5",
+    "B": "2: 1-pentina și 2-pentina",
     "C": "4",
-    "D": "5",
-    "E": "2: 1-pentina și 2-pentina"
+    "D": "1",
+    "E": "3: 1-pentina, 2-pentina și 3-metil-1-butina"
    },
    "corecte": [
-    "A"
+    "E"
    ],
    "explicatie_muffy": "Izomerii de poziție sunt 1-pentina și 2-pentina, iar izomerul de catenă este 3-metil-1-butina.",
    "pagina": 57,
@@ -286,18 +294,18 @@
    "document": null,
    "enunt": "Ce îi răspunzi Fratelui despre izomeria alchinelor?",
    "variante": {
-    "A": "doar izomerie geometrică",
-    "B": "doar izomerie de funcțiune",
-    "C": "izomerie cis-trans la orice alchină",
-    "D": "izomerie de constituție (de poziție, de catenă și de funcțiune), dar nu izomerie geometrică",
-    "E": "nicio izomerie"
+    "A": "izomerie de constituție (de poziție, de catenă și de funcțiune), dar nu izomerie geometrică",
+    "B": "doar izomerie geometrică",
+    "C": "doar izomerie de funcțiune",
+    "D": "nicio izomerie",
+    "E": "izomerie cis-trans la orice alchină"
    },
    "corecte": [
-    "D"
+    "A"
    ],
    "explicatie_muffy": "Atomii triplei legături sunt coliniari (180°) și au câte un singur substituent, deci nu pot exista izomeri cis-trans. Alchinele au izomerie de poziție (de la C4), de catenă (peste C4) și de funcțiune.",
    "pagina": 57,
-   "pachet": 3
+   "pachet": 2
   },
   {
    "id": "chim03-011",
@@ -315,11 +323,11 @@
    },
    "enunt": "Ce alchine din tabelul lui Radu sunt gaze în condiții obișnuite?",
    "variante": {
-    "A": "nicio alchină",
+    "A": "doar acetilena",
     "B": "2-butina și 1-pentina",
     "C": "acetilena, propina și 1-butina",
     "D": "toate alchinele din tabel",
-    "E": "doar acetilena"
+    "E": "nicio alchină"
    },
    "corecte": [
     "C"
@@ -346,18 +354,18 @@
    "document": null,
    "enunt": "Ce volum maxim de acetilenă încape în tubul lui Andrei?",
    "variante": {
-    "A": "30 L",
+    "A": "120 L",
     "B": "3 000 L",
-    "C": "300 L",
-    "D": "120 L",
-    "E": "30 000 L"
+    "C": "30 000 L",
+    "D": "300 L",
+    "E": "30 L"
    },
    "corecte": [
     "B"
    ],
    "explicatie_muffy": "Fiecare litru de acetonă dizolvă până la 300 L de acetilenă: 10 × 300 = 3 000 L.",
    "pagina": 57,
-   "pachet": 2
+   "pachet": 3
   },
   {
    "id": "chim03-013",
@@ -388,14 +396,14 @@
    "document": null,
    "enunt": "De ce nu primește Radu acetilena lichefiată, ca butanul?",
    "variante": {
-    "A": "acetilena e solidă la temperatura camerei",
+    "A": "în aceste condiții explodează; de aceea se dizolvă în acetonă, într-o masă poroasă",
     "B": "acetilena nu se poate lichefia deloc",
-    "C": "acetilena reacționează cu oțelul",
-    "D": "acetilena e insolubilă în acetonă",
-    "E": "în aceste condiții explodează; de aceea se dizolvă în acetonă, într-o masă poroasă"
+    "C": "acetilena e solidă la temperatura camerei",
+    "D": "acetilena reacționează cu oțelul",
+    "E": "acetilena e insolubilă în acetonă"
    },
    "corecte": [
-    "E"
+    "A"
    ],
    "explicatie_muffy": "Acetilena lichefiată sub presiune explodează. Tuburile de oțel au o masă poroasă îmbibată cu acetonă, în care acetilena e foarte solubilă.",
    "pagina": 57,
@@ -420,8 +428,8 @@
    "enunt": "Ce volum de acetilenă se dizolvă în apa Corinei?",
    "variante": {
     "A": "1,7 L",
-    "B": "0,85 L",
-    "C": "17 L",
+    "B": "17 L",
+    "C": "0,85 L",
     "D": "2 L",
     "E": "3,4 L"
    },
@@ -450,11 +458,11 @@
    "document": null,
    "enunt": "Ce gaz ardea în lampa domnului Ion?",
    "variante": {
-    "A": "etena",
-    "B": "metanul",
-    "C": "hidrogenul",
+    "A": "dioxidul de carbon",
+    "B": "hidrogenul",
+    "C": "metanul",
     "D": "acetilena",
-    "E": "dioxidul de carbon"
+    "E": "etena"
    },
    "corecte": [
     "D"
@@ -481,14 +489,14 @@
    "document": null,
    "enunt": "Ce volum de acetilenă (c.n.) obține Ana?",
    "variante": {
-    "A": "32 L",
-    "B": "5,6 L",
-    "C": "11,2 L",
-    "D": "44,8 L",
-    "E": "22,4 L"
+    "A": "22,4 L",
+    "B": "11,2 L",
+    "C": "5,6 L",
+    "D": "32 L",
+    "E": "44,8 L"
    },
    "corecte": [
-    "C"
+    "B"
    ],
    "explicatie_muffy": "32 g de carbid înseamnă 0,5 mol, iar fiecare mol dă un mol de acetilenă: 0,5 × 22,4 = 11,2 L.",
    "pagina": 58,
@@ -512,14 +520,14 @@
    "document": null,
    "enunt": "Ce puritate avea carbidul domnului Ion?",
    "variante": {
-    "A": "80%",
+    "A": "90%",
     "B": "64%",
-    "C": "50%",
-    "D": "90%",
-    "E": "32%"
+    "C": "32%",
+    "D": "50%",
+    "E": "80%"
    },
    "corecte": [
-    "A"
+    "E"
    ],
    "explicatie_muffy": "11,2 L înseamnă 0,5 mol de acetilenă, deci 0,5 mol (32 g) de CaC2 pur. Puritatea: 32 / 40 × 100 = 80%.",
    "pagina": 63,
@@ -538,14 +546,14 @@
    "document": null,
    "enunt": "Etape: 1 – CaC2 + 2H2O → C2H2 + Ca(OH)2; 2 – CaCO3 → CaO + CO2; 3 – CaO + 3C → CaC2 + CO. În ce ordine le scrie Cristina pe tablă?",
    "variante": {
-    "A": "3 – 1 – 2",
-    "B": "2 – 3 – 1",
-    "C": "2 – 1 – 3",
-    "D": "3 – 2 – 1",
-    "E": "1 – 2 – 3"
+    "A": "1 – 2 – 3",
+    "B": "2 – 1 – 3",
+    "C": "2 – 3 – 1",
+    "D": "3 – 1 – 2",
+    "E": "3 – 2 – 1"
    },
    "corecte": [
-    "B"
+    "C"
    ],
    "explicatie_muffy": "Din calcar se obține varul nestins, care încălzit cu cărbune dă carbidul. Carbidul cu apă eliberează acetilena.",
    "pagina": 58,
@@ -567,14 +575,14 @@
    },
    "enunt": "Ce îi spui corect lui Tudor despre fișa lui?",
    "variante": {
-    "A": "acetilena a fost descoperită de Kekulé",
-    "B": "Wöhler a obținut prima oară acetilena din carbid și apă, în 1862",
-    "C": "acetilena se obține industrial din apă și var",
-    "D": "Davy a sintetizat ureea în 1836",
-    "E": "Wöhler a descoperit acetilena în 1828"
+    "A": "Wöhler a descoperit acetilena în 1828",
+    "B": "acetilena se obține industrial din apă și var",
+    "C": "acetilena a fost descoperită de Kekulé",
+    "D": "Wöhler a obținut prima oară acetilena din carbid și apă, în 1862",
+    "E": "Davy a sintetizat ureea în 1836"
    },
    "corecte": [
-    "B"
+    "D"
    ],
    "explicatie_muffy": "Davy a descoperit acetilena în 1836, iar Wöhler a obținut-o din carbid și apă în 1862. În 1828, Wöhler sintetizase ureea.",
    "pagina": 58,
@@ -594,9 +602,9 @@
    "enunt": "Ce îi explici lui Mihai?",
    "variante": {
     "A": "tripla legătură conține două legături π",
-    "B": "acetilena nu are legături σ",
-    "C": "tripla legătură este mai lungă",
-    "D": "acetilena are mai mulți atomi de H decât etena",
+    "B": "tripla legătură este mai lungă",
+    "C": "acetilena are mai mulți atomi de H decât etena",
+    "D": "acetilena nu are legături σ",
     "E": "acetilena este un alcan"
    },
    "corecte": [
@@ -624,14 +632,14 @@
    "document": null,
    "enunt": "Ce catalizator trebuie să folosească Elisa?",
    "variante": {
-    "A": "platină, cu exces de hidrogen",
-    "B": "nichel, cu exces de hidrogen",
-    "C": "paladiu otrăvit cu săruri de plumb (Pd/Pb2+)",
-    "D": "HgCl2",
-    "E": "HgSO4 și H2SO4"
+    "A": "HgCl2",
+    "B": "paladiu otrăvit cu săruri de plumb (Pd/Pb2+)",
+    "C": "HgSO4 și H2SO4",
+    "D": "nichel, cu exces de hidrogen",
+    "E": "platină, cu exces de hidrogen"
    },
    "corecte": [
-    "C"
+    "B"
    ],
    "explicatie_muffy": "Cu Ni, Pt sau Pd și exces de H2 se ajunge la etan. Cu Pd/Pb2+ se obține etenă, deși cu randament mic.",
    "pagina": 59,
@@ -655,14 +663,14 @@
    "document": null,
    "enunt": "Ce volum de H2 (c.n.) îi trebuie Anei?",
    "variante": {
-    "A": "22,4 L",
-    "B": "2,24 L",
-    "C": "4,48 L",
-    "D": "13,44 L",
-    "E": "8,96 L"
+    "A": "8,96 L",
+    "B": "4,48 L",
+    "C": "13,44 L",
+    "D": "2,24 L",
+    "E": "22,4 L"
    },
    "corecte": [
-    "E"
+    "A"
    ],
    "explicatie_muffy": "La hidrogenarea totală fiecare mol de acetilenă consumă 2 mol de H2, deci 0,4 mol: 0,4 × 22,4 = 8,96 L.",
    "pagina": 58,
@@ -686,14 +694,14 @@
    "document": null,
    "enunt": "Ce produs final are Ana în balon?",
    "variante": {
-    "A": "1,2-dibromoetenă",
+    "A": "bromoetan",
     "B": "1,1-dibromoetan",
-    "C": "bromoetan",
-    "D": "1,1,2,2-tetrabromoetan",
-    "E": "1,2-dibromoetan"
+    "C": "1,1,2,2-tetrabromoetan",
+    "D": "1,2-dibromoetan",
+    "E": "1,2-dibromoetenă"
    },
    "corecte": [
-    "D"
+    "C"
    ],
    "explicatie_muffy": "Acetilena adiționează întâi o moleculă de Br2 (1,2-dibromoetenă), apoi încă una, formând CHBr2–CHBr2, 1,1,2,2-tetrabromoetanul.",
    "pagina": 59,
@@ -717,14 +725,14 @@
    "document": null,
    "enunt": "Ce masă de apă de brom 2% decolorează Corina?",
    "variante": {
-    "A": "1 600 g",
+    "A": "400 g",
     "B": "16 g",
-    "C": "800 g",
-    "D": "400 g",
-    "E": "8 g"
+    "C": "1 600 g",
+    "D": "8 g",
+    "E": "800 g"
    },
    "corecte": [
-    "C"
+    "E"
    ],
    "explicatie_muffy": "1,12 L înseamnă 0,05 mol de acetilenă, care consumă 0,1 mol de Br2, adică 16 g. Soluția 2%: 16 / 0,02 = 800 g.",
    "pagina": 63,
@@ -744,10 +752,10 @@
    "enunt": "Ce a văzut, de fapt, domnul Vasile?",
    "variante": {
     "A": "se formează etanal",
-    "B": "o reacție lentă, care formează doar tetracloroetan",
-    "C": "nu are loc nicio reacție",
+    "B": "se formează doar clorură de vinil",
+    "C": "o reacție lentă, care formează doar tetracloroetan",
     "D": "o reacție violentă, puternic exotermă, cu formare de carbon și HCl",
-    "E": "se formează doar clorură de vinil"
+    "E": "nu are loc nicio reacție"
    },
    "corecte": [
     "D"
@@ -773,13 +781,13 @@
    "enunt": "Ce monomer obține fabrica de pe fișa lui Andrei?",
    "variante": {
     "A": "tetracloroetan",
-    "B": "cloroetena (clorura de vinil)",
-    "C": "1,2-dicloroetenă",
-    "D": "1,1-dicloroetan",
-    "E": "cloroetan (kelen)"
+    "B": "1,2-dicloroetenă",
+    "C": "cloroetan (kelen)",
+    "D": "cloroetena (clorura de vinil)",
+    "E": "1,1-dicloroetan"
    },
    "corecte": [
-    "B"
+    "D"
    ],
    "explicatie_muffy": "Adiția HCl la acetilenă pe HgCl2, la 170–200 °C, oprită după prima etapă, dă clorura de vinil. Cu exces de HCl s-ar forma 1,1-dicloroetanul (derivat geminal).",
    "pagina": 60,
@@ -804,9 +812,9 @@
    "enunt": "Ce masă de clorură de vinil obține fabrica lui Andrei?",
    "variante": {
     "A": "100 kg",
-    "B": "125 kg",
-    "C": "62,5 kg",
-    "D": "80 kg",
+    "B": "80 kg",
+    "C": "125 kg",
+    "D": "62,5 kg",
     "E": "41,6 kg"
    },
    "corecte": [
@@ -829,14 +837,14 @@
    "document": null,
    "enunt": "Muffy spune: „Se obține 1,2-dibromoetan, pentru că cei doi atomi de brom ajung pe atomi de carbon vecini.” Ce scrie Bianca CORECT pe etichetă?",
    "variante": {
-    "A": "1,1,2,2-tetrabromoetan",
-    "B": "1,2-dibromoetan, un derivat vicinal",
-    "C": "bromoetan",
-    "D": "bromură de vinil, ca produs saturat",
-    "E": "1,1-dibromoetan, un derivat dihalogenat geminal"
+    "A": "bromură de vinil, ca produs saturat",
+    "B": "1,1-dibromoetan, un derivat dihalogenat geminal",
+    "C": "1,1,2,2-tetrabromoetan",
+    "D": "bromoetan",
+    "E": "1,2-dibromoetan, un derivat vicinal"
    },
    "corecte": [
-    "E"
+    "B"
    ],
    "explicatie_muffy": "Adiția hidracizilor la acetilenă are loc în două etape: întâi bromura de vinil, apoi 1,1-dibromoetanul. Cei doi atomi de halogen ajung la același carbon, deci derivatul e geminal.",
    "pagina": 59,
@@ -863,8 +871,8 @@
     "A": "etanolul",
     "B": "acidul acetic",
     "C": "etanalul (aldehida acetică), prin alcool vinilic instabil",
-    "D": "alcoolul vinilic, stabil",
-    "E": "acetona"
+    "D": "acetona",
+    "E": "alcoolul vinilic, stabil"
    },
    "corecte": [
     "C"
@@ -892,13 +900,13 @@
    "enunt": "Ce masă de etanal obține Elisa?",
    "variante": {
     "A": "4,4 g",
-    "B": "8,8 g",
-    "C": "9,2 g",
-    "D": "2,2 g",
-    "E": "17,6 g"
+    "B": "9,2 g",
+    "C": "2,2 g",
+    "D": "17,6 g",
+    "E": "8,8 g"
    },
    "corecte": [
-    "B"
+    "E"
    ],
    "explicatie_muffy": "4,48 L înseamnă 0,2 mol de acetilenă, deci 0,2 mol de etanal: 0,2 × 44 = 8,8 g.",
    "pagina": 63,
@@ -917,14 +925,14 @@
    "document": null,
    "enunt": "Ce a obținut Ana din propină și apă?",
    "variante": {
-    "A": "2-propanolul",
-    "B": "1-propanolul",
+    "A": "acidul propanoic",
+    "B": "propanona (acetona)",
     "C": "propanalul",
-    "D": "propanona (acetona)",
-    "E": "acidul propanoic"
+    "D": "1-propanolul",
+    "E": "2-propanolul"
    },
    "corecte": [
-    "D"
+    "B"
    ],
    "explicatie_muffy": "Apa se adiționează după regula lui Markovnikov: grupa –OH ajunge la carbonul din mijloc, iar enolul trece în cetonă, propanonă. Doar acetilena dă o aldehidă.",
    "pagina": 64,
@@ -959,10 +967,10 @@
    "document": null,
    "enunt": "De ce sudează Radu cu acetilenă?",
    "variante": {
-    "A": "nu produce căldură, doar lumină",
+    "A": "arde fără oxigen",
     "B": "are o temperatură de doar 300 °C",
-    "C": "arde fără oxigen",
-    "D": "este rece și nu topește metalul",
+    "C": "este rece și nu topește metalul",
+    "D": "nu produce căldură, doar lumină",
     "E": "atinge circa 3 000 °C, mult mai mult decât alte gaze combustibile"
    },
    "corecte": [
@@ -990,14 +998,14 @@
    "document": null,
    "enunt": "Ce volum de aer (c.n.) a consumat suflătorul lui Radu?",
    "variante": {
-    "A": "28 L",
-    "B": "14 L",
-    "C": "56 L",
-    "D": "11,2 L",
-    "E": "5,6 L"
+    "A": "5,6 L",
+    "B": "11,2 L",
+    "C": "28 L",
+    "D": "14 L",
+    "E": "56 L"
    },
    "corecte": [
-    "A"
+    "C"
    ],
    "explicatie_muffy": "2,6 g înseamnă 0,1 mol de acetilenă, care consumă 0,25 mol de O2, adică 5,6 L. Aerul: 5 × 5,6 = 28 L.",
    "pagina": 64,
@@ -1016,18 +1024,18 @@
    "document": null,
    "enunt": "Ce îi explici Fratelui despre fumul flăcării?",
    "variante": {
-    "A": "acetilena conține sulf",
-    "B": "acetilena conține metale",
-    "C": "o parte se descompune în carbon și hidrogen, iar particulele de carbon devin incandescente",
+    "A": "o parte se descompune în carbon și hidrogen, iar particulele de carbon devin incandescente",
+    "B": "acetilena nu arde complet niciodată",
+    "C": "acetilena conține sulf",
     "D": "fumul este vapori de apă",
-    "E": "acetilena nu arde complet niciodată"
+    "E": "acetilena conține metale"
    },
    "corecte": [
-    "C"
+    "A"
    ],
    "explicatie_muffy": "La temperaturi înalte o parte din acetilenă se descompune: C2H2 → 2C + H2. Particulele fine de carbon strălucesc în flacără și formează fumul.",
    "pagina": 60,
-   "pachet": 2
+   "pachet": 3
   },
   {
    "id": "chim03-035",
@@ -1047,11 +1055,11 @@
    "document": null,
    "enunt": "Câte molecule de CO2 a eliberat Radu?",
    "variante": {
-    "A": "3,011·10^23",
-    "B": "2,4088·10^24",
-    "C": "6,022·10^23",
+    "A": "2,4088·10^24",
+    "B": "6,022·10^23",
+    "C": "1,2044·10^23",
     "D": "1,2044·10^24",
-    "E": "1,2044·10^23"
+    "E": "3,011·10^23"
    },
    "corecte": [
     "D"
@@ -1078,14 +1086,14 @@
    "document": null,
    "enunt": "Ce precipitat s-a format în eprubeta Corinei?",
    "variante": {
-    "A": "argint metalic, ca oglindă",
+    "A": "acetilura de diargint, AgC≡CAg",
     "B": "oxid de argint",
     "C": "acetilura de dicupru",
     "D": "clorura de argint",
-    "E": "acetilura de diargint, AgC≡CAg"
+    "E": "argint metalic, ca oglindă"
    },
    "corecte": [
-    "E"
+    "A"
    ],
    "explicatie_muffy": "Acetilena are hidrogeni cu caracter slab acid, înlocuiți de Ag+. Se formează acetilura de diargint, un precipitat alb-gălbui folosit la identificarea acetilenei.",
    "pagina": 61,
@@ -1109,14 +1117,14 @@
    "document": null,
    "enunt": "Ce culoare are precipitatul dacă gazul Anei e acetilenă?",
    "variante": {
-    "A": "roșu-brun",
-    "B": "negru",
-    "C": "verde",
-    "D": "alb-gălbui",
-    "E": "albastru"
+    "A": "albastru",
+    "B": "alb-gălbui",
+    "C": "roșu-brun",
+    "D": "verde",
+    "E": "negru"
    },
    "corecte": [
-    "A"
+    "C"
    ],
    "explicatie_muffy": "Acetilura de dicupru(I), CuC≡CCu, este un precipitat roșu-brun. Acetilura de argint este alb-gălbuie.",
    "pagina": 62,
@@ -1125,7 +1133,7 @@
   {
    "id": "chim03-038",
    "subtema": "Substituția. Acetiluri",
-   "tip": "multiplu",
+   "tip": "grupat",
    "dificultate": 3,
    "format": "muffy_a_gresit",
    "pacient": "Radu, 42 de ani, chimist",
@@ -1134,17 +1142,25 @@
    "investigatii": null,
    "document": null,
    "enunt": "Muffy îi spune: „Acetilurile metalelor alcaline sunt compuși ionici, care regenerează acetilena cu apa. Acetilurile de Cu și Ag sunt stabile față de apă, dar explozive în stare uscată. Carbidul este acetilura de calciu. 2-Butina formează acetiluri.” Ce îi spui CORECT lui Radu?",
+   "afirmatii": {
+    "1": "acetilurile metalelor alcaline reacționează energic cu apa, regenerând alchina",
+    "2": "2-butina formează acetiluri",
+    "3": "carbidul este acetilura de calciu",
+    "4": "acetilurile de cupru se descompun ușor în apă"
+   },
+   "afirmatii_corecte": [
+    1,
+    3
+   ],
    "variante": {
-    "A": "acetilurile de cupru și argint sunt explozive în stare uscată, prin lovire sau încălzire",
-    "B": "carbidul este acetilura de calciu",
-    "C": "2-butina formează acetiluri",
-    "D": "acetilurile de cupru se descompun ușor în apă",
-    "E": "acetilurile metalelor alcaline reacționează energic cu apa, regenerând alchina"
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "A",
-    "B",
-    "E"
+    "B"
    ],
    "explicatie_muffy": "Doar alchinele cu triplă legătură marginală, care au H legat de carbonul triplu legat, formează acetiluri. 2-Butina nu are un astfel de hidrogen.",
    "pagina": 62,
@@ -1153,7 +1169,7 @@
   {
    "id": "chim03-039",
    "subtema": "Substituția. Acetiluri",
-   "tip": "multiplu",
+   "tip": "grupat",
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Elisa, 31 de ani, farmacistă",
@@ -1165,17 +1181,25 @@
     "text": "Acetilenă; propină; 1-butină; 2-butină; 2-pentină."
    },
    "enunt": "Care flacoane ale Elisei vor forma acetiluri?",
+   "afirmatii": {
+    "1": "2-butina",
+    "2": "acetilena",
+    "3": "2-pentina",
+    "4": "1-butina"
+   },
+   "afirmatii_corecte": [
+    2,
+    4
+   ],
    "variante": {
-    "A": "2-butina",
-    "B": "1-butina",
-    "C": "propina",
-    "D": "acetilena",
-    "E": "2-pentina"
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "B",
-    "C",
-    "D"
+    "C"
    ],
    "explicatie_muffy": "Acetilurile se formează doar când un atom de H e legat de un carbon al triplei legături. Alchinele interne, ca 2-butina și 2-pentina, nu au un astfel de H.",
    "pagina": 61,
@@ -1194,14 +1218,14 @@
    "document": null,
    "enunt": "Specii: 1 – Na+ –C≡C– Na+; 2 – HC≡CH; 3 – HC≡C– Na+. În ce ordine apar în experimentul Cristinei?",
    "variante": {
-    "A": "3 – 2 – 1",
+    "A": "3 – 1 – 2",
     "B": "2 – 1 – 3",
-    "C": "2 – 3 – 1",
-    "D": "3 – 1 – 2",
-    "E": "1 – 3 – 2"
+    "C": "3 – 2 – 1",
+    "D": "1 – 3 – 2",
+    "E": "2 – 3 – 1"
    },
    "corecte": [
-    "C"
+    "E"
    ],
    "explicatie_muffy": "La 150 °C se formează întâi acetilura monosodică, apoi, cu încă un atom de sodiu, acetilura disodică. La fiecare pas se eliberează ½ H2.",
    "pagina": 61,
@@ -1225,14 +1249,14 @@
    "document": null,
    "enunt": "Ce alchină are Ana?",
    "variante": {
-    "A": "C4H6",
-    "B": "C5H8",
-    "C": "C4H8",
-    "D": "C4H10",
+    "A": "C4H10",
+    "B": "C4H8",
+    "C": "C5H8",
+    "D": "C4H6",
     "E": "C3H4"
    },
    "corecte": [
-    "A"
+    "D"
    ],
    "explicatie_muffy": "14n – 2 = 54 dă n = 4, adică C4H6 (1-butină sau 2-butină).",
    "pagina": 63,
@@ -1257,13 +1281,13 @@
    "enunt": "Ce alchină avea Bianca?",
    "variante": {
     "A": "C4H6",
-    "B": "C2H2",
+    "B": "C5H8",
     "C": "C6H10",
-    "D": "C5H8",
+    "D": "C2H2",
     "E": "C3H4"
    },
    "corecte": [
-    "D"
+    "B"
    ],
    "explicatie_muffy": "36,5 / M = 0,5367 dă M ≈ 68 g/mol, iar 14n – 2 = 68 dă n = 5: C5H8.",
    "pagina": 63,
@@ -1287,23 +1311,23 @@
    "document": null,
    "enunt": "Ce gaz ardea în lampa domnului Ion?",
    "variante": {
-    "A": "C4H6",
-    "B": "C2H2, acetilena",
+    "A": "C2H2, acetilena",
+    "B": "CH",
     "C": "C3H4, propina",
-    "D": "CH",
+    "D": "C4H6",
     "E": "C2H4"
    },
    "corecte": [
-    "B"
+    "A"
    ],
    "explicatie_muffy": "Raportul de atomi C:H = 12/12 : 1/1 = 1:1. Singura alchină cu raport 1:1 este C2H2 (C4H6 are 2:3).",
    "pagina": 64,
-   "pachet": 3
+   "pachet": 2
   },
   {
    "id": "chim03-044",
    "subtema": "Calcule și aplicații",
-   "tip": "multiplu",
+   "tip": "grupat",
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Monica",
@@ -1315,17 +1339,26 @@
     "text": "ACETILENĂ → sudură; butadienă și cloropren → cauciuc sintetic; acrilonitril → melană; clorură de vinil și acetat de vinil → mase plastice; aldehidă acetică → acid acetic, alcool etilic."
    },
    "enunt": "Ce lucruri ale Monicăi pot avea la bază acetilena?",
+   "afirmatii": {
+    "1": "cauciucul sintetic (prin butadienă și cloropren)",
+    "2": "melana (prin acrilonitril)",
+    "3": "masele plastice (prin clorură de vinil și acetat de vinil)",
+    "4": "metanul"
+   },
+   "afirmatii_corecte": [
+    1,
+    2,
+    3
+   ],
    "variante": {
-    "A": "melana (prin acrilonitril)",
-    "B": "metanul",
-    "C": "cauciucul sintetic (prin butadienă și cloropren)",
-    "D": "benzina",
-    "E": "masele plastice (prin clorură de vinil și acetat de vinil)"
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "A",
-    "C",
-    "E"
+    "A"
    ],
    "explicatie_muffy": "Acetilena e o materie primă importantă pentru cauciucuri sintetice, fibre (melana), mase plastice și aldehidă acetică. Metanul se folosește, invers, la obținerea acetilenei.",
    "pagina": 62,

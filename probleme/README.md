@@ -6,6 +6,17 @@
 Fiecare problemă este un **caz de pacient**: un pacient vine cu o plângere, Dr. Maria (eventual) îl examinează, apoi răspunde la o întrebare în stil UMF. Răspunsul este întotdeauna un fapt din manual, iar Muffy explică la final.
 Every problem is a **patient case**: a patient comes with a complaint, Dr. Maria may examine them, then answers a UMF-style question. The answer is always a textbook fact, and Muffy explains it at the end.
 
+### Formatul UMF / The UMF format
+
+Întrebările urmează proba de admitere UMF „Carol Davila” 2026 (Medicină: 60 biologie + 40 chimie; caietele și grilele corecte publicate de universitate). **Fiecare întrebare are un singur răspuns corect, A–E.** Există două tipuri:
+- **complement simplu**: cinci variante, una corectă (`simplu`; la chimie și `calcul`);
+- **complement grupat**: patru afirmații numerotate 1–4, iar răspunsul este un cod: **A** = numai 1, 2 și 3 corecte; **B** = numai 1 și 3; **C** = numai 2 și 4; **D** = numai 4; **E** = toate patru corecte sau toate false (`grupat`).
+
+Questions follow the 2026 UMF "Carol Davila" admission test: every question has exactly one correct letter. *Complement simplu* = pick 1 of 5; *complement grupat* = judge four numbered statements and pick the code above.
+
+Conținutul respectă tematica oficială 2026: din manualul de biologie **nu** se folosesc „Noțiuni elementare de igienă și patologie”, „Disfuncții endocrine” (p. 61), lucrările practice, temele și autoevaluarea. Când povestea pacientului pomenește o boală, întrebarea cere tot un fapt de anatomie sau fiziologie din programă.
+Content follows the official 2026 syllabus: no hygiene/pathology sections, no p. 61 endocrine disorders, no lab practicals. A sick patient can be the story, but the question asks an in-syllabus fact.
+
 ---
 
 ## 1. Totaluri pe capitol / Totals per chapter
@@ -53,7 +64,7 @@ Un caz / one case:
 |---|---|---|---|
 | `id` | text | ex. `bio06-009`, unic în toată banca | unique across the whole bank |
 | `subtema` | text | una din `subteme` | one of the chapter's `subteme` |
-| `tip` | text | `simplu` (1 corect), `multiplu` (1–4 corecte), `calcul` (chimie, 1 corect, numeric) | single / multiple (1–4) / numeric |
+| `tip` | text | `simplu` (complement simplu, 1 din 5), `grupat` (complement grupat, cheia UMF), `calcul` (chimie, 1 din 5, numeric) | single / grouped (UMF key) / numeric |
 | `dificultate` | 1–3 | 1 ușor, 2 mediu, 3 greu | easy / medium / hard |
 | `format` | text | unul din cele 7 formate (vezi §3) | one of 7 formats (see §3) |
 | `pacient` | text | cine vine la cabinet (Mama, Fratele, Monica, alții) | the patient |
@@ -62,8 +73,10 @@ Un caz / one case:
 | `investigatii` | listă / null | doar la `alege_investigatia`: 3 × `{"unealta","text","util"}`, exact 1 `util: true` | only for that format: 3 options, exactly one useful |
 | `document` | obiect / null | doar la `dosarul_pacientului`: `{"tip","text"}` (buletin, fișă, etichetă, schemă) | only for that format: what the patient brings |
 | `enunt` | text | întrebarea | the question |
-| `variante` | obiect | `A`–`E`, 5 variante distincte | 5 distinct options |
-| `corecte` | listă | literele corecte, ex. `["D"]` | correct letters |
+| `variante` | obiect | `A`–`E`, 5 variante distincte; la `grupat` e cheia fixă A–E de mai sus | 5 distinct options; for `grupat` the fixed A–E key |
+| `afirmatii` | obiect | doar la `grupat`: `"1"`–`"4"`, cele patru afirmații | only for `grupat`: the four statements |
+| `afirmatii_corecte` | listă | doar la `grupat`: numerele afirmațiilor adevărate, ex. `[2, 4]`; Muffy le poate arăta în explicație | only for `grupat`: which statements are true |
+| `corecte` | listă | mereu o singură literă, ex. `["D"]` | always exactly one letter |
 | `explicatie_muffy` | text | 2–4 propoziții calde: de ce e corect și de ce greșeala tentantă e greșită; nu pomenește litere | 2–4 warm sentences; never mentions letters |
 | `pagina` | număr | pagina din manual | textbook page |
 | `pachet` | număr | 1, 2, 3… pachetul de 10 din care face parte cazul (vezi §4b) | the pack of 10 this case belongs to |
@@ -93,13 +106,13 @@ Chemistry mostly uses those four formats, but all 7 appear in every chapter.
 
 Scopul: Maria să nu observe niciun tipar. / Goal: Maria should never notice a pattern.
 
-1. **Amestecă ordinea variantelor la afișare.** Literele salvate (`corecte`) sunt doar pentru verificare; jocul le remapează după amestecare. (La `pune_in_ordine` se amestecă doar ordinea variantelor, nu numerele din interior.)
+1. **Amestecă ordinea variantelor la afișare.** Literele salvate (`corecte`) sunt doar pentru verificare; jocul le remapează după amestecare. (La `pune_in_ordine` se amestecă doar ordinea variantelor, nu numerele din interior. La `grupat` **nu** se amestecă nimic: afirmațiile 1–4 și cheia A–E rămân în ordinea din fișier, ca la examen; literele sunt deja echilibrate la construire.)
    **Shuffle options at display time**; remap `corecte` after shuffling.
 2. **Intercalează capitolele și subtemele:** aceeași subtemă niciodată de două ori la rând; același capitol de cel mult două ori la rând (când se joacă amestecat).
    **Interleave** chapters and subtopics: never the same subtopic twice in a row; the same chapter at most twice in a row.
 3. **Niciodată același `format` de două ori la rând.** / Never the same format twice in a row.
 4. **Același pacient cel mult o dată pe zi.** / The same patient at most once per day.
-5. **Amestecă `tip` și `dificultate`** (să nu vină trei grele sau trei „multiplu” la rând). / Mix type and difficulty.
+5. **Amestecă `tip` și `dificultate`** (să nu vină trei grele sau trei „grupat” la rând). / Mix type and difficulty.
 6. **Cazurile vin doar din pachetele deblocate**, întâi cele nevăzute; nu repeta un caz până nu s-au văzut toate cazurile deblocate. / Cases come only from unlocked packs, unseen ones first.
 7. **Cazurile greșite din prima revin mai târziu ca „control”** (recapitulare), printre cele noi. / Cases missed on the first try come back later as a "control" review.
 8. **Randomizare cu seed pe zi** (ex. data + `chapter_id`), ca un reload să nu reamestece cazurile zilei. / Seed randomness per day so a reload does not reshuffle.
@@ -145,7 +158,7 @@ Formatul sursei / source format:
 @prefix bio06
 
 ## Subtemă
-? S 2 p75 I          tip (S=simplu, M=multiplu, C=calcul), dificultate, pagină, cod format
+? S 2 p75 I          tip (S=complement simplu, K=complement grupat, C=calcul), dificultate, pagină, cod format
 @ Pacient
 » „Plângerea pacientului.”
 ! unealta | indiciu                     (R: exact 1; Q/G/O: 0–1; L: 0–2)
@@ -154,13 +167,14 @@ Formatul sursei / source format:
 & tip document | textul documentului     (doar și obligatoriu la format D)
 Enunțul întrebării
 + variantă corectă
-- variantă greșită                       (exact 5 variante)
+- variantă greșită                       (S/C: exact 5 variante, una cu +; K: exact 4 afirmații,
+                                          oricâte cu +; scriptul le pune pe 1–4 și calculează litera)
 = Explicația lui Muffy.
 ```
 
 Coduri format: `R` consultatie_rapida, `I` alege_investigatia, `D` dosarul_pacientului, `Q` intrebarea_pacientului, `G` muffy_a_gresit, `O` pune_in_ordine, `L` laboratorul.
 
-`verifica.py` controlează / checks: câmpurile obligatorii, 5 variante distincte, numărul de răspunsuri corecte după `tip`, formatul și numărul de indicii, regula investigațiilor și a documentului, uneltele permise, id-uri unice, pachetele de 10 și amestecul din fiecare pachet, varietatea investigațiilor, minimul de cazuri pe capitol (biologie 40, sistemul nervos și analizatorii 60, chimie 35) și echilibrul literelor.
+`verifica.py` controlează / checks: câmpurile obligatorii, 5 variante distincte, exact o literă corectă, la `grupat` 4 afirmații și litera potrivită cu cheia UMF, formatul și numărul de indicii, regula investigațiilor și a documentului, uneltele permise, id-uri unice, pachetele de 10 și amestecul din fiecare pachet, varietatea investigațiilor, minimul de cazuri pe capitol (biologie 40, sistemul nervos și analizatorii 60, chimie 35) și echilibrul literelor.
 
 Toate valorile numerice din problemele de calcul au fost calculate cu scripturi Python, nu de mână.
 All numeric answers were computed with Python scripts, not by hand.

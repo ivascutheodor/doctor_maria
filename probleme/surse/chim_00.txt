@@ -40,12 +40,11 @@ Ce relație există între cele două substanțe de pe fișa Anei?
 - au mase molare diferite
 = Ambele au un C, patru H, doi N și un O, deci aceeași formulă moleculară și M = 60 g/mol. Atomii sunt însă legați altfel, așa că sunt substanțe diferite: izomeri.
 
-? M 2 p5 G
+? K 2 p5 G
 @ Doamna Elena, 68 de ani, ghid la muzeu
 » „Pregătesc o sală despre chimiștii români. Ce scriu pe panouri?”
 Muffy îi dictează: „Petru Poni a studiat petrolul românesc. L. Edeleanu a studiat compușii aromatici. Costin D. Nenițescu a întemeiat Școala românească de chimie organică. Berzelius a fost chimist român.” Ce poate scrie CORECT doamna Elena pe panouri?
 + Petru Poni a studiat petrolul românesc
-+ L. Edeleanu a studiat compușii aromatici
 + Costin D. Nenițescu este întemeietorul Școlii românești de chimie organică
 - Berzelius a fost chimist român
 - Nenițescu a introdus termenul de „chimie organică”
@@ -64,13 +63,12 @@ Ce le spune doamna Elena turiștilor că studiază chimia organică?
 = Chimia organică studiază hidrocarburile, care conțin doar C și H, și derivații lor. Primele substanțe organice cunoscute veneau din plante și animale, de aici numele.
 
 ## Elementele organogene
-? M 1 p6 D
+? K 1 p6 D
 @ Tudor, 16 ani, elev
 » „Am eticheta unui medicament și vreau să știu care elemente sunt organogene.”
 & eticheta | „Compoziție: carbon, hidrogen, oxigen, azot, clor. Excipient: sodiu.”
 Care dintre elementele de pe eticheta medicamentului lui Tudor sunt elementele organogene principale?
 + carbonul și hidrogenul
-- doar oxigenul
 - doar sodiul
 - heliul și neonul
 - doar metalele
@@ -134,7 +132,7 @@ Din ce este alcătuită legătura dublă din gazul lui Andrei?
 - trei legături σ
 = Legătura dublă are o legătură σ (orbitali coaxiali) și una π (orbitali p paraleli). Legătura triplă are o legătură σ și două π.
 
-? M 3 p8 G
+? K 3 p8 G
 @ Cristina, 45 de ani, profesoară de chimie
 » „Le-am pregătit elevilor un rezumat despre legăturile σ și π. Muffy, verifici?”
 Muffy spune: „Legătura σ se formează prin întrepătrunderea totală a doi orbitali coaxiali. Legătura π se formează prin întrepătrunderea parțială a doi orbitali p paraleli. Legătura π poate exista singură, fără σ. Legătura triplă are două legături σ.” Ce poate păstra CORECT Cristina în rezumat?
@@ -142,7 +140,6 @@ Muffy spune: „Legătura σ se formează prin întrepătrunderea totală a doi 
 + legătura π se formează prin întrepătrunderea parțială a doi orbitali p paraleli
 - legătura π poate exista singură, fără σ
 - legătura triplă are două legături σ
-- legătura π se află în același plan cu legătura σ
 = Legătura π nu poate exista decât alături de o legătură σ, într-un plan perpendicular pe ea. Legătura triplă are o legătură σ și două π.
 
 ? C 2 p8 L
@@ -231,17 +228,16 @@ Ce înseamnă „saturat” pentru combustibilul domnului Vasile?
 - nu conține hidrogen
 = În catenele saturate atomii de C sunt legați doar prin legături simple σ. Catenele nesaturate au cel puțin o legătură π, iar cele aromatice au cicluri, de obicei de 6 atomi, cu electroni π.
 
-? M 2 p9 D
+? K 2 p9 D
 @ Tudor, 16 ani, elev
 » „Am o fișă cu trei catene desenate. Le clasific?”
-& fișa lui Tudor | Catena 1: CH3–CH2–CH3. Catena 2: CH3–CH(CH3)–CH3. Catena 3: un pentagon din grupe CH2.
+& fișa lui Tudor | Catena I: CH3–CH2–CH3. Catena II: CH3–CH(CH3)–CH3. Catena III: un pentagon din grupe CH2.
 Cum clasifică Tudor corect catenele de pe fișă?
-+ catena 1 este liniară
-+ catena 2 este ramificată
-+ catena 3 este ciclică
-- catena 1 este ramificată
-- catena 3 este aromatică
-= Catena 1 e un lanț simplu (liniară, în realitate zig-zag), catena 2 are o ramificație, iar catena 3 e închisă, ciclică. Un ciclu din grupe CH2, doar cu legături simple, nu este aromatic.
++ catena I este liniară
++ catena II este ramificată
++ catena III este ciclică
+- catena III este aromatică
+= Catena I e un lanț simplu (liniară, în realitate zig-zag), catena II are o ramificație, iar catena III e închisă, ciclică. Un ciclu din grupe CH2, doar cu legături simple, nu este aromatic.
 
 ? S 2 p9 Q
 @ Fratele
@@ -279,11 +275,10 @@ Ce atom de carbon din compusul Anei este cuaternar?
 - molecula nu are atom de carbon cuaternar
 = C3 este legat de C2, de C4 și de două grupe CH3, deci de patru atomi de carbon: este cuaternar. C2 e terțiar, C4 secundar, iar capetele și grupele CH3 sunt primare.
 
-? M 3 p9 G
+? K 3 p9 G
 @ Ana, 27 de ani, laborantă
 » „Am o butelie de propenă, CH2=CH–CH3, și trebuie să scriu pe fișă ce tip are fiecare atom de C.”
 Muffy o ajută: „Tipul atomului de C depinde de numărul de covalențe cu alți atomi de C. Grupa CH2= este primară, pentru că are un singur vecin. Grupa =CH– este terțiară. Grupa –CH3 este primară.” Ce poate scrie Ana CORECT pe fișă?
-+ tipul atomului de C depinde de numărul de covalențe prin care se leagă de alți atomi de C
 + grupa =CH– este terțiară (o legătură dublă și una simplă cu atomi de C)
 + grupa –CH3 este primară
 - grupa CH2= este primară
@@ -325,11 +320,10 @@ Etape: 1 – se stabilește formula moleculară; 2 – analiza elementală calit
 = Întâi aflăm ce atomi sunt și în ce cantitate (analiza elementală), apoi compoziția și formula brută, apoi formula moleculară și, la final, modul de legare a atomilor (formula de structură).
 
 ## Analiza elementală
-? M 2 p10 G
+? K 2 p10 G
 @ Cristina, 45 de ani, profesoară de chimie
 » „Elevii mă întreabă cine a inventat analiza elementală.”
 Muffy spune: „Lavoisier a descoperit în 1784 metoda arderii, prin care se face analiza calitativă. Liebig a pus la punct în 1830 analiza elementală cantitativă. Oxigenul se determină direct, prin ardere.” Ce le poate spune Cristina CORECT elevilor?
-+ Lavoisier a descoperit în 1784 metoda arderii
 + Liebig a pus la punct în 1830 metoda analizei elementale cantitative
 + prin analiza calitativă se stabilește natura atomilor din moleculă
 - oxigenul se determină direct, prin ardere
@@ -505,24 +499,22 @@ Ce fel de izomeri sunt substanțele din sticlele Cristinei?
 - izomeri spațiali
 = Au aceeași formulă moleculară, dar grupe funcționale diferite: alcool (–OH) și eter (–O–). Sunt izomeri de funcțiune, un tip de izomeri de constituție.
 
-? M 2 p13 Q
+? K 2 p13 Q
 @ Fratele
 » „Cum pot două substanțe să aibă exact aceiași atomi și să fie diferite?”
 Ce îi explici corect Fratelui?
 + au același tip și același număr de atomi, dar legați diferit
 + izomerii de constituție pot fi de catenă, de poziție sau de funcțiune
 + există și izomeri spațiali
-- au formule moleculare diferite
-- au întotdeauna aceleași proprietăți
++ au proprietăți diferite, pentru că au structuri diferite
 = Izomerii au aceeași formulă moleculară, dar structuri diferite, deci și proprietăți diferite. Numele vine din greacă: izo înseamnă „același”, iar mer înseamnă „parte”.
 
 ## Clasificarea compușilor organici
-? M 2 p13 D
+? K 2 p13 D
 @ Elisa, 31 de ani, farmacistă
 » „Am cinci flacoane etichetate doar cu grupa funcțională. Pe ce raft pun fiecare flacon?”
 & etichetele flacoanelor | R–OH; R–O–R; R–NH2; R–COOH; R–X.
 Ce flacoane pune Elisa pe raftul corect?
-+ R–OH – alcooli
 + R–NH2 – amine
 + R–COOH – acizi carboxilici
 - R–O–R – aldehide
@@ -554,12 +546,11 @@ Ce îi răspunzi lui Tudor: cum se numesc grupele funcționale de tipul C=C și 
 - grupe carbonil
 = Grupele funcționale pot fi omogene (legăturile duble C=C și triple C≡C) sau eterogene (atomi ca –Cl, –Br, –I sau grupe de atomi ca –OH, –COOH).
 
-? M 2 p13 G
+? K 2 p13 G
 @ Monica
 » „Fac curat în dulapul cu substanțe de la laborator. Cum le împart pe rafturi?”
 Muffy îi spune: „Compușii organici se împart în hidrocarburi și derivați funcționali. Hidrocarburile pot fi saturate, nesaturate și aromatice. Alcoolii sunt hidrocarburi. Grupa funcțională dă moleculei proprietăți specifice.” După ce criterii poate sorta Monica CORECT?
 + compușii organici se împart în hidrocarburi și derivați funcționali
-+ hidrocarburile pot fi saturate, nesaturate și aromatice
 + grupa funcțională conferă moleculei proprietăți fizice și chimice specifice
 - alcoolii sunt hidrocarburi
 - hidrocarburile conțin obligatoriu oxigen

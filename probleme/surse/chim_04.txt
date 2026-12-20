@@ -40,16 +40,15 @@ Ce nume are substanța din butoiul văzut de Andrei?
 - 2-butenă
 = Litera finală „n” din numele alcanului se înlocuiește cu „dienă”, iar pozițiile dublelor legături se indică prin cifre: buta-dienă cu dublele legături la C1 și C3.
 
-? M 2 p65 D
+? K 2 p65 D
 @ Ana, 27 de ani, laborantă
 » „Am patru flacoane cu alcadiene și le sortez după felul dublelor legături.”
-& formulele de pe flacoane | A: CH2=C=CH2. B: CH2=CH–CH=CH2. C: CH2=CH–CH2–CH=CH2. D: CH2=C(CH3)–CH=CH2.
+& formulele de pe flacoane | I: CH2=C=CH2. II: CH2=CH–CH=CH2. III: CH2=CH–CH2–CH=CH2. IV: CH2=C(CH3)–CH=CH2.
 Cum sortează Ana corect flacoanele?
-+ A are duble legături cumulate (propadienă, alenă)
-+ B are duble legături conjugate (1,3-butadienă)
-+ C are duble legături izolate (1,4-pentadienă)
-+ D este izoprenul, o alcadienă conjugată
-- C este o alcadienă conjugată
++ I are duble legături cumulate (propadienă, alenă)
++ II are duble legături conjugate (1,3-butadienă)
++ III are duble legături izolate (1,4-pentadienă)
+- III este o alcadienă conjugată
 = Cumulate înseamnă că dublele legături pleacă de la același carbon, conjugate că sunt separate de o legătură simplă, iar izolate că sunt separate de mai multe legături simple.
 
 ? S 2 p65 L
@@ -99,13 +98,12 @@ Câte substanțe aciclice pot fi în butelia Anei?
 = Formula CnH2n-2 corespunde atât alchinelor, cât și alcadienelor. Pentru C4H6 sunt două alchine și două alcadiene.
 
 ## Reacții de adiție
-? M 3 p66 G
+? K 3 p66 G
 @ Bianca, 34 de ani, tehnician într-un laborator de sinteză
 » „Am adiționat brom la 1,3-butadienă. Ce trebuie să găsesc în balon?”
 Muffy îi spune: „Bromul se adiționează în pozițiile 1,4 și 3,4. Produsul majoritar, 90%, este 1,4-dibromo-2-butena. În exces de brom se formează 1,2,3,4-tetrabromobutan. Produsul majoritar este 3,4-dibromo-1-butena.” Ce îi spui CORECT Biancăi?
 + adiția are loc în pozițiile 1,4 și 3,4
 + 1,4-dibromo-2-butena se formează în proporție de 90%
-+ cu exces de brom se formează 1,2,3,4-tetrabromobutan
 - produsul majoritar este 3,4-dibromo-1-butena
 - adiția 1,4 dă un compus fără dublă legătură
 = Adiția 1,4 (90%) mută dubla legătură la mijloc, formând 1,4-dibromo-2-butena. Adiția 3,4 dă doar 10% 3,4-dibromo-1-butenă.
@@ -290,12 +288,11 @@ Ce îi spui doamnei Elena despre gutaperca ei?
 - ebonita
 = Gutaperca e trans-poliizopren, extras din planta Palaquium. Spre deosebire de cauciucul natural (cis), e sfărâmicioasă și fără elasticitate.
 
-? M 2 p68 G
+? K 2 p68 G
 @ Luca, 12 ani, jucător de fotbal
 » „Muffy, de ce mingea mea crapă iarna și se lipește vara?”
 Muffy spune: „Cauciucul brut e elastic între 0 și 30 °C. Peste 30 °C se înmoaie și devine lipicios. Sub 0 °C devine casant. Cauciucul brut e solubil în apă.” Ce îi spui CORECT lui Luca despre o minge din cauciuc brut?
 + cauciucul natural brut e elastic între 0 și 30 °C
-+ peste 30 °C se înmoaie și devine lipicios
 + sub 0 °C cristalizează și devine casant
 - cauciucul natural brut e solubil în apă
 - sub acțiunea oxigenului devine mai elastic
@@ -389,12 +386,11 @@ De ce nu se dizolvă furtunul domnului Vasile în benzină?
 - este cauciuc natural
 = Copolimerul butadien-acrilonitrilic (Buna N, S.K.N.) are rezistență mecanică și chimică bună și e insolubil în alcani, de aceea se folosește la furtunuri pentru produse petroliere.
 
-? M 2 p69 G
+? K 2 p69 G
 @ Radu, 42 de ani, tehnolog la o fabrică de cauciuc
 » „Șeful vrea să amestecăm butadiena cu acrilonitril în reactor. Ce iese?”
 Muffy îi spune: „Copolimerizarea este polimerizarea concomitentă a două tipuri diferite de monomeri. Copolimerii au proprietăți identice cu ale amestecului celor doi polimeri. Buna N se obține din butadienă și acrilonitril. Copolimerizarea e importantă în industria elastomerilor.” Ce îi spui CORECT lui Radu?
 + copolimerizarea este polimerizarea concomitentă a doi monomeri diferiți
-+ Buna N se obține prin copolimerizarea butadienei cu acrilonitrilul
 + copolimerizarea e deosebit de importantă în industria elastomerilor
 - copolimerii au proprietăți identice cu ale amestecului celor doi polimeri
 - copolimerizarea folosește un singur tip de monomer
@@ -412,14 +408,13 @@ Ce raport molar butadienă : acrilonitril are cauciucul lui Ștefan?
 - 4 : 1
 = Pentru x mol butadienă la 1 mol acrilonitril: 14 / (54x + 53) = 0,087, deci 54x + 53 ≈ 161 și x = 2. La 1:1 ar fi 13,08% N, iar la 3:1 doar 6,51%.
 
-? M 2 p69 D
+? K 2 p69 D
 @ Monica
 » „Unde se folosește cauciucul sintetic? Am o listă de la ora de chimie.”
 & lista Monicăi | Anvelope; furtunuri; garnituri; încălțăminte; jucării; izolarea cablurilor.
 Ce poate scrie Monica corect în lista ei?
 + industria de anvelope folosește mai mult de jumătate din producția mondială de cauciuc
 + cauciucul sintetic se folosește la furtunuri, garnituri și benzi transportoare
-+ se folosește și la încălțăminte, articole biomedicale și jucării
 - cauciucul sintetic nu poate fi vulcanizat
 - cauciucul sintetic nu se folosește în industria auto
 = Cauciucul sintetic se folosește aproape peste tot. Cel mai mare consumator e industria de anvelope, iar cauciucul sintetic poate fi prelucrat și vulcanizat la fel ca cel natural.

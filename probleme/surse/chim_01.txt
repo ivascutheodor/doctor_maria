@@ -5,7 +5,7 @@
 @prefix chim01
 
 ## Clasificarea hidrocarburilor
-? M 1 p17 D
+? K 1 p17 D
 @ Tudor, 16 ani, elev
 » „Am o listă de gaze de pe un șantier și trebuie să le împart pe categorii.”
 & lista lui Tudor | CH3–CH3; CH2=CH2; CH≡CH; CH2=CH–CH=CH2; CH3–CH2–CH3.
@@ -14,7 +14,6 @@ Cum împarte Tudor corect gazele de pe listă?
 + CH2=CH2 este o alchenă
 + CH≡CH este o alchină
 - CH2=CH–CH=CH2 este un alcan
-- CH≡CH este o hidrocarbură saturată
 = Alcanii au doar legături simple, alchenele o legătură dublă, alchinele o legătură triplă, iar alcadienele, ca 1,3-butadiena, două legături duble.
 
 ? S 1 p17 Q
@@ -159,7 +158,7 @@ Muffy spune: „E corect, așa se scrie: metilul înainte de etil.” Ce denumir
 - 2-etil-3-metilhexan
 = Ramificațiile se scriu în ordine alfabetică: etil înaintea metilului. Numerotarea trebuie să dea suma minimă a indicilor (3 + 4 = 7, din ambele capete), iar la egalitate primul radical în ordine alfabetică primește indicele cel mai mic.
 
-? M 2 p20 G
+? K 2 p20 G
 @ Radu, 42 de ani, chimist la rafinărie
 » „Fac etichete pentru izoalcanii din rafinărie. Ce reguli de denumire folosesc?”
 Muffy îi spune: „Catena de bază este cea mai lungă catenă. La catene egale, se alege cea cu cele mai multe ramificații. Numerotarea dă suma maximă a indicilor de poziție. Prefixele di, tri schimbă ordinea alfabetică.” Ce reguli poate folosi Radu CORECT?
@@ -167,7 +166,6 @@ Muffy îi spune: „Catena de bază este cea mai lungă catenă. La catene egale
 + la catene egale, se alege catena cu cele mai multe ramificații
 - numerotarea trebuie să dea suma maximă a indicilor de poziție
 - prefixele di, tri, tetra modifică ordinea alfabetică
-- ramificațiile se scriu în ordinea mărimii lor
 = Numerotarea corectă este cea care dă suma minimă a indicilor. Prefixele de multiplicare nu contează în ordinea alfabetică, iar radicalii se scriu alfabetic.
 
 ? S 2 p19 Q
@@ -231,12 +229,11 @@ Ce îi explici lui Mihai despre forma lanțului?
 - legăturile ionice dintre atomii de carbon
 = În alcani carbonul are geometrie tetraedrică, iar unghiul dintre valențe e de 109°28'. De aceea catenele de peste trei atomi de C au formă de zig-zag.
 
-? M 3 p22 G
+? K 3 p22 G
 @ Cristina, 45 de ani, profesoară de chimie
 » „Am pregătit o fișă despre structura alcanilor.”
 Muffy spune: „În alcani sunt doar legături σ. Lungimea legăturii C–C este 1,54 Å. În jurul legăturii simple C–C rotația este imposibilă. Carbonul are orbitali sp2 în alcani.” Ce poate păstra Cristina CORECT pe fișă?
 + alcanii conțin numai legături σ, C–C și C–H
-+ lungimea legăturii simple C–C este de 1,54 Å
 - rotația în jurul legăturii simple C–C este imposibilă
 - carbonul din alcani are orbitali sp2
 - unghiul dintre valențe este de 120°
@@ -443,13 +440,12 @@ Ce masă de izobutan are Radu în amestecul final?
 - 40 g
 = Izomerizarea nu schimbă masa totală, iar 80% din amestec este izobutan: 0,8 × 58 = 46,4 g.
 
-? M 2 p26 D
+? K 2 p26 D
 @ Radu, 42 de ani, chimist la rafinărie
 » „Am fișa unei reacții pe care o facem la rafinărie, studiată de un chimist român.”
 & fișa de la rafinărie | „n-Butan ⇄ izobutan, AlCl3 umedă, 50–100 °C. Echilibru: 80% izobutan, 20% n-butan.”
 Ce îi explici corect lui Radu despre reacția de pe fișă?
 + este o reacție reversibilă
-+ poartă numele lui C.D. Nenițescu
 + poate fi catalizată de AlCl3 sau AlBr3 umede, la 50–100 °C
 - conduce la 100% izobutan
 - transformă butanul în butenă
@@ -468,13 +464,12 @@ Ce dovedește decolorarea din experimentul Anei?
 - bromul s-a evaporat
 = Prin cracare se rup legături C–C și se formează alcani și alchene mai mici. Alchenele decolorează soluția de brom, alcanii nu.
 
-? M 2 p27 G
+? K 2 p27 G
 @ Radu, 42 de ani, chimist la rafinărie
 » „Ce iese la cracarea butanului? Muffy, verifici notițele mele?”
 Muffy spune: „La cracarea n-butanului se obțin metan și propenă, sau etan și etenă. La dehidrogenare se obțin 1-butenă și 2-butenă, cu H2. La cracare se obține și propan.” Ce poate păstra Radu CORECT în notițe?
 + prin cracare se pot obține metan și propenă
 + prin cracare se pot obține etan și etenă
-+ prin dehidrogenare se obțin 1-butenă sau 2-butenă și hidrogen
 - prin cracarea butanului se obține propan
 - prin cracare se obțin doar alcani
 = Cracarea rupe o legătură C–C și dă un alcan mai mic și o alchenă: CH4 + C3H6 sau C2H6 + C2H4. Propanul (3 atomi de C) nu poate apărea alături de o alchenă cu 1 atom de C.
@@ -599,12 +594,11 @@ Ce masă de negru de fum obține fabrica lui Radu, teoretic?
 - 6 kg
 = 1,12 m3 înseamnă 0,05 kmol de metan, iar fiecare mol dă un mol de carbon. 0,05 × 12 = 0,6 kg de negru de fum.
 
-? M 3 p31 D
+? K 3 p31 D
 @ Mihai, 30 de ani, inginer energetician
 » „Fabrica noastră vrea să facă mai multe produse din metan. Am o schemă de la colegi.”
 & schema colegilor | „CH4 + ½O2 → CO + 2H2. CH4 + H2O (Ni, 800 °C) → CO + 3H2. CH4 + ½O2 (400 °C, 60 atm) → CH3OH. CH4 + O2 (oxizi de azot) → CH2O + H2O. CH4 + NH3 + 3/2 O2 (Pt, 1 000 °C) → HCN + 3H2O.”
 Ce poate propune Mihai corect fabricii?
-+ gazul de sinteză este un amestec de CO și H2 în raport molar 1:2
 + la 400 °C și 60 atm, din metan se obține metanol
 + amonoxidarea metanului dă acid cianhidric
 - cu vapori de apă, pe nichel, se obține metanal
@@ -661,7 +655,7 @@ Ce îi explici domnului Ion despre grizu?
 - un amestec de cloroform și aer
 = În minele de cărbuni există metan, care în concentrație mare formează cu aerul un amestec exploziv numit grizu.
 
-? M 2 p31 R
+? K 2 p31 R
 @ Andrei, 24 de ani, mecanic auto
 » „Mă spăl pe mâini de vopsea cu benzină și mi s-a iritat pielea.”
 ! lupa | Pielea mâinilor este roșie, uscată și iritată.
@@ -669,7 +663,6 @@ Ce i s-a întâmplat pielii lui Andrei și ce îi recomanzi?
 + benzina dizolvă grăsimile din membranele celulelor, provocând iritații, inflamații sau arsuri chimice
 + se recomandă mănuși de cauciuc chiar și la alimentarea cu benzină
 + vopseaua de pe mâini se curăță cu diluanți speciali, nu cu benzină
-- benzina este recomandată pentru curățarea pielii
 - vaporii de benzină sunt complet inofensivi
 = Benzina este un bun solvent pentru grăsimi și le dizolvă din membranele celulare. De aceea se folosesc mănuși de cauciuc și diluanți speciali.
 
