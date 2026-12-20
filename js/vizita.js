@@ -4,7 +4,7 @@
 // (examinare, intrebare, rezultat), and each tap moves it forward. Writing it this
 // way keeps the rules simple: in each step only that step's buttons do anything.
 
-import { caz, capitol, numePacient, eMultiplu, inregistreaza } from "./cazuri.js";
+import { caz, capitol, numePacient, eMultiplu, eGrupat, inregistreaza } from "./cazuri.js";
 import { rng, amesteca, alege, azi } from "./aleator.js";
 import { portret } from "./pacienti.js";
 import { el, $, ICOANE, UNELTE, icoanaUnealta, actualizeazaContoare, zboaraCastig, toast } from "./ui.js";
@@ -148,8 +148,11 @@ export function deschideVizita(item, { laInchidere } = {}) {
 
   // ----- step 3: the question -----
   function intrebare(deruleaza = true) {
-    // shuffle the options, then give them new letters A, B, C... in the new order
-    const ordine = amesteca(Object.keys(p.variante), r);
+    // shuffle the options, then give them new letters A, B, C... in the new order.
+    // Complement grupat is the exception: its A–E are a fixed code (A = 1, 2, 3;
+    // B = 1, 3; ...), exactly like on the exam, so nothing is shuffled there.
+    const grupat = eGrupat(p);
+    const ordine = grupat ? Object.keys(p.variante).sort() : amesteca(Object.keys(p.variante), r);
     const corecte = new Set(p.corecte);
     const alese = new Set();
     let incercari = 0;
@@ -157,7 +160,7 @@ export function deschideVizita(item, { laInchidere } = {}) {
     const verifica = el("button", { class: "buton", disabled: true }, "Verifică");
     const butoane = ordine.map((litera, i) => {
       const b = el("button", { class: "varianta" },
-        el("span", { class: "litera" }, String.fromCharCode(65 + i)),
+        el("span", { class: "litera" }, grupat ? litera : String.fromCharCode(65 + i)),
         el("span", {}, p.variante[litera]));
       b.addEventListener("click", () => {
         if (b.disabled) return;
@@ -194,7 +197,11 @@ export function deschideVizita(item, { laInchidere } = {}) {
     const sec = el("section", {},
       el("h3", {}, "Diagnosticul"),
       el("p", { class: "enunt" }, p.enunt),
-      el("p", { class: "cerinta" }, multiplu ? "Alege toate variantele corecte." : "Alege o singură variantă."),
+      grupat && el("ol", { class: "afirmatii" },
+        Object.keys(p.afirmatii).sort().map((n) => el("li", {}, el("span", { class: "nr" }, n), el("span", {}, p.afirmatii[n])))),
+      el("p", { class: "cerinta" }, grupat
+        ? "Complement grupat: judecă afirmațiile 1–4, apoi alege răspunsul."
+        : multiplu ? "Alege toate variantele corecte." : "Alege o singură variantă."),
       el("div", { class: "variante" }, butoane),
       el("div", { class: "actiuni" }, verifica),
     );
@@ -217,6 +224,10 @@ export function deschideVizita(item, { laInchidere } = {}) {
       const final = el("section", {},
         el("h3", {}, "Muffy explică"),
         el("div", { class: "explicatie" },
+          grupat && p.afirmatii_corecte && el("p", { style: "margin:0 0 .5rem;font-weight:800" },
+            p.afirmatii_corecte.length
+              ? `Afirmații adevărate: ${p.afirmatii_corecte.join(", ")}.`
+              : "Toate cele patru afirmații sunt false."),
           el("p", { style: "margin:0 0 .5rem" }, p.explicatie_muffy),
           el("b", {}, `📖 ${cap.titlu}, pagina ${p.pagina} din manual`)),
         el("div", { class: "actiuni" },
