@@ -22,6 +22,8 @@ function stareNoua() {
     lab: null,      // lab: the same shape, for today's chemistry samples
     istoric: [],    // the last few clinic cases, so the next pick can avoid patterns
     istoricLab: [], // the same for the lab (kept apart, so the two rooms don't block each other)
+    gradina: null,  // garden: { ghivece: [9 × null | { id, plantat, zile: [days watered], udat }], ierbar: { id: days } }
+    cumparate: {},  // shop: item id -> when it was bought
   };
 }
 

@@ -1,0 +1,248 @@
+/* Grădina and Magazinul — two more scenes that slide in like the lab,
+   plus the close-up of a pot and the front view of the shop's shelves. */
+
+.scena-noua {
+  position: absolute; inset: 0; z-index: 15;
+  background: radial-gradient(ellipse at 50% 42%, #3b4a86 0%, #283266 45%, var(--cer) 80%);
+  overflow: hidden; overflow: clip;
+  transform: translateX(100%);
+  transition: transform 0.6s cubic-bezier(.25, .8, .3, 1);
+}
+.scena-noua.intra { transform: translateX(0); }
+.scena-noua.pleaca { transform: translateX(100%); transition-duration: 0.45s; transition-timing-function: cubic-bezier(.5, 0, .75, .4); }
+.scena-noua::before {
+  content: ""; position: absolute; inset: -100% 0 0 0;
+  background-image:
+    radial-gradient(2px 2px at 15% 25%, #fff8 50%, transparent 51%),
+    radial-gradient(3px 3px at 35% 75%, #fff6 50%, transparent 51%),
+    radial-gradient(2px 2px at 60% 30%, #fff9 50%, transparent 51%),
+    radial-gradient(2.5px 2.5px at 85% 65%, #fff7 50%, transparent 51%);
+  background-size: 380px 380px;
+  animation: ninge 30s linear infinite;
+  will-change: transform; pointer-events: none;
+}
+/* the clinic drifts back while a new room slides in (same parallax as the lab) */
+#joc:has(> .scena-noua.intra:not([hidden])) #scena { transform: translate(-58%, -50%) scale(0.97); opacity: 0.6; }
+#joc:has(> .scena-noua.intra:not([hidden])) .butoane:not(.scena-noua .butoane, .lab .butoane) { opacity: 0; }
+
+.scena-cutie {
+  position: absolute; z-index: 1;
+  left: 50%; top: 50%;
+  height: min(100%, calc((100vw - 2 * 7.5rem) * 945 / 1200));
+  aspect-ratio: 1200 / 945;
+  transform: translate(-50%, -50%);
+  transform-origin: 50% 60%;
+}
+.scena-cutie > .strat svg { width: 100%; height: 100%; display: block; }
+.scena-noua .butoane.stanga { left: var(--st); }
+.scena-noua .butoane.dreapta { right: var(--dr); }
+.scena-noua .buton-rotund .cerc { border-color: #a8d8a0; }
+
+/* ---------- the pots ---------- */
+#ghivece { pointer-events: none; }
+.ghiveci {
+  position: absolute; width: 12.5%; height: 27.5%;
+  transform: translate(-50%, -76.92%);   /* the soil centre sits on the point we placed */
+  background: none; border: 0; padding: 0;
+  pointer-events: none;                    /* only the drawn shapes take taps (see below) */
+  animation: ghiveci-intra 0.55s cubic-bezier(.3, 1.4, .5, 1) both;
+  animation-delay: calc(0.35s + var(--i, 0) * 0.05s);
+}
+.ghiveci svg { width: 100%; height: 100%; display: block; overflow: visible; transform-origin: 50% 77%; transition: transform 0.3s cubic-bezier(.3, 1.6, .5, 1); }
+/* a tap on the pot or the plant reaches the button: events "bubble" up to their parents */
+.ghiveci svg *, .ghiveci .semn { pointer-events: auto; }
+.ghiveci:active svg { transform: scale(0.93); transition-duration: 0.08s; }
+@keyframes ghiveci-intra { from { transform: translate(-50%, -60%) scale(0.7); opacity: 0; } }
+.ghiveci.plantat svg { animation: planta-noua 0.7s cubic-bezier(.3, 1.6, .5, 1); }
+@keyframes planta-noua { 30% { transform: scale(1.12, 0.9); } 60% { transform: scale(0.96, 1.06); } }
+
+.semn {
+  position: absolute; left: 50%; top: var(--semn, 40%);
+  translate: -50% -100%;        /* "translate" is separate from "transform", so the bobbing can use transform */
+  display: grid; place-items: center;
+}
+.semn.plus {
+  width: 2rem; height: 2rem; border-radius: 50%;
+  background: var(--hartie); color: var(--menta-inchis); font-size: 1.6rem; font-weight: 900; line-height: 1;
+  box-shadow: var(--umbra);
+  animation: pluteste 2.4s ease-in-out infinite;
+}
+/* thirsty: a drop in a bubble, with two rings that grow and fade forever ("pulse") */
+.semn.sete { width: 2.1rem; height: 2.1rem; border-radius: 50%; background: #fff; box-shadow: 0 0 0 3px #5fb3e8, var(--umbra); }
+.semn.sete svg { width: 62%; height: 62%; }
+.semn.sete::before, .semn.sete::after {
+  content: ""; position: absolute; inset: 0; border-radius: 50%;
+  border: 3px solid #8fd3ff; animation: puls 1.8s ease-out infinite;
+}
+.semn.sete::after { animation-delay: 0.9s; }
+@keyframes puls { from { transform: scale(1); opacity: 0.9; } to { transform: scale(1.9); opacity: 0; } }
+.semn.inel { display: flex; flex-direction: column; align-items: center; gap: 0.15rem; }
+.rotita { display: block; width: 2.5rem; height: 2.5rem; }
+.semn.inel .rotita { width: 1.5rem; height: 1.5rem; opacity: 0.9; }   /* in the garden overview the ring is a quiet hint; the time is in the close-up */
+.rotita svg { width: 100%; height: 100%; display: block; }
+.semn.inel small {
+  background: #2d5f8a; color: #fff; font-weight: 800; font-size: 0.7rem;
+  padding: 0.05rem 0.45rem; border-radius: 1rem; white-space: nowrap; font-variant-numeric: tabular-nums;
+}
+
+#muffy-gradina {
+  position: absolute; left: 75.5%; bottom: 20%; height: 21%; z-index: 30;
+  transform: translateX(-60.7%); transform-origin: 60.7% 100%;
+  filter: drop-shadow(0 6px 4px rgba(60, 40, 60, 0.25));
+  cursor: pointer;
+  animation: respira-corp 3.4s ease-in-out infinite;
+}
+#muffy-gradina.miau { animation: miau-g 0.5s ease, respira-corp 3.4s ease-in-out infinite; }
+@keyframes miau-g {
+  30% { transform: translateX(-60.7%) scale(1.06, 0.92); }
+  60% { transform: translateX(-60.7%) translateY(-6%) scale(0.97, 1.05); }
+}
+/* Muffy talks from the right, above her head, so the bubble never hides the pots */
+#bula-gradina {
+  z-index: 40; left: 72%; bottom: 42%;
+  width: max-content; max-width: 27%;
+  transform-origin: 10% 100%; font-size: 1.05rem;
+}
+#bula-gradina::after { left: 1.6rem; bottom: -0.45rem; }
+
+/* ---------- close-up of one pot ---------- */
+#aproape { position: absolute; inset: 0; z-index: 18; background: #26346b; }
+#aproape .fundal { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#aproape .cutie, #rafturi .cutie {
+  position: absolute; left: 50%; top: 50%;
+  height: min(100%, calc(100vw * 945 / 1200));
+  aspect-ratio: 1200 / 945;
+  translate: -50% -50%;        /* the separate "translate" property: animations can use transform freely */
+}
+.ghiveci-mare { position: absolute; left: 17.5%; top: 16.08%; width: 38.33%; height: 76.19%; }
+.ghiveci-mare svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.planta-mare { transform-box: view-box; }
+.strop {
+  position: absolute; width: 0.55rem; height: 0.8rem; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+  background: #7cc6f2; box-shadow: inset -1px -2px 0 #4f9fd0; pointer-events: none;
+}
+.fisa-floare {
+  position: absolute; left: 64%; top: 13%; width: 32.5%;
+  background: var(--hartie); border-radius: 1.6rem; padding: 1.2rem 1.4rem 1rem;
+  box-shadow: 0 16px 40px rgba(10, 12, 40, 0.35);
+  display: flex; flex-direction: column; gap: 0.45rem;
+}
+.fisa-floare h2 { margin: 0; font-size: 1.9rem; font-weight: 900; color: #b8405e; line-height: 1.1; }
+.fisa-floare .despre { margin: 0; color: var(--text-slab); font-weight: 700; }
+.fisa-floare .zi { margin-top: 0.4rem; }
+.frunze { display: flex; gap: 0.3rem; }
+.frunze i { width: 1.05rem; height: 1.5rem; border-radius: 0 100% 0 100%; background: #e3dccf; transform: rotate(-35deg) scale(0.85); }
+.frunze i.plina { background: #5a9a5b; }
+.fisa-floare .mic { margin: 0; color: var(--text-slab); font-weight: 600; font-size: 0.85rem; }
+.fisa-floare .centru { text-align: center; }
+.timp { display: flex; align-items: center; gap: 0.9rem; margin: 0.4rem 0; }
+.timp .rotita { width: 4.6rem; height: 4.6rem; flex: none; }
+.timp b { display: block; font-size: 1.6rem; color: #2d5f8a; font-variant-numeric: tabular-nums; }
+.timp small { color: var(--text); font-weight: 700; }
+.timp .rotita.sete { animation: pluteste 2s ease-in-out infinite; }
+.fisa-floare .buton { display: flex; align-items: center; justify-content: center; gap: 0.5rem; }
+.fisa-floare .buton span { width: 1.4rem; height: 1.6rem; display: grid; }
+.fisa-floare .buton svg { width: 100%; height: 100%; }
+.buton.udare { background: #4a9fd8; box-shadow: 0 4px 0 #2f7bb0; }
+.buton.udare.asteapta { background: #d7e7f1; color: #7d9bb0; box-shadow: 0 4px 0 #bcd3e2; }
+.buton.scoate { background: var(--hartie); color: #a8584a; box-shadow: 0 0 0 3px #e0b9a8 inset, 0 4px 0 #e8d4c8; }
+.fisa-floare .confirma { background: #fff3ec; border-radius: 1rem; padding: 0.7rem 0.9rem; animation: ridica 0.3s ease both; }
+.fisa-floare .confirma p { margin: 0 0 0.6rem; font-weight: 700; font-size: 0.95rem; }
+.rand { display: flex; gap: 0.7rem; flex-wrap: wrap; }
+.fisa-floare .mesaj {
+  position: absolute; left: 50%; top: -1rem; translate: -50% -100%;
+  background: #4a7f74; color: #fff; font-weight: 800; padding: 0.6rem 1.1rem; border-radius: 1rem;
+  white-space: nowrap; box-shadow: var(--umbra); animation: apare 0.4s cubic-bezier(.3, 1.4, .5, 1) both;
+}
+#aproape-stanga, #rafturi-stanga { left: var(--st); top: calc(1.2rem + var(--sus)); transform: none; }
+
+/* ---------- catalogue, ierbar, buying ---------- */
+.flori-catalog { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.7rem; }
+.card-floare {
+  position: relative; display: flex; flex-direction: column; align-items: center; gap: 0.25rem;
+  background: var(--hartie); border: 2px solid #eadcc4; border-radius: 1rem; padding: 0.5rem 0.4rem 0.6rem;
+  animation: ridica 0.4s cubic-bezier(.2, .9, .3, 1) both; animation-delay: calc(0.1s + var(--i, 0) * 0.025s);
+  transition: transform 0.3s cubic-bezier(.3, 1.6, .5, 1);
+}
+.card-floare:active { transform: scale(0.95); transition-duration: 0.08s; }
+.card-floare .desen { width: 100%; height: 6.2rem; display: block; }
+.card-floare .desen svg, .desen.mare svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.card-floare b { font-size: 0.85rem; line-height: 1.1; text-align: center; }
+.card-floare.pal .desen, .card-floare.pal b, .card-floare.pal .pret { opacity: 0.42; }
+.card-floare.rara { border: 2px dashed #f2b8c3; }
+.card-floare.presata { background: #f7efe0; }
+.card-floare.presata .desen { filter: sepia(0.35); }
+.pret {
+  display: inline-flex; align-items: center; gap: 0.3rem;
+  background: #e3c08f; border: 2px solid #b8794e; border-radius: 0.5rem; padding: 0.05rem 0.5rem 0.05rem 0.25rem;
+  font-weight: 900; color: #6b4529; font-size: 0.9rem;
+}
+.pret svg { width: 1.05rem; height: 1.05rem; }
+.pret.gratis { background: #eef6ee; border-color: #8fc7b8; color: #4a7f74; font-size: 0.75rem; padding: 0.05rem 0.5rem; }
+.in-gradina {
+  position: absolute; top: 0.3rem; left: 0.3rem;
+  background: #8fc7b8; color: #fff; font-weight: 800; font-size: 0.65rem; padding: 0.05rem 0.4rem; border-radius: 1rem;
+}
+.legenda { color: var(--text-slab); font-weight: 600; font-size: 0.85rem; text-align: center; margin: 0.8rem 0 0; }
+.alege-floare { display: grid; grid-template-columns: 14rem 1fr; gap: 1.4rem; align-items: center; }
+.alege-floare .stanga { display: flex; flex-direction: column; align-items: center; gap: 0.4rem; }
+.desen.mare { width: 12rem; height: 12rem; display: block; }
+.alege-floare .stanga b { font-size: 1.3rem; }
+.mini-gradina { display: grid; grid-template-columns: repeat(3, 5.6rem); gap: 0.5rem; margin-bottom: 0.6rem; }
+.mini { background: #f4ecdf; border: 2px solid #e3d6c0; border-radius: 0.9rem; height: 6.2rem; padding: 0.2rem; transition: transform 0.25s cubic-bezier(.3, 1.6, .5, 1); }
+.mini svg { width: 100%; height: 100%; display: block; }
+.mini.ales { background: #fde3e3; border: 3px dashed #d9535f; transform: scale(1.04); }
+.rezumat { font-weight: 800; margin: 0.2rem 0 0.8rem; }
+.buton:disabled { opacity: 0.45; }
+.scrisoare {
+  background: #fffaf0; border-radius: 1rem; padding: 1.4rem 1.8rem; font-size: 1.2rem; line-height: 1.6; font-weight: 600;
+  box-shadow: inset 0 0 0 2px #eadcc4; max-width: 40rem;
+}
+
+/* ---------- the shop ---------- */
+#taraba {
+  position: absolute; inset: 0; background: none; border: 0; padding: 0 0 3% 0;
+  display: flex; align-items: flex-end; justify-content: center;
+}
+#taraba span {
+  background: rgba(255, 250, 242, 0.94); color: #4a7f74; font-weight: 800; font-size: 1.05rem;
+  padding: 0.6rem 1.3rem; border-radius: 2rem; box-shadow: var(--umbra);
+  animation: urca-centrat-simplu 0.6s cubic-bezier(.2, .8, .3, 1) 0.6s both, respira 2.4s ease-in-out 1.2s infinite;
+}
+@keyframes urca-centrat-simplu { from { transform: translateY(1.5rem); opacity: 0; } }
+#rafturi { position: absolute; inset: 0; z-index: 18; background: radial-gradient(ellipse at 50% 40%, #3b4a86, var(--cer)); }
+#rafturi .fundal { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+#raft-lucruri { position: absolute; inset: 0; }
+.lucru { position: absolute; background: none; border: 0; padding: 0; transition: transform 0.3s cubic-bezier(.3, 1.6, .5, 1); transform-origin: 50% 100%; }
+.lucru:active { transform: scale(0.9); transition-duration: 0.08s; }
+.lucru .desen, .lucru svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.lucru.pal { opacity: 0.4; }
+.eticheta-pret {
+  position: absolute; translate: -50% -50%;
+  display: inline-flex; align-items: center; gap: 0.25rem; min-width: 4.2rem; justify-content: center;
+  background: #e3c08f; border: 2px solid #b8794e; border-radius: 0.45rem; padding: 0.05rem 0.5rem 0.05rem 0.3rem;
+  font-weight: 900; color: #6b4529; font-size: 1rem; cursor: pointer;
+}
+.eticheta-pret svg { width: 1.15rem; height: 1.15rem; }
+.eticheta-pret.pal { opacity: 0.45; }
+.eticheta-pret.al-tau { background: #eef6ee; border-color: #8fc7b8; color: #4a7f74; }
+.toate-florile {
+  position: absolute; left: 53.3%; top: 91.2%; width: 35%; height: 5.9%;
+  border: 3px solid #fff; border-radius: 2rem; background: var(--menta); color: #fff; font-weight: 900; font-size: 1.1rem;
+  box-shadow: var(--umbra);
+}
+#bula-rafturi { left: 14%; top: 26%; max-width: 26%; width: max-content; transform-origin: 40% 100%; font-size: 1.05rem; }
+#bula-rafturi::after { left: 45%; bottom: -0.45rem; }
+
+/* ---------- bought things in the clinic ---------- */
+#decor { pointer-events: none; z-index: 0; } /* own stacking context: Muffy and Maria always stand in front of the decor */
+.decor { position: absolute; transform: translate(-50%, -96.5%); }
+.decor.pe-perete { transform: translate(-50%, -96.5%) skewY(-26.57deg); }
+.decor svg { width: 100%; height: 100%; display: block; overflow: visible; }
+
+@media (prefers-reduced-motion: reduce) {
+  .scena-noua, .scena-noua.pleaca { transition: none; }
+  #joc:has(> .scena-noua.intra:not([hidden])) #scena { transform: translate(-50%, -50%); }
+  .scena-noua::before, #muffy-gradina, .semn.plus, .semn.sete::before, .semn.sete::after, .timp .rotita.sete, #taraba span { animation: none; }
+  .ghiveci { animation: estompare 0.25s ease both; }
+}

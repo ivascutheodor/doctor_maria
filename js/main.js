@@ -9,10 +9,13 @@ import { incarca, salveaza, s, cerePastrare } from "./stare.js";
 import { incarcaBanca, capitole, pregatesteZiua, cheamaInca, caz, numePacient, contor, pachetCurent } from "./cazuri.js";
 import { deschideVizita } from "./vizita.js";
 import { portret } from "./pacienti.js";
-import { el, $, asteapta, ICOANE, actualizeazaContoare } from "./ui.js";
+import { el, $, asteapta, ICOANE, actualizeazaContoare, toast } from "./ui.js";
 import { alege } from "./aleator.js";
 import { initLaborator, deschideLaborator, probeAsteapta, probaDinCapitol } from "./laborator.js";
-import { ascunde, IESIRE_BULA } from "./miscare.js";
+import { ascunde, anuleazaIesirea, IESIRE_BULA } from "./miscare.js";
+import { initGradina, deschideGradina, incarcaDate } from "./gradina.js";
+import { initMagazin, deschideMagazin } from "./magazin.js";
+import { aplicaDecor } from "./decor.js";
 
 const joc = $("#joc");
 let bulaTimer = null;
@@ -32,8 +35,8 @@ const BUTOANE = [
   { id: "sala", text: "Sala de așteptare", parte: "stanga", actiune: () => salaDeAsteptare() },
   { id: "jurnal", text: "Jurnal", parte: "stanga", actiune: () => jurnal() },
   { id: "laborator", text: "Laborator", parte: "stanga", actiune: () => deschideLaborator() },
-  { id: "gradina", text: "Grădina", parte: "dreapta", inCurand: "Grădina doarme sub zăpadă. În curând plantăm mușețel, lavandă și mentă! 🌱" },
-  { id: "magazin", text: "Magazin", parte: "dreapta", inCurand: "Magazinul se deschide în curând. Strânge bănuți pentru decorațiuni! 🎄" },
+  { id: "gradina", text: "Grădina", parte: "dreapta", actiune: () => deschideGradina() },
+  { id: "magazin", text: "Magazin", parte: "dreapta", actiune: () => deschideMagazin() },
   { id: "calendar", text: "Calendar", parte: "dreapta", inCurand: "Calendarul cu abțibilduri vine în curând! 📅" },
 ];
 
@@ -69,8 +72,9 @@ function actualizeazaInsigna() {
 // ---------- panels ----------
 function panou(titlu, sub, ...continut) {
   const p = $("#panou");
+  const pleca = anuleazaIesirea(p);   // it was closing: keep it open for the new content
   // already open (e.g. "call one more patient"): swap the content, don't replay the opening
-  p.classList.toggle("deja", !p.hidden);
+  p.classList.toggle("deja", !p.hidden && !pleca);
   p.replaceChildren(el("div", { class: "foaie" },
     el("button", { class: "inchide", "aria-label": "Închide", onclick: inchidePanou }, "×"),
     el("h2", {}, titlu),
@@ -188,6 +192,11 @@ async function porneste() {
     jurnal: () => jurnal("chimie"),
     laIesire: (ramaneInLab) => { actualizeazaInsigna(); if (!ramaneInLab) inapoiInClinica(); },
   });
+  // garden and shop share the panels and the counters with the clinic
+  const comun = { panou, inchidePanou, toast, laIesire: () => actualizeazaInsigna() };
+  initGradina(comun);
+  initMagazin(comun);
+  incarcaDate().then(aplicaDecor).catch((e) => console.warn(e));   // what she bought shows in the clinic
   actualizeazaContoare();
 
   await asteapta(1200);

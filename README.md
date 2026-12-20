@@ -9,8 +9,18 @@ Screen, and to work offline.
 
 - **The clinic** opens at night with the lights off and Muffy asleep. A tap wakes
   her: the lights come on, she hops onto the rug and says „Bună dimineața, Dr. Maria!”.
-- **Round buttons** on the edges: *Sala de așteptare*, *Jurnal* and *Laborator* work;
-  *Grădina, Magazin, Calendar* are locked and Muffy says they are coming soon.
+- **Round buttons** on the edges: *Sala de așteptare*, *Jurnal*, *Laborator*, *Grădina* and
+  *Magazin* work; *Calendar* is locked and Muffy says it is coming soon.
+- **Grădina**: a winter greenhouse with a 3x3 grid of pots (the first visit gives a brăduț).
+  Tap a pot to zoom onto it: water it (lasts 6 h, then it is thirsty again; it never dies),
+  each day with a watering = +10%, fully grown on day 10 (soil, sprout, bud, flower).
+  *Flori* = the catalogue of 25 flowers; when all 9 pots are full you pick one to swap out.
+  A removed flower goes to the *Ierbar* with its days and can be replanted for free.
+  Flowers are decoration only, never hints.
+- **Magazin**: a market stall; tap it for the shelves (Muffy, Camera, Flori, and a glass case
+  bought with inimioare). Bought things show up in the clinic (lamp, rug, picture, armchair,
+  snow globe, cushion, yarn) or on Muffy (bow, cape, crown). The letter from Theo is a
+  placeholder text in `js/magazin.js` (`SCRISOARE`).
 - **Laborator**: the chemistry room. It slides in from the clinic; Maria and Muffy wear
   safety goggles, and today's **samples** stand on the bench as flasks to tap. The clinic gets
   only biology patients, the lab only chemistry samples, and there is **no daily limit**:
@@ -23,7 +33,7 @@ Screen, and to work offline.
   *control* waiting at a time (a case missed earlier coming back). Patients not seen keep waiting.
 - **Jurnal**: one book per chapter with the counter *corecte din prima / deblocate*
   (e.g. `7/20`) and the progress of the current pack of 10. A finished pack unlocks the next.
-- **Bănuți** (10 first try, 5 on the retry, 3 with Muffy's help) and **inimioare**
+- **Bănuți** (10 first try, 5 on the retry, nothing once Muffy has shown the answer) and **inimioare**
   (from controls). No answer ever takes anything away.
 - **Saved progress** in the iPad's storage; **offline** after the first visit.
 
@@ -58,6 +68,11 @@ once the game is hosted (for example on GitHub Pages).
 | `js/stare.js` | Saving and loading progress |
 | `js/aleator.js` | Seeded randomness (same patients after a reload) |
 | `js/ui.js` | Small helpers and the icons |
+| `js/gradina.js` | The garden: pots, watering and growth, close-up, catalogue, swapping, Ierbar |
+| `js/magazin.js` | The shop: stall, shelves, price tags, buying, the letter |
+| `js/decor.js` | Puts bought things in the clinic and dresses Muffy |
+| `css/gradina.css` | Looks for the garden, close-up, catalogue and shop |
+| `tools/gradina_assets.py` | Rebuilds the garden/shop backdrops and `assets/gradina.json` (pots, 25 flowers by stage, shop items) from `concept/tools/garden_shop.py` |
 | `js/miscare.js` | Motion helpers: animated hiding, count-up numbers, flips, shake, confetti, Reduce Motion |
 | `sw.js` | Service worker: keeps the game working offline |
 | `manifest.webmanifest` | Name, icon and full-screen mode for "Add to Home Screen" |
