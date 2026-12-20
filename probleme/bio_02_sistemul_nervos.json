@@ -29,88 +29,84 @@
    "subtema": "Organizarea sistemului nervos",
    "tip": "simplu",
    "dificultate": 1,
-   "format": "intrebarea_pacientului",
-   "pacient": "Fratele",
-   "plangere": "„Am avut emoții la concurs și inima mi-a bătut nebunește. Am încercat să o calmez, dar nu am putut, deși mâna o mișc oricând vreau.”",
+   "format": "consultatie_rapida",
+   "pacient": "Ștefan, 17 ani, handbalist",
+   "plangere": "„Am căzut pe umăr la meci și acum degetele mâinii drepte nu mă mai ascultă cum vreau.”",
    "indicii": [
     {
-     "unealta": "stetoscop",
-     "text": "Inima bate repede; Fratele nu o poate încetini voit."
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Fratele își poate mișca mâna exact cum vrea."
+     "unealta": "lupa",
+     "text": "Ștefan nu poate strânge pumnul la comandă; inima, respirația și transpirația sunt normale."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce parte a sistemului nervos îi comandă Fratelui mișcarea voluntară a mâinii?",
+   "enunt": "Ce parte a sistemului nervos, care comandă mișcările voluntare, nu mai transmite bine comenzile spre mâna lui Ștefan?",
    "variante": {
-    "A": "plexurile intramurale",
+    "A": "sistemul nervos vegetativ în întregime",
     "B": "sistemul nervos vegetativ parasimpatic",
     "C": "sistemul nervos vegetativ simpatic",
-    "D": "sistemul endocrin",
+    "D": "hipotalamusul",
     "E": "sistemul nervos somatic"
    },
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Sistemul nervos somatic coordonează mușchii scheletici, deci mișcările voluntare. Inima, mușchii netezi și glandele sunt reglate de sistemul nervos vegetativ, pe care nu îl controlăm prin voință.",
+   "explicatie_muffy": "Sistemul nervos somatic coordonează mușchii scheletici, deci mișcările voluntare. Inima, mușchii netezi și glandele sunt reglate de sistemul nervos vegetativ, pe care nu îl controlăm prin voință; la Ștefan acestea funcționează normal.",
    "pagina": 13,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio02-002",
    "subtema": "Organizarea sistemului nervos",
    "tip": "simplu",
    "dificultate": 1,
-   "format": "dosarul_pacientului",
+   "format": "laboratorul",
    "pacient": "Doamna Elena, 68 de ani, pensionară",
-   "plangere": "„Am căzut și m-am lovit la spate. Medicul a verificat dacă e afectat «creierul sau doar nervii».”",
+   "plangere": "„Am alunecat pe scări și, de atunci, nu-mi mai simt bine picioarele.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Pe planșa medicului, structurile din cutia craniană și din canalul coloanei sunt colorate cu roșu, iar firele spre membre și noduri de pe traseul lor cu albastru."
+     "text": "RMN: o vertebră toracală fisurată apasă pe ce se află în interiorul canalului vertebral; nervii coapselor arată normal."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce structuri sunt colorate cu roșu pe planșa doamnei Elena?",
+   "enunt": "Ce parte a sistemului nervos este apăsată la doamna Elena?",
    "variante": {
-    "A": "sistemul nervos central: encefalul și măduva spinării",
-    "B": "doar emisferele cerebrale",
-    "C": "sistemul nervos periferic: nervii și ganglionii",
-    "D": "encefalul și nervii cranieni",
-    "E": "nervii cranieni și nervii spinali"
+    "A": "sistemul nervos central, din care face parte măduva spinării",
+    "B": "un ganglion spinal",
+    "C": "sistemul nervos periferic, format din nervi",
+    "D": "nervii cranieni",
+    "E": "un plex nervos"
    },
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "SNC înseamnă encefal și măduva spinării, protejate de craniu și coloană. Nervii, ganglionii și plexurile colorate cu albastru formează sistemul nervos periferic.",
+   "explicatie_muffy": "Sistemul nervos central înseamnă encefalul și măduva spinării, protejate de craniu și de coloana vertebrală. Nervii, ganglionii și plexurile formează sistemul nervos periferic.",
    "pagina": 13,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio02-003",
    "subtema": "Organizarea sistemului nervos",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "muffy_a_gresit",
+   "format": "dosarul_pacientului",
    "pacient": "Domnul Ion, 72 de ani, fost miner",
-   "plangere": "„După un accident la mină am o leziune în măduvă. Simt mai puțin la picioare și le mișc greu.”",
+   "plangere": "„Îmi simt bine mâna stângă când o atingi, dar nu reușesc s-o ridic.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Neurologul a spus că în măduvă sunt „centri nervoși” care primesc și trimit informații."
+     "text": "Domnul Ion spune că problema a apărut brusc, de ieri dimineață."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy îi explică: „Orice centru nervos are un compartiment senzitiv, care primește informațiile de la receptori, și unul motor, care trimite comenzi la efectori. Activitatea senzitivă se poate desfășura complet separat de cea motorie. Funcția psihică apare la nivelul fiecărui segment medular.” Ce i-a spus Muffy CORECT domnului Ion?",
+   "enunt": "Centrii nervoși ai domnului Ion primesc informații, dar comenzile nu mai pleacă bine. Ce este adevărat despre un centru nervos?",
    "afirmatii": {
-    "1": "activitatea senzitivă se poate desfășura complet separat de cea motorie",
+    "1": "activitatea senzitivă se desfășoară complet separat de cea motorie",
     "2": "compartimentul senzitiv primește informațiile culese de receptori",
-    "3": "funcția psihică apare la nivelul fiecărui segment medular",
+    "3": "funcția psihică apare la nivelul fiecărui segment al măduvei",
     "4": "compartimentul motor transmite comenzile la efectori"
    },
    "afirmatii_corecte": [
@@ -127,7 +123,7 @@
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Compartimentele senzitiv și motor sunt descrise corect. Separarea dintre senzitiv și motor e doar schematică, pentru că orice activitate senzitivă are și manifestări motorii. Funcția psihică apare la nivelul emisferelor cerebrale, nu în măduvă.",
+   "explicatie_muffy": "Orice centru nervos are un compartiment senzitiv, care primește informațiile de la receptori, și unul motor, care trimite comenzi la efectori. Separarea lor e doar schematică, iar funcția psihică apare la nivelul emisferelor cerebrale.",
    "pagina": 13,
    "pachet": 6
   },
@@ -137,282 +133,64 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "alege_investigatia",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un pacient are dureri pe traseul unui nerv după o zona zoster. Am o biopsie din ganglionul de pe rădăcina posterioară a nervului spinal.”",
+   "pacient": "Domnul Mircea, 66 de ani, pescar",
+   "plangere": "„Am o fâșie de bășicuțe pe o parte a pieptului care mă arde îngrozitor.”",
    "indicii": [],
    "investigatii": [
     {
      "unealta": "lupa",
-     "text": "Cu lupa, ganglionul se vede doar ca o mică umflătură pe rădăcină.",
-     "util": false
-    },
-    {
-     "unealta": "microscop",
-     "text": "Neuroni rotunzi, fiecare cu o singură prelungire care se desparte în formă de „T”.",
+     "text": "Bășicuțele urmează o bandă îngustă, pe o singură parte, de la coloană spre stern, exact pe traseul unui nerv.",
      "util": true
     },
     {
-     "unealta": "laborator",
-     "text": "Fișa lamei arată doar data recoltării și colorația.",
+     "unealta": "termometru",
+     "text": "37,2 °C, fără febră importantă.",
+     "util": false
+    },
+    {
+     "unealta": "analize",
+     "text": "Hemoleucogramă cu leucocite ușor crescute, care nu arată unde e problema.",
      "util": false
     }
    ],
    "document": null,
-   "enunt": "Ce tip de neuron vede Ana?",
+   "enunt": "Durerea domnului Mircea pornește din neuronii unui ganglion spinal. Ce fel de neuroni sunt aceștia?",
    "variante": {
-    "A": "bipolar",
-    "B": "piramidal",
-    "C": "multipolar stelat",
-    "D": "pseudounipolar",
-    "E": "fusiform"
+    "A": "bipolari, cu două prelungiri din poli opuși",
+    "B": "piramidali",
+    "C": "multipolari stelați",
+    "D": "pseudounipolari, cu o prelungire care se împarte în „T”",
+    "E": "fusiformi"
    },
    "corecte": [
     "D"
    ],
    "explicatie_muffy": "Ganglionul spinal are neuroni pseudounipolari: o singură prelungire care se împarte în „T”, cu o ramură spre periferie și una spre măduvă. Neuronii bipolari au două prelungiri care pleacă din poli opuși.",
    "pagina": 13,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio02-005",
    "subtema": "Neuronul",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "laboratorul",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un pacient și-a pierdut brusc auzul și echilibrul, iar altul mirosul. Am primit probe de țesut nervos de comparație.”",
-   "indicii": [
-    {
-     "unealta": "microscop",
-     "text": "Neuronii din probe au câte două prelungiri, care pleacă din poli opuși ai corpului celular."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Din ce structuri pot proveni probele cu neuroni bipolari?",
-   "afirmatii": {
-    "1": "ganglionul spiral Corti",
-    "2": "ganglionul vestibular Scarpa",
-    "3": "mucoasa olfactivă",
-    "4": "retina"
-   },
-   "afirmatii_corecte": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "variante": {
-    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
-    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
-    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
-    "D": "dacă numai soluția 4 este corectă",
-    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
-   },
-   "corecte": [
-    "E"
-   ],
-   "explicatie_muffy": "Neuronii bipolari se află în ganglionii Corti și Scarpa, în retină și în mucoasa olfactivă. Coarnele anterioare au neuroni multipolari, iar ganglionul spinal are neuroni pseudounipolari.",
-   "pagina": 13,
-   "pachet": 3
-  },
-  {
-   "id": "bio02-006",
-   "subtema": "Neuronul",
-   "tip": "simplu",
-   "dificultate": 2,
    "format": "dosarul_pacientului",
-   "pacient": "Bunicul Petre, 75 de ani",
-   "plangere": "„Neurologul zice că, după accidentul vascular, mișc greu mâna dreaptă pentru că mi s-au afectat niște neuroni mari, în formă de piramidă.”",
-   "indicii": [
-    {
-     "unealta": "analize",
-     "text": "Fișa neurologului: leziune a neuronilor care comandă mișcarea voluntară."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Unde s-a produs leziunea bunicului Petre?",
-   "variante": {
-    "A": "în stratul profund al scoarței cerebrale",
-    "B": "în zonele motorii ale scoarței cerebrale",
-    "C": "în ganglionii spinali",
-    "D": "în coarnele anterioare ale măduvei",
-    "E": "în retină"
-   },
-   "corecte": [
-    "B"
-   ],
-   "explicatie_muffy": "Neuronii stelați sunt în coarnele anterioare, cei sferici sau ovalari în ganglionii spinali, cei piramidali în zonele motorii ale scoarței, iar cei fusiformi în stratul profund al scoarței.",
-   "pagina": 13,
-   "pachet": 4
-  },
-  {
-   "id": "bio02-007",
-   "subtema": "Neuronul",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "intrebarea_pacientului",
-   "pacient": "Mama",
-   "plangere": "„Mi-am lovit cotul și m-au furnicat degetele mici. Medicul zice că un singur neuron leagă măduva de degetele mele.”",
+   "pacient": "Doamna Lucia, 71 de ani, pensionară",
+   "plangere": "„Aud tot mai prost cu urechea dreaptă și mă ia cu amețeală când mă întorc în pat.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Mama s-a mirat că o celulă poate fi atât de lungă."
+     "text": "Doamna Lucia spune că amețeala durează câteva secunde și că nu a avut febră."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce prelungire a neuronilor Mamei poate fi atât de lungă?",
-   "variante": {
-    "A": "butonul terminal",
-    "B": "axonul",
-    "C": "dendrita",
-    "D": "corpul celular",
-    "E": "corpusculul Nissl"
-   },
-   "corecte": [
-    "B"
-   ],
-   "explicatie_muffy": "Axonul este o prelungire unică și poate ajunge la un metru, de exemplu de la măduvă până la degetele piciorului. Dendritele sunt de obicei scurte și ramificate.",
-   "pagina": 14,
-   "pachet": 2
-  },
-  {
-   "id": "bio02-008",
-   "subtema": "Neuronul",
-   "tip": "grupat",
-   "dificultate": 2,
-   "format": "muffy_a_gresit",
-   "pacient": "Sofia, 8 ani",
-   "plangere": "„M-am înțepat la deget cu acul de cusut și am simțit imediat.”",
-   "indicii": [
-    {
-     "unealta": "lupa",
-     "text": "O înțepătură mică pe vârful degetului."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Muffy îi explică: „Axonul este unic și conduce impulsul celulifug. Dendritele sunt de obicei mai multe și conduc impulsul celulipet. Axonul conduce impulsul spre corpul neuronului.” Ce îi spui CORECT Sofiei?",
+   "enunt": "Problema doamnei Lucia e la neuronii din ganglionii nervului auzului și echilibrului. Ce este adevărat despre acești neuroni?",
    "afirmatii": {
-    "1": "axonul conduce impulsul spre corpul neuronului",
-    "2": "axonul este unic și conduce impulsul celulifug",
-    "3": "axonul nu are ramificații terminale",
-    "4": "dendritele conduc impulsul celulipet"
-   },
-   "afirmatii_corecte": [
-    2,
-    4
-   ],
-   "variante": {
-    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
-    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
-    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
-    "D": "dacă numai soluția 4 este corectă",
-    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
-   },
-   "corecte": [
-    "C"
-   ],
-   "explicatie_muffy": "Muffy s-a contrazis: axonul duce impulsul de la corpul neuronului spre periferie (celulifug). Dendritele aduc impulsul spre corp (celulipet). Axonul se termină cu ramificații și butoni terminali.",
-   "pagina": 14,
-   "pachet": 6
-  },
-  {
-   "id": "bio02-009",
-   "subtema": "Neuronul",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "laboratorul",
-   "pacient": "Radu, 42 de ani, zidar",
-   "plangere": "„Am crampe și slăbiciune la mâini. Medicul zice că «butonii» de la capătul nervilor nu mai eliberează ce trebuie.”",
-   "indicii": [
-    {
-     "unealta": "microscop",
-     "text": "La microscopul electronic, butonul terminal apare plin de vezicule mici."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce se află în butonii terminali ai nervilor lui Radu?",
-   "variante": {
-    "A": "vezicule cu mediatori chimici, neurofibrile și mitocondrii",
-    "B": "corpi Nissl și centrozom",
-    "C": "miofibrile și reticul sarcoplasmatic",
-    "D": "doar nuclei",
-    "E": "teacă Henle"
-   },
-   "corecte": [
-    "A"
-   ],
-   "explicatie_muffy": "Butonii terminali sunt capetele ramificațiilor axonului. Veziculele lor conțin mediatori chimici, care transmit impulsul la sinapsă. Butonii mai conțin neurofibrile și mitocondrii.",
-   "pagina": 14,
-   "pachet": 4
-  },
-  {
-   "id": "bio02-010",
-   "subtema": "Neuronul",
-   "tip": "grupat",
-   "dificultate": 3,
-   "format": "consultatie_rapida",
-   "pacient": "Cristina, 45 de ani, asistentă medicală",
-   "plangere": "„Un pacient a avut un accident vascular și nu mai poate lega ce simte de ce face: simte atingerea, mișcă mâna, dar nu reacționează potrivit.”",
-   "indicii": [
-    {
-     "unealta": "intrebare",
-     "text": "Medicul a spus că neuronii afectați nu sunt nici cei care simt, nici cei care comandă mușchii."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce tipuri de neuroni are pacientul Cristinei, după funcție?",
-   "afirmatii": {
-    "1": "pseudounipolari",
-    "2": "motori (somatomotori și visceromotori)",
-    "3": "piramidali",
-    "4": "intercalari (de asociație)"
-   },
-   "afirmatii_corecte": [
-    2,
-    4
-   ],
-   "variante": {
-    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
-    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
-    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
-    "D": "dacă numai soluția 4 este corectă",
-    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
-   },
-   "corecte": [
-    "C"
-   ],
-   "explicatie_muffy": "După funcție, neuronii sunt receptori, motori și intercalari. Cei intercalari fac legătura între neuronii senzitivi și cei motori. „Pseudounipolar” arată numărul de prelungiri, iar „piramidal” forma.",
-   "pagina": 14,
-   "pachet": 9
-  },
-  {
-   "id": "bio02-011",
-   "subtema": "Nevroglia și teaca de mielină",
-   "tip": "grupat",
-   "dificultate": 2,
-   "format": "muffy_a_gresit",
-   "pacient": "Domnul Paul, 63 de ani, grădinar",
-   "plangere": "„Am diabet și am amorțeli la picioare. Doctorul zice că s-a afectat învelișul nervilor, mielina.”",
-   "indicii": [
-    {
-     "unealta": "analize",
-     "text": "Viteza de conducere în nervii piciorului e scăzută."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Muffy îi explică: „În SNP mielina e produsă de celulele Schwann, iar în SNC de oligodendrocite. O celulă Schwann învelește mai mulți axoni. Mielina este un izolator care accelerează conducerea.” Ce îi spui CORECT domnului Paul?",
-   "afirmatii": {
-    "1": "în SNP mielina este produsă de celulele Schwann",
-    "2": "o celulă Schwann învelește mai mulți axoni",
-    "3": "în SNC mielina este produsă de oligodendrocite",
-    "4": "fibrele postganglionare vegetative au teacă de mielină groasă"
+    "1": "ganglionul spiral Corti are neuroni bipolari",
+    "2": "sunt neuroni pseudounipolari, ca în ganglionul spinal",
+    "3": "ganglionul vestibular Scarpa are neuroni bipolari",
+    "4": "sunt neuroni multipolari, ca în coarnele anterioare ale măduvei"
    },
    "afirmatii_corecte": [
     1,
@@ -428,79 +206,211 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Greșeala e la celula Schwann: ea învelește un singur axon, pe când un oligodendrocit din SNC învelește mai mulți. Axonii foarte subțiri și fibrele postganglionare nu au mielină.",
-   "pagina": 14,
-   "pachet": 5
+   "explicatie_muffy": "Neuronii bipolari se află în ganglionii Corti și Scarpa, în retină și în mucoasa olfactivă. Coarnele anterioare au neuroni multipolari, iar ganglionul spinal are neuroni pseudounipolari.",
+   "pagina": 13,
+   "pachet": 6
   },
   {
-   "id": "bio02-012",
-   "subtema": "Nevroglia și teaca de mielină",
+   "id": "bio02-006",
+   "subtema": "Neuronul",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "dosarul_pacientului",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un pacient are amorțeli și conducere lentă în nervi. Am o micrografie a unui axon din nervul lui.”",
+   "format": "laboratorul",
+   "pacient": "Domnul Petre, 75 de ani, pensionar",
+   "plangere": "„De azi-dimineață nu-mi mai pot ridica brațul drept.”",
    "indicii": [
     {
-     "unealta": "microscop",
-     "text": "Axon învelit de o teacă, întreruptă la intervale regulate, între două celule Schwann vecine."
+     "unealta": "analize",
+     "text": "CT: o leziune mică în zona motorie a scoarței cerebrale stângi."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Cum se numesc zonele în care mielina este întreruptă?",
+   "enunt": "Ce neuroni, caracteristici zonei lezate, comandă mișcările brațului domnului Petre?",
    "variante": {
-    "A": "sinapse axo-axonice",
-    "B": "butoni terminali",
-    "C": "corpi Nissl",
-    "D": "noduri Ranvier",
-    "E": "teci Henle"
+    "A": "neuronii fusiformi",
+    "B": "neuronii stelați",
+    "C": "neuronii piramidali",
+    "D": "neuronii sferici",
+    "E": "neuronii bipolari"
+   },
+   "corecte": [
+    "C"
+   ],
+   "explicatie_muffy": "Neuronii stelați sunt în coarnele anterioare, cei sferici sau ovalari în ganglionii spinali, cei piramidali în zonele motorii ale scoarței, iar cei fusiformi în stratul profund al scoarței.",
+   "pagina": 13,
+   "pachet": 4
+  },
+  {
+   "id": "bio02-007",
+   "subtema": "Neuronul",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "dosarul_pacientului",
+   "pacient": "Mama",
+   "plangere": "„Dacă stau mult picior peste picior, îmi amorțesc degetele de la picior.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Mama spune că amorțeala trece în câteva minute după ce se ridică."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Comanda pentru degetele de la picior pleacă din măduvă. Ce prelungire a neuronului ajunge atât de departe, până la un metru?",
+   "variante": {
+    "A": "teaca de mielină",
+    "B": "dendrita",
+    "C": "corpul neuronului",
+    "D": "butonul terminal",
+    "E": "axonul"
+   },
+   "corecte": [
+    "E"
+   ],
+   "explicatie_muffy": "Axonul este o prelungire unică și poate ajunge la un metru, de exemplu de la măduvă până la degetele piciorului. Dendritele sunt de obicei scurte și ramificate. Apăsarea pe un nerv îi blochează temporar conducerea, de aici amorțeala.",
+   "pagina": 14,
+   "pachet": 3
+  },
+  {
+   "id": "bio02-008",
+   "subtema": "Neuronul",
+   "tip": "grupat",
+   "dificultate": 2,
+   "format": "consultatie_rapida",
+   "pacient": "Sofia, 8 ani",
+   "plangere": "„M-am ars la deget de la tava cu prăjituri și am tras mâna imediat.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "O înroșire mică pe vârful degetului arătător."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce este adevărat despre drumul impulsului prin neuronii Sofiei?",
+   "afirmatii": {
+    "1": "axonul este unic și conduce impulsul celulifug",
+    "2": "axonul conduce impulsul spre corpul neuronului",
+    "3": "dendritele conduc impulsul celulipet",
+    "4": "fiecare neuron are mai mulți axoni"
+   },
+   "afirmatii_corecte": [
+    1,
+    3
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "B"
+   ],
+   "explicatie_muffy": "Axonul e unic și duce impulsul de la corpul neuronului spre periferie (celulifug). Dendritele aduc impulsul spre corp (celulipet). Axonul se termină cu ramificații și butoni terminali.",
+   "pagina": 14,
+   "pachet": 6
+  },
+  {
+   "id": "bio02-009",
+   "subtema": "Neuronul",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "dosarul_pacientului",
+   "pacient": "Radu, 42 de ani, zidar",
+   "plangere": "„Când car mult, mâna nu mai strânge bine, deși nu mă doare nimic.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Radu spune că după o pauză își recapătă forța."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Comanda ajunge la mușchii lui Radu prin capetele ramificațiilor axonului. Ce se află în aceste capete (butonii terminali)?",
+   "variante": {
+    "A": "corpi Nissl și nucleol",
+    "B": "cili și microvili",
+    "C": "hematii și plasmă",
+    "D": "vezicule cu mediatori chimici, neurofibrile și mitocondrii",
+    "E": "miofibrile și sarcomere"
    },
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "Teaca de mielină din SNP nu e continuă. Între două celule Schwann rămâne o strangulare, nodul Ranvier, și acolo apare potențialul de acțiune în conducerea saltatorie.",
+   "explicatie_muffy": "Butonii terminali sunt capetele ramificațiilor axonului. Veziculele lor conțin mediatori chimici, care transmit impulsul la sinapsă, iar mitocondriile dau energia necesară. Butonii mai conțin neurofibrile.",
    "pagina": 14,
-   "pachet": 1
+   "pachet": 3
   },
   {
-   "id": "bio02-013",
-   "subtema": "Nevroglia și teaca de mielină",
+   "id": "bio02-010",
+   "subtema": "Neuronul",
    "tip": "grupat",
-   "dificultate": 2,
-   "format": "alege_investigatia",
-   "pacient": "Domnul Paul, 63 de ani, grădinar",
-   "plangere": "„Vecinul meu are o tumoră în creier. Doctorii zic că nu e din neuroni, ci din celulele «de sprijin».”",
-   "indicii": [],
-   "investigatii": [
+   "dificultate": 3,
+   "format": "consultatie_rapida",
+   "pacient": "Cristina, 45 de ani, asistentă medicală",
+   "plangere": "„M-am înțepat în ac și mi-am tras mâna înainte să simt durerea.”",
+   "indicii": [
     {
-     "unealta": "analize",
-     "text": "Pe buletinul vecinului scrie doar „tumoră glială”, fără explicații.",
-     "util": false
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Afli că neuronii vecinului nu s-au înmulțit, dar celulele din jurul lor da.",
-     "util": true
-    },
-    {
-     "unealta": "stetoscop",
-     "text": "Domnul Paul e îngrijorat; inima îi bate puțin mai repede.",
-     "util": false
+     "unealta": "lupa",
+     "text": "Un punct roșu pe vârful degetului; mâna se mișcă normal."
     }
    ],
+   "investigatii": null,
    "document": null,
-   "enunt": "Ce îi spui corect domnului Paul despre celulele din care a crescut tumora vecinului?",
+   "enunt": "În reflexul care i-a tras mâna Cristinei au lucrat mai multe tipuri de neuroni, după funcție. Ce este adevărat?",
    "afirmatii": {
-    "1": "sunt de aproximativ 10 ori mai numeroase decât neuronii",
-    "2": "se divid intens și pot da naștere tumorilor din SNC",
-    "3": "microglia are rol fagocitar",
-    "4": "susțin, hrănesc și protejează neuronii"
+    "1": "neuronii receptori (senzitivi) au dus impulsul de la deget",
+    "2": "neuronii intercalari (de asociație) au făcut legătura dintre senzitiv și motor",
+    "3": "neuronii motori au trimis comanda la mușchi",
+    "4": "„pseudounipolar” și „piramidal” sunt tipuri de neuroni după funcție"
    },
    "afirmatii_corecte": [
     1,
     2,
-    3,
+    3
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "A"
+   ],
+   "explicatie_muffy": "După funcție, neuronii sunt receptori, motori și intercalari. Cei intercalari fac legătura între neuronii senzitivi și cei motori. „Pseudounipolar” arată numărul de prelungiri, iar „piramidal” forma.",
+   "pagina": 14,
+   "pachet": 9
+  },
+  {
+   "id": "bio02-011",
+   "subtema": "Nevroglia și teaca de mielină",
+   "tip": "grupat",
+   "dificultate": 2,
+   "format": "laboratorul",
+   "pacient": "Domnul Paul, 63 de ani, grădinar",
+   "plangere": "„De câteva luni îmi furnică tălpile și am impresia că merg pe vată.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Testul pe nervi: semnalul ajunge mult mai încet decât normal la mușchii picioarelor; învelișul fibrelor e subțiat."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce este adevărat despre învelișul nervilor domnului Paul?",
+   "afirmatii": {
+    "1": "o celulă Schwann învelește mai mulți axoni",
+    "2": "în nervii periferici, mielina este produsă de celulele Schwann",
+    "3": "în sistemul nervos central mielina este produsă tot de celulele Schwann",
+    "4": "mielina este un izolator care accelerează conducerea"
+   },
+   "afirmatii_corecte": [
+    2,
     4
    ],
    "variante": {
@@ -511,7 +421,91 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "E"
+    "C"
+   ],
+   "explicatie_muffy": "În SNP mielina e produsă de celulele Schwann, fiecare învelind un singur axon. În SNC o produc oligodendrocitele, iar un oligodendrocit învelește mai mulți axoni. Fără mielină suficientă, impulsul merge mai încet.",
+   "pagina": 14,
+   "pachet": 5
+  },
+  {
+   "id": "bio02-012",
+   "subtema": "Nevroglia și teaca de mielină",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "dosarul_pacientului",
+   "pacient": "Alexandra, 29 de ani, pianistă",
+   "plangere": "„De câteva săptămâni degetele mele sunt mai lente pe clape, iar mâna parcă e amorțită.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Alexandra spune că nu s-a lovit și că problema e la ambele mâini."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Pe fibrele nervoase ale Alexandrei, mielina e întreruptă din loc în loc, iar impulsul sare de la o întrerupere la alta. Unde apare potențialul de acțiune pe aceste fibre?",
+   "variante": {
+    "A": "la nodurile Ranvier, unde mielina lipsește",
+    "B": "doar în corpul neuronului",
+    "C": "sub fiecare celulă Schwann, prin mielină",
+    "D": "uniform, pe toată lungimea fibrei",
+    "E": "doar în butonii terminali"
+   },
+   "corecte": [
+    "A"
+   ],
+   "explicatie_muffy": "Teaca de mielină din SNP nu e continuă: între două celule Schwann rămâne o strangulare, nodul Ranvier. Acolo apare potențialul de acțiune, iar impulsul „sare” de la un nod la altul (conducere saltatorie).",
+   "pagina": 14,
+   "pachet": 3
+  },
+  {
+   "id": "bio02-013",
+   "subtema": "Nevroglia și teaca de mielină",
+   "tip": "grupat",
+   "dificultate": 2,
+   "format": "alege_investigatia",
+   "pacient": "Domnul Nicu, 47 de ani, electrician",
+   "plangere": "„Mă doare capul tot mai tare de două luni și văd uneori dublu.”",
+   "indicii": [],
+   "investigatii": [
+    {
+     "unealta": "analize",
+     "text": "RMN: o masă în creier, formată din celulele care stau printre neuroni, nu din neuroni.",
+     "util": true
+    },
+    {
+     "unealta": "microscop",
+     "text": "Frotiul de sânge al domnului Nicu arată celule normale.",
+     "util": false
+    },
+    {
+     "unealta": "stetoscop",
+     "text": "Inima domnului Nicu bate regulat, iar plămânii se aud curat.",
+     "util": false
+    }
+   ],
+   "document": null,
+   "enunt": "Ce este adevărat despre celulele din care s-a format masa din creierul domnului Nicu?",
+   "afirmatii": {
+    "1": "sunt de aproximativ 10 ori mai numeroase decât neuronii",
+    "2": "se divid, de aceea din ele pot apărea tumorile din sistemul nervos central",
+    "3": "unele dintre ele (microglia) au rol fagocitar",
+    "4": "au corpi Nissl și neurofibrile, ca neuronii"
+   },
+   "afirmatii_corecte": [
+    1,
+    2,
+    3
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "A"
    ],
    "explicatie_muffy": "Nevrogliile susțin, hrănesc și protejează neuronii, unele formează mielina, iar microglia fagocitează. Pentru că se divid, din ele pot apărea tumorile SNC. Nu au neurofibrile și nici corpi Nissl.",
    "pagina": 15,
@@ -522,87 +516,83 @@
    "subtema": "Conducerea impulsului nervos",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
+   "format": "consultatie_rapida",
    "pacient": "Fratele",
-   "plangere": "„Am atins oala fierbinte și mi-am tras mâna înainte să simt durerea.”",
+   "plangere": "„Am pus mâna pe calorifer și am tras-o înapoi într-o clipă.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Pe deget e o înroșire mică."
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Fratele spune că mâna „a fugit” singură, într-o clipă."
+     "text": "Palma e ușor roșie; Fratele mișcă normal degetele."
     }
    ],
    "investigatii": null,
    "document": null,
    "enunt": "De ce a ajuns impulsul atât de repede din mâna Fratelui la măduvă?",
    "variante": {
-    "A": "doar prin sinapse electrice",
-    "B": "mai lent decât în fibrele amielinice",
-    "C": "în ambele sensuri, pentru că mielina conduce curentul",
-    "D": "saltatoriu, de la un nod Ranvier la altul, cu viteze de până la 100 m/s",
-    "E": "continuu, din aproape în aproape, cu circa 10 m/s"
+    "A": "impulsul se transmite prin sânge",
+    "B": "impulsul e mai rapid cu cât arsura e mai mare",
+    "C": "pe fibrele fără mielină impulsul merge mai repede, cu circa 100 m/s",
+    "D": "impulsul trece doar prin dendrite, care sunt scurte",
+    "E": "pe fibrele cu mielină conducerea e saltatorie, de la un nod Ranvier la altul, cu până la 100 m/s"
    },
    "corecte": [
-    "D"
+    "E"
    ],
    "explicatie_muffy": "Mielina izolează axonul, deci potențialul apare doar la nodurile Ranvier și „sare” de la unul la altul. Astfel impulsul atinge circa 100 m/s, față de circa 10 m/s în fibrele fără mielină.",
    "pagina": 15,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio02-015",
    "subtema": "Conducerea impulsului nervos",
    "tip": "simplu",
    "dificultate": 3,
-   "format": "muffy_a_gresit",
+   "format": "consultatie_rapida",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Am fost lovit la cot și durerea a urcat spre umăr, dar nu s-a întors înapoi spre degete.”",
+   "plangere": "„Am călcat desculț pe o piesă de Lego și m-a săgetat până sus în picior.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Tudor a citit că unele fibre nu au mielină."
+     "unealta": "lupa",
+     "text": "Un semn mic în talpă, fără sânge."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy răspunde: „Impulsul nu se întoarce pentru că mielina blochează sensul invers.” Tudor întreabă despre un axon fără mielină. Care este explicația CORECTĂ?",
+   "enunt": "Impulsul de durere al lui Tudor merge doar înainte, spre măduvă, și nu se întoarce pe aceeași fibră. De ce?",
    "variante": {
-    "A": "în spatele impulsului membrana este în perioada refractară absolută și nu poate fi excitată din nou",
-    "B": "nodurile Ranvier sunt orientate într-un singur sens",
-    "C": "axonii amielinici conduc în ambele sensuri, la nesfârșit",
-    "D": "sinapsele electrice opresc întoarcerea",
-    "E": "canalele de K+ lipsesc în sensul opus"
+    "A": "pompa de Na+/K+ împinge impulsul doar înainte",
+    "B": "impulsul se stinge imediat după fiecare nod Ranvier",
+    "C": "mielina blochează orice impuls, în ambele sensuri",
+    "D": "membrana prin care tocmai a trecut impulsul este în perioada refractară absolută și nu poate fi excitată din nou",
+    "E": "fibrele de durere nu au canale de Na+"
    },
    "corecte": [
-    "A"
+    "D"
    ],
-   "explicatie_muffy": "Explicația lui Muffy nu merge la axonii fără mielină. Zona prin care tocmai a trecut impulsul e în perioada refractară absolută, deci un nou potențial poate apărea doar în zona din față.",
+   "explicatie_muffy": "Zona prin care tocmai a trecut impulsul e în perioada refractară absolută, cu canalele de Na+ inactivate, deci un nou potențial poate apărea doar în zona din față. Așa se explică și conducerea pe fibrele fără mielină.",
    "pagina": 15,
-   "pachet": 9
+   "pachet": 8
   },
   {
    "id": "bio02-016",
    "subtema": "Sinapsa",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "dosarul_pacientului",
+   "format": "consultatie_rapida",
    "pacient": "Bianca, 19 ani, balerină",
-   "plangere": "„Am o slăbiciune la picior după o accidentare, iar kinetoterapeutul zice că legătura dintre nerv și mușchi nu funcționează bine.”",
+   "plangere": "„După repetițiile lungi îmi zvâcnește singur un mușchi din gambă.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Kinetoterapeutul i-a spus că legătura se face chimic, printr-o substanță eliberată de nerv."
+     "unealta": "lupa",
+     "text": "Sub piele se văd mici zvâcnituri ale mușchiului gambei, care trec după odihnă."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce îi explici corect Biancăi despre placa motorie?",
+   "enunt": "Comanda ajunge de la nerv la mușchiul Biancăi printr-o sinapsă. Ce este adevărat?",
    "afirmatii": {
     "1": "sinapsa este conexiunea funcțională dintre un neuron și o altă celulă",
-    "2": "sinapsa neuromusculară se numește placă motorie",
+    "2": "sinapsa dintre nerv și mușchi se numește placă motorie",
     "3": "la sinapsele chimice transmiterea se face într-un singur sens",
     "4": "sinapsa chimică are membrană presinaptică, fantă sinaptică și membrană postsinaptică"
    },
@@ -624,7 +614,7 @@
    ],
    "explicatie_muffy": "Sinapsa leagă un neuron de altă celulă: în SNC de alt neuron, în SNP și de o fibră musculară sau o celulă secretorie. Sinapsa chimică are membrană presinaptică, fantă și membrană postsinaptică, iar transmiterea e unidirecțională.",
    "pagina": 15,
-   "pachet": 3
+   "pachet": 4
   },
   {
    "id": "bio02-017",
@@ -633,29 +623,29 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Domnul Vasile, 58 de ani, șofer de autobuz",
-   "plangere": "„Am mâini care tremură și mi s-a dat un tratament care acționează asupra «mesagerilor» dintre neuroni.”",
+   "plangere": "„Seara îmi cad pleoapele și obosesc la mestecat. Dimineața sunt bine.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Medicul a spus că mesagerul vizat e cel mai răspândit dintre cei peste 40 cunoscuți."
+     "unealta": "lupa",
+     "text": "După ce clipește repede de 20 de ori, pleoapele domnului Vasile coboară vizibil; după odihnă se ridică."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce mediator îi numești domnului Vasile?",
+   "enunt": "Ce mediator duce comanda de la nerv la mușchi, la plăcile motorii ale domnului Vasile?",
    "variante": {
-    "A": "dopamina",
-    "B": "adrenalina",
-    "C": "noradrenalina",
-    "D": "acetilcolina",
-    "E": "monoxidul de azot"
+    "A": "noradrenalina",
+    "B": "acetilcolina",
+    "C": "adrenalina",
+    "D": "glucoza",
+    "E": "ionii de K+"
    },
    "corecte": [
-    "D"
+    "B"
    ],
-   "explicatie_muffy": "Acetilcolina este cel mai răspândit mediator. O găsim, de exemplu, la placa motorie și în ganglionii vegetativi, între fibrele pre- și postganglionare.",
+   "explicatie_muffy": "Acetilcolina este cel mai răspândit mediator. O găsim la placa motorie și în ganglionii vegetativi, între fibrele pre- și postganglionare. La domnul Vasile, transmiterea la placa motorie obosește repede.",
    "pagina": 16,
-   "pachet": 3
+   "pachet": 1
   },
   {
    "id": "bio02-018",
@@ -663,24 +653,25 @@
    "tip": "grupat",
    "dificultate": 3,
    "format": "laboratorul",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un pacient are crampe la intestin. Am înregistrat o legătură între celule prin care curentul trece direct, fără substanțe chimice.”",
+   "pacient": "Doamna Elena, 68 de ani, pensionară",
+   "plangere": "„Simt cum inima îmi zvâcnește din când în când, ca un ciocănel.”",
    "indicii": [
     {
-     "unealta": "microscop",
-     "text": "Două celule de dimensiuni asemănătoare sunt alipite, fără fantă largă și fără vezicule."
+     "unealta": "analize",
+     "text": "Electrocardiograma arată că impulsul trece foarte repede de la o celulă a inimii la alta, direct, fără mediator."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Din ce țesut poate proveni preparatul Anei?",
+   "enunt": "Celulele inimii doamnei Elena își transmit impulsul prin sinapse electrice. Ce este adevărat despre aceste sinapse?",
    "afirmatii": {
-    "1": "la placa motorie",
-    "2": "în aproape toate sinapsele din SNC",
-    "3": "în ganglionii vegetativi",
-    "4": "în mușchiul neted"
+    "1": "se găsesc la placa motorie",
+    "2": "se găsesc în miocard",
+    "3": "se găsesc în ganglionii vegetativi",
+    "4": "se găsesc și în mușchiul neted"
    },
    "afirmatii_corecte": [
+    2,
     4
    ],
    "variante": {
@@ -691,7 +682,7 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "D"
+    "C"
    ],
    "explicatie_muffy": "Sinapsele electrice leagă direct celule de aceeași mărime și se găsesc în miocard, în mușchiul neted și în unele regiuni ale creierului. Placa motorie, aproape toate sinapsele SNC și ganglionii vegetativi folosesc sinapse chimice.",
    "pagina": 16,
@@ -702,29 +693,29 @@
    "subtema": "Sinapsa",
    "tip": "simplu",
    "dificultate": 3,
-   "format": "dosarul_pacientului",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un pacient are amorțeli. Am înregistrat un neuron de-al lui atins de două terminații: separat nu răspundea, împreună da.”",
+   "format": "consultatie_rapida",
+   "pacient": "Alexandra, 29 de ani, pianistă",
+   "plangere": "„După ce m-am lovit la mână, pe dosul palmei nu simt dacă mă atingi cu un deget, dar simt dacă apeși cu toată palma.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Cele două terminații vecine eliberează mediator în același timp, iar efectele se adună pe aceeași membrană."
+     "unealta": "lupa",
+     "text": "Atingerea cu vârful unui deget nu e simțită; apăsarea cu toată palma, pe aceeași zonă, e simțită."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce fenomen a înregistrat Ana?",
+   "enunt": "Ce fenomen explică faptul că stimularea mai multor terminații vecine deodată pornește impulsul, iar a uneia singure nu?",
    "variante": {
-    "A": "inhibiția de stingere",
-    "B": "oboseala sinaptică",
-    "C": "sumația spațială",
+    "A": "epuizarea mediatorului chimic",
+    "B": "sumația spațială",
+    "C": "inhibiția de stingere",
     "D": "sumația temporală",
-    "E": "conducerea saltatorie"
+    "E": "perioada refractară absolută"
    },
    "corecte": [
-    "C"
+    "B"
    ],
-   "explicatie_muffy": "Sumația spațială adună potențiale venite din locuri diferite, de la terminații vecine. Sumația temporală adună potențiale venite din aceeași fibră, la intervale scurte.",
+   "explicatie_muffy": "Sumația spațială adună potențialele venite deodată din locuri diferite, de la terminații vecine. Sumația temporală adună potențialele venite din aceeași fibră, la intervale scurte.",
    "pagina": 16,
    "pachet": 8
   },
@@ -733,33 +724,29 @@
    "subtema": "Sinapsa",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
-   "pacient": "Monica",
-   "plangere": "„Beau trei cafele pe zi în sesiune și îmi tremură mâinile, iar inima mi-o ia razna.”",
+   "format": "consultatie_rapida",
+   "pacient": "Monica, 34 de ani, contabilă",
+   "plangere": "„Am fost la dentist acum o oră și încă nu-mi simt buza de jos.”",
    "indicii": [
     {
-     "unealta": "stetoscop",
-     "text": "Puls rapid."
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Monica spune că simptomele apar după cafea."
+     "unealta": "lupa",
+     "text": "Buza de jos e ușor umflată; Monica nu simte atingerea pe ea."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce îi explici Monicăi despre efectul cafelei asupra sinapselor?",
+   "enunt": "De ce nu își simte Monica buza?",
    "variante": {
-    "A": "cofeina scade excitabilitatea sinapselor",
-    "B": "cofeina crește excitabilitatea sinapselor, iar unele anestezice o scad",
-    "C": "medicamentele nu pot influența sinapsele",
-    "D": "anestezicele cresc excitabilitatea sinapselor",
-    "E": "cofeina blochează complet transmiterea sinaptică"
+    "A": "cofeina din cafeaua de dimineață a blocat sinapsele",
+    "B": "buza nu are receptori pentru durere",
+    "C": "anestezicul a crescut excitabilitatea sinapselor",
+    "D": "anestezicul a scăzut excitabilitatea sinapselor din zonă",
+    "E": "nervul buzei a fost tăiat"
    },
    "corecte": [
-    "B"
+    "D"
    ],
-   "explicatie_muffy": "Manualul dă exemple de substanțe care influențează sinapsele: cofeina le crește excitabilitatea, iar unele anestezice o scad. De aceea cafeaua „te trezește”.",
+   "explicatie_muffy": "Unele substanțe influențează sinapsele: cofeina le crește excitabilitatea, iar unele anestezice o scad. De aceea, cât acționează anestezicul, impulsurile din buză nu mai trec mai departe.",
    "pagina": 17,
    "pachet": 5
   },
@@ -770,38 +757,38 @@
    "dificultate": 3,
    "format": "alege_investigatia",
    "pacient": "Luca, 12 ani, jucător de fotbal",
-   "plangere": "„La antrenament, după multe repetări ale aceluiași exercițiu, parcă nu mai pot.”",
+   "plangere": "„Am făcut 50 de sărituri la rând la antrenament, iar la final picioarele aproape nu mai răspundeau.”",
    "indicii": [],
    "investigatii": [
     {
-     "unealta": "stetoscop",
-     "text": "Puls crescut după antrenament, dar regulat.",
+     "unealta": "analize",
+     "text": "Glicemia lui Luca după antrenament e normală.",
      "util": false
     },
     {
-     "unealta": "analize",
-     "text": "Glicemia e normală, deci nu e de la foame.",
+     "unealta": "stetoscop",
+     "text": "Pulsul lui Luca e rapid după sărituri, dar regulat.",
      "util": false
     },
     {
      "unealta": "intrebare",
-     "text": "Afli că, după prea multe repetări rapide, mușchii nu mai „ascultă” comanda, deși Luca vrea.",
+     "text": "Luca spune că la primele sărituri mușchii răspundeau imediat, apoi tot mai slab, deși voia la fel de tare.",
      "util": true
     }
    ],
    "document": null,
-   "enunt": "Ce se petrece în sinapsele lui Luca după multe repetări rapide?",
+   "enunt": "Ce se petrece în sinapsele lui Luca după atâtea repetări rapide?",
    "variante": {
-    "A": "epuizarea depozitelor de mediator chimic din terminația presinaptică",
-    "B": "inactivarea pompei de Na+/K+ din dendrite",
-    "C": "blocarea canalelor de K+",
-    "D": "creșterea numărului de receptori postsinaptici",
-    "E": "distrugerea tecii de mielină"
+    "A": "sinapsele chimice devin sinapse electrice",
+    "B": "mediatorul trece înapoi, dinspre mușchi spre nerv",
+    "C": "se înmulțesc neuronii motori",
+    "D": "se epuizează depozitele de mediator chimic din terminația presinaptică",
+    "E": "crește excitabilitatea sinapselor"
    },
    "corecte": [
-    "A"
+    "D"
    ],
-   "explicatie_muffy": "Când o sinapsă e stimulată des și repede, rezervele de mediator se golesc și transmiterea slăbește. Este un mecanism de protecție împotriva suprastimulării.",
+   "explicatie_muffy": "Când o sinapsă e stimulată des și repede, rezervele de mediator se golesc și transmiterea slăbește. Este un mecanism de protecție împotriva suprastimulării; după odihnă rezervele se refac.",
    "pagina": 16,
    "pachet": 7
   },
@@ -810,24 +797,24 @@
    "subtema": "Reflexul și arcul reflex",
    "tip": "simplu",
    "dificultate": 1,
-   "format": "pune_in_ordine",
+   "format": "consultatie_rapida",
    "pacient": "Fratele",
-   "plangere": "„M-am înțepat într-un ghimpe și am tras piciorul înainte să mă gândesc.”",
+   "plangere": "„Am atins fierul de călcat și am tras mâna înainte să mă gândesc.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Pe talpă e o înțepătură mică."
+     "text": "O pată roșie mică pe deget."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Componentele arcului reflex: 1 – efectorul (mușchiul); 2 – calea aferentă; 3 – receptorul din piele; 4 – calea eferentă; 5 – centrul nervos. Pe ce drum a mers impulsul la Fratele, în ordine?",
+   "enunt": "Impulsul a pornit din receptorul din pielea Fratelui. Pe ce drum a mers apoi, până când a tras mâna?",
    "variante": {
-    "A": "3 – 2 – 5 – 4 – 1",
-    "B": "2 – 3 – 5 – 4 – 1",
-    "C": "3 – 5 – 2 – 4 – 1",
-    "D": "1 – 2 – 5 – 4 – 3",
-    "E": "3 – 4 – 5 – 2 – 1"
+    "A": "calea aferentă → centrul nervos → calea eferentă → mușchiul (efectorul)",
+    "B": "calea eferentă → centrul nervos → calea aferentă → mușchiul",
+    "C": "calea aferentă → mușchiul → centrul nervos → calea eferentă",
+    "D": "mușchiul → calea eferentă → centrul nervos → calea aferentă",
+    "E": "centrul nervos → calea aferentă → mușchiul → calea eferentă"
    },
    "corecte": [
     "A"
@@ -841,18 +828,18 @@
    "subtema": "Reflexul și arcul reflex",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "muffy_a_gresit",
+   "format": "consultatie_rapida",
    "pacient": "Domnul Vasile, 58 de ani, șofer de autobuz",
-   "plangere": "„Am tensiunea mare, iar doctorul zice că am «senzori» în vase care nu mai reacționează bine.”",
+   "plangere": "„Când mă ridic brusc din pat mi se întunecă în fața ochilor câteva secunde.”",
    "indicii": [
     {
-     "unealta": "analize",
-     "text": "Tensiune arterială crescută la mai multe măsurători."
+     "unealta": "stetoscop",
+     "text": "Tensiunea scade puțin la ridicare și revine după câteva secunde; inima accelerează."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy enumeră: „Baroreceptorii, chemoreceptorii din viscere, receptorii pentru tact din piele și fusurile neuromusculare sunt interoreceptori.” Care receptori ai domnului Vasile sunt CORECT numiți interoreceptori?",
+   "enunt": "Corpul domnului Vasile corectează tensiunea cu ajutorul unor receptori care primesc stimuli din interiorul organismului. Care dintre următorii receptori sunt de acest tip (interoreceptori)?",
    "afirmatii": {
     "1": "baroreceptorii",
     "2": "receptorii pentru tact din piele",
@@ -884,27 +871,27 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Andrei, 24 de ani, curier",
-   "plangere": "„M-am tăiat la deget cu un cuțit și m-a durut abia după câteva secunde, apoi tot mai tare.”",
+   "plangere": "„M-am tăiat cu un cutter și rana mă doare chiar și când n-o ating.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Tăietură cu marginile înroșite, țesut lezat în jur."
+     "text": "Tăietură curată, cu marginile roșii; durerea continuă și în repaus."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce le-a stimulat lui Andrei receptorii de durere (de aceea se numesc chemoreceptori)?",
+   "enunt": "De ce îl doare rana pe Andrei chiar și fără atingere?",
    "variante": {
-    "A": "sunt stimulați de lumină",
-    "B": "sunt stimulați de deformarea membranei celulare",
-    "C": "se află doar în mugurii gustativi",
-    "D": "răspund doar la variații de temperatură",
-    "E": "sunt stimulați de substanțe chimice eliberate de celulele distruse"
+    "A": "fusurile neuromusculare simt rana",
+    "B": "durerea vine din receptorii olfactivi",
+    "C": "receptorii de durere sunt stimulați de substanțele chimice eliberate de celulele distruse",
+    "D": "receptorii de durere sunt stimulați doar de lumină",
+    "E": "receptorii pentru tact se activează singuri"
    },
    "corecte": [
-    "E"
+    "C"
    ],
-   "explicatie_muffy": "Celulele lezate eliberează substanțe chimice, care excită terminațiile pentru durere. De aceea manualul îi încadrează pe nociceptori la chemoreceptori.",
+   "explicatie_muffy": "Celulele lezate eliberează substanțe chimice, care excită terminațiile pentru durere. De aceea nociceptorii sunt încadrați la chemoreceptori, iar durerea continuă cât timp există aceste substanțe.",
    "pagina": 18,
    "pachet": 2
   },
@@ -913,33 +900,29 @@
    "subtema": "Reflexul și arcul reflex",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
+   "format": "dosarul_pacientului",
    "pacient": "Mama",
-   "plangere": "„Când intru în bucătărie simt mirosul de cozonac, dar după câteva minute nu-l mai simt. Mi-e frică să nu fi răcit.”",
+   "plangere": "„Am lăsat aragazul pornit și nu am mai simțit mirosul după câteva minute, deși bucătăria mirosea.”",
    "indicii": [
     {
-     "unealta": "lupa",
-     "text": "Mucoasa nazală e normală."
-    },
-    {
      "unealta": "intrebare",
-     "text": "Mama spune că, dacă iese și reintră, simte iar mirosul."
+     "text": "Mama spune că, intrând din nou în bucătărie de afară, a simțit imediat mirosul."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce îi explici Mamei?",
+   "enunt": "De ce nu a mai simțit Mama mirosul după câteva minute?",
    "variante": {
-    "A": "receptorii olfactivi sunt mecanoreceptori",
-    "B": "doar receptorii vizuali se adaptează",
-    "C": "receptorii olfactivi sunt fazici: își scad activitatea deși stimulul continuă",
-    "D": "receptorii olfactivi sunt tonici: răspund constant cât durează stimulul",
-    "E": "mirosul dispare pentru că receptorii sunt distruși"
+    "A": "mirosul a dispărut din cameră",
+    "B": "nervul olfactiv nu ajunge la creier",
+    "C": "receptorii olfactivi sunt mecanoreceptori",
+    "D": "receptorii olfactivi sunt tonici: activitatea lor e constantă",
+    "E": "receptorii olfactivi sunt fazici: își scad activitatea deși stimulul continuă"
    },
    "corecte": [
-    "C"
+    "E"
    ],
-   "explicatie_muffy": "Receptorii fazici se adaptează repede, așa că după câteva minute nu mai simți mirosul. Receptorii tonici, ca cei vizuali, au o activitate relativ constantă cât timp durează stimulul.",
+   "explicatie_muffy": "Receptorii fazici se adaptează repede, așa că după câteva minute nu mai simți mirosul, deși el e tot acolo. Receptorii tonici, ca cei vizuali, au o activitate relativ constantă cât timp durează stimulul.",
    "pagina": 18,
    "pachet": 6
   },
@@ -949,28 +932,28 @@
    "tip": "grupat",
    "dificultate": 2,
    "format": "alege_investigatia",
-   "pacient": "Sofia, 8 ani",
-   "plangere": "„Am o vânătaie pe braț și mă doare când mă strânge cineva, dar nu și când mă mângâie.”",
+   "pacient": "Domnul Costel, 55 de ani, tâmplar",
+   "plangere": "„Nu mai simt bine lemnul sub degete când lucrez la strung.”",
    "indicii": [],
    "investigatii": [
     {
      "unealta": "lupa",
-     "text": "Pielea Sofiei e sănătoasă în jurul vânătăii; simte bine atingerile ușoare și apăsarea.",
+     "text": "La vârfurile degetelor, domnul Costel nu simte atingerea unui bețișor, nici zumzetul diapazonului, nici apăsarea ta.",
      "util": true
     },
     {
-     "unealta": "intrebare",
-     "text": "Sofia râde și spune că „simte cu tot corpul”.",
+     "unealta": "analize",
+     "text": "Hemoleucograma domnului Costel e în limite normale.",
      "util": false
     },
     {
      "unealta": "stetoscop",
-     "text": "Inima Sofiei bate puțin mai repede de la râs.",
+     "text": "Pulsul de la încheietură e plin și regulat.",
      "util": false
     }
    ],
    "document": null,
-   "enunt": "Ce receptori din pielea Sofiei simt mângâierea, gâdilatul și strânsul?",
+   "enunt": "Ce receptori din pielea degetelor domnului Costel, care răspund când membrana lor e deformată, nu mai lucrează bine?",
    "afirmatii": {
     "1": "receptorii pentru tact",
     "2": "receptorii pentru vibrații",
@@ -992,7 +975,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Mecanoreceptorii sunt stimulați de deformarea membranei celulare: tact, vibrații, presiune. Mugurii gustativi sunt chemoreceptori, iar bastonașele sunt fotoreceptori.",
+   "explicatie_muffy": "Mecanoreceptorii sunt stimulați de deformarea membranei celulare: tact, vibrații, presiune. Mugurii gustativi sunt chemoreceptori, iar bastonașele retinei sunt fotoreceptori.",
    "pagina": 18,
    "pachet": 2
   },
@@ -1001,29 +984,29 @@
    "subtema": "Măduva spinării: structură și meninge",
    "tip": "simplu",
    "dificultate": 1,
-   "format": "dosarul_pacientului",
+   "format": "laboratorul",
    "pacient": "Domnul Vasile, 58 de ani, șofer de autobuz",
-   "plangere": "„Am o durere de spate și medicul mi-a explicat pe radiografie unde se termină măduva.”",
+   "plangere": "„Mă doare spatele jos de la atâta condus și mi-a amorțit piciorul stâng.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Pe radiografie, medicul a pus o săgeată sus, la gaura occipitală, și una jos, la o vertebră lombară."
+     "text": "RMN: un disc dintre vertebrele lombare L4 și L5 iese puțin în spate și apasă pe nervi."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Între ce repere de pe radiografia domnului Vasile se întinde măduva?",
+   "enunt": "Te întrebi dacă discul ieșit poate atinge măduva spinării. Între ce repere se întinde măduva?",
    "variante": {
-    "A": "de la punte până la coccis",
-    "B": "de la vertebra C2 până la vertebra S2",
-    "C": "de la gaura occipitală (emergența nervului C1) până la vertebra L2",
-    "D": "de la vertebra C1 până la vertebra L5",
-    "E": "de la vertebra T1 până la vertebra L5"
+    "A": "de la vertebra T1 până la L5",
+    "B": "de la gaura occipitală (emergența nervului C1) până la vertebra L2",
+    "C": "doar în regiunea cervicală",
+    "D": "de la vertebra C1 până la coccis",
+    "E": "de la gaura occipitală până la sacru"
    },
    "corecte": [
-    "C"
+    "B"
    ],
-   "explicatie_muffy": "Măduva nu ocupă tot canalul vertebral. Începe la gaura occipitală și se termină în dreptul vertebrei L2, unde se continuă cu conul medular și filum terminale.",
+   "explicatie_muffy": "Măduva nu ocupă tot canalul vertebral: începe la gaura occipitală și se termină în dreptul vertebrei L2. La L4–L5 discul apasă pe nervii care coboară acolo, nu pe măduvă.",
    "pagina": 18,
    "pachet": 1
   },
@@ -1032,33 +1015,29 @@
    "subtema": "Măduva spinării: structură și meninge",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
-   "pacient": "Fratele",
-   "plangere": "„Am febră mare și mă doare ceafa. Mâine îmi fac o puncție lombară și mi-e frică să nu-mi înțepe măduva.”",
+   "format": "consultatie_rapida",
+   "pacient": "Irina, 22 de ani, studentă",
+   "plangere": "„Am febră mare, mă doare capul îngrozitor și nu pot apleca bărbia în piept.”",
    "indicii": [
     {
-     "unealta": "termometru",
-     "text": "38,8 °C."
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Medicul a spus că acul intră sub a doua vertebră lombară."
+     "unealta": "lupa",
+     "text": "Ceafa e rigidă: Irina nu poate atinge pieptul cu bărbia."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce structură se află sub vertebra L2, în locul măduvei?",
+   "enunt": "Faci o puncție lombară sub vertebra L2, fără să atingi măduva Irinei. Ce se află acolo, în locul măduvei?",
    "variante": {
-    "A": "dilatația lombară",
-    "B": "trunchiul cerebral",
-    "C": "plexul brahial",
-    "D": "coada de cal, formată de nervii lombari și sacrali",
-    "E": "lanțul simpatic paravertebral"
+    "A": "ganglionii simpatici paravertebrali",
+    "B": "conul medular, gros cât măduva toracală",
+    "C": "coada de cal, formată de nervii lombari și sacrali",
+    "D": "bulbul rahidian",
+    "E": "cerebelul"
    },
    "corecte": [
-    "D"
+    "C"
    ],
-   "explicatie_muffy": "Sub L2 măduva se termină cu conul medular și filum terminale. În jurul lor coboară nervii lombari și sacrali, aproape verticali, formând coada de cal. De aceea puncția se face sub L2.",
+   "explicatie_muffy": "Sub L2 măduva se termină cu conul medular și filum terminale. În jurul lor coboară nervii lombari și sacrali, aproape verticali, formând coada de cal. De aceea puncția se face sub L2, fără risc pentru măduvă.",
    "pagina": 19,
    "pachet": 5
   },
@@ -1067,29 +1046,29 @@
    "subtema": "Măduva spinării: structură și meninge",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "pune_in_ordine",
-   "pacient": "Andrei, 24 de ani, curier",
-   "plangere": "„Am dureri de spate după ce am căzut cu un colet în brațe. Am făcut un RMN al coloanei.”",
+   "format": "dosarul_pacientului",
+   "pacient": "Alexandra, 29 de ani, pianistă",
+   "plangere": "„Sunt însărcinată în nouă luni și am contracții tot mai dese. Vreau să mă doară mai puțin la naștere.”",
    "indicii": [
     {
-     "unealta": "analize",
-     "text": "RMN: măduva e înconjurată de mai multe învelișuri, fără leziuni."
+     "unealta": "intrebare",
+     "text": "Alexandra cere o anestezie în care acul se oprește lângă os, fără să străpungă învelișurile măduvei."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Straturi: 1 – arahnoida; 2 – dura mater; 3 – pia mater; 4 – spațiul epidural. În ce ordine apar pe RMN-ul lui Andrei, de la os spre măduvă?",
+   "enunt": "În ce spațiu ajunge anestezicul Alexandrei?",
    "variante": {
-    "A": "4 – 1 – 2 – 3",
-    "B": "4 – 2 – 3 – 1",
-    "C": "2 – 4 – 1 – 3",
-    "D": "3 – 1 – 2 – 4",
-    "E": "4 – 2 – 1 – 3"
+    "A": "între dura mater și arahnoidă",
+    "B": "între arahnoidă și pia mater",
+    "C": "în canalul ependimar",
+    "D": "sub pia mater, în măduvă",
+    "E": "în spațiul epidural, dintre os și dura mater"
    },
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Lângă os e spațiul epidural, apoi dura mater (fibroasă), arahnoida și, lipită de măduvă, pia mater. Lichidul cefalorahidian se află între arahnoidă și pia mater.",
+   "explicatie_muffy": "Lângă os e spațiul epidural, apoi dura mater (fibroasă), arahnoida și, lipită de măduvă, pia mater. Lichidul cefalorahidian se află între arahnoidă și pia mater, deci mai adânc decât spațiul epidural.",
    "pagina": 19,
    "pachet": 2
   },
@@ -1098,26 +1077,27 @@
    "subtema": "Măduva spinării: structură și meninge",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "muffy_a_gresit",
+   "format": "consultatie_rapida",
    "pacient": "Doamna Rodica, 50 de ani, croitoreasă",
-   "plangere": "„Am avut febră și dureri de cap, iar la spital mi-au scos lichid din coloană cu un ac.”",
+   "plangere": "„Am febră, mă doare capul și mă doare ceafa când îmi plec capul.”",
    "indicii": [
     {
-     "unealta": "analize",
-     "text": "Lichidul recoltat e limpede, fără infecție."
+     "unealta": "lupa",
+     "text": "Ceafa e rigidă, iar lumina o deranjează."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy explică: „Lichidul cefalorahidian e în spațiul epidural. Arahnoida aderă la măduvă și pătrunde în șanțuri. Dura mater e fibroasă. Pia mater e conjunctivo-vasculară, cu rol nutritiv.” Ce îi spui CORECT doamnei Rodica?",
+   "enunt": "Ai nevoie de o probă de lichid cefalorahidian de la doamna Rodica. Ce este adevărat despre învelișurile prin care treci?",
    "afirmatii": {
-    "1": "dura mater este fibroasă",
-    "2": "lichidul cefalorahidian se află în spațiul epidural",
+    "1": "lichidul cefalorahidian se află între arahnoidă și pia mater",
+    "2": "dura mater este fibroasă",
     "3": "pia mater este conjunctivo-vasculară, cu rol nutritiv",
     "4": "arahnoida aderă la măduvă și pătrunde în șanțuri"
    },
    "afirmatii_corecte": [
     1,
+    2,
     3
    ],
    "variante": {
@@ -1128,9 +1108,9 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "B"
+    "A"
    ],
-   "explicatie_muffy": "Muffy a încurcat două lucruri: LCR se află între arahnoidă și pia mater, iar pia mater, nu arahnoida, aderă la măduvă și pătrunde în șanțuri.",
+   "explicatie_muffy": "Măduva are trei meninge: dura mater (fibroasă), arahnoida și pia mater (conjunctivo-vasculară, lipită de măduvă și pătrunsă în șanțuri). Lichidul cefalorahidian circulă între arahnoidă și pia mater.",
    "pagina": 19,
    "pachet": 3
   },
@@ -1139,27 +1119,28 @@
    "subtema": "Măduva spinării: structură și meninge",
    "tip": "grupat",
    "dificultate": 3,
-   "format": "laboratorul",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un pacient a avut un accident și are o leziune în măduvă. Am o secțiune transversală normală pentru comparație.”",
+   "format": "consultatie_rapida",
+   "pacient": "Domnul Mircea, 66 de ani, pescar",
+   "plangere": "„Mi s-au topit mușchii mâinii și nu mai pot strânge undița, dar simt totul normal.”",
    "indicii": [
     {
-     "unealta": "microscop",
-     "text": "Zona cenușie are formă de fluture, cu coarne anterioare late și scurte și coarne posterioare înguste și lungi. În centru se vede un canal."
+     "unealta": "lupa",
+     "text": "Mușchii dintre degete sunt subțiați și tresar singuri; atingerea și înțepătura sunt simțite normal."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce afirmații despre substanța cenușie sunt corecte?",
+   "enunt": "Problema domnului Mircea este în substanța cenușie a măduvei. Ce este adevărat despre ea?",
    "afirmatii": {
-    "1": "protoneuronul căilor senzitive se află în cornul posterior",
+    "1": "coarnele anterioare conțin neuronii motori, cei afectați la domnul Mircea",
     "2": "coarnele posterioare conțin deutoneuronii căilor senzitive",
-    "3": "coarnele posterioare sunt mai late și mai scurte decât cele anterioare",
-    "4": "canalul central este canalul ependimar, care conține LCR"
+    "3": "canalul ependimar din centrul ei conține lichid cefalorahidian",
+    "4": "protoneuronul căilor senzitive se află în cornul posterior"
    },
    "afirmatii_corecte": [
+    1,
     2,
-    4
+    3
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -1169,7 +1150,7 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "C"
+    "A"
    ],
    "explicatie_muffy": "Coarnele anterioare sunt motorii, iar cele posterioare senzitive, cu deutoneuronul. Protoneuronul e în ganglionul spinal, în afara măduvei. Canalul ependimar din comisura cenușie conține LCR.",
    "pagina": 19,
@@ -1182,31 +1163,27 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Mihai, 30 de ani, maratonist",
-   "plangere": "„La efort transpir mult și inima o ia la galop, chiar dacă nu vreau.”",
+   "plangere": "„La start inima îmi bate să-mi sară din piept, chiar înainte să alerg.”",
    "indicii": [
     {
      "unealta": "stetoscop",
-     "text": "Puls crescut după efort."
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Mihai spune că transpiră pe tot corpul."
+     "text": "Puls rapid și puternic, regulat."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Din ce regiuni ale măduvei lui Mihai pleacă comenzile simpatice?",
+   "enunt": "Din ce regiuni ale măduvei lui Mihai pleacă comenzile simpatice care îi accelerează inima?",
    "variante": {
-    "A": "doar sacrală",
-    "B": "cervicală inferioară, toracală și lombară superioară",
-    "C": "toracală inferioară și sacrală",
-    "D": "cervicală și toracală superioară",
-    "E": "cervicală superioară, toracală inferioară și lombară"
+    "A": "doar din bulb",
+    "B": "doar sacrală, S2–S4",
+    "C": "din toată măduva, în mod egal",
+    "D": "cervicală inferioară, toracală și lombară superioară",
+    "E": "doar cervicală superioară"
    },
    "corecte": [
-    "B"
+    "D"
    ],
-   "explicatie_muffy": "Coarnele laterale conțin neuronii simpatici preganglionari, deci apar acolo unde sunt centrii simpatici: în regiunea cervicală inferioară, toracală și lombară superioară.",
+   "explicatie_muffy": "Coarnele laterale conțin neuronii simpatici preganglionari, deci apar acolo unde sunt centrii simpatici: în regiunea cervicală inferioară, toracală și lombară superioară. Parasimpaticul are centrii în trunchiul cerebral și în măduva sacrală.",
    "pagina": 19,
    "pachet": 2
   },
@@ -1216,34 +1193,34 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "alege_investigatia",
-   "pacient": "Mama",
-   "plangere": "„Am pus mâna pe calorifer și am simțit fierbințeala abia după o clipă.”",
+   "pacient": "Domnul Costel, 55 de ani, tâmplar",
+   "plangere": "„M-am ars la mâna stângă cu ceai și nici nu am simțit că era fierbinte.”",
    "indicii": [],
    "investigatii": [
     {
-     "unealta": "lupa",
-     "text": "Pe palmă se vede o mică înroșire, fără bășici.",
+     "unealta": "analize",
+     "text": "Glicemia domnului Costel e 92 mg/dl.",
      "util": false
     },
     {
-     "unealta": "intrebare",
-     "text": "Afli că Mama simte bine căldura pe ambele mâini și că atingerea fină o simte la fel de bine.",
+     "unealta": "lupa",
+     "text": "Domnul Costel simte atingerea pe mâna stângă, dar nu deosebește o eprubetă rece de una caldă și nu simte înțepătura.",
      "util": true
     },
     {
      "unealta": "stetoscop",
-     "text": "Inima Mamei bate normal; s-a speriat doar puțin.",
+     "text": "Respirația domnului Costel se aude liniștită, fără zgomote.",
      "util": false
     }
    ],
    "document": null,
-   "enunt": "Unde a făcut sinapsă în măduvă impulsul de căldură al Mamei și pe ce cale a urcat?",
+   "enunt": "Calea căldurii și a durerii nu mai funcționează la domnul Costel. Unde face ea sinapsă în măduvă și pe unde urcă?",
    "variante": {
-    "A": "în talamus",
-    "B": "în ganglionul spinal",
-    "C": "în cornul anterior al măduvei",
-    "D": "în nucleii gracilis și cuneat din bulb",
-    "E": "în cornul posterior al măduvei; axonul lui formează fasciculul spinotalamic lateral, în cordonul lateral opus"
+    "A": "în ganglionul spinal; urcă direct la cerebel",
+    "B": "nu face sinapsă în măduvă",
+    "C": "în cornul anterior; axonul urcă în cordonul posterior de aceeași parte",
+    "D": "în bulb; urcă în lemniscul medial",
+    "E": "în cornul posterior; axonul deutoneuronului urcă în fasciculul spinotalamic lateral, în cordonul lateral opus"
    },
    "corecte": [
     "E"
@@ -1259,25 +1236,25 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Sofia, 8 ani",
-   "plangere": "„Când mă atinge cineva ușor pe mână, simt că e acolo, dar nu știu exact unde.”",
+   "plangere": "„Rana de la genunchi mă gâdilă și mă mănâncă de când a făcut coajă.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Sensibilitate tactilă păstrată; atingerea simțită e grosieră, nu fină."
+     "text": "Coaja e uscată; Sofia simte și cea mai ușoară atingere cu un fulg în jurul ei."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce receptori din pielea Sofiei au fost stimulați de atingerea ușoară (tact protopatic)?",
+   "enunt": "Ce receptori din pielea Sofiei simt atingerea ușoară (tactul protopatic)?",
    "variante": {
-    "A": "fusurile neuromusculare",
-    "B": "corpusculii neurotendinoși Golgi",
-    "C": "celulele cu conuri",
-    "D": "corpusculii Meissner și discurile tactile Merkel",
-    "E": "doar corpusculii Ruffini"
+    "A": "corpusculii Golgi și Ruffini",
+    "B": "corpusculii Meissner și discurile tactile Merkel",
+    "C": "fusurile neuromusculare",
+    "D": "mugurii gustativi",
+    "E": "bastonașele și conurile"
    },
    "corecte": [
-    "D"
+    "B"
    ],
    "explicatie_muffy": "Tactul protopatic pornește de la corpusculii Meissner și discurile Merkel și urcă prin fasciculul spinotalamic anterior. Corpusculii Golgi și Ruffini țin de sensibilitatea kinestezică.",
    "pagina": 21,
@@ -1288,27 +1265,28 @@
    "subtema": "Căile ascendente",
    "tip": "grupat",
    "dificultate": 3,
-   "format": "dosarul_pacientului",
+   "format": "consultatie_rapida",
    "pacient": "Domnul Ion, 72 de ani, fost miner",
-   "plangere": "„Merg nesigur pe întuneric și nu-mi simt bine poziția picioarelor. Neurologul zice că am o problemă pe calea cordoanelor posterioare.”",
+   "plangere": "„Pe întuneric nu știu unde îmi sunt picioarele și mă clatin. Ziua, dacă mă uit în jos, merg bine.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Domnul Ion îți arată notițele de pe internet: „Sensibilitatea kinestezică și tactilă fină urcă prin cordonul posterior. Fascicule: Goll și Burdach. Deutoneuronul: în bulb. Încrucișare: în bulb. Fasciculul cuneat: în măduva lombară.”"
+     "unealta": "lupa",
+     "text": "Cu ochii închiși, domnul Ion nu poate spune dacă îi miști degetul mare în sus sau în jos."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce a notat corect domnul Ion?",
+   "enunt": "Calea care duce simțul poziției urcă prin cordoanele posterioare. Ce este adevărat despre ea?",
    "afirmatii": {
-    "1": "fasciculul cuneat apare în măduva lombară",
-    "2": "deutoneuronii se află în nucleii gracilis și cuneat din bulb",
-    "3": "încrucișarea are loc în măduvă, la fiecare segment",
-    "4": "axonii deutoneuronilor se încrucișează în bulb și formează lemniscul medial"
+    "1": "deutoneuronii ei se află în nucleii gracilis și cuneat din bulb",
+    "2": "axonii deutoneuronilor se încrucișează în bulb și formează lemniscul medial",
+    "3": "protoneuronul trimite axonul direct în cordonul posterior al măduvei",
+    "4": "încrucișarea are loc imediat la intrarea în măduvă"
    },
    "afirmatii_corecte": [
+    1,
     2,
-    4
+    3
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -1318,9 +1296,9 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "C"
+    "A"
    ],
-   "explicatie_muffy": "La această cale protoneuronul trimite axonul direct în cordonul posterior, iar încrucișarea are loc în bulb, după deutoneuron. Fasciculul cuneat există doar în măduva toracală superioară și cervicală.",
+   "explicatie_muffy": "La această cale protoneuronul (din ganglionul spinal) trimite axonul direct în cordonul posterior, iar încrucișarea are loc în bulb, după deutoneuron, formând lemniscul medial.",
    "pagina": 21,
    "pachet": 8
   },
@@ -1330,28 +1308,28 @@
    "tip": "simplu",
    "dificultate": 3,
    "format": "laboratorul",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un pacient își mișcă greu și nesigur picioarele, deși are forță. Urmăresc un fascicul care pleacă din fusurile neuromusculare spre cerebel.”",
+   "pacient": "Ștefan, 17 ani, handbalist",
+   "plangere": "„De când am primit o minge în ceafă sunt stângaci în mișcări și ratez pasele simple.”",
    "indicii": [
     {
-     "unealta": "microscop",
-     "text": "Fasciculul urcă de aceeași parte și străbate doar bulbul înainte de a intra în cerebel."
+     "unealta": "analize",
+     "text": "RMN: o mică leziune în pedunculul cerebelos inferior."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Prin ce structură intră acest fascicul (spinocerebelos dorsal) în cerebel?",
+   "enunt": "Ce informații nu mai ajung bine, pe acolo, în cerebelul lui Ștefan?",
    "variante": {
-    "A": "prin pedunculul cerebelos inferior",
-    "B": "prin lemniscul medial",
-    "C": "prin talamus",
-    "D": "prin pedunculul cerebelos mijlociu",
-    "E": "prin pedunculul cerebelos superior"
+    "A": "informațiile vizuale",
+    "B": "comenzile voluntare din fasciculul corticospinal",
+    "C": "cele aduse de fasciculul spinocerebelos dorsal (direct), despre starea mușchilor",
+    "D": "cele aduse de fasciculul spinocerebelos ventral, care intră prin pedunculul superior",
+    "E": "cele de durere, din fasciculul spinotalamic lateral"
    },
    "corecte": [
-    "A"
+    "C"
    ],
-   "explicatie_muffy": "Fasciculul spinocerebelos dorsal (direct) rămâne de aceeași parte și intră prin pedunculul inferior. Cel ventral (încrucișat) urcă până în mezencefal și intră prin pedunculul superior.",
+   "explicatie_muffy": "Fasciculul spinocerebelos dorsal (direct) rămâne de aceeași parte și intră în cerebel prin pedunculul inferior. Cel ventral (încrucișat) urcă până în mezencefal și intră prin pedunculul superior.",
    "pagina": 21,
    "pachet": 8
   },
@@ -1360,27 +1338,27 @@
    "subtema": "Căile ascendente",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
+   "format": "dosarul_pacientului",
    "pacient": "Bianca, 19 ani, balerină",
-   "plangere": "„M-am accidentat la gleznă și, de atunci, la piruetă nu mai simt bine cât de întins îmi e mușchiul.”",
+   "plangere": "„După entorsa de glezna stângă, nu mai simt bine poziția piciorului când fac piruete.”",
    "indicii": [
     {
-     "unealta": "lupa",
-     "text": "Glezna e ușor umflată."
+     "unealta": "intrebare",
+     "text": "Bianca spune că se dezechilibrează mai ales când nu se uită la picior."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce receptori îi spun cerebelului Biancăi cât de întinși sunt mușchii?",
+   "enunt": "Ce receptori din mușchii Biancăi îi spun cerebelului cât de întinși sunt mușchii?",
    "variante": {
-    "A": "fusurile neuromusculare",
+    "A": "discurile Merkel",
     "B": "baroreceptorii",
-    "C": "discurile Merkel",
-    "D": "terminațiile nervoase libere din piele",
+    "C": "terminațiile nervoase libere pentru durere",
+    "D": "fusurile neuromusculare",
     "E": "corpusculii Meissner"
    },
    "corecte": [
-    "A"
+    "D"
    ],
    "explicatie_muffy": "Fusurile neuromusculare informează cerebelul, prin fasciculele spinocerebeloase, despre starea de întindere a mușchilor. Așa poate coordona cerebelul mișcarea fără să privești.",
    "pagina": 21,
@@ -1391,29 +1369,29 @@
    "subtema": "Căile ascendente",
    "tip": "simplu",
    "dificultate": 3,
-   "format": "muffy_a_gresit",
+   "format": "dosarul_pacientului",
    "pacient": "Doamna Elena, 68 de ani, pensionară",
-   "plangere": "„Am avut o durere surdă în burtă, dar nu puteam arăta exact unde mă doare.”",
+   "plangere": "„Mă doare burta, dar nu știu să-ți arăt exact unde. Parcă mă doare peste tot.”",
    "indicii": [
     {
-     "unealta": "lupa",
-     "text": "Abdomenul e moale; durerea nu are un punct precis."
+     "unealta": "intrebare",
+     "text": "Doamna Elena spune că durerea e surdă, nu înțepătoare, și se mută când încearcă s-o localizeze."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy spune: „Sensibilitatea viscerală devine conștientă la orice stimul și are proiecție precisă în cortex.” Care este afirmația CORECTĂ?",
+   "enunt": "De ce nu poate arăta doamna Elena exact unde o doare?",
    "variante": {
-    "A": "urcă prin lemniscul medial, direct în cortex",
-    "B": "nu are neuron în talamus",
-    "C": "devine conștientă în mod normal, la orice stimul",
-    "D": "receptorii ei se află doar în piele",
-    "E": "calea sensibilității interoceptive este multisinaptică, iar proiecția ei în cortex este difuză"
+    "A": "viscerele nu au nicio cale spre creier",
+    "B": "durerea viscerală urcă prin cordoanele posterioare, cu proiecție precisă",
+    "C": "calea sensibilității viscerale (interoceptive) e multisinaptică, iar proiecția ei în cortex e difuză",
+    "D": "viscerele trimit informații doar la cerebel",
+    "E": "nervii viscerali nu au protoneuron"
    },
    "corecte": [
-    "E"
+    "C"
    ],
-   "explicatie_muffy": "În mod normal viscerele nu se simt; doar în condiții anormale pot da durere. Calea are al treilea neuron în talamus, e multisinaptică, iar proiecția ei în cortex e difuză.",
+   "explicatie_muffy": "În mod normal viscerele nu se simt; doar în condiții anormale pot da durere. Calea are al treilea neuron în talamus, e multisinaptică, iar proiecția ei în cortex e difuză, de aceea durerea e greu de localizat.",
    "pagina": 21,
    "pachet": 8
   },
@@ -1422,26 +1400,27 @@
    "subtema": "Căile descendente",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "dosarul_pacientului",
-   "pacient": "Ioana, 35 de ani, profesoară de sport",
-   "plangere": "„Tata a avut un accident vascular și nu-și mai mișcă bine mâna. Am găsit un rezumat pe un forum.”",
+   "format": "laboratorul",
+   "pacient": "Domnul Nicu, 47 de ani, electrician",
+   "plangere": "„Mâna și piciorul drept mi-au slăbit brusc aseară.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Ioana îți arată rezumatul: „Calea piramidală pornește din ariile motorii ale scoarței, comandă mișcările voluntare, iar circa 75% din fibre se încrucișează în bulb. Restul de 25% coboară direct și nu se mai încrucișează niciodată.”"
+     "unealta": "analize",
+     "text": "CT: leziune în emisfera stângă, pe drumul comenzilor pentru mișcări."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este corect în rezumatul citit de Ioana?",
+   "enunt": "Ce este adevărat despre calea lezată la domnul Nicu?",
    "afirmatii": {
-    "1": "aproximativ 75% din fibre se încrucișează în bulb, formând fasciculul corticospinal lateral",
-    "2": "fibrele directe nu se mai încrucișează niciodată",
-    "3": "controlează motilitatea voluntară",
-    "4": "are originea în nucleii bazali"
+    "1": "circa 75% din fibre se încrucișează în bulb, formând fasciculul corticospinal lateral",
+    "2": "controlează motilitatea voluntară",
+    "3": "pornește din ariile motorii ale scoarței cerebrale",
+    "4": "fibrele ei directe se încrucișează în nucleii bazali"
    },
    "afirmatii_corecte": [
     1,
+    2,
     3
    ],
    "variante": {
@@ -1452,9 +1431,9 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "B"
+    "A"
    ],
-   "explicatie_muffy": "Rezumatul greșește doar la final: fibrele directe (circa 25%) coboară în cordonul anterior și se încrucișează apoi segmentar, în măduvă. Nucleii bazali țin de căile extrapiramidale.",
+   "explicatie_muffy": "Calea piramidală (corticospinală) pornește din ariile motorii și controlează mișcările voluntare. Circa 75% din fibre se încrucișează în bulb; fibrele directe (circa 25%) coboară în cordonul anterior și se încrucișează segmentar, în măduvă. De aceea leziunea din stânga slăbește partea dreaptă.",
    "pagina": 22,
    "pachet": 5
   },
@@ -1464,28 +1443,28 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "consultatie_rapida",
-   "pacient": "Bunicul Petre, 75 de ani",
-   "plangere": "„De când am avut un accident vascular pe stânga, nu-mi mai pot mișca bine mâna dreaptă.”",
+   "pacient": "Domnul Petre, 75 de ani, pensionar",
+   "plangere": "„Nu mai pot închide nasturii cu mâna dreaptă de o săptămână.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Forță scăzută la mâna dreaptă; mâna stângă se mișcă normal."
+     "text": "Degetele mâinii drepte sunt slabe și stângace; sensibilitatea e normală."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Câți neuroni are calea care comandă mâna bunicului și unde se află cel de execuție?",
+   "enunt": "Câți neuroni are calea care comandă mâna domnului Petre și unde se află cel de execuție?",
    "variante": {
-    "A": "doi: unul în cerebel și unul în nucleul roșu",
-    "B": "doi: unul în ganglionul spinal și unul în talamus",
-    "C": "unul singur, de la cortex direct la mușchi",
+    "A": "trei, ultimul fiind în talamus",
+    "B": "patru, cu stații în cerebel",
+    "C": "unul singur, din scoarță până la mușchi",
     "D": "doi: unul cortical, de comandă, și unul periferic, în cornul anterior al măduvei sau în nucleii motori ai nervilor cranieni",
-    "E": "trei, ultimul fiind în talamus"
+    "E": "doi, cel de execuție fiind în ganglionul spinal"
    },
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "Calea piramidală are un neuron central, cortical, de comandă, și unul periferic, de execuție. Pentru că fibrele se încrucișează, o leziune pe stânga afectează partea dreaptă a corpului.",
+   "explicatie_muffy": "Calea piramidală are un neuron central, cortical, de comandă, și unul periferic, de execuție, în cornul anterior al măduvei (sau în nucleii motori ai nervilor cranieni). Pentru că fibrele se încrucișează, o leziune pe stânga afectează partea dreaptă.",
    "pagina": 23,
    "pachet": 4
   },
@@ -1494,95 +1473,23 @@
    "subtema": "Căile descendente",
    "tip": "grupat",
    "dificultate": 3,
-   "format": "muffy_a_gresit",
-   "pacient": "Bianca, 19 ani, balerină",
-   "plangere": "„După o accidentare la cap mă clatin la exercițiile de echilibru, deși le făceam fără să mă gândesc.”",
-   "indicii": [
-    {
-     "unealta": "intrebare",
-     "text": "Bianca spune că mișcările voluntare le face bine."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Muffy spune: „Mișcările automate sunt controlate de căile extrapiramidale. Ele trec prin nucleii bazali și cuprind fasciculele rubrospinal, reticulospinal și vestibulospinal. Au doar doi neuroni și ajung direct la mușchi.” Ce îi explici CORECT Biancăi?",
-   "afirmatii": {
-    "1": "au doar doi neuroni, ca și calea piramidală",
-    "2": "căile extrapiramidale controlează motilitatea involuntară automată și semiautomată",
-    "3": "ajung direct la mușchi, fără neuronii din cornul anterior",
-    "4": "trec prin nucleii bazali (corpii striați)"
-   },
-   "afirmatii_corecte": [
-    2,
-    4
-   ],
-   "variante": {
-    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
-    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
-    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
-    "D": "dacă numai soluția 4 este corectă",
-    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
-   },
-   "corecte": [
-    "C"
-   ],
-   "explicatie_muffy": "Căile extrapiramidale au mai multe stații (nuclei bazali, nucleul roșu, substanța neagră, formația reticulată) și ajung tot la neuronii motori din cornul anterior. Ele reglează tonusul, postura și echilibrul.",
-   "pagina": 23,
-   "pachet": 9
-  },
-  {
-   "id": "bio02-042",
-   "subtema": "Nervii spinali",
-   "tip": "simplu",
-   "dificultate": 1,
-   "format": "laboratorul",
-   "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Am căzut cu snowboardul și medicul a verificat toți nervii spinali. A zis că sunt 8 cervicali, 12 toracali, 5 lombari, 5 sacrali și 1 coccigian.”",
+   "format": "consultatie_rapida",
+   "pacient": "Doamna Lucia, 71 de ani, pensionară",
+   "plangere": "„Îmi tremură mâna când stă în poală și merg cu pași mici, țeapănă.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Pe planșa medicului nervii sunt desenați pe o singură parte și trebuie socotiți perechi."
+     "text": "Tremurul dispare când doamna Lucia ia paharul; mersul e rigid, fără balansul brațelor."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Câte perechi de nervi spinali are, așadar, corpul lui Tudor?",
-   "variante": {
-    "A": "31",
-    "B": "12",
-    "C": "33",
-    "D": "30",
-    "E": "24"
-   },
-   "corecte": [
-    "A"
-   ],
-   "explicatie_muffy": "8 + 12 + 5 + 5 + 1 = 31 de perechi. Numărul 12 corespunde perechilor de nervi cranieni.",
-   "pagina": 23,
-   "pachet": 1
-  },
-  {
-   "id": "bio02-043",
-   "subtema": "Nervii spinali",
-   "tip": "grupat",
-   "dificultate": 2,
-   "format": "intrebarea_pacientului",
-   "pacient": "Fratele",
-   "plangere": "„Mi s-a prins un nerv la gât: brațul îl simt amorțit și îl și mișc greu.”",
-   "indicii": [
-    {
-     "unealta": "lupa",
-     "text": "Amorțeală și slăbiciune pe același braț."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce îi explici corect Fratelui despre rădăcinile nervilor spinali?",
+   "enunt": "La doamna Lucia sunt afectate căile care controlează mișcările automate. Ce este adevărat despre aceste căi (extrapiramidale)?",
    "afirmatii": {
-    "1": "rădăcina anterioară este motorie",
-    "2": "rădăcina posterioară este senzitivă și are pe traiect ganglionul spinal",
-    "3": "trunchiul nervului spinal este mixt",
-    "4": "rădăcina anterioară are pe traiect ganglionul spinal"
+    "1": "controlează motilitatea involuntară automată și semiautomată",
+    "2": "trec prin nucleii bazali (corpii striați)",
+    "3": "reglează tonusul, postura și echilibrul",
+    "4": "au doar doi neuroni și ajung direct la mușchi"
    },
    "afirmatii_corecte": [
     1,
@@ -1599,33 +1506,106 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Fibrele motorii ies prin rădăcina anterioară, iar cele senzitive intră prin rădăcina posterioară, unde se află ganglionul spinal. După ce rădăcinile se unesc, trunchiul nervului devine mixt.",
+   "explicatie_muffy": "Căile extrapiramidale au mai multe stații (nuclei bazali, nucleul roșu, substanța neagră, formația reticulată) și ajung tot la neuronii motori din cornul anterior. Ele reglează tonusul, postura, echilibrul și mișcările automate.",
    "pagina": 23,
-   "pachet": 6
+   "pachet": 9
+  },
+  {
+   "id": "bio02-042",
+   "subtema": "Nervii spinali",
+   "tip": "simplu",
+   "dificultate": 1,
+   "format": "dosarul_pacientului",
+   "pacient": "Radu, 42 de ani, zidar",
+   "plangere": "„Mă doare de la șale până în talpă și piciorul stâng mi-a slăbit, de când am ridicat un sac.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Radu spune că simte și amorțeală pe gambă, iar talpa îi cade când merge."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Un singur nerv spinal e prins de disc, dar Radu are și durere, și slăbiciune. De ce?",
+   "variante": {
+    "A": "nervii spinali sunt doar senzitivi",
+    "B": "nervii spinali sunt doar motori",
+    "C": "fiecare nerv spinal are doi trunchiuri separate",
+    "D": "durerea vine din cerebel",
+    "E": "trunchiul nervului spinal e mixt: are și fibre senzitive, și fibre motorii"
+   },
+   "corecte": [
+    "E"
+   ],
+   "explicatie_muffy": "Fibrele motorii ies din măduvă prin rădăcina anterioară, iar cele senzitive intră prin rădăcina posterioară. După ce se unesc, trunchiul nervului spinal e mixt, deci prinderea lui dă și durere, și slăbiciune.",
+   "pagina": 23,
+   "pachet": 1
+  },
+  {
+   "id": "bio02-043",
+   "subtema": "Nervii spinali",
+   "tip": "grupat",
+   "dificultate": 2,
+   "format": "consultatie_rapida",
+   "pacient": "Domnul Gheorghe, 61 de ani, bucătar",
+   "plangere": "„Brațul stâng mi-a slăbit, dar simt perfect când îl ating.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Forța e scăzută la ridicarea brațului; atingerea, căldura și înțepătura sunt simțite normal."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "La domnul Gheorghe e afectată doar o parte a nervului spinal. Ce este adevărat despre rădăcinile nervilor spinali?",
+   "afirmatii": {
+    "1": "rădăcina anterioară este motorie",
+    "2": "rădăcina posterioară este senzitivă și are pe traiect ganglionul spinal",
+    "3": "după unirea rădăcinilor, trunchiul nervului este mixt",
+    "4": "rădăcina anterioară poartă ganglionul spinal"
+   },
+   "afirmatii_corecte": [
+    1,
+    2,
+    3
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "A"
+   ],
+   "explicatie_muffy": "Fibrele motorii ies prin rădăcina anterioară, iar cele senzitive intră prin rădăcina posterioară, unde se află ganglionul spinal. O problemă doar la rădăcina anterioară dă slăbiciune fără tulburări de sensibilitate.",
+   "pagina": 23,
+   "pachet": 5
   },
   {
    "id": "bio02-044",
    "subtema": "Nervii spinali",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "pune_in_ordine",
+   "format": "dosarul_pacientului",
    "pacient": "Mihai, 30 de ani, maratonist",
-   "plangere": "„La start inima mea se accelerează, chiar dacă stau pe loc.”",
+   "plangere": "„Transpir abundent chiar și iarna, la alergările ușoare.”",
    "indicii": [
     {
-     "unealta": "stetoscop",
-     "text": "Puls crescut înainte de start."
+     "unealta": "intrebare",
+     "text": "Mihai spune că transpiră pe tot corpul, mai ales pe spate și pe frunte."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Etape: 1 – trece prin ramura comunicantă albă; 2 – pleacă din neuronul visceromotor din cornul lateral; 3 – ajunge în ganglionul paravertebral; 4 – iese prin rădăcina anterioară. Ce drum face comanda simpatică a lui Mihai, în ordine?",
+   "enunt": "Comanda simpatică pentru glandele sudoripare ale lui Mihai pleacă din măduvă. Pe ce drum ajunge ea la ganglionul paravertebral?",
    "variante": {
-    "A": "2 – 1 – 4 – 3",
-    "B": "2 – 4 – 1 – 3",
-    "C": "4 – 2 – 1 – 3",
-    "D": "2 – 4 – 3 – 1",
-    "E": "1 – 2 – 4 – 3"
+    "A": "din bulb, prin nervul vag",
+    "B": "din cornul lateral, prin rădăcina anterioară, apoi prin ramura comunicantă albă",
+    "C": "din cornul posterior, prin rădăcina posterioară",
+    "D": "din cornul anterior, prin ramura comunicantă cenușie",
+    "E": "din ganglionul spinal, direct la glandă"
    },
    "corecte": [
     "B"
@@ -1641,38 +1621,38 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Radu, 42 de ani, zidar",
-   "plangere": "„Mă doare între coaste, pe o linie, când mă răsucesc.”",
+   "plangere": "„Mă arde ca o centură între coaste, în dreapta, de când am căzut de pe schelă.”",
    "indicii": [],
    "investigatii": [
     {
+     "unealta": "analize",
+     "text": "Analizele de sânge ale lui Radu nu arată nicio inflamație.",
+     "util": false
+    },
+    {
      "unealta": "stetoscop",
-     "text": "Plămânii se aud normal când respiră adânc.",
+     "text": "Plămânii lui Radu se aud normal, la fel de bine în ambele părți.",
      "util": false
     },
     {
      "unealta": "lupa",
-     "text": "Durerea urmează traiectul dintre două coaste, de la coloană spre stern.",
+     "text": "Durerea urmează exact spațiul dintre două coaste, de la coloană până în față.",
      "util": true
-    },
-    {
-     "unealta": "analize",
-     "text": "Hemoleucogramă normală.",
-     "util": false
     }
    ],
    "document": null,
-   "enunt": "Ce nerv al lui Radu urmează traiectul durerii?",
+   "enunt": "Ce nervi ai lui Radu urmează traseul durerii?",
    "variante": {
-    "A": "plexul cervical",
-    "B": "coada de cal",
-    "C": "plexul brahial",
+    "A": "plexul lombar",
+    "B": "plexul brahial",
+    "C": "plexul cervical",
     "D": "nervii intercostali",
-    "E": "lanțul simpatic"
+    "E": "plexul sacral"
    },
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "În regiunea toracală ramurile ventrale rămân separate și formează nervii intercostali. În celelalte regiuni ele se unesc în plexuri (cervical, brahial, lombar, sacral).",
+   "explicatie_muffy": "În regiunea toracală ramurile ventrale ale nervilor spinali rămân separate și formează nervii intercostali, care merg între coaste. În celelalte regiuni ele se unesc în plexuri (cervical, brahial, lombar, sacral).",
    "pagina": 23,
    "pachet": 3
   },
@@ -1683,29 +1663,25 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Luca, 12 ani, jucător de fotbal",
-   "plangere": "„La vizita medicală doctorul m-a lovit cu un ciocănel sub genunchi și piciorul a sărit singur.”",
+   "plangere": "„Am primit o lovitură cu crampoanele sub genunchi și de atunci piciorul tresare mai tare.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Reflexul apare imediat după lovirea tendonului de sub rotulă."
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Luca nu a putut opri mișcarea, deși a încercat."
+     "text": "Lovești ușor tendonul de sub rotulă: gamba se întinde imediat."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce fel de reflex i-a testat doctorul lui Luca?",
+   "enunt": "Ce fel de reflex i-ai verificat lui Luca?",
    "variante": {
-    "A": "condiționat, cu centrul în cortex",
-    "B": "vegetativ, cu centrul în cornul lateral",
-    "C": "monosinaptic, cu receptorii în piele",
-    "D": "nociceptiv, polisinaptic",
-    "E": "miotatic, monosinaptic, cu receptorii în fusurile neuromusculare"
+    "A": "vegetativ, cu centrul în bulb",
+    "B": "condiționat, cu centrul în scoarță",
+    "C": "miotatic, monosinaptic, cu receptorii în fusurile neuromusculare",
+    "D": "nociceptiv, polisinaptic, cu receptori în piele",
+    "E": "de apărare, cu efectorul un mușchi flexor"
    },
    "corecte": [
-    "E"
+    "C"
    ],
    "explicatie_muffy": "Lovirea tendonului întinde mușchiul, iar fusurile neuromusculare trimit impulsul la măduvă. Există o singură sinapsă, între neuronul senzitiv și cel motor. Aceste reflexe mențin tonusul și poziția corpului.",
    "pagina": 24,
@@ -1716,18 +1692,18 @@
    "subtema": "Funcțiile măduvei spinării",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
+   "format": "consultatie_rapida",
    "pacient": "Sofia, 8 ani",
-   "plangere": "„M-am înțepat la deget cu acul și mâna a fugit singură, înainte să simt durerea.”",
+   "plangere": "„M-a înțepat un trandafir și mi-am tras mâna atât de repede că am vărsat sucul.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "O înțepătură mică pe deget."
+     "text": "O înțepătură mică în palmă."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce s-a petrecut CORECT în reflexul care i-a retras mâna Sofiei?",
+   "enunt": "Ce este adevărat despre reflexul care i-a retras mâna Sofiei?",
    "afirmatii": {
     "1": "este un reflex de apărare",
     "2": "centrii lui sunt polisinaptici",
@@ -1752,87 +1728,87 @@
    ],
    "explicatie_muffy": "Retragerea mâinii de la durere e un reflex nociceptiv, de apărare. Receptorii sunt mai ales terminații libere din piele, centrul are mai mulți neuroni, iar efectorul e un mușchi flexor.",
    "pagina": 25,
-   "pachet": 4
+   "pachet": 5
   },
   {
    "id": "bio02-048",
    "subtema": "Funcțiile măduvei spinării",
    "tip": "simplu",
    "dificultate": 3,
-   "format": "laboratorul",
-   "pacient": "Monica",
-   "plangere": "„Un pacient cu măduva secționată își retrage totuși piciorul când e înțepat. La lucrări practice am încercat același lucru pe o broască spinală.”",
+   "format": "consultatie_rapida",
+   "pacient": "Domnul Nicu, 47 de ani, electrician",
+   "plangere": "„După accidentul de la coloană nu-mi simt picioarele, dar ele se trag singure când mă înțep.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Broasca nu mai are encefal, dar măduva spinării este intactă; când i se pune hârtie cu acid pe piele, își retrage piciorul."
+     "unealta": "lupa",
+     "text": "Înțepi talpa domnului Nicu: el spune că nu simte nimic, dar piciorul se retrage."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce reflex a observat Monica și unde se închide el?",
+   "enunt": "De ce se retrage piciorul domnului Nicu, deși el nu simte înțepătura?",
    "variante": {
-    "A": "un reflex condiționat, închis în scoarța cerebrală",
-    "B": "un reflex miotatic monosinaptic, cu receptorii în fusurile neuromusculare",
-    "C": "un reflex vegetativ pupilodilatator, cu centrul în mezencefal",
-    "D": "un reflex nociceptiv de flexie, cu centrii polisinaptici în măduva spinării",
-    "E": "un reflex de deglutiție, cu centrul în bulb"
+    "A": "e o mișcare voluntară comandată de scoarță",
+    "B": "e un reflex nociceptiv de flexie, cu centrii polisinaptici în măduva spinării, sub leziune",
+    "C": "e un reflex condiționat, învățat",
+    "D": "e un reflex miotatic monosinaptic, cu receptori în tendon",
+    "E": "e un reflex cu centrul în cerebel"
    },
    "corecte": [
-    "D"
+    "B"
    ],
-   "explicatie_muffy": "Retragerea membrului la durere este un reflex de apărare. Receptorii sunt mai ales terminații libere din piele, centrii din măduvă sunt polisinaptici, iar efectorul e mușchiul flexor. De aceea reflexul apare și fără encefal.",
+   "explicatie_muffy": "Retragerea membrului la durere este un reflex de apărare cu centrii în măduvă. Arcul reflex e întreg sub leziune, deci reflexul apare, dar informația nu mai urcă la creier și domnul Nicu nu simte nimic.",
    "pagina": 25,
-   "pachet": 8
+   "pachet": 9
   },
   {
    "id": "bio02-049",
    "subtema": "Funcțiile măduvei spinării",
    "tip": "simplu",
    "dificultate": 3,
-   "format": "pune_in_ordine",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un pacient nu-și mai retrage piciorul la înțepătură. Desenez drumul reflexului ca să văd unde poate fi problema.”",
+   "format": "consultatie_rapida",
+   "pacient": "Domnul Paul, 63 de ani, grădinar",
+   "plangere": "„Nu mai simt bine picioarele, iar când îmi lovești călcâiul cu ciocănelul, piciorul nu face nimic.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Pe o broască spinală, reflexul funcționează normal."
+     "unealta": "lupa",
+     "text": "Domnul Paul nu simte atingerea pe gambă și pe laba piciorului; mușchii gambei au forță bună când îi ceri să stea pe vârfuri."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Elementele arcului reflex: 1 – axonii neuronilor motori; 2 – terminațiile nervoase libere din piele; 3 – mușchiul flexor; 4 – centrii polisinaptici din măduvă; 5 – dendritele neuronilor din ganglionul spinal. În ce ordine parcurge impulsul arcul reflex?",
+   "enunt": "Mușchii lui funcționează, dar reflexul lipsește și sensibilitatea e scăzută. Ce element al arcului reflex e cel mai probabil afectat?",
    "variante": {
-    "A": "5 – 2 – 4 – 1 – 3",
-    "B": "2 – 5 – 1 – 4 – 3",
-    "C": "2 – 5 – 4 – 1 – 3",
-    "D": "3 – 1 – 4 – 5 – 2",
-    "E": "2 – 4 – 5 – 1 – 3"
+    "A": "receptorii din retină",
+    "B": "calea aferentă, formată de fibrele senzitive",
+    "C": "calea eferentă, formată de axonii motori",
+    "D": "efectorul, mușchiul gambei",
+    "E": "centrul din scoarța cerebrală"
    },
    "corecte": [
-    "C"
+    "B"
    ],
-   "explicatie_muffy": "Impulsul pornește de la receptor (terminațiile libere din piele), merge pe calea aferentă (dendritele neuronilor din ganglionul spinal) la centrii din măduvă, apoi pe calea eferentă (axonii motori) la efector, mușchiul flexor.",
+   "explicatie_muffy": "Arcul reflex are receptor, cale aferentă, centru, cale eferentă și efector. Dacă mușchiul răspunde la comanda voluntară, dar domnul Paul nu simte și reflexul lipsește, impulsul nu ajunge la centru: e afectată calea aferentă (senzitivă).",
    "pagina": 25,
-   "pachet": 5
+   "pachet": 7
   },
   {
    "id": "bio02-050",
    "subtema": "Funcțiile măduvei spinării",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "dosarul_pacientului",
-   "pacient": "Domnul Paul, 63 de ani, grădinar",
-   "plangere": "„Am căzut de pe scară și am o leziune în măduvă. Am probleme cu urina și transpir ciudat.”",
+   "format": "laboratorul",
+   "pacient": "Domnul Costel, 55 de ani, tâmplar",
+   "plangere": "„Am căzut de pe scară pe spate și de atunci am probleme cu vezica și cu tranzitul.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Fișa neurologului: se urmăresc funcțiile vegetative care au centrul în măduvă."
+     "text": "RMN: leziune în măduva spinării, în partea ei de jos."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce reflexe ale domnului Paul ar putea fi afectate de leziunea din măduvă?",
+   "enunt": "Ce reflexe ale domnului Costel au centrul în măduva spinării, deci pot fi afectate de leziune?",
    "afirmatii": {
     "1": "reflexul de micțiune",
     "2": "reflexul de defecație",
@@ -1864,27 +1840,27 @@
    "subtema": "Trunchiul cerebral și nervii cranieni",
    "tip": "simplu",
    "dificultate": 1,
-   "format": "pune_in_ordine",
-   "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Bunicul a avut un accident vascular în trunchiul cerebral și înghite greu. Vreau să înțeleg unde e problema.”",
+   "format": "laboratorul",
+   "pacient": "Domnul Mircea, 66 de ani, pescar",
+   "plangere": "„Am alunecat pe mal și m-am lovit cu ceafa de o piatră. De atunci înghit greu.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Medicul a spus că leziunea e în etajul cel mai de jos al trunchiului cerebral."
+     "unealta": "analize",
+     "text": "CT: o mică leziune chiar deasupra măduvei, în etajul cel mai de jos al trunchiului cerebral."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Etaje: 1 – mezencefalul; 2 – bulbul; 3 – puntea lui Varolio. În ce ordine sunt etajele trunchiului cerebral, de jos în sus?",
+   "enunt": "Ce etaj al trunchiului cerebral e afectat la domnul Mircea?",
    "variante": {
-    "A": "2 – 1 – 3",
-    "B": "2 – 3 – 1",
-    "C": "3 – 2 – 1",
-    "D": "1 – 3 – 2",
-    "E": "3 – 1 – 2"
+    "A": "puntea lui Varolio",
+    "B": "diencefalul",
+    "C": "mezencefalul",
+    "D": "bulbul (măduva prelungită)",
+    "E": "cerebelul"
    },
    "corecte": [
-    "B"
+    "D"
    ],
    "explicatie_muffy": "Trunchiul cerebral continuă măduva: jos e bulbul (măduva prelungită), deasupra puntea lui Varolio, iar sus mezencefalul. Cerebelul e legat de trunchi prin pedunculi, dar nu face parte din el.",
    "pagina": 26,
@@ -1895,27 +1871,28 @@
    "subtema": "Trunchiul cerebral și nervii cranieni",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "muffy_a_gresit",
+   "format": "consultatie_rapida",
    "pacient": "Doamna Elena, 68 de ani, pensionară",
-   "plangere": "„Am o durere pe o parte a feței și, de atunci, simt mai puțin acolo și mestec mai greu.”",
+   "plangere": "„De ieri nu-mi pot mișca jumătatea stângă a feței, iar mâncarea are alt gust pe partea aceea.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Sensibilitate scăzută pe obraz; mușchii masticatori sunt mai slabi pe aceeași parte."
+     "text": "Colțul gurii din stânga atârnă, iar pleoapa stângă nu se închide complet."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy spune: „Nervii cranieni micști sunt trigemenul (V), facialul (VII), vagul (X) și hipoglosul (XII).” Care dintre nervii numiți doamnei Elena sunt într-adevăr micști?",
+   "enunt": "Nervul doamnei Elena are și fibre motorii, și fibre senzitive: e un nerv mixt. Care dintre nervii cranieni sunt micști?",
    "afirmatii": {
-    "1": "hipoglosul (XII)",
+    "1": "trigemenul (V)",
     "2": "facialul (VII)",
-    "3": "vestibulocohlearul (VIII)",
-    "4": "vagul (X)"
+    "3": "vagul (X)",
+    "4": "hipoglosul (XII)"
    },
    "afirmatii_corecte": [
+    1,
     2,
-    4
+    3
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -1925,9 +1902,9 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "C"
+    "A"
    ],
-   "explicatie_muffy": "Nervii micști sunt V, VII, IX și X. Hipoglosul (XII) e motor, iar nervii I, II și VIII sunt senzoriali.",
+   "explicatie_muffy": "Nervii cranieni micști sunt V, VII, IX și X. Hipoglosul (XII) e motor, iar nervii I, II și VIII sunt senzoriali. Facialul doamnei Elena comandă mimica și duce gustul din corpul limbii.",
    "pagina": 26,
    "pachet": 3
   },
@@ -1936,29 +1913,28 @@
    "subtema": "Trunchiul cerebral și nervii cranieni",
    "tip": "grupat",
    "dificultate": 3,
-   "format": "laboratorul",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un pacient are gura uscată, ochi uscați și pupile mari. Medicul bănuiește o problemă la fibrele parasimpatice din nervii cranieni.”",
+   "format": "dosarul_pacientului",
+   "pacient": "Doamna Rodica, 50 de ani, croitoreasă",
+   "plangere": "„Am gura uscată, ochii uscați și digestia mi s-a încetinit.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Pe macheta de studiu sunt etichetați cinci nervi cranieni; doar unul dintre ei nu are deloc fibre parasimpatice."
+     "unealta": "intrebare",
+     "text": "Doamna Rodica spune că bea multă apă, dar gura rămâne uscată."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Pe care dintre nervii de pe macheta Anei trebuie pusă eticheta „parasimpatic”?",
+   "enunt": "Toate aceste organe primesc comenzi parasimpatice de la nervi cranieni. Prin ce nervi cranieni circulă fibrele parasimpatice?",
    "afirmatii": {
     "1": "III (oculomotor)",
     "2": "VII (facial)",
     "3": "IX (glosofaringian)",
-    "4": "X (vag)"
+    "4": "V (trigemen)"
    },
    "afirmatii_corecte": [
     1,
     2,
-    3,
-    4
+    3
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -1968,11 +1944,11 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "E"
+    "A"
    ],
-   "explicatie_muffy": "Parasimpaticul cranian folosește nervii III, VII, IX și X. Trigemenul e nerv mixt, dar nu are fibre parasimpatice proprii.",
+   "explicatie_muffy": "Parasimpaticul cranian folosește nervii III, VII, IX și X: facialul pentru glandele lacrimale și salivare submandibulare și sublinguale, glosofaringianul pentru parotidă, vagul pentru viscere. Trigemenul nu are fibre parasimpatice proprii.",
    "pagina": 26,
-   "pachet": 5
+   "pachet": 9
   },
   {
    "id": "bio02-054",
@@ -1981,31 +1957,27 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Domnul Ion, 72 de ani, fost miner",
-   "plangere": "„Dimineață nu-mi mai puteam încreți fruntea pe o parte și colțul gurii nu se ridica.”",
+   "plangere": "„M-am trezit cu gura strâmbă și nu pot fluiera.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Pe o jumătate a feței mimica e ștearsă: fruntea nu se încrețește, iar colțul gurii coboară."
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Domnul Ion nu poate închide complet ochiul pe partea afectată."
+     "text": "Domnul Ion nu poate încreți fruntea și nu poate umfla obrazul pe partea dreaptă; mestecă normal."
     }
    ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce nerv al domnului Ion nu funcționează bine?",
    "variante": {
-    "A": "nervul facial (VII)",
-    "B": "nervul abducens (VI)",
-    "C": "nervul accesor (XI)",
-    "D": "nervul trigemen (V)",
+    "A": "nervul accesor (XI)",
+    "B": "nervul trigemen (V)",
+    "C": "nervul facial (VII)",
+    "D": "nervul abducens (VI)",
     "E": "nervul hipoglos (XII)"
    },
    "corecte": [
-    "A"
+    "C"
    ],
-   "explicatie_muffy": "Fibrele motorii ale facialului inervează mușchii mimicii. Trigemenul inervează mușchii masticatori și dă sensibilitatea pielii feței, iar hipoglosul inervează limba.",
+   "explicatie_muffy": "Fibrele motorii ale facialului inervează mușchii mimicii. Trigemenul inervează mușchii masticatori (domnul Ion mestecă normal) și dă sensibilitatea pielii feței, iar hipoglosul inervează limba.",
    "pagina": 27,
    "pachet": 4
   },
@@ -2016,63 +1988,63 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Domnul Vasile, 58 de ani, șofer de autobuz",
-   "plangere": "„Când mă uit spre stânga, ochiul stâng nu mai merge spre ureche și văd dublu.”",
+   "plangere": "„Văd dublu când mă uit în stânga, la oglinda autobuzului.”",
    "indicii": [],
    "investigatii": [
     {
-     "unealta": "intrebare",
-     "text": "Domnul Vasile spune că vede dublu de o săptămână și se teme să conducă.",
-     "util": false
-    },
-    {
      "unealta": "analize",
-     "text": "Glicemie și hemoleucogramă normale.",
+     "text": "Glicemia domnului Vasile e ușor crescută.",
      "util": false
     },
     {
      "unealta": "lupa",
-     "text": "Ochiul stâng nu poate fi rotit spre tâmplă; celelalte mișcări sunt păstrate.",
+     "text": "Ochiul stâng nu se poate roti spre exterior; în rest se mișcă normal.",
      "util": true
+    },
+    {
+     "unealta": "stetoscop",
+     "text": "Inima domnului Vasile bate rar și regulat.",
+     "util": false
     }
    ],
    "document": null,
    "enunt": "Ce nerv al domnului Vasile este afectat?",
    "variante": {
     "A": "nervul oculomotor (III)",
-    "B": "ramura oftalmică a trigemenului",
-    "C": "nervul trohlear (IV)",
-    "D": "nervul abducens (VI)",
+    "B": "nervul facial (VII)",
+    "C": "nervul abducens (VI)",
+    "D": "nervul trohlear (IV)",
     "E": "nervul optic (II)"
    },
    "corecte": [
-    "D"
+    "C"
    ],
    "explicatie_muffy": "Abducensul inervează dreptul extern, care rotește ochiul în afară. Trohlearul inervează oblicul superior, iar oculomotorul ceilalți mușchi ai ochiului și ridicătorul pleoapei.",
    "pagina": 27,
-   "pachet": 8
+   "pachet": 5
   },
   {
    "id": "bio02-056",
    "subtema": "Trunchiul cerebral și nervii cranieni",
    "tip": "grupat",
    "dificultate": 3,
-   "format": "dosarul_pacientului",
+   "format": "consultatie_rapida",
    "pacient": "Doamna Rodica, 50 de ani, croitoreasă",
-   "plangere": "„Mă doare o măsea și pe toată partea aia a feței, iar stomatologul mi-a scris ceva despre un nerv.”",
+   "plangere": "„Am niște dureri ca un fulger pe obraz și pe maxilar, când mestec sau mă spăl pe față.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Scrisoarea stomatologului: „Nervul care duce sensibilitatea pielii feței și a dinților și comandă mușchii masticatori are trei ramuri.”"
+     "unealta": "lupa",
+     "text": "Atingerea ușoară a obrazului stâng declanșează durerea; mușchii mimicii se mișcă normal."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce îi explici corect doamnei Rodica despre nervul din scrisoare?",
+   "enunt": "Durerea doamnei Rodica vine pe nervul care dă sensibilitatea feței. Ce este adevărat despre acest nerv?",
    "afirmatii": {
-    "1": "protoneuronul fibrelor senzitive se află în ganglionul trigeminal",
-    "2": "fibrele motorii inervează mușchii masticatori",
-    "3": "ramura mandibulară este mixtă",
-    "4": "ramura oftalmică este motorie"
+    "1": "protoneuronul fibrelor lui senzitive se află în ganglionul trigeminal",
+    "2": "fibrele lui motorii inervează mușchii masticatori",
+    "3": "ramura lui mandibulară este mixtă",
+    "4": "inervează mușchii mimicii"
    },
    "afirmatii_corecte": [
     1,
@@ -2089,7 +2061,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Trigemenul e mixt: senzitiv pentru fața și dinții (protoneuron în ganglionul trigeminal) și motor pentru mușchii masticatori (nucleu motor în punte). Ramurile oftalmică și maxilară sunt senzitive, cea mandibulară e mixtă.",
+   "explicatie_muffy": "Trigemenul e mixt: senzitiv pentru față și dinți (protoneuron în ganglionul trigeminal) și motor pentru mușchii masticatori. Ramurile oftalmică și maxilară sunt senzitive, cea mandibulară e mixtă. Mușchii mimicii sunt ai facialului.",
    "pagina": 27,
    "pachet": 8
   },
@@ -2098,33 +2070,29 @@
    "subtema": "Trunchiul cerebral și nervii cranieni",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
-   "pacient": "Monica",
-   "plangere": "„Am avut o infecție în gât și de atunci nu mai simt amarul în spatele limbii.”",
+   "format": "dosarul_pacientului",
+   "pacient": "Monica, 34 de ani, contabilă",
+   "plangere": "„După operația de amigdale nu mai simt gustul în partea din spate a limbii.”",
    "indicii": [
     {
-     "unealta": "lupa",
-     "text": "Gâtul e încă puțin roșu."
-    },
-    {
      "unealta": "intrebare",
-     "text": "Monica simte bine gustul în vârful limbii."
+     "text": "Monica simte normal dulcele și sărul pe vârful limbii."
     }
    ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce nerv duce gustul din treimea posterioară a limbii Monicăi?",
    "variante": {
-    "A": "nervul facial (VII)",
+    "A": "nervul olfactiv (I)",
     "B": "nervul glosofaringian (IX)",
-    "C": "nervul trigemen (V)",
-    "D": "nervul hipoglos (XII)",
-    "E": "nervul vag (X)"
+    "C": "nervul facial (VII)",
+    "D": "nervul trigemen (V)",
+    "E": "nervul hipoglos (XII)"
    },
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Gustul e împărțit între trei nervi: facialul pentru corpul limbii, glosofaringianul pentru treimea posterioară și vagul pentru baza rădăcinii limbii.",
+   "explicatie_muffy": "Gustul e împărțit între trei nervi: facialul pentru corpul limbii, glosofaringianul pentru treimea posterioară și vagul pentru baza rădăcinii limbii. Glosofaringianul trece aproape de amigdale.",
    "pagina": 28,
    "pachet": 2
   },
@@ -2135,27 +2103,27 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Andrei, 24 de ani, curier",
-   "plangere": "„Mi s-a umflat glanda de lângă ureche și gura mi-e uscată pe partea aia.”",
+   "plangere": "„Mi s-a umflat obrazul în fața urechii și mă doare când mănânc ceva acru.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Glanda din fața urechii este mărită și dureroasă."
+     "text": "Umflătură moale, dureroasă, în fața și sub urechea dreaptă."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce nerv îi trimite glandei umflate a lui Andrei comanda parasimpatică de secreție?",
+   "enunt": "Glanda umflată a lui Andrei își face secreția la comanda parasimpatică. Ce nerv îi trimite această comandă?",
    "variante": {
-    "A": "nervul facial (VII)",
+    "A": "nervul vag (X)",
     "B": "nervul trigemen (V)",
-    "C": "nervul glosofaringian (IX)",
-    "D": "nervul hipoglos (XII)",
-    "E": "nervul vag (X)"
+    "C": "nervul facial (VII)",
+    "D": "nervul glosofaringian (IX)",
+    "E": "nervul accesor (XI)"
    },
    "corecte": [
-    "C"
+    "D"
    ],
-   "explicatie_muffy": "Glosofaringianul trimite fibre parasimpatice, din nucleul salivator inferior, la parotidă. Facialul inervează glandele lacrimale, submandibulare și sublinguale.",
+   "explicatie_muffy": "Glanda din fața urechii e parotida. Glosofaringianul îi trimite fibre parasimpatice, din nucleul salivator inferior. Facialul inervează glandele lacrimale, submandibulare și sublinguale.",
    "pagina": 28,
    "pachet": 3
   },
@@ -2164,26 +2132,27 @@
    "subtema": "Trunchiul cerebral și nervii cranieni",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "muffy_a_gresit",
+   "format": "consultatie_rapida",
    "pacient": "Ioana, 35 de ani, profesoară de sport",
-   "plangere": "„Am o contractură la gât și la umăr și nu pot întoarce capul.”",
+   "plangere": "„De când m-am operat de un ganglion pe gât nu-mi mai pot ridica umărul drept.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Mușchii de pe partea laterală a gâtului și din partea de sus a spatelui sunt încordați."
+     "text": "Umărul drept e mai jos; Ioana nu-l poate ridica spre ureche și întoarce greu capul."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy spune: „Nervul accesor (XI) e motor, are o rădăcină bulbară și una spinală, iar ramura lui externă inervează sternocleidomastoidianul și trapezul. Tot el inervează și limba.” Ce îi spui CORECT Ioanei?",
+   "enunt": "Ce este adevărat despre nervul afectat la Ioana?",
    "afirmatii": {
-    "1": "nervul accesor este nerv motor",
-    "2": "inervează musculatura limbii",
-    "3": "prin ramura externă inervează mușchii sternocleidomastoidian și trapez",
-    "4": "este un nerv senzorial"
+    "1": "nervul accesor (XI) este un nerv motor",
+    "2": "prin ramura externă inervează mușchii sternocleidomastoidian și trapez",
+    "3": "are o rădăcină bulbară și una spinală",
+    "4": "inervează și mușchii limbii"
    },
    "afirmatii_corecte": [
     1,
+    2,
     3
    ],
    "variante": {
@@ -2194,9 +2163,9 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "B"
+    "A"
    ],
-   "explicatie_muffy": "Greșeala lui Muffy: limba e inervată de hipoglos (XII), nu de accesor. Restul e corect.",
+   "explicatie_muffy": "Nervul accesor e motor, are o rădăcină bulbară și una spinală, iar ramura lui externă inervează sternocleidomastoidianul și trapezul. Limba e inervată de hipoglos (XII).",
    "pagina": 28,
    "pachet": 4
   },
@@ -2205,31 +2174,31 @@
    "subtema": "Trunchiul cerebral și nervii cranieni",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
-   "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Am o durere în frunte și o amorțeală pe obraz. Medicul zice că e un nerv cranian, nu unul din coloană.”",
+   "format": "consultatie_rapida",
+   "pacient": "Domnul Costel, 55 de ani, tâmplar",
+   "plangere": "„Vorbesc greu și, când scot limba, mi se duce într-o parte.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Medicul a spus că nervii cranieni pleacă din encefal, nu din măduvă."
+     "unealta": "lupa",
+     "text": "Limba deviază spre dreapta când e scoasă; fața se mișcă normal."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Prin ce se deosebesc nervii cranieni de nervii spinali?",
+   "enunt": "Ce nerv cranian al domnului Costel e afectat?",
    "variante": {
-    "A": "sunt toți nervi micști",
-    "B": "își au toți originea în măduva spinării",
-    "C": "nu au fibre parasimpatice",
-    "D": "nu au dispoziție metamerică și nu au cele două rădăcini, dorsală și ventrală",
-    "E": "fac parte din sistemul nervos central"
+    "A": "nervul glosofaringian (IX)",
+    "B": "nervul facial (VII)",
+    "C": "nervul accesor (XI)",
+    "D": "nervul trigemen (V)",
+    "E": "nervul hipoglos (XII), un nerv motor"
    },
    "corecte": [
-    "D"
+    "E"
    ],
-   "explicatie_muffy": "Nervii cranieni aparțin SNP, dar nu sunt aranjați segment cu segment și nu au cele două rădăcini tipice. Unii au fibre parasimpatice (III, VII, IX, X).",
-   "pagina": 26,
-   "pachet": 7
+   "explicatie_muffy": "Mușchii limbii sunt inervați de hipoglos (XII), un nerv motor. Glosofaringianul și facialul duc gustul, iar trigemenul inervează mușchii masticatori.",
+   "pagina": 27,
+   "pachet": 6
   },
   {
    "id": "bio02-061",
@@ -2237,39 +2206,39 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "alege_investigatia",
-   "pacient": "Bunicul Petre, 75 de ani",
-   "plangere": "„Mă înec des când înghit, iar uneori tușesc fără să vreau.”",
+   "pacient": "Domnul Petre, 75 de ani, pensionar",
+   "plangere": "„Mă înec când înghit și nu mai pot tuși cu putere.”",
    "indicii": [],
    "investigatii": [
     {
      "unealta": "stetoscop",
-     "text": "După ce s-a înecat cu apă, se aud câteva zgomote în plămâni.",
+     "text": "Plămânii domnului Petre se aud curat, fără semne de infecție.",
      "util": false
     },
     {
-     "unealta": "intrebare",
-     "text": "Afli că și saliva i se adună în gură și clipește mai rar decât înainte.",
+     "unealta": "analize",
+     "text": "RMN: o mică leziune în trunchiul cerebral.",
      "util": true
     },
     {
-     "unealta": "lupa",
-     "text": "Gura și gâtul bunicului arată normal, fără răni.",
+     "unealta": "microscop",
+     "text": "Pe frotiul de sânge al domnului Petre nu se vede nimic deosebit.",
      "util": false
     }
    ],
    "document": null,
-   "enunt": "Unde se află centrii reflexelor tulburate la bunicul Petre și ce alte reflexe au centrul tot acolo?",
+   "enunt": "Ce alte reflexe au centrul tot în regiunea afectată la domnul Petre?",
    "variante": {
-    "A": "reflexele condiționate",
-    "B": "de micțiune și de defecație",
-    "C": "doar de mers",
-    "D": "rotulian și ahilian",
-    "E": "salivator, de deglutiție, de tuse și de clipire"
+    "A": "reflexele sudorale ale membrelor",
+    "B": "miotatic rotulian",
+    "C": "de micțiune și de defecație",
+    "D": "salivator, de clipire, de strănut și de vomă",
+    "E": "reflexele condiționate"
    },
    "corecte": [
-    "E"
+    "D"
    ],
-   "explicatie_muffy": "Trunchiul cerebral are centrii multor reflexe: salivator, deglutiție, vomă, tuse, strănut, masticator, cardiace, clipire, lacrimal, pupilare. Micțiunea și defecația au centrii în măduvă.",
+   "explicatie_muffy": "Trunchiul cerebral are centrii multor reflexe: salivator, deglutiție, vomă, tuse, strănut, masticator, cardiace, clipire, lacrimal, pupilare. Micțiunea și defecația au centrii în măduvă, iar reflexele condiționate în scoarță.",
    "pagina": 26,
    "pachet": 3
   },
@@ -2278,27 +2247,28 @@
    "subtema": "Cerebelul",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "dosarul_pacientului",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un pacient merge clătinat și are tremurături când întinde mâna spre un obiect. Am primit o piesă normală pentru muzeul facultății, pentru comparație.”",
+   "format": "laboratorul",
+   "pacient": "Domnul Mircea, 66 de ani, pescar",
+   "plangere": "„De când am căzut din barcă merg ca un om beat, deși nu beau.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Fotografie de la disecție: organ în fosa posterioară a craniului, legat de trunchiul cerebral prin trei perechi de cordoane; pe secțiune, zona albă are aspect de arbore."
+     "text": "RMN: leziune în organul așezat în spatele trunchiului cerebral, sub emisferele cerebrale."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce afirmații despre piesa Anei sunt corecte?",
+   "enunt": "Ce este adevărat despre organul lezat la domnul Mircea, cerebelul?",
    "afirmatii": {
-    "1": "este separat de emisferele cerebrale prin corpul calos",
-    "2": "are o porțiune mediană, vermisul, și două emisfere cerebeloase",
-    "3": "substanța cenușie se află doar în interior",
-    "4": "pedunculii cerebeloși mijlocii conțin numai fibre aferente"
+    "1": "are o porțiune mediană, vermisul, și două emisfere cerebeloase",
+    "2": "pedunculii cerebeloși mijlocii conțin numai fibre aferente",
+    "3": "este separat de emisferele cerebrale prin cortul cerebelului",
+    "4": "are substanța albă la exterior și scoarța cenușie în interior"
    },
    "afirmatii_corecte": [
+    1,
     2,
-    4
+    3
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -2308,9 +2278,9 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "C"
+    "A"
    ],
-   "explicatie_muffy": "Cerebelul e separat de emisferele cerebrale prin cortul cerebelului, o prelungire a durei mater. Are scoarță cenușie la exterior și substanță albă în interior, numită arborele vieții.",
+   "explicatie_muffy": "Cerebelul are vermis și două emisfere, e separat de emisferele cerebrale prin cortul cerebelului (o prelungire a durei mater) și are scoarță cenușie la exterior și substanță albă în interior, numită arborele vieții.",
    "pagina": 29,
    "pachet": 4
   },
@@ -2319,60 +2289,60 @@
    "subtema": "Cerebelul",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
-   "pacient": "Fratele",
-   "plangere": "„Vecinul nostru a avut un accident vascular în spatele capului și acum se clatină, obosește repede și are mușchii moi.”",
+   "format": "consultatie_rapida",
+   "pacient": "Domnul Nicu, 47 de ani, electrician",
+   "plangere": "„De când am avut problema la cap, nu mai pot sta drept în picioare și am slăbit de tot.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Fratele spune că vecinul stă greu în picioare și are mușchii moi."
+     "unealta": "lupa",
+     "text": "Mușchii domnului Nicu sunt moi la palpare; se clatină când stă în picioare."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce simptome apar când lipsește funcția cerebelului?",
+   "enunt": "Leziunea lui e în cerebel. Ce tulburări sunt de așteptat când funcția cerebelului lipsește?",
    "variante": {
-    "A": "paralizie definitivă a tuturor mușchilor",
-    "B": "convulsii generalizate",
-    "C": "pierderea mirosului",
-    "D": "astenie, astazie și atonie",
-    "E": "pierderea vederii"
+    "A": "pierderea mirosului",
+    "B": "pierderea memoriei",
+    "C": "astenie, astazie și atonie",
+    "D": "paralizie completă a ambelor brațe",
+    "E": "doar pierderea vederii"
    },
    "corecte": [
-    "D"
+    "C"
    ],
    "explicatie_muffy": "Fără cerebel scade forța (astenie), apar tulburări ale stării în picioare (astazie) și scade tonusul (atonie). După câteva luni, scoarța cerebrală compensează parțial.",
    "pagina": 29,
-   "pachet": 5
+   "pachet": 6
   },
   {
    "id": "bio02-064",
    "subtema": "Cerebelul",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "consultatie_rapida",
+   "format": "laboratorul",
    "pacient": "Domnul Ion, 72 de ani, fost miner",
-   "plangere": "„De când am o leziune mică în cerebel, îmi pierd echilibrul când mă întorc repede.”",
+   "plangere": "„Mă clatin și mă țin de pereți, chiar și când stau pe loc.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "RMN: leziunea e în partea cea mai veche a cerebelului, numită „arhicerebel”."
+     "text": "RMN: leziune în partea cerebelului care se ocupă de echilibru, cea mai veche ca evoluție (arhicerebelul)."
     }
    ],
    "investigatii": null,
    "document": null,
    "enunt": "În ce lob al cerebelului este leziunea domnului Ion?",
    "variante": {
-    "A": "lobului floculonodular",
-    "B": "vermisului superior",
-    "C": "arborelui vieții",
-    "D": "lobului anterior",
-    "E": "lobului posterior"
+    "A": "în lobul anterior",
+    "B": "în lobul floculonodular",
+    "C": "în lobul posterior",
+    "D": "în lobul occipital",
+    "E": "în vermis, lobul frontal"
    },
    "corecte": [
-    "A"
+    "B"
    ],
-   "explicatie_muffy": "Lobul anterior corespunde paleocerebelului, cel posterior neocerebelului, iar lobul floculonodular arhicerebelului.",
+   "explicatie_muffy": "Lobul anterior corespunde paleocerebelului, cel posterior neocerebelului, iar lobul floculonodular arhicerebelului, care controlează echilibrul.",
    "pagina": 29,
    "pachet": 7
   },
@@ -2381,126 +2351,122 @@
    "subtema": "Diencefalul",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "muffy_a_gresit",
-   "pacient": "Monica",
-   "plangere": "„Am avut o lovitură la cap și nu mai simt bine nici atingerea, nici durerea pe o parte, dar miros perfect.”",
+   "format": "laboratorul",
+   "pacient": "Doamna Viorica, 59 de ani, vânzătoare",
+   "plangere": "„De la problema din creier nu mai simt bine atingerea pe partea stângă, dar simt toate mirosurile.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "RMN: o mică leziune în talamus."
+     "text": "RMN: leziune mică în talamusul drept."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy spune: „Toate sensibilitățile, fără excepție, au releu în talamus, deci ar fi trebuit să nu mai miroasă.” Ce îi spui CORECT Monicăi?",
+   "enunt": "De ce mai simte doamna Viorica mirosurile, deși talamusul e afectat?",
    "variante": {
-    "A": "sensibilitățile tactilă și termică ocolesc talamusul",
-    "B": "talamusul este releu pentru toate sensibilitățile, cu excepția celei olfactive, vizuale și auditive",
-    "C": "talamusul este releu doar pentru sensibilitatea interoceptivă",
-    "D": "talamusul este releu doar pentru sensibilitatea olfactivă",
-    "E": "talamusul nu este releu pentru nicio sensibilitate"
+    "A": "toate sensibilitățile, fără excepție, trec prin talamus",
+    "B": "talamusul e releu doar pentru miros",
+    "C": "mirosul are releul în cerebel",
+    "D": "mirosul are releul în măduvă",
+    "E": "talamusul e releu pentru toate sensibilitățile, cu excepția celei olfactive, vizuale și auditive"
    },
    "corecte": [
-    "B"
+    "E"
    ],
    "explicatie_muffy": "Talamusul e stația sinaptică a aproape tuturor sensibilităților, cu trei excepții: olfactivă, vizuală și auditivă. Cea vizuală și cea auditivă au releul în metatalamus.",
    "pagina": 29,
-   "pachet": 5
+   "pachet": 4
   },
   {
    "id": "bio02-066",
    "subtema": "Diencefalul",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "consultatie_rapida",
+   "format": "dosarul_pacientului",
    "pacient": "Mama",
-   "plangere": "„Ba îmi e frig, ba îmi e cald, și mă trezesc noaptea fără motiv.”",
+   "plangere": "„De când lucrez în ture de noapte nu mai pot adormi seara și mi-e ba frig, ba cald.”",
    "indicii": [
     {
-     "unealta": "termometru",
-     "text": "36,6 °C, temperatură normală în momentul consultului."
-    },
-    {
      "unealta": "intrebare",
-     "text": "Mama spune că i se schimbă des și pofta de mâncare."
+     "text": "Mama spune că schimbă tura la fiecare trei zile."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce structură din creierul Mamei coordonează termoreglarea și ritmul somn–veghe?",
+   "enunt": "Ce structură din creierul Mamei coordonează ritmul somn–veghe și termoreglarea?",
    "variante": {
-    "A": "bulbul",
-    "B": "cerebelul",
-    "C": "epitalamusul",
-    "D": "hipotalamusul",
+    "A": "lobul occipital",
+    "B": "hipotalamusul",
+    "C": "bulbul",
+    "D": "cerebelul",
     "E": "talamusul"
    },
    "corecte": [
-    "D"
+    "B"
    ],
-   "explicatie_muffy": "Hipotalamusul este centrul superior care coordonează metabolismul, secreția endocrină, termoreglarea, foamea, setea, sațietatea și ritmul somn–veghe.",
+   "explicatie_muffy": "Hipotalamusul este centrul superior care coordonează metabolismul, secreția endocrină, termoreglarea, foamea, setea, sațietatea și ritmul somn–veghe. Schimbarea des a turelor îi dă peste cap ritmul.",
    "pagina": 30,
-   "pachet": 6
+   "pachet": 5
   },
   {
    "id": "bio02-067",
    "subtema": "Diencefalul",
    "tip": "simplu",
    "dificultate": 3,
-   "format": "dosarul_pacientului",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un pacient doarme prost, iar medicul a văzut pe RMN o mică calcificare în partea de sus a diencefalului.”",
+   "format": "laboratorul",
+   "pacient": "Domnul Nicu, 47 de ani, electrician",
+   "plangere": "„Mă doare capul dimineața și am început să văd mai puțin în sus.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Calcificarea e în glanda pineală (epifiza)."
+     "text": "RMN: o formațiune mică în epifiză."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce parte a diencefalului e afectată la pacientul Anei?",
+   "enunt": "În ce parte a diencefalului se află formațiunea domnului Nicu?",
    "variante": {
-    "A": "talamusul",
-    "B": "nucleii bazali",
-    "C": "epitalamusul",
-    "D": "hipotalamusul",
-    "E": "metatalamusul"
+    "A": "în hipotalamus",
+    "B": "în hipofiză",
+    "C": "în metatalamus",
+    "D": "în talamus",
+    "E": "în epitalamus"
    },
    "corecte": [
-    "C"
+    "E"
    ],
    "explicatie_muffy": "Diencefalul are talamus, metatalamus (releu vizual și auditiv), hipotalamus și epitalamus. Epitalamusul conține epifiza. Hipofiza e legată de hipotalamus.",
    "pagina": 30,
-   "pachet": 9
+   "pachet": 8
   },
   {
    "id": "bio02-068",
    "subtema": "Emisferele cerebrale",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "pune_in_ordine",
-   "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„M-am lovit la cap și medicul a verificat lobii creierului pe RMN, din față spre spate.”",
+   "format": "laboratorul",
+   "pacient": "Domnul Gheorghe, 61 de ani, bucătar",
+   "plangere": "„M-am lovit cu ceafa de un raft și de atunci văd încețoșat.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "RMN normal."
+     "text": "CT: o vânătaie în lobul cel mai din spate al emisferei."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Lobi pe fața laterală: 1 – occipital; 2 – frontal; 3 – parietal. În ce ordine apar, din față spre spate, deasupra fisurii laterale?",
+   "enunt": "Ce lob al creierului domnului Gheorghe a fost lovit?",
    "variante": {
-    "A": "3 – 2 – 1",
-    "B": "2 – 3 – 1",
-    "C": "3 – 1 – 2",
-    "D": "2 – 1 – 3",
-    "E": "1 – 3 – 2"
+    "A": "lobul frontal",
+    "B": "lobul floculonodular",
+    "C": "lobul parietal",
+    "D": "lobul occipital",
+    "E": "lobul temporal"
    },
    "corecte": [
-    "B"
+    "D"
    ],
-   "explicatie_muffy": "Lobul frontal e înaintea șanțului central (Rolando), cel parietal înapoia lui, deasupra fisurii laterale, iar lobul occipital e cel mai posterior. Lobul temporal e sub fisura laterală (Sylvius).",
+   "explicatie_muffy": "Lobul frontal e înaintea șanțului central (Rolando), cel parietal înapoia lui, iar lobul occipital e cel mai posterior și are legătură cu vederea. Lobul temporal e sub fisura laterală (Sylvius).",
    "pagina": 30,
    "pachet": 6
   },
@@ -2510,21 +2476,21 @@
    "tip": "grupat",
    "dificultate": 3,
    "format": "laboratorul",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un pacient vede doar jumătate din câmpul vizual după un accident vascular. Pregătesc o piesă de creier secționată între emisfere.”",
+   "pacient": "Irina, 22 de ani, studentă",
+   "plangere": "„Am avut o migrenă îngrozitoare și de atunci văd o pată neagră într-o parte.”",
    "indicii": [
     {
-     "unealta": "lupa",
-     "text": "Fața medială a emisferei, expusă după secțiune."
+     "unealta": "analize",
+     "text": "RMN: o leziune mică pe fața medială a emisferei, în zona vederii."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce elemente etichetează Ana pe fața medială?",
+   "enunt": "Ce structură se află pe fața medială a emisferei, în zona leziunii Irinei?",
    "afirmatii": {
     "1": "șanțul olfactiv",
     "2": "girii orbitali",
-    "3": "fisura laterală Sylvius, ca element principal",
+    "3": "fisura laterală (Sylvius)",
     "4": "scizura calcarină"
    },
    "afirmatii_corecte": [
@@ -2540,9 +2506,9 @@
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "Pe fața medială se văd șanțul corpului calos și scizura calcarină. Șanțul olfactiv și girii orbitali sunt pe fața bazală, iar fisura laterală pe fața laterală.",
+   "explicatie_muffy": "Pe fața medială se văd șanțul corpului calos și scizura calcarină, în jurul căreia e zona vizuală. Șanțul olfactiv și girii orbitali sunt pe fața bazală, iar fisura laterală pe fața laterală.",
    "pagina": 30,
-   "pachet": 6
+   "pachet": 9
   },
   {
    "id": "bio02-070",
@@ -2551,31 +2517,31 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Doamna Elena, 68 de ani, pensionară",
-   "plangere": "„După o operație pe creier mi s-a spus că cele două jumătăți ale creierului meu «nu mai vorbesc bine între ele».”",
+   "plangere": "„După ce m-am lovit la cap, parcă mâinile mele nu mai lucrează împreună.”",
    "indicii": [],
    "investigatii": [
     {
-     "unealta": "lupa",
-     "text": "Doamna Elena merge și vorbește normal.",
+     "unealta": "microscop",
+     "text": "Frotiul de sânge al doamnei Elena e normal.",
      "util": false
     },
     {
-     "unealta": "intrebare",
-     "text": "Afli că operația a secționat o punte de fibre albe de pe linia mediană.",
+     "unealta": "analize",
+     "text": "RMN: leziune în fibrele care leagă cele două emisfere între ele.",
      "util": true
     },
     {
-     "unealta": "analize",
-     "text": "Analizele ei de sânge sunt bune.",
+     "unealta": "stetoscop",
+     "text": "Inima doamnei Elena are un ritm liniștit.",
      "util": false
     }
    ],
    "document": null,
    "enunt": "Prin ce formațiuni comunică cele două emisfere ale doamnei Elena?",
    "afirmatii": {
-    "1": "nucleul roșu",
+    "1": "fasciculul piramidal",
     "2": "corpul calos",
-    "3": "fasciculul piramidal",
+    "3": "nucleul roșu",
     "4": "comisura albă anterioară"
    },
    "afirmatii_corecte": [
@@ -2601,29 +2567,29 @@
    "subtema": "Emisferele cerebrale",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
-   "pacient": "Monica",
-   "plangere": "„Am căzut și m-am lovit pe partea stângă a capului. Medicul a fost îngrijorat că sunt stângace, pentru vorbire.”",
+   "format": "laboratorul",
+   "pacient": "Domnul Gheorghe, 61 de ani, bucătar",
+   "plangere": "„Nu-mi găsesc cuvintele și mâna dreaptă îmi scapă lingura.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Medicul a spus că la dreptaci centrul vorbirii e de obicei în emisfera stângă."
+     "unealta": "analize",
+     "text": "CT: leziune în emisfera stângă. Domnul Gheorghe e dreptaci."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce explicație dă manualul pentru faptul că emisfera stângă e mai mare la dreptaci?",
+   "enunt": "De ce o singură leziune în emisfera stângă i-a afectat și vorbirea, și mâna dreaptă?",
    "variante": {
-    "A": "activitatea mai complexă a membrului superior drept și localizarea centrului vorbirii în emisfera stângă, la dreptaci",
-    "B": "emisfera stângă conține cerebelul",
-    "C": "emisfera stângă controlează doar viscerele",
-    "D": "emisfera dreaptă nu are lob occipital",
-    "E": "emisfera stângă conține ventriculul IV"
+    "A": "centrul vorbirii e mereu în cerebel",
+    "B": "vorbirea e comandată de măduvă",
+    "C": "emisfera stângă comandă mâna stângă",
+    "D": "leziunile din stânga afectează doar vederea",
+    "E": "la dreptaci, centrul vorbirii e în emisfera stângă, iar emisfera stângă comandă mâna dreaptă"
    },
    "corecte": [
-    "A"
+    "E"
    ],
-   "explicatie_muffy": "La dreptaci, mâna dreaptă, mai activă, este comandată de emisfera stângă, unde se află și centrul vorbirii. De aceea emisfera stângă e mai dezvoltată.",
+   "explicatie_muffy": "La dreptaci, mâna dreaptă, mai activă, este comandată de emisfera stângă, unde se află și centrul vorbirii. De aceea emisfera stângă e mai dezvoltată la dreptaci și o leziune acolo poate da ambele probleme.",
    "pagina": 30,
    "pachet": 7
   },
@@ -2632,252 +2598,23 @@
    "subtema": "Scoarța cerebrală și reflexele condiționate",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "muffy_a_gresit",
-   "pacient": "Doamna Rodica, 50 de ani, croitoreasă",
-   "plangere": "„De când am avut un accident vascular, mă emoționez și plâng din orice.”",
-   "indicii": [
-    {
-     "unealta": "intrebare",
-     "text": "Medicul a spus că e afectată o scoarță „veche” a creierului."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Muffy îi explică: „Paleocortexul are două straturi, face parte din sistemul limbic și se ocupă de emoții și instincte. Tot el e sediul memoriei și gândirii.” Ce îi spui CORECT doamnei Rodica?",
-   "afirmatii": {
-    "1": "paleocortexul are două straturi celulare",
-    "2": "paleocortexul este sediul activității nervoase superioare (memorie, gândire)",
-    "3": "este sediul proceselor afectiv-emoționale și al comportamentului instinctiv",
-    "4": "paleocortexul are șase straturi"
-   },
-   "afirmatii_corecte": [
-    1,
-    3
-   ],
-   "variante": {
-    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
-    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
-    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
-    "D": "dacă numai soluția 4 este corectă",
-    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
-   },
-   "corecte": [
-    "B"
-   ],
-   "explicatie_muffy": "Greșeala e la final: activitatea nervoasă superioară ține de neocortex, care are șase straturi. Paleocortexul se ocupă de emoții și instincte.",
-   "pagina": 31,
-   "pachet": 4
-  },
-  {
-   "id": "bio02-073",
-   "subtema": "Scoarța cerebrală și reflexele condiționate",
-   "tip": "grupat",
-   "dificultate": 3,
-   "format": "intrebarea_pacientului",
-   "pacient": "Fratele",
-   "plangere": "„Cățelul meu fuge pe stradă și nu vine când îl strig. Vreau să vină când sun dintr-un clopoțel.”",
-   "indicii": [
-    {
-     "unealta": "intrebare",
-     "text": "Fratele îi dă cățelului de mâncare de două ori pe zi."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce trebuie să facă Fratele ca să formeze reflexul la cățel?",
-   "afirmatii": {
-    "1": "asocierea stimulului indiferent cu cel absolut",
-    "2": "stimulul indiferent să preceadă stimulul absolut",
-    "3": "animalul să fie flămând (dominanța)",
-    "4": "repetarea, de 10–30 de ori"
-   },
-   "afirmatii_corecte": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "variante": {
-    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
-    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
-    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
-    "D": "dacă numai soluția 4 este corectă",
-    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
-   },
-   "corecte": [
-    "E"
-   ],
-   "explicatie_muffy": "Pavlov a arătat patru condiții: asociere, precesiune (clopoțelul întâi, mâncarea apoi), dominanță și repetare. Dacă mâncarea vine înaintea clopoțelului, precesiunea nu e respectată.",
-   "pagina": 31,
-   "pachet": 9
-  },
-  {
-   "id": "bio02-074",
-   "subtema": "Scoarța cerebrală și reflexele condiționate",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "consultatie_rapida",
-   "pacient": "Fratele",
-   "plangere": "„Cățelul venea la clopoțel, dar acum nu mai vine deloc.”",
-   "indicii": [
-    {
-     "unealta": "intrebare",
-     "text": "Afli că clopoțelul a sunat des în ultima lună, fără ca după el să urmeze mâncarea."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "De ce nu mai vine cățelul Fratelui la clopoțel?",
-   "variante": {
-    "A": "reflexele condiționate se închid în măduva spinării",
-    "B": "reflexele condiționate apar fără stimul absolut",
-    "C": "câinele și-a pierdut auzul",
-    "D": "reflexele condiționate sunt înnăscute și nu se pot pierde",
-    "E": "reflexele condiționate se închid în cortex și se sting dacă nu sunt întărite din când în când"
-   },
-   "corecte": [
-    "E"
-   ],
-   "explicatie_muffy": "Reflexele condiționate sunt învățate și se închid în cortex. Dacă stimulul condițional nu mai e întărit de cel absolut, apare inhibiția de stingere.",
-   "pagina": 32,
-   "pachet": 8
-  },
-  {
-   "id": "bio02-075",
-   "subtema": "Scoarța cerebrală și reflexele condiționate",
-   "tip": "simplu",
-   "dificultate": 3,
    "format": "dosarul_pacientului",
-   "pacient": "Monica",
-   "plangere": "„Am învățat să nu mai tresar la zgomotul tramvaiului de sub geam, deși la început mă trezea.”",
+   "pacient": "Doamna Viorica, 59 de ani, vânzătoare",
+   "plangere": "„De la accident plâng din orice și mă înfurii repede, iar înainte nu eram așa.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Monica spune că s-a obișnuit treptat, în câteva săptămâni."
+     "text": "Doamna Viorica își amintește bine ce a făcut ieri și socotește corect restul la casă."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce îi explici Monicăi despre inhibiția internă?",
-   "variante": {
-    "A": "apare în interiorul focarului cortical activ și este specifică scoarței cerebrale",
-    "B": "cuprinde inhibiția supraliminară de protecție",
-    "C": "este un proces pasiv",
-    "D": "este produsă de stimuli din afara focarului cortical activ",
-    "E": "apare doar în măduva spinării"
-   },
-   "corecte": [
-    "A"
-   ],
-   "explicatie_muffy": "Inhibiția internă apare chiar în focarul activ și e specifică scoarței. Inhibiția externă vine din afara focarului. Ambele sunt procese active.",
-   "pagina": 32,
-   "pachet": 8
-  },
-  {
-   "id": "bio02-076",
-   "subtema": "Sistemul nervos vegetativ",
-   "tip": "grupat",
-   "dificultate": 2,
-   "format": "muffy_a_gresit",
-   "pacient": "Cristina, 45 de ani, asistentă medicală",
-   "plangere": "„Un pacient cu o leziune a măduvei sacrale are probleme cu vezica. Mă întreabă dacă și-a pierdut tot parasimpaticul.”",
-   "indicii": [
-    {
-     "unealta": "analize",
-     "text": "Leziunea e la nivelul S2–S4."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Muffy spune: „Centrii parasimpatici sunt în nucleii din trunchiul cerebral, în măduva sacrală S2–S4 și în coarnele laterale ale măduvei toracale.” Ce îi poate spune CORECT Cristina pacientului?",
+   "enunt": "La doamna Viorica s-au schimbat emoțiile, dar memoria și gândirea au rămas bune. Ce este adevărat despre scoarța care se ocupă de emoții (paleocortexul)?",
    "afirmatii": {
-    "1": "în nucleii parasimpatici din trunchiul cerebral",
-    "2": "în coarnele laterale ale măduvei toracale",
-    "3": "în măduva sacrală S2–S4",
-    "4": "în lanțurile simpatice paravertebrale"
-   },
-   "afirmatii_corecte": [
-    1,
-    3
-   ],
-   "variante": {
-    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
-    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
-    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
-    "D": "dacă numai soluția 4 este corectă",
-    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
-   },
-   "corecte": [
-    "B"
-   ],
-   "explicatie_muffy": "Parasimpaticul are un etaj cranian (trunchiul cerebral, prin nervii III, VII, IX, X) și unul sacral (S2–S4). Coarnele laterale toracale conțin centrii simpatici.",
-   "pagina": 33,
-   "pachet": 3
-  },
-  {
-   "id": "bio02-077",
-   "subtema": "Sistemul nervos vegetativ",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "alege_investigatia",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un pacient are transpirații și palpitații. Am două preparate cu ganglioni vegetativi: unul lângă coloană, altul chiar în peretele unui organ.”",
-   "indicii": [],
-   "investigatii": [
-    {
-     "unealta": "lupa",
-     "text": "Cu ochiul liber, ambii ganglioni par doar niște noduri mici.",
-     "util": false
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Ana îți spune că a primit preparatele de la o colegă, fără notițe.",
-     "util": false
-    },
-    {
-     "unealta": "microscop",
-     "text": "Primul ganglion e lângă coloana vertebrală, departe de organul pe care îl comandă.",
-     "util": true
-    }
-   ],
-   "document": null,
-   "enunt": "Ce arată primul preparat al Anei despre fibrele simpatice?",
-   "variante": {
-    "A": "sinapsa se face în ganglioni intramurali",
-    "B": "fibra preganglionară este lungă, iar cea postganglionară scurtă",
-    "C": "simpaticul nu are fibre postganglionare",
-    "D": "fibra preganglionară este amielinică",
-    "E": "fibra preganglionară este scurtă, iar cea postganglionară lungă"
-   },
-   "corecte": [
-    "E"
-   ],
-   "explicatie_muffy": "Ganglionii simpatici sunt lângă coloană, deci fibra preganglionară e scurtă și cea postganglionară lungă. La parasimpatic e invers: ganglionii sunt lângă organ sau în peretele lui.",
-   "pagina": 33,
-   "pachet": 4
-  },
-  {
-   "id": "bio02-078",
-   "subtema": "Sistemul nervos vegetativ",
-   "tip": "grupat",
-   "dificultate": 3,
-   "format": "dosarul_pacientului",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un pacient primește un medicament care blochează noradrenalina. Am făcut un tabel cu mediatorii găsiți în probele din SNV.”",
-   "indicii": [
-    {
-     "unealta": "laborator",
-     "text": "Probele: ganglion simpatic, ganglion parasimpatic, terminații simpatice pe organ, terminații parasimpatice pe organ."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce afirmații despre probele Anei sunt corecte?",
-   "afirmatii": {
-    "1": "toate fibrele postganglionare simpatice eliberează noradrenalină, fără excepție",
-    "2": "majoritatea fibrelor postganglionare simpatice eliberează noradrenalină",
-    "3": "sinapsele cu acetilcolină se numesc adrenergice",
-    "4": "fibrele postganglionare parasimpatice eliberează acetilcolină"
+    "1": "este sediul memoriei și al gândirii",
+    "2": "are două straturi celulare",
+    "3": "are șase straturi celulare",
+    "4": "este sediul proceselor afectiv-emoționale și al comportamentului instinctiv"
    },
    "afirmatii_corecte": [
     2,
@@ -2893,73 +2630,37 @@
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Tabelul e corect. În ganglioni ambele sisteme folosesc acetilcolina, iar la organ simpaticul eliberează de obicei noradrenalină. Există și câteva fibre simpatice care eliberează acetilcolină sau alte substanțe. Sinapsele cu acetilcolină se numesc colinergice.",
-   "pagina": 33,
-   "pachet": 7
+   "explicatie_muffy": "Paleocortexul are două straturi și se ocupă de emoții și instincte. Memoria, gândirea și restul activității nervoase superioare țin de neocortex, care are șase straturi.",
+   "pagina": 31,
+   "pachet": 3
   },
   {
-   "id": "bio02-079",
-   "subtema": "Sistemul nervos vegetativ",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "consultatie_rapida",
-   "pacient": "Monica",
-   "plangere": "„Înainte de examen inima îmi bate să-mi sară din piept și mâinile îmi transpiră.”",
-   "indicii": [
-    {
-     "unealta": "stetoscop",
-     "text": "Frecvență cardiacă crescută."
-    },
-    {
-     "unealta": "lupa",
-     "text": "Pupilele sunt mari."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce sistem îi accelerează Monicăi inima și îi dilată pupilele?",
-   "variante": {
-    "A": "simpaticul, care dilată pupila și crește frecvența cardiacă",
-    "B": "parasimpaticul, care crește frecvența cardiacă",
-    "C": "simpaticul, care contractă pupila",
-    "D": "sistemul somatic, prin calea piramidală",
-    "E": "parasimpaticul, care contractă pupila"
-   },
-   "corecte": [
-    "A"
-   ],
-   "explicatie_muffy": "Simpaticul pregătește corpul pentru „luptă sau fugă”: dilată pupila (midriază) și crește frecvența, conducerea și forța inimii. Parasimpaticul face mioză și rărește bătăile inimii.",
-   "pagina": 35,
-   "pachet": 1
-  },
-  {
-   "id": "bio02-080",
-   "subtema": "Sistemul nervos vegetativ",
+   "id": "bio02-073",
+   "subtema": "Scoarța cerebrală și reflexele condiționate",
    "tip": "grupat",
    "dificultate": 3,
-   "format": "laboratorul",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un pacient a luat din greșeală un medicament care stimulează parasimpaticul. Ce simptome trebuie să urmăresc?”",
+   "format": "dosarul_pacientului",
+   "pacient": "Sofia, 8 ani",
+   "plangere": "„Mi se face greață de cum intru în sala de așteptare la dentist, înainte să-mi facă ceva.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "La animalul de laborator, se stimulează fibrele parasimpatice ale mai multor organe."
+     "unealta": "intrebare",
+     "text": "Sofia a avut mai multe vizite neplăcute la dentist; de fiecare dată, mai întâi a simțit mirosul cabinetului, apoi a durut-o."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce efecte ale stimulării parasimpatice trebuie să noteze Ana?",
+   "enunt": "Greața Sofiei e un reflex condiționat format în timp. Ce condiții au dus la formarea lui?",
    "afirmatii": {
-    "1": "contracția pupilei (mioză)",
-    "2": "creșterea motilității tubului digestiv",
-    "3": "constricția bronhiilor",
-    "4": "contracția mușchiului detrusor al vezicii urinare"
+    "1": "asocierea mirosului (stimul indiferent) cu durerea (stimul absolut)",
+    "2": "mirosul a venit înaintea durerii",
+    "3": "asocierea s-a repetat de mai multe ori",
+    "4": "reflexul se închide în măduva spinării"
    },
    "afirmatii_corecte": [
     1,
     2,
-    3,
-    4
+    3
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -2969,69 +2670,330 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
+    "A"
+   ],
+   "explicatie_muffy": "Pavlov a arătat patru condiții: asociere, precesiune (stimulul indiferent vine întâi), dominanță și repetare. Reflexele condiționate sunt învățate și se închid în scoarța cerebrală, nu în măduvă.",
+   "pagina": 31,
+   "pachet": 8
+  },
+  {
+   "id": "bio02-074",
+   "subtema": "Scoarța cerebrală și reflexele condiționate",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "dosarul_pacientului",
+   "pacient": "Irina, 22 de ani, studentă",
+   "plangere": "„După un accident de mașină, inima îmi sărea la fiecare claxon. Acum, după luni de mers liniștit cu mașina, nu mai pățesc nimic.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Irina spune că a mers zilnic cu mașina, fără niciun alt incident."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "De ce a dispărut reacția Irinei la claxon?",
+   "variante": {
+    "A": "reflexele condiționate sunt înnăscute și nu se schimbă",
+    "B": "reflexele condiționate se închid în scoarță și se sting dacă nu mai sunt întărite",
+    "C": "receptorii auditivi au încetat să funcționeze",
+    "D": "reflexul s-a mutat în măduvă",
+    "E": "claxonul a devenit stimul absolut"
+   },
+   "corecte": [
+    "B"
+   ],
+   "explicatie_muffy": "Reflexele condiționate sunt învățate și se închid în scoarța cerebrală. Dacă stimulul condițional (claxonul) nu mai e întărit de cel absolut (pericolul), apare inhibiția de stingere și reflexul dispare.",
+   "pagina": 32,
+   "pachet": 5
+  },
+  {
+   "id": "bio02-075",
+   "subtema": "Scoarța cerebrală și reflexele condiționate",
+   "tip": "simplu",
+   "dificultate": 3,
+   "format": "dosarul_pacientului",
+   "pacient": "Monica, 34 de ani, contabilă",
+   "plangere": "„Când e gălăgie în birou fac greșeli la calcule pe care altfel le fac perfect.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Monica spune că acasă, în liniște, face aceleași calcule fără greșeli."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Zgomotul din afară îi blochează Monicăi activitatea învățată. Ce tip de inhibiție este?",
+   "variante": {
+    "A": "un proces pasiv, fără legătură cu scoarța",
+    "B": "inhibiția externă, care vine din afara focarului cortical activ",
+    "C": "o inhibiție care apare doar în măduvă",
+    "D": "inhibiția internă, care apare în interiorul focarului activ",
+    "E": "inhibiția de stingere"
+   },
+   "corecte": [
+    "B"
+   ],
+   "explicatie_muffy": "Inhibiția externă apare când un stimul nou, din afara focarului activ, îl oprește pe cel în curs. Inhibiția internă apare chiar în focarul activ și e specifică scoarței. Ambele sunt procese active.",
+   "pagina": 32,
+   "pachet": 8
+  },
+  {
+   "id": "bio02-076",
+   "subtema": "Sistemul nervos vegetativ",
+   "tip": "grupat",
+   "dificultate": 2,
+   "format": "laboratorul",
+   "pacient": "Domnul Nicu, 47 de ani, electrician",
+   "plangere": "„De la accidentul de coloană nu-mi mai pot goli singur vezica.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "RMN: leziune în partea cea mai de jos a măduvei."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Golirea vezicii e comandată de parasimpatic. Ce este adevărat despre centrii parasimpatici?",
+   "afirmatii": {
+    "1": "o parte se află în nucleii din trunchiul cerebral",
+    "2": "o parte se află în măduva sacrală, S2–S4",
+    "3": "fibrele parasimpatice craniene circulă prin nervii III, VII, IX și X",
+    "4": "se află în coarnele laterale ale măduvei toracale"
+   },
+   "afirmatii_corecte": [
+    1,
+    2,
+    3
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "A"
+   ],
+   "explicatie_muffy": "Parasimpaticul are un etaj cranian (trunchiul cerebral, prin nervii III, VII, IX, X) și unul sacral (S2–S4). Coarnele laterale toracale conțin centrii simpatici.",
+   "pagina": 33,
+   "pachet": 2
+  },
+  {
+   "id": "bio02-077",
+   "subtema": "Sistemul nervos vegetativ",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "alege_investigatia",
+   "pacient": "Domnul Costel, 55 de ani, tâmplar",
+   "plangere": "„De când m-am lovit la gât, pleoapa dreaptă îmi cade și pupila dreaptă e mai mică.”",
+   "indicii": [],
+   "investigatii": [
+    {
+     "unealta": "analize",
+     "text": "Ionograma domnului Costel e normală.",
+     "util": false
+    },
+    {
+     "unealta": "lupa",
+     "text": "Pupila dreaptă e mică și nu se dilată la întuneric; pleoapa dreaptă e puțin coborâtă; fața nu transpiră pe dreapta.",
+     "util": true
+    },
+    {
+     "unealta": "stetoscop",
+     "text": "Inima domnului Costel bate regulat, 72 pe minut.",
+     "util": false
+    }
+   ],
+   "document": null,
+   "enunt": "La domnul Costel nu mai ajung comenzile simpatice spre ochi. Ce este adevărat despre fibrele simpatice?",
+   "variante": {
+    "A": "fibra preganglionară e lungă, iar cea postganglionară scurtă",
+    "B": "simpaticul strânge pupila",
+    "C": "fibra preganglionară e scurtă, iar cea postganglionară lungă",
+    "D": "simpaticul nu are ganglioni",
+    "E": "ganglionii simpatici sunt în peretele organelor"
+   },
+   "corecte": [
+    "C"
+   ],
+   "explicatie_muffy": "Ganglionii simpatici sunt lângă coloană, deci fibra preganglionară e scurtă și cea postganglionară lungă. La parasimpatic e invers: ganglionii sunt lângă organ sau în peretele lui. Simpaticul dilată pupila.",
+   "pagina": 33,
+   "pachet": 4
+  },
+  {
+   "id": "bio02-078",
+   "subtema": "Sistemul nervos vegetativ",
+   "tip": "grupat",
+   "dificultate": 3,
+   "format": "dosarul_pacientului",
+   "pacient": "Doamna Rodica, 50 de ani, croitoreasă",
+   "plangere": "„Când am termene strânse la croitorie, inima o ia la goană și mi se usucă gura.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Doamna Rodica spune că se liniștește după ce termină comenzile și inima i se rărește."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Inima doamnei Rodica e accelerată de simpatic și rărită de parasimpatic. Ce este adevărat despre mediatorii lor?",
+   "afirmatii": {
+    "1": "majoritatea fibrelor postganglionare simpatice eliberează noradrenalină",
+    "2": "fibrele postganglionare parasimpatice eliberează acetilcolină",
+    "3": "în ganglioni, ambele sisteme folosesc acetilcolina",
+    "4": "fibrele postganglionare parasimpatice eliberează noradrenalină"
+   },
+   "afirmatii_corecte": [
+    1,
+    2,
+    3
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "A"
+   ],
+   "explicatie_muffy": "În ganglioni ambele sisteme folosesc acetilcolina. La organ, simpaticul eliberează de obicei noradrenalină, iar parasimpaticul acetilcolină. Sinapsele cu acetilcolină se numesc colinergice.",
+   "pagina": 33,
+   "pachet": 7
+  },
+  {
+   "id": "bio02-079",
+   "subtema": "Sistemul nervos vegetativ",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "consultatie_rapida",
+   "pacient": "Monica, 34 de ani, contabilă",
+   "plangere": "„M-a lătrat un câine din senin și inima mi-a luat-o la fugă. Încă tremur.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Pupilele Monicăi sunt largi, iar pulsul e rapid."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce sistem i-a accelerat Monicăi inima și i-a dilatat pupilele?",
+   "variante": {
+    "A": "nervul vag",
+    "B": "sistemul nervos somatic",
+    "C": "parasimpaticul",
+    "D": "cerebelul",
+    "E": "simpaticul"
+   },
+   "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Parasimpaticul e sistemul de „odihnă și digestie”: mioză, motilitate intestinală crescută, bronhoconstricție și golirea vezicii. Glicogenoliza hepatică e stimulată de simpatic.",
+   "explicatie_muffy": "Simpaticul pregătește corpul pentru „luptă sau fugă”: dilată pupila (midriază) și crește frecvența, conducerea și forța inimii. Parasimpaticul, prin vag, face mioză și rărește bătăile inimii.",
    "pagina": 35,
-   "pachet": 6
+   "pachet": 1
+  },
+  {
+   "id": "bio02-080",
+   "subtema": "Sistemul nervos vegetativ",
+   "tip": "grupat",
+   "dificultate": 3,
+   "format": "dosarul_pacientului",
+   "pacient": "Irina, 22 de ani, studentă",
+   "plangere": "„Noaptea, când mă liniștesc, respir greu și îmi șuieră pieptul. Ziua n-am nimic.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Irina spune că se trezește pe la 3 noaptea cu senzația că nu are aer."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Noaptea predomină parasimpaticul. Ce efecte are el asupra corpului Irinei?",
+   "afirmatii": {
+    "1": "strânge bronhiile (bronhoconstricție)",
+    "2": "strânge pupila (mioză)",
+    "3": "crește motilitatea tubului digestiv",
+    "4": "stimulează glicogenoliza în ficat"
+   },
+   "afirmatii_corecte": [
+    1,
+    2,
+    3
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "A"
+   ],
+   "explicatie_muffy": "Parasimpaticul e sistemul de „odihnă și digestie”: mioză, motilitate intestinală crescută, bronhoconstricție, contracția mușchiului vezicii urinare. Glicogenoliza hepatică e stimulată de simpatic.",
+   "pagina": 35,
+   "pachet": 8
   },
   {
    "id": "bio02-081",
    "subtema": "Sistemul nervos vegetativ",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "muffy_a_gresit",
+   "format": "dosarul_pacientului",
    "pacient": "Mihai, 30 de ani, maratonist",
-   "plangere": "„Transpir foarte mult la alergare, chiar și iarna, și îmi pătează tricoul.”",
+   "plangere": "„Transpir mult mai mult decât alți alergători, chiar și când e frig.”",
    "indicii": [
     {
-     "unealta": "lupa",
-     "text": "Pielea e umedă pe tot corpul."
+     "unealta": "intrebare",
+     "text": "Mihai spune că transpirația crește când se emoționează înainte de start."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy spune: „Toate organele primesc dublă inervație, simpatică și parasimpatică.” Ce îi spui CORECT lui Mihai?",
+   "enunt": "Ce sistem reglează singur transpirația lui Mihai?",
    "variante": {
-    "A": "glanda parotidă nu are inervație parasimpatică",
-    "B": "vezica urinară nu are inervație parasimpatică",
-    "C": "stomacul primește doar inervație simpatică",
-    "D": "unele structuri, ca medulosuprarenala și glandele sudoripare, primesc doar inervație simpatică",
-    "E": "inima nu primește inervație parasimpatică"
+    "A": "nervul vag",
+    "B": "ambele sisteme, în mod antagonist, ca la pupilă",
+    "C": "sistemul nervos somatic, prin voință",
+    "D": "simpaticul: glandele sudoripare primesc doar inervație simpatică",
+    "E": "parasimpaticul: glandele sudoripare primesc doar inervație parasimpatică"
    },
    "corecte": [
     "D"
    ],
    "explicatie_muffy": "Câteva structuri au doar inervație simpatică: medulosuprarenala, glandele sudoripare, mușchii firelor de păr și majoritatea vaselor. Pe ele simpaticul le reglează crescând sau scăzând stimularea.",
    "pagina": 34,
-   "pachet": 5
+   "pachet": 4
   },
   {
    "id": "bio02-082",
    "subtema": "Sistemul nervos vegetativ",
    "tip": "simplu",
    "dificultate": 3,
-   "format": "intrebarea_pacientului",
-   "pacient": "Fratele",
-   "plangere": "„Când mi-e frică, gura mi se usucă și saliva e lipicioasă, dar la masă e apoasă.”",
+   "format": "dosarul_pacientului",
+   "pacient": "Tudor, 16 ani, elev",
+   "plangere": "„Înainte de examen mi se face saliva groasă, ca un clei. După ce mă liniștesc, e iar apoasă.”",
    "indicii": [
     {
-     "unealta": "lupa",
-     "text": "Mucoasa bucală e ușor uscată acum."
+     "unealta": "intrebare",
+     "text": "Tudor spune că emoția trece după primele minute ale examenului."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Cum lucrează simpaticul și parasimpaticul pe glandele salivare ale Fratelui?",
+   "enunt": "Cum lucrează simpaticul și parasimpaticul pe glandele salivare ale lui Tudor?",
    "variante": {
-    "A": "antagonist",
-    "B": "complementar",
-    "C": "cooperant",
-    "D": "exclusiv parasimpatic",
-    "E": "exclusiv simpatic"
+    "A": "prin cooperare, ca la micțiune",
+    "B": "antagonist, ca la pupilă",
+    "C": "doar simpaticul controlează saliva",
+    "D": "complementar: simpaticul dă salivă vâscoasă, parasimpaticul salivă apoasă",
+    "E": "doar parasimpaticul controlează saliva"
    },
    "corecte": [
-    "B"
+    "D"
    ],
    "explicatie_muffy": "La salivă cele două sisteme se completează: simpaticul dă salivă vâscoasă, parasimpaticul salivă apoasă. Antagonismul se vede la pupilă, iar cooperarea la micțiune și la aparatul reproducător.",
    "pagina": 34,
@@ -3042,24 +3004,24 @@
    "subtema": "Sistemul nervos vegetativ",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "pune_in_ordine",
+   "format": "consultatie_rapida",
    "pacient": "Bianca, 19 ani, balerină",
-   "plangere": "„Înainte de spectacol inima o ia la galop și am palpitații.”",
+   "plangere": "„Înainte să intru pe scenă îmi bate inima foarte tare.”",
    "indicii": [
     {
      "unealta": "stetoscop",
-     "text": "Puls crescut, regulat."
+     "text": "Bătăi rapide, regulate, care se liniștesc după câteva minute."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Etape: 1 – fibra postganglionară ajunge la miocard; 2 – neuronul preganglionar din măduvă trimite impulsul; 3 – sinapsa în ganglionul vegetativ. Ce drum face comanda la Bianca, în ordine?",
+   "enunt": "Pe ce drum ajunge comanda vegetativă la inima Biancăi?",
    "variante": {
-    "A": "1 – 3 – 2",
-    "B": "3 – 1 – 2",
-    "C": "2 – 3 – 1",
-    "D": "3 – 2 – 1",
-    "E": "2 – 1 – 3"
+    "A": "direct din scoarță la miocard, printr-un singur neuron",
+    "B": "prin calea piramidală",
+    "C": "neuron preganglionar din centru → sinapsă în ganglionul vegetativ → fibră postganglionară la miocard",
+    "D": "prin cordoanele posterioare ale măduvei",
+    "E": "fibră postganglionară → neuron preganglionar → miocard"
    },
    "corecte": [
     "C"
@@ -3073,33 +3035,29 @@
    "subtema": "Noțiuni de igienă și patologie",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "consultatie_rapida",
+   "format": "laboratorul",
    "pacient": "Domnul Paul, 63 de ani, grădinar",
-   "plangere": "„Vecinul meu a avut o hemoragie în emisfera stângă a creierului și acum nu-și mai poate mișca voluntar mâna dreaptă.”",
+   "plangere": "„Am căzut în grădină: nu-mi mai pot mișca mâna și piciorul drept, și vorbesc greu.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Afli că mâna se mișcă puțin doar reflex, iar comanda voluntară a dispărut."
-    },
-    {
-     "unealta": "lupa",
-     "text": "Mâna stângă se mișcă normal."
+     "unealta": "analize",
+     "text": "CT: un vas de sânge blocat în emisfera stângă, în zona motorie."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce cale nervoasă a fost afectată la vecin și de ce e afectată tocmai partea dreaptă?",
+   "enunt": "De ce e paralizată tocmai partea dreaptă a domnului Paul, deși leziunea e în stânga?",
    "variante": {
-    "A": "calea piramidală (corticospinală), ale cărei fibre se încrucișează în cea mai mare parte în bulb",
-    "B": "calea piramidală, care rămâne de aceeași parte pe tot traseul",
-    "C": "fasciculul gracilis, care se încrucișează în punte",
-    "D": "fasciculul spinotalamic lateral, care conduce comenzile motorii",
-    "E": "calea extrapiramidală, care nu se încrucișează niciodată"
+    "A": "calea piramidală nu se încrucișează",
+    "B": "fibrele se încrucișează în cerebel",
+    "C": "emisfera stângă comandă partea stângă",
+    "D": "leziunea a coborât în măduva din dreapta",
+    "E": "calea piramidală (corticospinală) are fibre care se încrucișează, în cea mai mare parte în bulb"
    },
    "corecte": [
-    "A"
+    "E"
    ],
-   "explicatie_muffy": "Calea piramidală controlează motilitatea voluntară și pornește din ariile motorii ale scoarței. Circa 75% din fibre se încrucișează în bulb, iar restul se încrucișează segmentar în măduvă, deci emisfera stângă comandă partea dreaptă a corpului.",
+   "explicatie_muffy": "Calea piramidală controlează motilitatea voluntară și pornește din ariile motorii ale scoarței. Circa 75% din fibre se încrucișează în bulb, iar restul segmentar, în măduvă, deci emisfera stângă comandă partea dreaptă a corpului.",
    "pagina": 22,
    "pachet": 5
   },
@@ -3109,41 +3067,41 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "alege_investigatia",
-   "pacient": "Doamna Rodica, 50 de ani, croitoreasă",
-   "plangere": "„Nepotul meu a fost internat cu febră și ceafă înțepenită. Doctorii i-au luat lichid din jurul măduvei.”",
+   "pacient": "Ștefan, 17 ani, handbalist",
+   "plangere": "„Am febră mare de ieri, vărs și mă doare ceafa când îmi aplec capul.”",
    "indicii": [],
    "investigatii": [
     {
-     "unealta": "termometru",
-     "text": "Nepotul avea 39 °C: are o infecție, dar febra nu arată unde.",
+     "unealta": "stetoscop",
+     "text": "Inimă rapidă din cauza febrei; plămâni curați.",
      "util": false
     },
     {
-     "unealta": "analize",
-     "text": "Lichidul recoltat din jurul măduvei are semne de infecție; nu e sânge.",
+     "unealta": "lupa",
+     "text": "Ceafa e rigidă, iar lumina îl deranjează; faci o puncție lombară și lichidul iese tulbure.",
      "util": true
     },
     {
-     "unealta": "lupa",
-     "text": "Pe piele nu are pete sau răni.",
+     "unealta": "microscop",
+     "text": "Frotiul de sânge arată multe leucocite, dar nu spune de unde vine infecția.",
      "util": false
     }
    ],
    "document": null,
-   "enunt": "Între ce membrane se află lichidul cefalorahidian analizat la nepotul doamnei Rodica?",
+   "enunt": "Lichidul cefalorahidian tulbure al lui Ștefan vine dintre două meninge. Care sunt ele?",
    "variante": {
-    "A": "între pia mater și substanța albă a măduvei",
-    "B": "între dura mater și peretele canalului vertebral",
-    "C": "între cele două foițe ale durei mater",
-    "D": "între arahnoidă și pia mater",
-    "E": "între dura mater și arahnoidă"
+    "A": "dura mater și arahnoida",
+    "B": "arahnoida și pia mater",
+    "C": "pia mater și măduva",
+    "D": "osul și dura mater",
+    "E": "pielea și dura mater"
    },
    "corecte": [
-    "D"
+    "B"
    ],
    "explicatie_muffy": "Măduva e învelită de trei meninge: dura mater, fibroasă, la exterior, arahnoida și pia mater, conjunctivo-vasculară, lipită de măduvă. Lichidul cefalorahidian circulă între arahnoidă și pia mater. Între dură și os e spațiul epidural.",
    "pagina": 19,
-   "pachet": 8
+   "pachet": 6
   },
   {
    "id": "bio02-086",
@@ -3151,30 +3109,26 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "dosarul_pacientului",
-   "pacient": "Mama",
-   "plangere": "„O colegă de-a mea are crize: cade brusc, își pierde cunoștința și se zbate.”",
+   "pacient": "Domnul Nicu, 47 de ani, electrician",
+   "plangere": "„Ieri am căzut brusc, m-am zbătut un minut și nu-mi amintesc nimic.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Fișa neurologului: „Crizele apar prin stimularea excesivă a celulelor nervoase din creier.”"
-    },
-    {
-     "unealta": "lupa",
-     "text": "Colega are o mică rană pe limbă, de la ultima criză."
+     "text": "Martorii i-au spus domnului Nicu că i-au tremurat toate membrele, apoi a adormit."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce proprietăți ale celulei nervoase sunt exagerate în crizele colegei?",
+   "enunt": "În criza domnului Nicu, multe celule nervoase au descărcat impulsuri deodată. Ce proprietăți ale lor au funcționat exagerat?",
    "variante": {
-    "A": "contractilitatea, ca la fibra musculară",
-    "B": "capacitatea de diviziune, prin centrozom",
-    "C": "excitabilitatea și conductibilitatea: neuronul generează și propagă potențiale de acțiune",
-    "D": "activitatea secretorie exocrină",
-    "E": "fagocitoza, ca la microglie"
+    "A": "diviziunea neuronilor",
+    "B": "excitabilitatea și conductibilitatea: neuronul generează și propagă potențiale de acțiune",
+    "C": "secreția de mielină",
+    "D": "contractilitatea neuronilor",
+    "E": "fagocitoza"
    },
    "corecte": [
-    "C"
+    "B"
    ],
    "explicatie_muffy": "Celula nervoasă are două proprietăți: excitabilitatea (generează un potențial de acțiune) și conductibilitatea (îl propagă). Neuronul nu se divide, pentru că nu are centrozom, iar fagocitoza e rolul microgliei.",
    "pagina": 14,
