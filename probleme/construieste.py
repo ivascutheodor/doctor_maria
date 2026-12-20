@@ -68,7 +68,7 @@ FORMATE = {
 # examinare, iar documentul pacientului apare doar ca rezultat al unei unelte, nu separat.
 # Biology: every case needs 1-2 examination steps and no up-front document.
 # capitolele de biologie rescrise deja după regulile noi (în curs: restul urmează)
-CAPITOLE_NOI = {"bio_06_digestia_si_absorbtia"}
+CAPITOLE_NOI = {"bio_06_digestia_si_absorbtia", "bio_04_glandele_endocrine"}
 FORMATE_BIO = {k: (v[0], 0, 0) if k == "I" else (v[0], 1, 2) for k, v in FORMATE.items()}
 
 
