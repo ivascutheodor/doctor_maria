@@ -65,12 +65,11 @@ Ce nume scrie Elisa pe flacon?
 = Catena cea mai lungă ce conține tripla legătură are 5 atomi, numerotată de la tripla legătură (C1). Grupa metil e la C3. „3-Etil-1-butină” nu e corect, pentru că ignoră catena mai lungă.
 
 ## Structura alchinelor
-? M 3 p56 G
+? K 3 p56 G
 @ Cristina, 45 de ani, profesoară de chimie
 » „Am făcut un rezumat despre structura acetilenei.”
 Muffy spune: „Legătura triplă are o legătură σ și două legături π. Carbonul din tripla legătură formează legături σ la 180°. Lungimea legăturii triple este 1,204 Å. În jurul legăturii triple rotația este liberă.” Ce poate păstra Cristina CORECT în rezumat?
 + legătura triplă are o legătură σ și două legături π
-+ carbonul din tripla legătură formează legături σ la 180° una de alta
 + lungimea legăturii triple C≡C este 1,204 Å
 - în jurul legăturii triple rotația este liberă
 - cele două legături π sunt în același plan
@@ -448,24 +447,22 @@ Ce culoare are precipitatul dacă gazul Anei e acetilenă?
 - negru
 = Acetilura de dicupru(I), CuC≡CCu, este un precipitat roșu-brun. Acetilura de argint este alb-gălbuie.
 
-? M 3 p62 G
+? K 3 p62 G
 @ Radu, 42 de ani, chimist
 » „Am rămas cu niște acetilură de argint uscată pe o sită. O pot arunca liniștit?”
 Muffy îi spune: „Acetilurile metalelor alcaline sunt compuși ionici, care regenerează acetilena cu apa. Acetilurile de Cu și Ag sunt stabile față de apă, dar explozive în stare uscată. Carbidul este acetilura de calciu. 2-Butina formează acetiluri.” Ce îi spui CORECT lui Radu?
 + acetilurile metalelor alcaline reacționează energic cu apa, regenerând alchina
-+ acetilurile de cupru și argint sunt explozive în stare uscată, prin lovire sau încălzire
 + carbidul este acetilura de calciu
 - 2-butina formează acetiluri
 - acetilurile de cupru se descompun ușor în apă
 = Doar alchinele cu triplă legătură marginală, care au H legat de carbonul triplu legat, formează acetiluri. 2-Butina nu are un astfel de hidrogen.
 
-? M 2 p61 D
+? K 2 p61 D
 @ Elisa, 31 de ani, farmacistă
 » „Am cinci flacoane cu alchine și le testez cu reactiv Tollens. Care vor da precipitat?”
 & flacoanele | Acetilenă; propină; 1-butină; 2-butină; 2-pentină.
 Care flacoane ale Elisei vor forma acetiluri?
 + acetilena
-+ propina
 + 1-butina
 - 2-butina
 - 2-pentina
@@ -519,7 +516,7 @@ Ce gaz ardea în lampa domnului Ion?
 - C2H4
 = Raportul de atomi C:H = 12/12 : 1/1 = 1:1. Singura alchină cu raport 1:1 este C2H2 (C4H6 are 2:3).
 
-? M 2 p62 D
+? K 2 p62 D
 @ Monica
 » „Hainele mele de melană și cauciucul de la bicicletă vin, cumva, din acetilenă?”
 & schema din manual | ACETILENĂ → sudură; butadienă și cloropren → cauciuc sintetic; acrilonitril → melană; clorură de vinil și acetat de vinil → mase plastice; aldehidă acetică → acid acetic, alcool etilic.
@@ -528,5 +525,4 @@ Ce lucruri ale Monicăi pot avea la bază acetilena?
 + melana (prin acrilonitril)
 + masele plastice (prin clorură de vinil și acetat de vinil)
 - metanul
-- benzina
 = Acetilena e o materie primă importantă pentru cauciucuri sintetice, fibre (melana), mase plastice și aldehidă acetică. Metanul se folosește, invers, la obținerea acetilenei.

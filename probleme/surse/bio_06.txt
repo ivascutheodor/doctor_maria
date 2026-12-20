@@ -16,24 +16,22 @@ Organe: 1 – stomacul; 2 – esofagul; 3 – intestinul gros; 4 – faringele; 
 - 4 – 2 – 1 – 3 – 5
 = Din gură alimentul trece în faringe, esofag, stomac, intestinul subțire (duoden, jejun, ileon) și intestinul gros (cec, colon, rect).
 
-? M 2 p74 G
+? K 2 p74 G
 @ Tudor, 16 ani, elev
 » „La endoscopie mi-au luat o probă din duoden. E aproape de fund, nu?”
 Muffy îl liniștește: „Duodenul face parte din intestinul gros, lângă cec.” Ce îi spui CORECT lui Tudor despre locul de unde s-a luat proba?
 + duodenul este prima porțiune a intestinului subțire
-+ duodenul urmează imediat după stomac
 + după duoden urmează jejunul și ileonul
 - duodenul face parte din intestinul gros
 - duodenul se află lângă cec, în intestinul gros
 = Duodenul este prima porțiune a intestinului subțire, chiar după stomac; urmează jejunul și ileonul. Cecul este prima porțiune a intestinului gros, deci e departe de locul probei.
 
-? M 2 p75 D
+? K 2 p75 D
 @ Monica
 » „Mi s-a făcut o ecografie de abdomen. Care dintre organele astea ajută la digestie?”
 & buletinul ecografiei | Ficat: normal. Vezică biliară: normală. Pancreas: normal. Splină: normală. Rinichi: normali.
 Ce afirmații despre organele din buletinul Monicăi sunt corecte?
 + ficatul este o glandă anexă a tubului digestiv și produce bila
-+ pancreasul este o glandă anexă și își varsă sucul în duoden
 - vezica biliară produce bila
 - splina este o glandă anexă a tubului digestiv
 - rinichii secretă enzime digestive
@@ -51,13 +49,12 @@ Ce segment, comun căilor digestivă și respiratorie, i-a permis mâncării Fra
 = Faringele are trei etaje (nazo-, oro- și laringofaringe) și e comun aerului și alimentelor. Când râzi cu gura plină, mâncarea poate urca în nazofaringe.
 
 ## Digestia bucală
-? M 2 p75 R
+? K 2 p75 R
 @ Bunicul Petre, 75 de ani
 » „Mi-au căzut dinții din spate și înghit bucăți mari. Contează?”
 ! lupa | Lipsesc molarii; alimentele sunt înghițite aproape nemestecate.
 Ce pierde bunicul Petre pentru că nu mai mestecă bine?
 + fragmentarea alimentelor, care mărește suprafața pe care lucrează enzimele
-+ formarea unui bol înmuiat și lubrifiat, ușor de înghițit
 + o parte din contactul cu receptorii gustativi și eliberarea substanțelor odorante
 - absorbția lipidelor, care are loc în gură
 - digestia celulozei, care începe prin mestecare
@@ -86,11 +83,10 @@ Ce valoare din buletinul domnului Vasile iese din ce e normal după manual?
 - concentrația K+ mai mare decât în plasmă
 = Normal se secretă 800–1 500 mL de salivă pe zi, deci 400 mL e prea puțin. Apa de 99,5% e normală, iar K+ e singurul electrolit cu concentrație mai mare decât în plasmă.
 
-? M 3 p75 G
+? K 3 p75 G
 @ Bunica Ana, 80 de ani
 » „Am foarte puțină salivă de când sunt bătrână. Ce pierd?”
 Muffy spune: „Bunica nu va mai digera proteinele în gură.” Ce ar putea pierde CORECT bunica Ana dacă are prea puțină salivă?
-+ alimentele fierbinți și acidul regurgitat ar fi mai puțin răcite și diluate
 + apărarea bactericidă dată de lizozim
 + o parte din senzația de gust, pentru că saliva dizolvă substanțele cu gust
 - digestia proteinelor în gură
@@ -111,28 +107,28 @@ Ce se petrece în gura Fratelui de devine dulce pâinea?
 - lizozimul descompune amidonul
 = Amilaza salivară scindează amidonul fiert în dextrine și apoi în maltoză, care are gust dulce. Enzima se inactivează în stomac, din cauza pH-ului acid.
 
-? S 3 p76 O
+? S 3 p75 O
 @ Fratele
-» „Am de făcut la școală experimentul cu amidon, iod și salivă. Ce o să văd?”
-Culori: 1 – violet-roz; 2 – albastru; 3 – soluția devine incoloră; 4 – albastru-violet. Ce culori va vedea Fratele, pe rând, în eprubeta cu salivă?
-+ 2 – 4 – 1 – 3
-- 2 – 1 – 4 – 3
-- 4 – 2 – 1 – 3
+» „Când mestec mult o bucată de pâine, devine dulce. Ce se întâmplă cu amidonul?”
+Etape: 1 – amilaza salivară este inactivată în stomac de pH-ul scăzut; 2 – amidonul preparat din pâine ajunge în gură; 3 – amilaza salivară îl hidrolizează în trepte până la maltoză; 4 – bolul este înghițit. În ce ordine?
++ 2 – 3 – 4 – 1
+- 3 – 2 – 4 – 1
 - 2 – 4 – 3 – 1
-- 1 – 4 – 2 – 3
-= Iodul colorează amidonul albastru; apar apoi dextrinele (albastru-violet, violet-roz), iar la 7–8 minute soluția devine incoloră. După 30 de minute se poate demonstra maltoza.
+- 2 – 3 – 1 – 4
+- 1 – 2 – 3 – 4
+= Saliva începe digestia amidonului: amilaza salivară hidrolizează amidonul preparat în trepte, până la maltoză. După înghițire, enzima este inactivată de pH-ul scăzut din stomac.
 
-? S 3 p76 L
+? S 3 p75 L
 @ Ana, 27 de ani, laborantă
-» „Am fiert eprubeta albastru-violet. După răcire culoarea a rămas la fel oricât am așteptat.”
-! laborator | După fierbere și răcire, culoarea rămâne albastru-violet.
-De ce s-a oprit reacția în eprubeta Anei?
-+ fierberea a inactivat amilaza, o enzimă termolabilă, iar hidroliza s-a oprit
-- amilaza este rezistentă la căldură
-- iodul se descompune la fierbere
-- amidonul s-a transformat complet în maltoză la fierbere
-- fierberea a accelerat hidroliza amidonului
-= Prin fierbere amilaza se inactivează, așa că amidonul rămâne în etapa la care ajunsese. Experimentul arată că enzima e termolabilă.
+» „Analizez saliva unui pacient. Ce substanțe organice ar trebui să găsesc?”
+! laborator | Proba are 99,5% apă și 0,5% reziduu uscat.
+Care sunt principalele substanțe organice din saliva pacientului Anei?
++ amilaza salivară, mucina și lizozimul
+- pepsina, HCl și factorul intrinsec
+- tripsina, lipaza și amilaza pancreatică
+- sărurile biliare și pigmenții biliari
+- lactaza și peptidazele
+= Saliva are 99,5% apă și 0,5% reziduu uscat, din care substanțele organice principale sunt amilaza salivară, mucina și lizozimul. Pepsina și HCl sunt din sucul gastric, iar tripsina din sucul pancreatic.
 
 ## Deglutiția
 ? S 2 p76 O
@@ -157,11 +153,10 @@ Ce face corpul Sofiei cu respirația cât timp înghite?
 - traheea se închide definitiv
 = În timpul deglutiției centrul deglutiției inhibă centrul respirator din bulb, ca alimentele să nu ajungă în trahee.
 
-? M 3 p76 G
+? K 3 p76 G
 @ Domnul Paul, 63 de ani, grădinar
 » „Am mâncat întins pe canapea și mâncarea tot a coborât. Cum?”
 Muffy explică: „Esofagul împinge mâncarea prin peristaltism. Peristaltismul primar e pornit de înghițire și e coordonat vagal. Dacă rămâne mâncare în esofag, apare peristaltismul secundar, coordonat de sistemul nervos enteric. Unda de relaxare vine după contracție.” Ce afirmații CORECTE îi explică domnului Paul de ce mâncarea a coborât?
-+ peristaltismul primar e declanșat de înghițire
 + peristaltismul primar e coordonat vagal
 + alimentele rămase în esofag declanșează peristaltismul secundar, coordonat de sistemul nervos enteric
 - unda de relaxare vine după contracție
@@ -181,7 +176,7 @@ Ce structură ar trebui, în mod normal, să împiedice urcarea conținutului di
 = Capătul inferior al esofagului are musculatura circulară îngroșată pe 2–5 cm, cu contracție tonică. Ea previne refluxul conținutului gastric în esofag.
 
 ## Digestia gastrică
-? M 2 p77 I
+? K 2 p77 I
 @ Mama
 » „După masa de Crăciun simt stomacul plin ca o minge.”
 !- intrebare | Mama spune că a mâncat sarmale, friptură și cozonac.
@@ -191,7 +186,6 @@ Ce face acum stomacul Mamei cu masa de Crăciun?
 + stochează alimentele, relaxându-se receptiv
 + le amestecă cu secrețiile gastrice
 + le evacuează treptat în duoden, ca chim gastric
-- absoarbe majoritatea grăsimilor
 - digeră celuloza din salate
 = Stomacul stochează alimentele, le amestecă prin peristaltism și retropulsie și le trimite treptat în duoden. Grăsimile se absorb în intestin, iar celuloza nu se digeră.
 
@@ -207,7 +201,7 @@ Ce mișcare a stomacului simte Radu?
 - contracțiile segmentare ale intestinului subțire
 = Când conținutul gastric e împins spre pilorul închis, se întoarce: aceasta e retropulsia, care amestecă bine alimentele cu sucul gastric.
 
-? M 2 p77 D
+? K 2 p77 D
 @ Bunicul Petre, 75 de ani
 » „Doctorul mi-a luat o probă mică din fundul stomacului. Ce celule are acolo?”
 & rezultatul biopsiei | Prelevat: fundul gastric. Se observă glande oxintice normale.
@@ -215,18 +209,16 @@ Ce pot secreta celulele din proba bunicului Petre?
 + HCl
 + factor intrinsec
 + pepsinogen
-- gastrină, ca celulele G
-- bilă
++ mucus
 = Glandele oxintice din fundul și corpul gastric secretă HCl, factor intrinsec, pepsinogen și mucus. Gastrina vine din celulele G ale glandelor pilorice, iar bila din ficat.
 
-? M 3 p77 R
+? K 3 p77 R
 @ Monica
 » „Am citit că acidul din stomac e doar rău. Aș vrea să nu mai am deloc.”
 ! intrebare | Îi explici ce rol are HCl înainte să tragă concluzii.
 Ce ar pierde Monica dacă stomacul ei n-ar mai face deloc HCl?
 + activarea pepsinogenului și pH-ul potrivit pentru pepsină
 + reducerea Fe3+ la Fe2+, mai ușor de absorbit
-+ oprirea înmulțirii unor bacterii patogene în stomac
 - emulsionarea grăsimilor
 - digestia amidonului
 = HCl activează pepsinogenul, ajută absorbția fierului și oprește bacteriile. Grăsimile sunt emulsionate de sărurile biliare, iar amidonul e digerat de amilaze.
@@ -279,11 +271,10 @@ De ce a ajuns alcoolul atât de repede în sângele domnului Paul?
 - factorul intrinsec transportă alcoolul
 = Stomacul absoarbe puține substanțe: etanolul, apa, cele foarte liposolubile și foarte puțin Na, K, glucoză și aminoacizi. Pe stomacul gol alcoolul ajunge repede în sânge.
 
-? M 2 p77 G
+? K 2 p77 G
 @ Fratele
 » „Când miros sarmalele, simt cum «arde» stomacul de foame.”
 Muffy explică: „Secreția de HCl e stimulată de acetilcolină, eliberată de nervi, și de gastrină. Somatostatina ar frâna-o. Gastrina scade forța contracțiilor stomacului.” Ce afirmații CORECTE explică ce simte Fratele?
-+ acetilcolina stimulează secreția de HCl
 + gastrina stimulează secreția de HCl
 + somatostatina inhibă secreția de HCl
 - gastrina scade forța contracțiilor peristaltice gastrice
@@ -303,14 +294,13 @@ Cam cât îi trebuie prânzului lui Mihai să ajungă de la pilor la valva ileoc
 - 8–12 minute
 = Undele peristaltice mută chimul cu 0,5–2 cm/s, deci de la pilor la valva ileocecală trec 3–5 ore.
 
-? M 2 p78 D
+? K 2 p78 D
 @ Domnul Paul, 63 de ani, grădinar
 » „Mi-au înregistrat mișcările intestinului. Ce înseamnă rezultatul?”
 & înregistrarea de motilitate | Contracții care fragmentează chimul de 8–12 ori pe minut; unde care avansează spre colon cu 0,5–2 cm/s, mai repede în porțiunea de început.
 Ce arată înregistrarea despre intestinul subțire al domnului Paul?
 + contracțiile segmentare amestecă chimul de 8–12 ori pe minut
 + undele peristaltice împing chimul spre colon
-+ peristaltismul e mai rapid în intestinul proximal decât în cel terminal
 - undele peristaltice merg cu 30 m/s
 - contracțiile de amestec împing chimul înapoi în stomac
 = Rezultatul e normal: contracțiile segmentare amestecă chimul cu secrețiile, iar undele peristaltice îl împing încet spre colon.
@@ -340,13 +330,12 @@ Etape: 1 – tripsina transformă chimotripsinogenul în chimotripsină; 2 – p
 - 3 – 1 – 2
 = Proteazele pleacă din pancreas inactive, împreună cu inhibitorul tripsinei. Abia în intestin enterokinaza activează tripsinogenul, iar tripsina activează chimotripsinogenul.
 
-? M 3 p78 G
+? K 3 p78 G
 @ Mihai, 30 de ani, maratonist
 » „Am mâncat cartofi și salată de varză. Ce face pancreasul cu ele?”
 Muffy spune: „Amilaza pancreatică, secretată activă, digeră amidonul din cartofi. Ea digeră și celuloza din varză. Lipazele pancreatice sunt și ele secretate active.” Ce afirmații sunt CORECTE pentru masa lui Mihai?
 + amilaza pancreatică se secretă activă
 + amidonul din cartofi e hidrolizat de amilaza pancreatică până la dizaharide
-+ lipazele pancreatice se secretă active
 + celuloza din varză rămâne nedigerată
 - amilaza pancreatică digeră celuloza din varză
 = Amilaza pancreatică hidrolizează amidonul și glicogenul până la dizaharide, dar nu celuloza: pentru celuloză nu avem enzime.
@@ -386,25 +375,23 @@ Etape: 1 – vezica biliară se contractă și sfincterul Oddi se relaxează; 2 
 - 2 – 3 – 4 – 1
 = Grăsimile din duoden stimulează eliberarea colecistokininei, care contractă vezica biliară și relaxează sfincterul Oddi, iar bila curge în duoden.
 
-? M 3 p78 D
+? K 3 p78 D
 @ Doamna Elena, 68 de ani, pensionară
 » „Pe analiza bilei scrie «enzime digestive: absente». E o greșeală a laboratorului?”
 & buletinul analizei | Acizi și săruri biliare, bilirubină și biliverdină, lecitină, colesterol, electroliți. Enzime digestive: absente.
 Ce afirmații despre buletinul doamnei Elena sunt corecte?
 + nu e o greșeală: bila nu conține enzime digestive
 + acizii biliari sunt sintetizați în hepatocite din colesterol
-+ bilirubina și biliverdina provin din hemoglobină și dau culoarea galbenă a bilei
 - bila ar trebui să conțină amilază și lipază biliară
 - pigmenții biliari provin din colesterol
 = Buletinul e normal: bila nu are enzime, dar sărurile ei ajută lipaza pancreatică. Pigmenții vin din hemoglobină, acizii biliari din colesterol.
 
-? M 3 p78 G
+? K 3 p78 G
 @ Doamna Elena, 68 de ani, pensionară
 » „Medicul mi-a spus că un calcul îmi poate bloca drumul bilei. Ce s-ar întâmpla cu grăsimile din mâncare?”
 Muffy spune: „Fără săruri biliare grăsimile nu mai sunt emulsionate. S-ar pierde prin fecale 40% din lipidele mâncate. Sărurile biliare se reabsorb activ în duoden.” Ce afirmații sunt CORECTE pentru situația doamnei Elena?
 + grăsimile n-ar mai fi emulsionate bine de sărurile biliare
 + s-ar pierde prin fecale în jur de 40% din lipidele ingerate
-+ absorbția acizilor grași, monogliceridelor și colesterolului ar fi afectată
 - sărurile biliare se reabsorb activ în duoden
 - grăsimile s-ar absorbi mai bine
 = Sărurile biliare emulsionează lipidele și ajută la absorbția lor; fără ele se pierd 40% din lipide. În mod normal ele se reabsorb activ în ileon, nu în duoden, și se întorc la ficat prin vena portă.
@@ -458,11 +445,10 @@ Ce molecule ajung să fie absorbite din zahărul din tortul Sofiei?
 - acizi grași și glicerol
 = Zaharaza descompune zaharoza în glucoză și fructoză. Lactoza ar da glucoză și galactoză, iar maltoza doar glucoză.
 
-? M 3 p80 G
+? K 3 p80 G
 @ Fratele
 » „Am mâncat un sandviș cu pâine, șuncă și unt. Unde începe digestia fiecăruia?”
 Muffy spune: „Amidonul din pâine începe să fie digerat în gură. Proteinele din șuncă încep în stomac, cu pepsina. Grăsimile din unt sunt digerate în intestin de tripsină.” Ce afirmații sunt CORECTE pentru sandvișul Fratelui?
-+ amidonul din pâine începe să fie digerat în gură, de amilaza salivară
 + proteinele din șuncă încep să fie digerate în stomac de pepsină, care digeră 20–30% din ele
 + lipaza gastrică poate hidroliza grăsimile deja emulsionate
 - tripsina digeră grăsimile din unt
@@ -470,7 +456,7 @@ Muffy spune: „Amidonul din pâine începe să fie digerat în gură. Proteinel
 = Tripsina e o enzimă pentru proteine; grăsimile din unt sunt digerate de lipaze, după emulsionarea cu săruri biliare. Bila nu are enzime.
 
 ## Absorbția intestinală
-? M 2 p80 Q
+? K 2 p80 Q
 @ Fratele
 » „De ce se absoarbe totul în intestinul subțire și nu în stomac?”
 Ce face intestinul subțire al Fratelui potrivit pentru absorbție?
@@ -478,7 +464,6 @@ Ce face intestinul subțire al Fratelui potrivit pentru absorbție?
 + peretele foarte subțire pe care îl străbat moleculele
 + rețeaua bogată de vase a vilozităților
 + mișcările contractile ale vilozităților
-- lipsa vaselor de sânge
 = Intestinul subțire e construit pentru absorbție: suprafață mare, perete subțire, vilozități bogat vascularizate care se și contractă.
 
 ? S 2 p80 I
@@ -519,7 +504,7 @@ Ce cantitate de proteine pe zi corespunde lui Mihai?
 - 0,5–0,7 g
 = 60 × 0,5 = 30 g și 60 × 0,7 = 42 g. Proteinele se absorb ca aminoacizi, di- și tripeptide, prin transport activ Na-dependent.
 
-? M 3 p81 D
+? K 3 p81 D
 @ Andrei, 24 de ani, vânzător de fructe
 » „Am mâncat cartofi prăjiți. Am o schemă cu drumul grăsimilor, dar nu o înțeleg.”
 & schema | Emulsionare cu săruri biliare → hidroliza trigliceridelor → micelii mixte → absorbție → chilomicroni în enterocit → chiliferul central.
@@ -528,7 +513,6 @@ Ce afirmații descriu corect drumul grăsimilor din cartofii lui Andrei?
 + în enterocit se formează chilomicroni, care trec în chiliferul central
 + grăsimile pleacă pe cale limfatică, nu direct prin vena portă
 - grăsimile se absorb prin transport activ Na-dependent
-- grăsimile nu au nevoie de emulsionare
 = Lipidele se absorb pasiv, ajutate de sărurile biliare, și pleacă prin limfă. Aminoacizii și monozaharidele merg prin vena portă la ficat.
 
 ? S 3 p81 O
@@ -542,7 +526,7 @@ Etape: 1 – acizii grași și monogliceridele intră în micelii mixte; 2 – s
 - 1 – 2 – 4 – 3
 = Grăsimea e emulsionată, apoi hidrolizată de lipază; produșii intră în micelii, se absorb, iar enterocitul formează chilomicroni care pleacă prin limfă.
 
-? M 2 p81 G
+? K 2 p81 G
 @ Bunicul Petre, 75 de ani
 » „Medicul mi-a zis că am nevoie de vitamina D ca să-mi rețin calciul. Ce legătură are?”
 Muffy spune: „Calciul se absoarbe cu un transportor activat de vitamina D. Vitaminele A, D, K, E se absorb împreună cu grăsimile. Fierul se absoarbe mai ușor ca Fe3+. Vitamina C scade absorbția fierului.” Ce afirmații sunt CORECTE pentru bunicul Petre?
@@ -550,7 +534,6 @@ Muffy spune: „Calciul se absoarbe cu un transportor activat de vitamina D. Vit
 + vitamina D, fiind liposolubilă, se absoarbe împreună cu lipidele, în micelii
 - fierul se absoarbe mai ușor sub formă de Fe3+
 - vitamina C scade absorbția fierului
-- vitaminele liposolubile se absorb în colon
 = Fe2+ se absoarbe mai ușor decât Fe3+, iar vitamina C stimulează absorbția fierului. Vitaminele liposolubile se absorb în intestinul subțire, cu micelii.
 
 ? S 2 p81 Q
@@ -635,112 +618,111 @@ Ce vede Ana pe colon?
 = Haustrațiile sunt mișcări de amestec ale colonului: zonele nestimulate ale peretelui ies în afară ca niște saci (haustre).
 
 ## Noțiuni de igienă și patologie
-? M 2 p82 R
+? K 2 p75 R
 @ Sofia, 8 ani
-» „Mă doare o măsea. Mănânc bomboane toată ziua, dar puține.”
+» „Mă doare o măsea și nu mai mestec bine pe partea aia.”
 ! lupa | Pe un molar se vede o eroziune a smalțului.
-Ce i-a stricat dintele Sofiei?
-+ placa bacteriană formată pe dinți
-+ obiceiul de a mânca des cantități mici de dulce
-+ acizii produși de bacterii, care dizolvă smalțul
-- faptul că mănâncă dulce doar la masă
-- apa cu puțin fluor pe care o bea
-= Bacteriile din placă se hrănesc cu carbohidrați și fac acizi care dizolvă smalțul. Contează frecvența, nu cantitatea. Fluorul face smalțul mai rezistent.
+Ce rol are saliva Sofiei în gură?
++ protejează mucoasa bucală, răcind alimentele fierbinți și diluând HCl sau bila regurgitate
++ începe digestia amidonului preparat
++ lubrifiază alimentele și ușurează deglutiția
+- digeră proteinele, cu ajutorul lizozimului
+= Saliva protejează mucoasa, începe digestia amidonului prin amilază, înlesnește masticația și deglutiția și ajută vorbirea. Lizozimul are rol bactericid, nu digeră proteinele.
 
-? S 2 p82 I
+? S 2 p76 I
 @ Luca, 12 ani, jucător de fotbal
 » „Mă doare gâtul tare când înghit. Am băut apă cu gheață după meci.”
 !- termometru | 37,8 °C: febra arată o inflamație, dar nu și unde.
-!+ lupa | Mucoasa faringelui este roșie și inflamată.
+!+ lupa | Mucoasa faringelui este roșie; fiecare înghițitură îl doare.
 !- stetoscop | Plămânii se aud curați.
-Ce are Luca?
-+ faringită, inflamația acută a mucoasei faringiene
-- stomatită
-- enterocolită
-- pancreatită
-- ocluzie intestinală
-= Faringita e inflamația acută a mucoasei faringiene, de obicei virală, cu dureri mai ales la înghițit. Lichidele foarte reci o pot favoriza.
+Ce se întâmplă în timpul faringian al deglutiției, care îl doare pe Luca?
++ contracții faringiene automate, inițiate din trunchiul cerebral, împing bolul spre esofag și împiedică pătrunderea lui în trahee
+- bolul este împins voluntar de limbă spre faringe
+- peristaltismul primar coboară bolul prin esofag
+- stomacul se relaxează receptiv
+- respirația continuă normal în tot acest timp
+= Bolul stimulează ariile receptoare de la intrarea în faringe, iar trunchiul cerebral declanșează contracții automate: alimentele merg spre esofag, nu în trahee. Procesul durează 1–2 secunde, iar centrul deglutiției oprește respirația.
 
 ? S 2 p82 D
 @ Monica
 » „Am avut febră și diaree după o salată de la un fast-food. Am fișa de la medic.”
-& fișa medicului | „Inflamație a mucoasei intestinului subțire și gros, de cauză infecțioasă, bacteriană.”
-Ce afecțiune a avut Monica?
-+ enterocolită
-- ciroză hepatică
-- litiază biliară
-- stomatită
-- constipație habituală
-= Enterocolitele sunt inflamații ale intestinului subțire și gros, de obicei bacteriene. Le previn igiena riguroasă și apa și alimentele de calitate.
+& fișa medicului | „Inflamație intestinală infecțioasă; pierderi mari de apă și electroliți prin scaun.”
+Ce rol al intestinului gros nu mai funcționează bine la Monica?
++ absorbția apei, a sodiului și a clorului rămase din chim
+- digestia proteinelor cu pepsină
+- secreția de bilă
+- absorbția majorității grăsimilor
+- digestia celulozei cu enzime proprii
+= Intestinul gros absoarbe sodiul și clorul rămase și, odată cu ele, apa, și secretă potasiu, sub controlul aldosteronului. Când e inflamat, apa nu mai e absorbită și apare diareea. Celuloza nu este digerată, pentru că nu avem enzime pentru ea.
 
-? S 2 p82 R
+? S 2 p78 R
 @ Mama
 » „Mi-am făcut o ecografie de control și doctorul a văzut ceva «ca niște pietricele» în vezica biliară.”
-! analize | Ecografia arată calculi în vezica biliară.
-Ce i-a găsit medicul Mamei?
-+ litiază biliară
-- ciroză hepatică
-- pancreatită
-- ocluzie intestinală
-- faringită
-= Litiaza biliară e mai frecventă la femei, la cei obezi și la cei cu diete dezechilibrate. Poate fi fără simptome sau devine urgență dacă un calcul blochează căile biliare.
+! analize | Ecografia arată calculi în vezica biliară; ficatul este normal.
+Ce rol are în mod normal vezica biliară a Mamei?
++ depozitează bila produsă de ficat și o golește în duoden când musculatura ei se contractă și sfincterul Oddi se relaxează
+- produce bila
+- secretă enzime care digeră grăsimile
+- absoarbe grăsimile
+- secretă colecistokinină
+= Bila e produsă de ficat, iar vezica biliară doar o depozitează. La masă, stimularea vagală și colecistokinina eliberată de mucoasa duodenală contractă vezica și relaxează sfincterul Oddi, iar bila ajunge în duoden.
 
-? S 3 p82 Q
+? S 3 p78 Q
 @ Domnul Paul, 63 de ani, grădinar
-» „Un prieten bea mult de ani de zile și acum are pancreatită. Are legătură?”
-Ce îi spui domnului Paul despre prietenul lui?
-+ da, pancreatita apare la persoanele cu alcoolism cronic sau litiază biliară, dar și în multe alte situații
-- nu, pancreatita apare doar la copii, după răceală
-- nu, pancreatita apare doar după lapte
-- pancreatita apare doar la cei cu carii
-- pancreatita apare doar după efort intens
-= Pancreatita, inflamația pancreasului, apare la cei cu alcoolism cronic sau litiază biliară, dar și în alte situații.
+» „Un prieten bea mult de ani de zile și acum are pancreasul inflamat. Ce face pancreasul?”
+Ce îi spui corect domnului Paul despre enzimele pancreasului?
++ tripsina și chimotripsina sunt secretate inactive; tripsinogenul este activat de enterokinază
+- toate enzimele pancreatice sunt secretate active, inclusiv tripsina
+- pancreasul secretă pepsină
+- amilaza pancreatică digeră și celuloza
+- enterokinaza este secretată de pancreas
+= Proteazele pancreatice se secretă inactive (tripsinogen, chimotripsinogen). Tripsinogenul e activat în intestin de enterokinază sau de tripsina deja formată. Amilaza și lipazele se secretă active, iar celuloza nu e digerată.
 
-? S 2 p82 G
+? S 2 p79 G
 @ Domnul Ion, 72 de ani, fost miner
-» „Pe fișa mea scrie «ciroză hepatică». Ce înseamnă?”
-Muffy spune: „Ciroza este inflamația acută a mucoasei faringiene.” Ce îi spui CORECT domnului Ion?
-+ ficatul și-a dezorganizat structura: apar noduli de regenerare înconjurați de țesut fibros
-- are calculi în vezica biliară
-- i s-a oprit pasajul intestinal
-- are pancreasul inflamat
-- are mucoasa bucală inflamată
-= Ciroza dezorganizează difuz structura ficatului, cu noduli înconjurați de țesut fibros; are cauze infecțioase, toxice, imune, biliare sau vasculare. Muffy a descris, de fapt, faringita.
+» „Pe fișa mea scrie că ficatul meu e bolnav. Ce face ficatul pentru digestie?”
+Muffy spune: „Ficatul produce sucul pancreatic.” Ce îi spui CORECT domnului Ion?
++ hepatocitele produc bila; acizii biliari sunt sintetizați din colesterol
+- ficatul produce sucul pancreatic
+- ficatul depozitează bila între mese
+- ficatul secretă amilază
+- bila conține lipază
+= Ficatul produce bila: hepatocitele sintetizează acizii biliari din colesterol. Bila nu are enzime, dar sărurile biliare emulsionează grăsimile. Vezica biliară o depozitează, iar sucul pancreatic vine din pancreas.
 
-? S 2 p83 I
+? S 2 p82 I
 @ Doamna Elena, 68 de ani, pensionară
 » „Merg greu la toaletă de câteva luni.”
 !- lupa | Abdomenul doamnei Elena e moale și nu doare la apăsare.
-!+ intrebare | Afli că mănâncă aproape numai pâine albă și carne, foarte puține legume.
+!+ intrebare | Afli că de obicei amână mersul la toaletă, deși simte nevoia.
 !- analize | Analizele de sânge sunt normale.
-Ce schimbare din alimentația doamnei Elena ar ajuta, după manual?
-+ mai multe fibre vegetale
-- doar proteine
-- mai puțină apă
-- doar pâine albă
-- nicio schimbare, doar operație
-= Constipația habituală se corectează schimbând alimentația, cu mai multe fibre vegetale.
+Ce inițiază, în mod normal, dorința de defecație a doamnei Elena?
++ mișcările în masă, care propulsează fecalele în rect
+- relaxarea sfincterului anal extern
+- contracția stomacului
+- secreția de bilă
+- absorbția potasiului în colon
+= Unele mișcări în masă împing fecalele în rect și inițiază dorința de defecație. Apoi se contractă colonul distal și rectul, iar sfincterele anale se relaxează; cel extern, striat, este sub control voluntar.
 
-? S 2 p82 R
+? S 2 p75 R
 @ Tudor, 16 ani, elev
 » „Am răni albe în toată gura și mă ustură când mănânc.”
 ! lupa | Toată mucoasa orală este inflamată.
-Ce are Tudor?
-+ stomatită
-- faringită
-- enterocolită
-- carie dentară
-- ciroză
-= Stomatita e inflamația întregii mucoase orale: poate fi herpetică, candidozică sau dată de hipovitaminoze, tutun, alcool ori alergii.
+Ce substanță din saliva lui Tudor are rol bactericid?
++ lizozimul
+- mucina
+- amilaza salivară
+- pepsina
+- HCl
+= Saliva conține amilază, mucină și lizozim. Lizozimul distruge unele bacterii, mucina lubrifiază, iar amilaza începe digestia amidonului. Pepsina și HCl aparțin sucului gastric.
 
-? S 3 p83 L
+? S 3 p80 L
 @ Ana, 27 de ani, laborantă
-» „Am încălzit carne uscată în eprubetă. Hârtia roșie de turnesol de la gură s-a albăstrit.”
-! laborator | Se degajă un gaz care albăstrește hârtia roșie de turnesol; hârtia cu acetat de plumb se înnegrește.
-Ce a aflat Ana despre carne din albăstrirea hârtiei?
-+ carnea conține substanțe azotate (proteine), care eliberează NH3
-- carnea conține amidon
-- carnea conține doar lipide
-- carnea conține vitamina C
-- carnea conține doar apă
-= Prin încălzirea cărnii se degajă amoniac, care albăstrește turnesolul roșu, deci carnea are substanțe cu azot. Înnegrirea acetatului de plumb arată sulful.
+» „Am analizat o bucată de carne. Ce se întâmplă cu proteinele ei în tubul digestiv?”
+! laborator | Carnea conține mult azot, deci multe proteine.
+Unde începe și unde se termină digestia proteinelor din carne?
++ începe în stomac, cu pepsina, și continuă în intestin, cu enzimele pancreatice și intestinale
+- începe în gură, cu amilaza salivară
+- se face doar în stomac
+- începe în intestinul gros
+- se face cu ajutorul bilei, care are enzime
+= Pepsina din stomac digeră 20–30% din proteine. Digestia continuă în intestinul subțire, cu tripsina și chimotripsina pancreatice și cu peptidazele intestinale. Bila nu are enzime.

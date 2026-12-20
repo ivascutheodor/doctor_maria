@@ -9,7 +9,8 @@ Fiecare problemă este un CAZ de pacient. Format sursă (un fișier .txt per cap
     @prefix bio01
 
     ## Numele subtemei                 (setează subtema curentă)
-    ? S 2 p6 R                         (tip S/M/C = simplu/multiplu/calcul, dificultate 1-3, pagina, format - vezi FORMATE)
+    ? S 2 p6 R                         (tip S/K/C = complement simplu / complement grupat / calcul,
+                                        dificultate 1-3, pagina, format - vezi FORMATE)
     @ Mama                             (pacientul: cine vine la clinică)
     » Ce spune pacientul, cu vorbele lui (plângerea)
     ! stetoscop | ce descoperă Maria   (indiciu de examinare; maximum 2)
@@ -18,12 +19,18 @@ Fiecare problemă este un CAZ de pacient. Format sursă (un fișier .txt per cap
     & fișă de analize | textul documentului   (doar la formatul D: ce aduce pacientul)
     Enunțul întrebării (poate avea mai multe rânduri)
     + variantă corectă
-    - variantă greșită                 (exact 5 variante în total)
+    - variantă greșită                 (S/C: exact 5 variante, una corectă;
+                                        K: exact 4 afirmații, oricâte corecte după cheia UMF)
     = explicația lui Muffy
 
-Ordinea variantelor din sursă nu contează: scriptul le așază în A–E astfel încât
-literele corecte să fie distribuite uniform în fiecare capitol (determinist, seed fix).
-De aceea explicațiile nu pomenesc niciodată litere.
+Tipurile urmează proba UMF „Carol Davila” (2026): fiecare întrebare are UN SINGUR
+răspuns corect, A–E. La complement simplu se alege o variantă din cinci. La complement
+grupat se judecă patru afirmații numerotate 1–4, iar răspunsul e codul din CHEIE_GRUPAT
+(A = 1,2,3; B = 1,3; C = 2,4; D = doar 4; E = toate patru corecte sau toate false).
+
+Ordinea variantelor din sursă nu contează: scriptul le așază în A–E (la grupat: afirmațiile
+în 1–4) astfel încât literele corecte să fie distribuite uniform în fiecare capitol
+(determinist, seed fix). De aceea explicațiile nu pomenesc niciodată litere sau numere de afirmații.
 """
 import collections, itertools, json, os, random, sys
 
@@ -35,7 +42,17 @@ except Exception:
 AICI = os.path.dirname(os.path.abspath(__file__))
 SURSE = os.path.join(AICI, "surse")
 LITERE = "ABCDE"
-TIPURI = {"S": "simplu", "M": "multiplu", "C": "calcul"}
+TIPURI = {"S": "simplu", "K": "grupat", "C": "calcul"}
+# Cheia oficială a întrebărilor cu complement grupat (caietele UMF „Carol Davila”).
+CHEIE_GRUPAT = {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false",
+}
+TIPAR_GRUPAT = {"A": (1, 1, 1, 0), "B": (1, 0, 1, 0), "C": (0, 1, 0, 1), "D": (0, 0, 0, 1),
+                "E": None}  # E: (1,1,1,1) sau (0,0,0,0)
 UNELTE = {"stetoscop", "termometru", "intrebare", "lupa", "analize", "microscop", "laborator"}
 # cod -> (nume format, număr minim și maxim de indicii)
 FORMATE = {
@@ -129,13 +146,15 @@ def aseaza(meta, probleme):
     rezultat = []
     for i, p in enumerate(probleme, 1):
         loc = f'{meta.get("chapter")} (rândul {p["linie"]})'
-        if len(p["opt"]) != 5:
-            sys.exit(f"{loc}: are {len(p['opt'])} variante, trebuie 5")
         nc = sum(c for c, _ in p["opt"])
-        if p["tip"] in ("simplu", "calcul") and nc != 1:
-            sys.exit(f"{loc}: tip {p['tip']} cu {nc} corecte")
-        if p["tip"] == "multiplu" and not 1 <= nc <= 4:
-            sys.exit(f"{loc}: multiplu cu {nc} corecte")
+        if p["tip"] == "grupat":
+            if len(p["opt"]) != 4:
+                sys.exit(f"{loc}: complementul grupat are {len(p['opt'])} afirmații, trebuie 4")
+        else:
+            if len(p["opt"]) != 5:
+                sys.exit(f"{loc}: are {len(p['opt'])} variante, trebuie 5")
+            if nc != 1:
+                sys.exit(f"{loc}: tip {p['tip']} cu {nc} corecte, trebuie exact 1")
         if not p["explicatie"] or not p["pacient"] or not p["plangere"] or not p["enunt"]:
             sys.exit(f"{loc}: lipsește pacientul, plângerea, enunțul sau explicația")
         fnume, imin, imax = FORMATE[p["format"]]
@@ -148,6 +167,33 @@ def aseaza(meta, probleme):
             sys.exit(f"{loc}: investigații permise doar la formatul alege_investigatia")
         if (p["format"] == "D") != (p["document"] is not None):
             sys.exit(f"{loc}: documentul apare doar (și obligatoriu) la dosarul_pacientului")
+        if p["tip"] == "grupat":
+            adev = [o for o in p["opt"] if o[0]]
+            fals = [o for o in p["opt"] if not o[0]]
+            if nc == 3:
+                pos = {"A": adev + fals}
+            elif nc == 1:
+                pos = {"D": fals + adev}
+            elif nc in (0, 4):
+                pos = {"E": list(p["opt"])}
+            else:  # 2 corecte: 1 și 3 (B) sau 2 și 4 (C), după cum echilibrează capitolul
+                pos = {"B": [adev[0], fals[0], adev[1], fals[1]],
+                       "C": [fals[0], adev[0], fals[1], adev[1]]}
+                if rnd.random() < 0.5:
+                    pos = dict(reversed(list(pos.items())))
+            litera = min(pos, key=lambda L: numar[L])
+            numar[litera] += 1
+            afirm = pos[litera]
+            rezultat.append({
+                "id": f'{meta["prefix"]}-{i:03d}', "subtema": p["subtema"], "tip": p["tip"],
+                "dificultate": p["dificultate"], "format": fnume, "pacient": p["pacient"],
+                "plangere": p["plangere"], "indicii": p["indicii"],
+                "investigatii": p["investigatii"] or None, "document": p["document"], "enunt": p["enunt"],
+                "afirmatii": {str(k + 1): afirm[k][1] for k in range(4)},
+                "afirmatii_corecte": [k + 1 for k in range(4) if afirm[k][0]],
+                "variante": dict(CHEIE_GRUPAT), "corecte": [litera],
+                "explicatie_muffy": p["explicatie"], "pagina": p["pagina"]})
+            continue
         rnd.shuffle(perms)
         best, scor_best = None, None
         for perm in perms:  # perm[k] = indexul variantei din sursă pus pe litera k

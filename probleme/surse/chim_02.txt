@@ -75,7 +75,7 @@ Ce denumire IUPAC scrie Ana pe flacon?
 = Catena de bază trebuie să conțină dubla legătură, chiar dacă există o catenă mai lungă fără ea. Numerotăm de la CH2= (C1), iar radicalii se scriu alfabetic: etil la C2 și metil la C3.
 
 ## Structura alchenelor
-? M 2 p37 G
+? K 2 p37 G
 @ Cristina, 45 de ani, profesoară de chimie
 » „Am o fișă cu structura etenei pentru elevi.”
 Muffy spune: „Legătura dublă are o legătură σ și una π. Atomul de carbon din dubla legătură formează trei legături σ coplanare, la 120°. Lungimea legăturii duble C=C este 1,54 Å. Rotația în jurul dublei legături este liberă.” Ce poate păstra Cristina CORECT pe fișă?
@@ -83,7 +83,6 @@ Muffy spune: „Legătura dublă are o legătură σ și una π. Atomul de carbo
 + carbonul din dubla legătură formează trei legături σ coplanare, la 120°
 - lungimea legăturii duble C=C este 1,54 Å
 - rotația în jurul dublei legături este liberă
-- legătura π este mai puternică decât legătura σ
 = Legătura dublă C=C are 1,33 Å (1,54 Å este legătura simplă). Legătura π împiedică rotația liberă și e mai slabă decât σ, de aceea alchenele sunt reactive.
 
 ? S 2 p37 Q
@@ -122,7 +121,7 @@ Ce îi explici Corinei: când are o alchenă izomeri geometrici?
 - orice alchenă are izomeri geometrici
 = La 1-butenă, C1 are doi atomi de H identici, deci nu are izomeri geometrici. La 2-butenă, fiecare carbon al dublei legături are un H și un CH3, deci apar cis și trans.
 
-? M 3 p38 D
+? K 3 p38 D
 @ Radu, 42 de ani, chimist la rafinărie
 » „Am o listă de alchene și vreau să știu care au izomeri cis-trans.”
 & lista lui Radu | 2-butenă; 1-butenă; 3-hexenă; 2-pentenă; 2-metilpropenă.
@@ -130,7 +129,6 @@ Care alchene din lista lui Radu au izomeri cis-trans?
 + 2-butena
 + 3-hexena
 + 2-pentena
-- 1-butena
 - 2-metilpropena
 = 2-Butena, 3-hexena și 2-pentena au la fiecare carbon al dublei legături doi substituenți diferiți. 1-Butena are =CH2 la capăt, iar 2-metilpropena are două grupe CH3 pe același carbon.
 
@@ -182,7 +180,7 @@ Ce stare de agregare are etena lui Andrei și ce alte alchene sunt gaze?
 - nicio alchenă
 = Alchenele C2–C4 sunt gaze, cele până la C18 lichide, iar cele superioare solide. Etena e gaz, deci se folosește în camere închise de coacere.
 
-? M 2 p39 G
+? K 2 p39 G
 @ Monica
 » „Am vărsat o alchenă lichidă în chiuveta cu apă de la laborator. Se dizolvă?”
 Muffy îi spune: „Alchenele sunt insolubile în apă. Ele se dizolvă în solvenți organici, ca cloroformul, benzenul sau alcanii. Au puncte de fierbere puțin mai mari decât alcanii cu același număr de atomi de C. Au densități mai mici decât alcanii corespunzători.” Ce îi spui CORECT Monicăi?
@@ -190,7 +188,6 @@ Muffy îi spune: „Alchenele sunt insolubile în apă. Ele se dizolvă în solv
 + alchenele se dizolvă în solvenți organici
 - au puncte de fierbere puțin mai mari decât alcanii corespunzători
 - au densități mai mici decât alcanii corespunzători
-- propena este solubilă în apă
 = Punctele de fierbere ale alchenelor sunt puțin mai coborâte decât ale alcanilor, iar densitățile sunt mai mari decât ale alcanilor corespunzători.
 
 ## Reacții de adiție
@@ -397,23 +394,21 @@ Ce grad de polimerizare are PVC-ul din țevile lui Andrei?
 - 62 500
 = M(CH2=CHCl) = 24 + 3 + 35,5 = 62,5 g/mol. Gradul de polimerizare: 62 500 / 62,5 = 1 000.
 
-? M 2 p51 D
+? K 2 p51 D
 @ Doamna Rodica, 50 de ani, bucătăreasă
 » „Am o fișă cu polimerii din bucătăria mea.”
 & fișa | Tigaie cu strat antiaderent; cutie din polistiren expandat; țeavă de scurgere; folie alimentară.
 Ce scrie corect doamna Rodica pe fișa ei?
 + stratul antiaderent al tigăii – politetrafluoroetena (teflon)
 + ambalajul ușor, izolator – polistiren expandat
-+ țevile și tuburile – policlorură de vinil (PVC)
 - teflonul este inflamabil
 - polistirenul se obține din propenă
 = Teflonul e inert chimic, chiar la cald, și nu e inflamabil. Polistirenul se obține din stiren (CH2=CH–C6H5), iar din propenă se obține polipropena.
 
-? M 2 p51 G
+? K 2 p51 G
 @ Monica
 » „Vreau să topesc o cutie de plastic ca să-i dau altă formă. Merge cu orice plastic?”
 Muffy îi spune: „Plastomerii suferă deformații permanente. Elastomerii se deformează doar temporar. Termoplastele se înmoaie la încălzire și se întăresc la răcire. Termorigidele se topesc ușor la încălzire.” Ce îi spui CORECT Monicăi?
-+ plastomerii pot suferi deformații permanente
 + elastomerii pot fi deformați doar temporar
 + termoplastele se înmoaie la încălzire și se întăresc la răcire
 - termorigidele se topesc ușor la încălzire
@@ -518,7 +513,7 @@ Ce numere de oxidare scrie Cristina pe tablă, de la CH2= spre CH3?
 - +2, +1, +3
 = CH2= are două legături C–H: –2. =CH– are una: –1. –CH3 are trei: –3.
 
-? M 3 p47 D
+? K 3 p47 D
 @ Radu, 42 de ani, chimist
 » „Am o fișă cu produșii oxidării energice a alchenelor (K2Cr2O7 / H2SO4).”
 & fișa lui Radu | „Carbon =CH2 → CO2 + H2O. Carbon =CH–R → R–COOH. Carbon =C(R)–R' → cetonă R–CO–R'.”
@@ -526,7 +521,6 @@ Ce poate prezice Radu corect, folosind fișa?
 + 2-butena formează numai acid acetic
 + 2-metilpropena formează acetonă, CO2 și apă
 + propena formează acid acetic, CO2 și apă
-- 2-butena formează CO2 și apă
 - 2-metil-2-butena formează doar acid acetic
 = 2-Metil-2-butena, (CH3)2C=CH–CH3, are un carbon fără H, care dă acetonă, și unul cu un H, care dă acid acetic. Restul afirmațiilor urmează direct regulile din fișă.
 
@@ -604,7 +598,7 @@ Ce gaz folosește Andrei în camera de coacere?
 - dioxidul de carbon
 = Etena stimulează procesele vegetative: încolțirea semințelor, înflorirea și coacerea fructelor și legumelor.
 
-? M 2 p50 D
+? K 2 p50 D
 @ Andrei, 24 de ani, mecanic auto
 » „Antigelul din mașină e etilenglicol. Am citit că se face din etenă. Ce altceva se mai face?”
 & schema de pe internet | ETENĂ → etanol, etandiol (antigel), clorură de etil, 1,2-dicloroetan → clorură de vinil → PVC, polietenă.
@@ -612,8 +606,7 @@ Ce îi spui corect lui Andrei despre produsele din etenă?
 + etanolul
 + etilenglicolul (etandiolul), folosit ca antigel
 + polietena
-- metanul
-- acetilena, prin polimerizare
++ clorura de vinil, prin 1,2-dicloroetan
 = Etena e materie primă pentru etanol, etilenglicol, oxid de etenă, clorură de etil, PVC (prin 1,2-dicloroetan și clorură de vinil) și polietenă.
 
 ? C 2 p53 L
