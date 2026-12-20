@@ -1,0 +1,718 @@
+@chapter bio_05_miscarea
+@materie biologie
+@titlu Mișcarea
+@pagini 63-73
+@prefix bio05
+
+## Osteogeneza și creșterea oaselor
+? S 2 p63 Q
+@ Luca, 12 ani, jucător de fotbal
+» „Până la ce vârstă mai cresc în înălțime?”
+Ce structură din oasele lui Luca îl face să crească în înălțime?
++ cartilajul de creștere (diafizoepifizar), ale cărui celule proliferează spre diafiză
+- zona internă, osteogenă, a periostului
+- cartilajul articular de pe epifize
+- măduva galbenă din canalul diafizei
+- osul compact din diafiză
+= Oasele cresc în lungime prin cartilajele diafizoepifizare, ale căror celule se înmulțesc spre diafiză. Pe la 20–25 de ani aceste cartilaje sunt înlocuite de os, epifizele se sudează la diafize și creșterea în înălțime se oprește.
+
+? S 2 p63 R
+@ Mihai, 30 de ani, maratonist
+» „Am 30 de ani și nu mai cresc în înălțime, dar doctorul zice că oasele mi se pot îngroșa. Cum?”
+! intrebare | Afli că Mihai face antrenamente de forță de câțiva ani.
+Ce structură îi poate îngroșa lui Mihai oasele?
++ zona internă, osteogenă, a periostului
+- cartilajul de creștere
+- cartilajul articular
+- măduva roșie
+- membrana sinovială
+= Creșterea în grosime se face pe seama periostului, prin osificare de membrană. Creșterea în lungime, prin cartilajele de creștere, se încheie la sfârșitul adolescenței.
+
+? M 2 p63 G
+@ Ioana, 35 de ani, profesoară de sport
+» „Bebelușul meu are «moalele capului». Cum se formează oasele lui?”
+Muffy îi explică: „Osificarea desmală dă oasele bolții craniului și, parțial, claviculele și mandibula. Osificarea encondrală dă oasele membrelor, oasele scurte și oasele bazei craniului. Osificarea desmală dă oasele bazei craniului.” Ce îi spui CORECT Ioanei?
++ osificarea desmală dă oasele bolții cutiei craniene
++ osificarea desmală dă, parțial, claviculele și mandibula
++ osificarea encondrală dă oasele membrelor și oasele scurte
+- osificarea desmală dă oasele bazei craniului
+- osificarea encondrală realizează creșterea în grosime pe seama periostului
+= Muffy s-a contrazis: oasele bazei craniului se formează prin osificare encondrală. Osificarea desmală, de membrană, dă bolta craniului și creșterea în grosime pe seama periostului.
+
+? S 2 p63 O
+@ Luca, 12 ani, jucător de fotbal
+» „Cum s-a format femurul meu, de când eram bebeluș până acum?”
+Etape: 1 – epifizele se sudează la diafiză; 2 – apare punctul primar de osificare în diafiză; 3 – apar centrii secundari de osificare în epifize; 4 – modelul cartilaginos al osului. Ce se petrece cu femurul lui Luca, în ordine (inclusiv ce urmează)?
++ 4 – 2 – 3 – 1
+- 2 – 4 – 3 – 1
+- 4 – 3 – 2 – 1
+- 4 – 2 – 1 – 3
+- 3 – 2 – 4 – 1
+= Pornim de la modelul din cartilaj, în care apare întâi centrul primar de osificare în diafiză, apoi centrii din epifize. Între ele rămâne cartilajul de creștere până la 20–25 de ani, când epifizele se sudează la diafiză.
+
+? S 2 p63 I
+@ Bunicul Petre, 75 de ani
+» „Mă dor genunchii. Ce strat acoperă capetele oaselor?”
+!- analize | Analizele bunicului sunt normale.
+!- intrebare | Bunicul spune că îl dor genunchii mai ales la urcatul scărilor.
+!+ lupa | La radiografie, capetele oaselor genunchiului sunt acoperite de un strat subțire, neted, nu de os.
+Ce acoperă capetele oaselor genunchiului bunicului Petre?
++ un strat subțire de cartilaj hialin, numit cartilaj articular
+- cartilajul de creștere diafizoepifizar
+- periostul osteogen
+- cartilaj elastic
+- țesut adipos
+= După ce creșterea s-a oprit, epifizele rămân acoperite de un strat subțire de cartilaj hialin, cartilajul articular, care face mișcarea în articulație netedă.
+
+## Clasificarea oaselor
+? M 2 p63 L
+@ Ana, 27 de ani, laborantă
+» „Sortez un schelet de muzeu pe tăvi: oase lungi, late, scurte.”
+! lupa | Pe masă sunt: femur, parietal, oase carpiene, scapulă, tibie.
+Ce oase pune Ana corect pe tăvi?
++ femurul – os lung
++ parietalul – os lat
++ oasele carpiene – oase scurte
+- scapula – os lung
+- tibia – os scurt
+= La oasele lungi predomină lungimea (femur, tibie), la cele late lățimea și înălțimea (parietal, scapulă, stern, coxal), iar la oasele scurte cele trei dimensiuni sunt aproape egale (carpiene, tarsiene).
+
+? S 2 p63 Q
+@ Fratele
+» „De ce rotula e într-un tendon, nu legată de alte oase ca restul?”
+Ce fel de os este rotula Fratelui?
++ oase sesamoide
+- oase alungite
+- oase late
+- oase de membrană
+- oase scurte
+= Rotula se află în tendonul cvadricepsului femural și este un os sesamoid. Fața ei posterioară se articulează cu epifiza distală a femurului.
+
+? S 3 p63 D
+@ Andrei, 24 de ani, curier
+» „Mi-am fisurat o coastă și clavicula. Sunt oase lungi, nu?”
+& raportul radiologului | „Coasta și clavicula: predomină lungimea, dar nu au diafiză și epifize.”
+În ce categorie intră oasele lovite ale lui Andrei?
++ oase alungite
+- oase lungi
+- oase sesamoide
+- oase scurte
+- oase late
+= Coastele și clavicula sunt oase alungite: predomină lungimea, dar nu au diafiză și epifize, ca oasele lungi propriu-zise.
+
+## Scheletul capului
+? S 2 p64 D
+@ Tudor, 16 ani, elev
+» „Am un craniu de plastic cu oasele numerotate. Care sunt neperechi la neurocraniu?”
+& eticheta craniului | Neurocraniu: frontal, etmoid, sfenoid, occipital, temporale, parietale.
+Ce oase nepereche trebuie să numerotească Tudor pe neurocraniu?
++ frontal, etmoid, sfenoid și occipital
+- temporal, parietal, frontal și occipital
+- maxilar, mandibulă, vomer și nazal
+- frontal, parietal, sfenoid și zigomatic
+- etmoid, vomer, sfenoid și mandibulă
+= Neurocraniul are patru oase nepereche (frontal, etmoid, sfenoid, occipital) și două perechi (temporale și parietale).
+
+? M 2 p64 G
+@ Monica
+» „M-am lovit la față la schi. Ce oase are fața?”
+Muffy îi explică: „Viscerocraniul are șase oase perechi: maxilare, palatine, nazale, lacrimale, zigomatice și cornetele nazale inferioare. Are două oase nepereche: vomerul și mandibula. Sfenoidul e tot os al feței.” Ce îi spui CORECT Monicăi?
++ maxilarele și zigomaticele sunt oase perechi ale viscerocraniului
++ vomerul și mandibula sunt oase nepereche ale viscerocraniului
++ viscerocraniul are șase perechi de oase
+- sfenoidul aparține viscerocraniului
+- mandibula este un os pereche
+= Sfenoidul aparține neurocraniului, nu feței. Restul descrierii lui Muffy este corectă.
+
+? S 1 p63 R
+@ Mama
+» „M-am lovit la ceafă de dulap. Ce os e acolo?”
+! lupa | Umflătură în partea posterioară, jos, a craniului.
+Ce os și-a lovit Mama?
++ occipitalul
+- frontalul
+- etmoidul
+- zigomaticul
+- maxilarul
+= Occipitalul formează ceafa craniului și este unul dintre cele patru oase nepereche ale neurocraniului.
+
+## Coloana vertebrală
+? M 2 p64 Q
+@ Domnul Vasile, 58 de ani, șofer de autobuz
+» „Stau toată ziua pe scaun și mă doare spatele. De ce e coloana atât de importantă?”
+Ce roluri are coloana domnului Vasile?
++ ax de susținere a corpului
++ protejarea măduvei spinării
++ executarea mișcărilor trunchiului și capului
+- sediul principal al hematopoiezei la adult
+- producerea lichidului sinovial
+= Coloana are un triplu rol: susține corpul, protejează măduva spinării și permite mișcările trunchiului și capului.
+
+? S 2 p64 L
+@ Ana, 27 de ani, laborantă
+» „Am o vertebră lombară pe masă. Prin ce orificiu ies nervii spinali?”
+! lupa | Când suprapui două vertebre, între pediculii lor rămâne lateral un orificiu.
+Prin ce orificii ies nervii spinali pe vertebrele Anei?
++ orificiile intervertebrale (de conjugare), delimitate de pediculii vertebrelor suprapuse
+- orificiul vertebral
+- canalul vertebral
+- gaura occipitală
+- orificiul dintre arc și apofiza spinoasă
+= Pediculii vertebrelor suprapuse delimitează orificiile intervertebrale, pe unde ies nervii spinali. Orificiile vertebrale suprapuse formează canalul vertebral, care adăpostește măduva.
+
+? S 2 p65 O
+@ Tudor, 16 ani, elev
+» „Desenez coloana de sus în jos. Câte vertebre pun în fiecare regiune?”
+Regiuni: 1 – lombară (5 vertebre); 2 – sacrală (5 vertebre sudate); 3 – cervicală (7 vertebre); 4 – coccigiană (4–5 vertebre); 5 – toracală (12 vertebre). În ce ordine le desenează Tudor, de sus în jos?
++ 3 – 5 – 1 – 2 – 4
+- 5 – 3 – 1 – 2 – 4
+- 3 – 1 – 5 – 2 – 4
+- 3 – 5 – 2 – 1 – 4
+- 3 – 5 – 1 – 4 – 2
+= Coloana are 7 vertebre cervicale (atlas și axis primele), 12 toracale, 5 lombare, sacrul (5 vertebre sudate) și coccigele (4–5 vertebre).
+
+? S 2 p64 I
+@ Doamna Rodica, 50 de ani, croitoreasă
+» „Mă doare jos, în partea de mijloc a bazinului, la spate.”
+!- intrebare | Doamna Rodica spune că stă mult aplecată la mașina de cusut.
+!+ lupa | Durerea e pe un os median, triunghiular, cu baza în sus, între cele două oase ale bazinului.
+!- analize | Analizele de sânge sunt normale.
+Ce os o doare pe doamna Rodica?
++ osul sacru, format din cinci vertebre sudate
+- coccigele, format din 4–5 vertebre
+- osul coxal
+- vertebra L5
+- ischionul
+= Sacrul este un os median, triunghiular, cu baza în sus, format din cinci vertebre sacrale sudate. Fețele lui laterale se articulează cu oasele coxale, iar vârful se unește cu coccigele.
+
+? M 2 p65 D
+@ Ioana, 35 de ani, profesoară de sport
+» „Am o fișă cu curburile coloanei pentru elevi. E bine?”
+& fișa Ioanei | „Plan sagital: lordoze cervicală și lombară (concavitatea posterior); cifoze toracală și sacrală (concavitatea anterior). Plan frontal: scolioze.”
+Ce le poate spune Ioana corect elevilor?
++ lordozele se află în regiunile cervicală și lombară
++ cifozele se află în regiunile toracală și sacrală
++ curburile în plan frontal se numesc scolioze
+- lordozele au concavitatea orientată anterior
+- scoliozele sunt curburi în plan sagital
+= Fișa Ioanei e corectă: lordozele au concavitatea posterior, iar cifozele anterior. Scoliozele sunt curburi laterale, în plan frontal.
+
+## Scheletul toracelui
+? S 2 p65 R
+@ Andrei, 24 de ani, curier
+» „Am căzut pe o parte și mă doare la ultimele coaste, care parcă nu se leagă de nimic în față.”
+! lupa | Durere la coastele XI și XII, care nu ajung la stern.
+Ce coaste și-a lovit Andrei?
++ coaste flotante (libere)
+- coaste adevărate
+- coaste false
+- cartilaje costale
+- coaste sternale
+= Primele 7 perechi sunt coaste adevărate (se leagă direct de stern), perechile VIII–X sunt false (prin cartilajul coastei VII), iar ultimele două sunt flotante: nu au cartilaj și nu ajung la stern.
+
+? M 3 p65 G
+@ Domnul Paul, 63 de ani, grădinar
+» „La radiografia toracelui, medicul a vorbit de stern și de coaste false. Ce sunt?”
+Muffy îi explică: „Sternul are manubriu, corp și apendice xifoid. Apendicele xifoid rămâne cartilaginos până pe la 40 de ani. Coastele false se articulează direct cu sternul. Sunt 12 perechi de coaste.” Ce îi spui CORECT domnului Paul?
++ sternul este format din manubriu, corp și apendice xifoid
++ apendicele xifoid rămâne cartilaginos până în jurul vârstei de 40 de ani
++ sunt 12 perechi de coaste
+- coastele false se articulează direct cu sternul
+- coastele flotante au cartilaj costal lung
+= Coastele false (VIII, IX, X) se leagă de stern prin cartilajul coastei VII, nu direct. Coastele flotante nu au cartilaj.
+
+## Scheletul membrelor
+? S 2 p65 R
+@ Bianca, 19 ani, balerină
+» „Mi-am lovit umărul și mă doare la osul în formă de S de sub gât.”
+! lupa | Osul dureros e lung, în formă de „S” culcat, între stern și umăr.
+Ce os și-a lovit Bianca și cu ce se articulează?
++ clavicula, care se articulează medial cu manubriul sternal și lateral cu scapula
+- scapula, care se articulează medial cu coloana
+- humerusul, care se articulează cu sternul
+- clavicula, care se articulează cu prima vertebră toracală
+- acromionul, ca os separat
+= Clavicula e un os lung în formă de „S” culcat. Medial se articulează cu manubriul sternal, lateral cu scapula, iar împreună cu scapula formează centura scapulară.
+
+? S 2 p65 L
+@ Ana, 27 de ani, laborantă
+» „Număr oasele unei mâini de schelet. Câte trebuie să am?”
+! lupa | Am separat oasele carpiene, metacarpiene și falangele.
+Câte oase trebuie să numere Ana?
++ 8 carpiene, 5 metacarpiene și 14 falange, adică 27
+- 7 carpiene, 5 metacarpiene și 14 falange, adică 26
+- 8 carpiene, 5 metacarpiene și 15 falange, adică 28
+- 5 carpiene, 5 metacarpiene și 10 falange, adică 20
+- 8 carpiene, 4 metacarpiene și 14 falange, adică 26
+= Mâna are 8 oase carpiene, 5 metacarpiene și 14 falange (policele are doar două), deci 27 de oase. Piciorul are 7 tarsiene, 5 metatarsiene și 14 falange.
+
+? S 2 p65 Q
+@ Sofia, 8 ani
+» „De ce degetul mare are doar două «bucăți», iar celelalte trei?”
+Ce îi răspunzi Sofiei: care deget are doar două falange?
++ degetul I (policele la mână, halucele la picior)
+- degetul V
+- degetul III
+- toate degetele au câte trei falange
+- doar degetul II
+= Policele (degetul mare de la mână) și halucele (degetul mare de la picior) au câte două falange, iar celelalte degete câte trei.
+
+? M 2 p65 D
+@ Domnul Paul, 63 de ani, grădinar
+» „Am căzut de pe scară. Radiologul a scris ceva despre bazin.”
+& raportul radiologului | „Os coxal drept: fără fractură la nivelul ilionului, ischionului și pubisului. Simfiza pubiană intactă.”
+Ce îi explici corect domnului Paul despre bazinul lui?
++ osul coxal provine din sudarea ilionului, ischionului și pubisului
++ oasele coxale se articulează anterior între ele, formând simfiza pubiană
++ posterior, oasele coxale se articulează cu sacrul, formând bazinul
+- osul coxal provine din sudarea sacrului cu coccigele
+- bazinul este format doar din cele două oase coxale
+= Coxalul s-a format din trei oase sudate, ca adaptare la stațiunea bipedă. Bazinul e format din sacru și cele două oase coxale.
+
+? S 2 p65 I
+@ Luca, 12 ani, jucător de fotbal
+» „Am primit o lovitură în fața gambei și mă doare pe osul de pe partea dinăuntru.”
+!+ lupa | Durerea e pe osul medial, mai voluminos, al gambei.
+!- intrebare | Luca spune că l-a lovit un adversar, cu crampoanele.
+!- stetoscop | Puls crescut după meci.
+Ce os l-a lovit pe Luca?
++ tibia
+- fibula
+- femurul
+- rotula
+- ulna
+= Gamba are două oase: tibia, medială și mai voluminoasă, și fibula, laterală. Femurul, osul coapsei, este cel mai lung os din corp.
+
+? S 1 p65 O
+@ Tudor, 16 ani, elev
+» „Desenez membrul inferior de sus în jos.”
+Oase: 1 – tibia și fibula; 2 – oasele tarsiene; 3 – osul coxal; 4 – femurul. În ce ordine le desenează Tudor, de sus în jos?
++ 3 – 4 – 1 – 2
+- 4 – 3 – 1 – 2
+- 3 – 1 – 4 – 2
+- 3 – 4 – 2 – 1
+- 4 – 1 – 3 – 2
+= Membrul inferior se leagă de trunchi prin centura pelvină (osul coxal), apoi urmează femurul în coapsă, tibia și fibula în gambă și oasele piciorului, începând cu tarsienele.
+
+## Rolurile oaselor și compoziția lor
+? S 2 p66 Q
+@ Fratele
+» „Când stau pe vârfuri, piciorul e ca o pârghie? Am învățat la fizică!”
+Ce tip de pârghie folosește Fratele când stă pe vârfuri?
++ pârghie de gradul II
+- pârghie de gradul I
+- pârghie de gradul III
+- nu este o pârghie
+- pârghie de gradul IV
+= Manualul dă trei exemple: gradul I la articulația craniului cu coloana, gradul II la articulația gambei cu piciorul și gradul III la articulația brațului cu antebrațul.
+
+? S 2 p66 R
+@ Radu, 42 de ani, zidar
+» „Am lucrat cu vopsele cu plumb ani de zile. Analizele arată plumb, dar nu foarte mult în sânge.”
+! analize | Plumb ușor crescut în sânge, cu eliminare lentă prin urină.
+Ce rol al oaselor lui Radu explică rezultatul?
++ rolul antitoxic: oasele rețin unele substanțe toxice (Hg, Pb, F) și le eliberează treptat
+- rolul de pârghie
+- rolul hematopoietic
+- rolul de protecție a encefalului
+- rolul de producere a sinoviei
+= Oasele rețin toxice ca mercurul, plumbul și fluorul și le eliberează treptat, ca să fie eliminate prin rinichi. Așa concentrația din sânge nu crește prea mult.
+
+? M 3 p66 G
+@ Cristina, 45 de ani, asistentă medicală
+» „Un pacient adult trebuie să facă puncție de măduvă. Din ce os ar trebui recoltată?”
+Muffy spune: „La copii toate oasele au măduvă roșie. La adult măduva roșie se află în oasele late. În canalul diafizei oaselor lungi ale adultului e tot măduvă roșie. La vârstnici măduva din diafiză e cenușie.” Ce îi spui CORECT Cristinei?
++ la copii toate oasele conțin măduvă roșie, hematogenă
++ la adult oasele late conțin măduvă roșie
++ la vârstnici măduva din canalul diafizei este cenușie, nefuncțională
+- la adult canalul diafizei oaselor lungi conține măduvă roșie
+- măduva galbenă produce hematii
+= La adult, canalul diafizei conține măduvă galbenă, adică țesut adipos de rezervă, nu măduvă roșie. Măduva galbenă nu produce celule sangvine.
+
+? M 2 p66 D
+@ Ana, 27 de ani, laborantă
+» „Am analizat chimic un fragment de os. Îmi interpretezi rezultatul?”
+& buletin de laborator | Apă: 20%. Reziduu uscat: 80%. Matricea organică: 90–95% fibre de colagen și substanță fundamentală (oseină). Săruri: mai ales fosfat de calciu.
+Ce notează Ana corect în interpretarea rezultatului?
++ osul conține 20% apă și 80% reziduu uscat
++ matricea organică este formată în cea mai mare parte din fibre de colagen
++ cea mai importantă substanță cristalină este hidroxiapatita
+- fibrele de colagen dau osului rezistența la compresiune, nu la tensiune
+- sărurile minerale principale sunt carbonații de sodiu
+= Fibrele de colagen sunt orientate pe liniile de forță și dau osului rezistența la tensiune. Sărurile sunt mai ales fosfat de calciu, iar substanța cristalină principală e hidroxiapatita.
+
+? S 2 p66 I
+@ Doamna Elena, 68 de ani, pensionară
+» „Am căzut și m-am lovit la cap, dar creierul n-a pățit nimic. Mi-a spus doctorul că am avut noroc cu oasele.”
+!- lupa | Doamna Elena are doar o mică umflătură pe frunte.
+!+ intrebare | Îți amintești că oasele cutiei craniene, canalul rahidian, cutia toracică și bazinul protejează organe.
+!- analize | Analizele sunt normale pentru vârsta ei.
+Ce rol al oaselor a protejat-o pe doamna Elena?
++ rolul de protecție: cutia craniană protejează encefalul
+- rolul antitoxic
+- rolul hematopoietic
+- rolul de rezervor de săruri minerale
+- rolul de pârghie de gradul III
+= Oasele protejează organele vitale: cutia craniană encefalul, canalul rahidian măduva, cutia toracică inima și plămânii, iar bazinul organele pelvine.
+
+## Articulațiile
+? S 2 p67 Q
+@ Sofia, 8 ani
+» „Bebelușii au «moalele capului». Oasele capului se mișcă între ele?”
+Ce articulații leagă oasele capului bebelușului?
++ sindesmoze (suturile craniene), un tip de sinartroze
+- artrodii
+- amfiartroze
+- sincondroze
+- articulații sinoviale
+= Oasele craniului se leagă prin suturi, articulații fixe în care se interpune țesut fibros (sindesmoze). Sinartrozele nu au cavitate articulară și fac mișcări foarte reduse.
+
+? M 2 p67 D
+@ Bianca, 19 ani, balerină
+» „Ortopedul mi-a dat o schemă cu genunchiul.”
+& schema ortopedului | Genunchi: suprafețe articulare, capsulă, membrană sinovială, cavitate articulară, ligamente, menisc, rotulă.
+Ce elemente din schema Biancăi are orice articulație mobilă (artrodie)?
++ suprafețe articulare și capsulă articulară
++ membrană sinovială și cavitate articulară
++ ligamente articulare
+- disc intervertebral, ca element obligatoriu
+- sutură fibroasă
+= Artrodiile, articulațiile mobile sinoviale, au suprafețe articulare, capsulă, membrană sinovială, cavitate articulară și ligamente. Genunchiul are în plus meniscuri și rotulă.
+
+? S 2 p67 R
+@ Domnul Vasile, 58 de ani, șofer de autobuz
+» „Când mă aplec, simt cum se mișcă puțin vertebrele una față de alta.”
+! intrebare | Îi explici că între corpurile vertebrale se află discurile intervertebrale.
+Ce fel de articulații are domnul Vasile între corpurile vertebrale?
++ amfiartroză (semimobilă)
+- artrodie (mobilă)
+- sindesmoză
+- sinostoză
+- sincondroză craniană
+= Articulațiile dintre corpurile vertebrale, prin discurile intervertebrale, sunt amfiartroze, adică semimobile. Artrodiile au mobilitate mare.
+
+? M 3 p67 G
+@ Bunicul Petre, 75 de ani
+» „Doctorul zice că unele articulații ale mele s-au «sudat» cu vârsta. Ce articulații am?”
+Muffy îi explică: „Sinartrozele au cavitate articulară. Sincondrozele au țesut cartilaginos interpus, ca simfizele. Sinostozele sunt sindesmoze sau sincondroze osificate cu vârsta. Diartrozele cuprind amfiartrozele și artrodiile.” Ce îi spui CORECT bunicului?
++ sincondrozele au țesut cartilaginos interpus, ca simfizele
++ sinostozele sunt sindesmoze sau sincondroze osificate cu vârsta
++ diartrozele cuprind amfiartrozele și artrodiile
+- sinartrozele au cavitate articulară
+- sinartrozele sunt semimobile
+= Sinartrozele sunt articulații fixe, fără cavitate articulară. Restul afirmațiilor lui Muffy sunt corecte.
+
+## Igiena și patologia osteoarticulară
+? S 2 p67 R
+@ Tudor, 16 ani, elev
+» „Mama zice că stau cocoșat la calculator și că o să rămân așa.”
+! lupa | Curbura toracală a coloanei este accentuată.
+Ce problemă începe să aibă Tudor?
++ cifoză
+- lordoză
+- scolioză
+- entorsă
+- luxație
+= Cifoza este exagerarea curburii toracale, lordoza exagerarea convexității lombare, iar scolioza o curbare laterală anormală.
+
+? S 2 p67 I
+@ Ioana, 35 de ani, profesoară de sport
+» „Mi-am răsucit glezna pe teren și s-a umflat.”
+!- intrebare | Ioana spune că a călcat strâmb pe marginea terenului.
+!+ lupa | Glezna e umflată și dureroasă pe traseul ligamentelor; suprafețele articulare sunt la locul lor, iar osul e întreg.
+!- analize | Hemoleucogramă normală.
+Ce leziune are Ioana la gleznă?
++ entorsa
+- luxația
+- fractura
+- scolioza
+- artrita
+= Entorsa înseamnă alungirea ligamentelor articulației și ale celor din vecinătate, cu grade diferite de gravitate. Se asociază des cu sinovita. În luxație suprafețele articulare se dislocă.
+
+? S 2 p67 D
+@ Andrei, 24 de ani, curier
+» „Mi-a ieșit umărul din loc când am ridicat un colet. Am fișa de la urgențe.”
+& fișa de la urgențe | „Dislocarea suprafețelor articulare ale umărului.”
+Ce leziune are Andrei la umăr?
++ luxație
+- entorsă
+- fractură
+- cifoză
+- sinostoză
+= Luxația e dislocarea elementelor articulației, mai ales a suprafețelor articulare. Cele mai vulnerabile sunt genunchiul și umărul.
+
+? S 2 p67 Q
+@ Bunicul Petre, 75 de ani
+» „Cum se poate rupe un os fără să mă lovesc?”
+Ce îi răspunzi bunicului Petre despre fracturi?
++ de regulă apar după traumatisme, dar pot fi și spontane când osul este fragilizat de o boală
+- apar doar la copii
+- apar numai prin alungirea ligamentelor
+- nu pot fi niciodată spontane
+- sunt dislocări ale suprafețelor articulare
+= Fractura înseamnă întreruperea continuității unui os. Apare de obicei după un traumatism, dar și spontan, când osul e fragil din cauza unei boli.
+
+? S 2 p67 R
+@ Doamna Rodica, 50 de ani, croitoreasă
+» „Mi s-au umflat încheieturile degetelor și mă dor.”
+! lupa | Articulațiile degetelor sunt umflate, inflamate și dureroase.
+Ce are, în termen general, doamna Rodica la degete?
++ artrită
+- entorsă
+- luxație
+- miopatie
+- scolioză
+= Artrita e un termen general pentru peste 50 de afecțiuni articulare care au în comun edemul, inflamația și durerea. Cauzele multora rămân necunoscute.
+
+## Mușchii scheletici: structură și grupe
+? S 2 p68 O
+@ Ana, 27 de ani, laborantă
+» „Am secționat un mușchi și vreau să pun etichetele de la exterior spre interior.”
+Învelișuri: 1 – endomisium (în jurul fiecărei fibre); 2 – fascia mușchiului; 3 – perimisium (septuri spre interior); 4 – epimisium. În ce ordine pune Ana etichetele, de la exterior spre interior?
++ 2 – 4 – 3 – 1
+- 4 – 2 – 3 – 1
+- 2 – 3 – 4 – 1
+- 2 – 4 – 1 – 3
+- 1 – 3 – 4 – 2
+= La exterior e fascia, sub ea epimisiumul, din care pornesc septurile perimisiumului, iar fiecare fibră e învelită de endomisium.
+
+? M 2 p68 L
+@ Ana, 27 de ani, laborantă
+» „Fac o colecție de modele de mușchi după formă.”
+! lupa | Pe masă: biceps, diafragmă, trapez, orbicularul buzelor, marele dorsal.
+Ce modele pune Ana corect în colecție?
++ bicepsul – fusiform
++ diafragma – în formă de cupolă
++ orbicularul buzelor – circular
+- marele dorsal – triunghiular
+- trapezul – fusiform
+= Bicepsul și tricepsul sunt fusiformi, diafragma e o cupolă, orbicularii și sfincterele sunt circulari, iar marele dorsal și marele drept abdominal sunt patrulateri. Trapezul are formă de trapez.
+
+? S 2 p68 Q
+@ Fratele
+» „De ce se cheamă biceps? Are două capete?”
+Ce îi explici Fratelui despre originea și inserția bicepsului lui?
++ originea e tendonul prins pe osul fix, iar inserția e tendonul prins pe osul mobil
+- originea e pe osul mobil, iar inserția pe osul fix
+- ambele tendoane se prind pe același os
+- originea e corpul mușchiului
+- inserția e fascia mușchiului
+= Un tendon se prinde pe osul fix (originea), celălalt pe osul mobil (inserția). Bicepsul, tricepsul și cvadricepsul au mai multe origini, de aici și numele.
+
+? S 2 p68 R
+@ Bianca, 19 ani, balerină
+» „Ridic brațele lateral până la orizontală și mă doare umărul.”
+! lupa | Durerea e în mușchiul de sub pielea umărului, care face abducția brațului.
+Ce mușchi o doare pe Bianca?
++ deltoidul
+- bicepsul brahial
+- tricepsul brahial
+- marele pectoral
+- trapezul
+= Deltoidul este principalul mușchi al umărului și realizează abducția brațului până la orizontală.
+
+? S 2 p69 I
+@ Luca, 12 ani, jucător de fotbal
+» „Mă trage ceva în spatele coapsei după sprint.”
+!- intrebare | Luca spune că nu s-a încălzit înainte de sprint.
+!- analize | Analizele sunt normale.
+!+ lupa | Durere în loja posterioară a coapsei.
+Ce mușchi ai lui Luca pot fi întinși?
++ bicepsul femural, semitendinosul și semimembranosul
+- croitorul și cvadricepsul
+- adductorii mare, scurt și lung
+- gastrocnemianul și solearul
+- tibialul anterior
+= Loja posterioară a coapsei are bicepsul femural, semitendinosul și semimembranosul. Croitorul și cvadricepsul sunt în loja anterioară, iar adductorii pe partea medială.
+
+? M 2 p70 G
+@ Mihai, 30 de ani, maratonist
+» „Ce mușchi lucrează când alerg pe vârfuri?”
+Muffy spune: „Gastrocnemianul și solearul formează tricepsul sural, în loja posterioară a gambei. Tibialul anterior e în loja anterioară. Peronierii sunt în loja posterioară.” Ce îi spui CORECT lui Mihai?
++ gastrocnemianul și solearul formează tricepsul sural
++ tricepsul sural se află în loja posterioară a gambei
++ tibialul anterior se află în loja anterioară
+- peronierii scurt și lung se află în loja posterioară
+- solearul se află în coapsă
+= Peronierii scurt și lung sunt în loja laterală a gambei. Restul spuselor lui Muffy e corect.
+
+? S 1 p69 D
+@ Tudor, 16 ani, elev
+» „Am un concurs de biologie: «cel mai lung mușchi din corp». Am o fișă.”
+& fișa de concurs | „Mușchi din loja anterioară a coapsei, sub care se află cvadricepsul.”
+Ce răspuns trebuie să dea Tudor la concurs?
++ croitorul
+- cvadricepsul
+- bicepsul femural
+- gastrocnemianul
+- dreptul medial
+= Croitorul, din loja anterioară a coapsei, e cel mai lung mușchi al corpului. Sub el se află cvadricepsul.
+
+? S 2 p69 R
+@ Monica
+» „Când strâng picioarele unul lângă altul la yoga, simt mușchii din interiorul coapselor.”
+! lupa | Mușchii activi sunt pe fața medială a coapsei.
+Ce mușchi lucrează la Monica când strânge coapsele?
++ cei trei adductori (mare, scurt și lung) și dreptul medial
+- fesierii
+- croitorul și cvadricepsul
+- bicepsul femural și semitendinosul
+- peronierii
+= Pe partea medială a coapsei sunt adductorii mare, scurt și lung și dreptul medial. Prin contracție ei apropie coapsele: aceasta e adducția.
+
+## Fiziologia mușchilor scheletici
+? S 2 p70 Q
+@ Fratele
+» „Ce e de fapt în mușchi care se strânge?”
+Ce structură din mușchii Fratelui se scurtează de fapt la contracție?
++ sarcomerul, cuprins între două membrane Z
+- fibrele elastice ale perimisiumului
+- fascia mușchiului
+- tendonul
+- endomisiumul
+= Sarcomerul, unitatea miofibrilei cuprinsă între două membrane Z, este baza anatomică a contractilității, iar proteinele contractile sunt baza ei moleculară.
+
+? M 3 p70 D
+@ Domnul Ion, 72 de ani, fost miner
+» „Mi s-a lezat un nerv la picior și medicul zice că mușchiul și-a pierdut tonusul. Am o fișă.”
+& fișa de la recuperare | „Extensibilitate: alungire pasivă, prin fibre conjunctive și elastice. Elasticitate: revenire pasivă, prin fibrele elastice din perimisium. Tonus: tensiune permanentă, de natură reflexă.”
+Ce îi explici corect domnului Ion?
++ extensibilitatea este alungirea pasivă sub acțiunea unei forțe exterioare
++ baza elasticității o reprezintă fibrele elastice din perimisium
++ tonusul muscular este de natură reflexă
+- tonusul se menține și după denervare
+- elasticitatea este o proprietate a tendonului, nu a mușchiului
+= Tonusul cere inervație motorie somatică și senzitivă intacte, deci dispare după denervare, cum s-a întâmplat la domnul Ion. Restul fișei este corectă.
+
+? S 2 p70 L
+@ Ana, 27 de ani, laborantă
+» „Am atârnat greutăți de un mușchi gastrocnemian de broască și am măsurat alungirea.”
+! laborator | La primele greutăți mușchiul se alungește mult, la ultimele mai puțin. Când scot greutățile, revine la lungimea inițială.
+Ce proprietăți ale mușchiului a arătat experimentul Anei?
++ extensibilitatea și elasticitatea
+- excitabilitatea și conductibilitatea
+- contractilitatea și tonusul
+- automatismul
+- secreția
+= Alungirea pasivă sub greutăți arată extensibilitatea, iar revenirea la lungimea inițială după scoaterea lor arată elasticitatea.
+
+? S 2 p70 I
+@ Bianca, 19 ani, balerină
+» „Stau nemișcată în poziția de echilibru la bară și obosesc, deși nu mă mișc deloc.”
+!- stetoscop | Puls ușor crescut după exercițiul la bară.
+!+ intrebare | Afli că mușchii ei își păstrează lungimea, dar tensiunea crește foarte mult.
+!- lupa | Picioarele Biancăi sunt musculoase, fără leziuni.
+Ce tip de contracție fac mușchii Biancăi la bară?
++ izometrică
+- izotonică
+- auxotonică
+- secusă
+- tetanos incomplet
+= În contracția izometrică lungimea rămâne aceeași, iar tensiunea crește mult. Mușchiul nu face lucru mecanic extern, iar energia se pierde sub formă de căldură. Exemplul clasic este menținerea posturii.
+
+? M 2 p71 G
+@ Mihai, 30 de ani, maratonist
+» „La alergare mușchii lucrează mereu la fel?”
+Muffy spune: „În contracția izotonică lungimea variază, iar tensiunea rămâne constantă. În contracția auxotonică variază și lungimea, și tensiunea. Un mușchi lucrează doar într-un singur tip de contracție.” Ce îi spui CORECT lui Mihai?
++ în contracția izotonică lungimea variază, iar tensiunea rămâne constantă
++ în contracția auxotonică variază și lungimea, și tensiunea
++ contracțiile izotonice sunt caracteristice majorității mușchilor scheletici
+- un mușchi lucrează mereu într-un singur tip de contracție
+- în contracția izotonică mușchiul nu face lucru mecanic
+= În activitatea obișnuită fiecare mușchi trece prin faze izometrice, izotonice și auxotonice. În contracția izotonică mușchiul face lucru mecanic.
+
+? S 2 p71 O
+@ Tudor, 16 ani, elev
+» „La laborator am înregistrat o secusă cu miograful. Ce faze apar?”
+Faze: 1 – faza de relaxare (0,05 s); 2 – faza de latență (cca 0,01 s); 3 – faza de contracție (0,04 s). În ce ordine apar fazele pe graficul lui Tudor?
++ 2 – 3 – 1
+- 3 – 2 – 1
+- 2 – 1 – 3
+- 1 – 2 – 3
+- 3 – 1 – 2
+= Secusa începe cu faza de latență, în care apare manifestarea electrică, urmează contracția și apoi relaxarea. Durata totală e de aproximativ 0,1 s.
+
+? S 3 p71 L
+@ Ana, 27 de ani, laborantă
+» „Stimulez un mușchi cu 80 de stimuli pe secundă și graficul arată un platou neted.”
+! laborator | La 15 stimuli/s graficul are un platou dințat; la 80 stimuli/s platoul e regulat.
+Ce a obținut Ana la 80 de stimuli pe secundă?
++ tetanos complet
+- tetanos incomplet
+- secusă unică
+- contracție izometrică pură
+- oboseală musculară
+= La 10–20 stimuli/s secusele se sumează incomplet și apare tetanosul incomplet, cu platou dințat. La 50–100 stimuli/s apare tetanosul complet, cu platou regulat.
+
+? S 2 p71 Q
+@ Monica
+» „Când îmi e frig, tremur. E aceeași contracție ca atunci când ridic o cană?”
+Ce îi răspunzi Monicăi?
++ contracțiile voluntare sunt tetanosuri, iar frisonul este o secusă
+- contracțiile voluntare sunt secuse, iar frisonul este un tetanos
+- toate contracțiile din organism sunt secuse
+- frisonul este o contracție izometrică voluntară
+- sistola cardiacă este un tetanos
+= Comanda voluntară vine la mușchi prin impulsuri de frecvență mare, deci contracțiile voluntare sunt tetanosuri. Frisonul, sistola cardiacă și contracția din reflexul miotatic sunt secuse.
+
+? S 2 p71 R
+@ Ioana, 35 de ani, profesoară de sport
+» „După ore de sport îmi e cald, chiar dacă sala e rece.”
+! termometru | 37,2 °C după efort.
+Cât din energia folosită de mușchii Ioanei devine căldură?
++ 70%, pentru că randamentul contracției este de 30%
+- 30%, pentru că randamentul este de 70%
+- 100%
+- 10%
+- 50%
+= Randamentul contracției musculare e de 30%, deci 70% din energia chimică devine căldură. De aceea efortul ne încălzește.
+
+? S 3 p71 D
+@ Mihai, 30 de ani, maratonist
+» „Am un raport de la testul de efort. Ce înseamnă «primele 45–90 de secunde»?”
+& raportul de efort | „Metabolism muscular anaerob în primele 45–90 de secunde de efort intens; după primele 2 minute, predominant aerob.”
+De ce lucrează mușchii lui Mihai anaerob la începutul efortului?
++ pentru că aparatul cardiovascular are nevoie de acest timp ca să regleze aportul de oxigen
+- pentru că mușchii nu folosesc niciodată oxigen
+- pentru că glicogenul lipsește din mușchi
+- pentru că sistemul nervos nu trimite încă impulsuri
+- pentru că acidul lactic este necesar contracției
+= La începutul efortului inima și vasele nu au apucat să crească aportul de oxigen, așa că mușchiul lucrează anaerob. După circa 2 minute, energia vine mai ales din metabolismul aerob.
+
+## Oboseala și bolile musculare
+? M 2 p72 G
+@ Luca, 12 ani, jucător de fotbal
+» „După antrenamentul de ieri, mă dor toți mușchii azi.”
+Muffy spune: „Oboseala musculară se datorează epuizării glicogenului muscular și scăderii pH-ului prin acumularea de acid lactic. Febra musculară apare la 2–48 de ore după un efort intens făcut după o pauză lungă. Febra musculară se agravează dacă reiei același efort.” Ce îi spui CORECT lui Luca?
++ oboseala este proporțională cu rata epuizării glicogenului muscular
++ acumularea de acid lactic scade pH-ul intracelular
++ febra musculară apare la 2–48 de ore după un efort intens, după o perioadă de inactivitate
+- febra musculară se agravează la reluarea aceluiași tip de efort
+- oboseala musculară nu are legătură cu joncțiunea neuromusculară
+= Febra musculară se atenuează sau chiar dispare la reluarea aceluiași efort. După activitate prelungită poate scădea și transmiterea la joncțiunea neuromusculară.
+
+? S 2 p72 I
+@ Ioana, 35 de ani, profesoară de sport
+» „Ce le spun elevilor ca să nu obosească prea repede la sport?”
+!- stetoscop | Ioana e în formă: puls rar, de sportiv.
+!- lupa | Ioana nu are nicio leziune.
+!+ intrebare | Îți amintești sfaturile din manual despre curba capacității de efort.
+Ce sfat le poate da Ioana elevilor?
++ prin creșterea treptată a efortului și pauze pentru refacere, respectând curba capacității de efort
+- prin efort maxim din prima zi
+- prin evitarea completă a pauzelor
+- prin efort intens doar după perioade lungi de inactivitate
+- prin contracții izometrice continue
+= Manualul recomandă gradarea progresivă a activității fizice, alternarea efortului intens cu pauze și evitarea exceselor. Așa se previn și întinderile și rupturile musculare.
+
+? S 3 p72 D
+@ Doamna Elena, 68 de ani, pensionară
+» „Nepotul vecinei are o boală ereditară a mușchilor. Am citit fișa lui.”
+& fișa medicală | „Afecțiune ereditară, progresivă, degenerativă; țesutul muscular striat scheletic este înlocuit cu țesut sclero-adipos.”
+Ce afecțiune are nepotul vecinei?
++ distrofie musculară (miopatie)
+- febră musculară
+- entorsă
+- tetanos complet
+- oboseală musculară
+= Distrofiile musculare, sau miopatiile, sunt afecțiuni ereditare, progresive, în care mușchiul striat este înlocuit cu țesut sclero-adipos. Pot apărea la vârsta preșcolară, la pubertate sau în jurul vârstei de 20 de ani.

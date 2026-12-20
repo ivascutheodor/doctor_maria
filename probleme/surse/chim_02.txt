@@ -1,0 +1,653 @@
+@chapter chim_02_alchene
+@materie chimie
+@titlu Alchene. Mase plastice
+@pagini 35-54
+@prefix chim02
+
+## Definiție, serie omoloagă, denumire
+? S 1 p35 Q
+@ Andrei, 24 de ani, vânzător de fructe
+» „Am auzit că bananele se coc cu un gaz numit etenă. E rudă cu gazul de la aragaz?”
+Ce formulă generală are familia gazului care coace bananele lui Andrei?
++ CnH2n
+- CnH2n+2
+- CnH2n-2
+- CnHn
+- CnH2n+1
+= Alchenele au o legătură dublă C=C și formula generală CnH2n (n ≥ 2). Metanul, din gazul de aragaz, e un alcan, CnH2n+2.
+
+? S 1 p35 R
+@ Ana, 27 de ani, laborantă
+» „Am un flacon cu CH2=CH–CH3. Cum îl etichetez?”
+! lupa | Pe flacon se vede formula CH2=CH–CH3.
+Ce nume scrie Ana pe flacon?
++ propenă
+- propan
+- etenă
+- 1-butenă
+- propină
+= Denumirea alchenelor se obține înlocuind sufixul „an” al alcanului cu „enă”: propan devine propenă. Pentru propenă nu e nevoie de indice de poziție.
+
+? S 2 p35 D
+@ Elisa, 31 de ani, farmacistă
+» „Am primit două butelii cu butene și trebuie să le etichetez diferit.”
+& formulele de pe butelii | A: CH2=CH–CH2–CH3. B: CH3–CH=CH–CH3.
+Ce etichete pune Elisa pe cele două butelii?
++ A este 1-butenă, B este 2-butenă
+- A este 2-butenă, B este 1-butenă
+- ambele se numesc butenă
+- A este butan, B este butenă
+- A este 1-butină, B este 2-butină
+= De la al treilea termen al seriei, în nume se precizează poziția dublei legături, cu numărul cel mai mic posibil. A are dubla legătură la C1, B la C2.
+
+? S 3 p36 G
+@ Radu, 42 de ani, chimist la rafinărie
+» „Un coleg a etichetat un bidon cu CH3–C(CH3)2–C(CH3)=CH–CH3 drept 2,2,3-trimetil-3-pentenă.”
+Muffy spune: „Numerotarea începe din stânga, pentru că acolo sunt mai multe ramificații.” Ce denumire CORECTĂ scrie Radu pe bidon?
++ 3,4,4-trimetil-2-pentenă
+- 2,2,3-trimetil-3-pentenă
+- 2,3,3-trimetil-2-pentenă
+- 3,4,4-trimetil-3-pentenă
+- 2,2,3-trimetil-2-pentenă
+= La alchene, catena se numerotează astfel încât dubla legătură să primească numărul cel mai mic. Numerotând din dreapta, dubla legătură e la C2, iar grupele metil la C3, C4 și C4.
+
+? S 2 p36 Q
+@ Fratele
+» „La PVC am auzit de «clorură de vinil». Ce e «vinil»?”
+Ce îi răspunzi Fratelui: ce radical e „vinilul”?
++ CH2=CH– (etenil)
+- CH2=CH–CH2– (propenil)
+- CH3–CH2– (etil)
+- CH3– (metil)
+- –CH2– (metilen)
+= Vinilul este radicalul etenil, CH2=CH–. Radicalul CH2=CH–CH2– se numește alil (propenil).
+
+? S 3 p36 L
+@ Ana, 27 de ani, laborantă
+» „Molecula CH3–CH2–C(=CH2)–CH(CH3)–CH2–CH3 are 6 atomi de C în linie. De ce nu e o hexenă?”
+! laborator | Catena de 6 atomi nu trece prin dubla legătură C=CH2.
+Ce denumire IUPAC scrie Ana pe flacon?
++ 2-etil-3-metil-1-pentenă
+- 3-metil-2-etil-1-pentenă
+- 3-metilenă-4-metilhexan
+- 2-etil-3-metil-2-pentenă
+- 4-metil-3-hexenă
+= Catena de bază trebuie să conțină dubla legătură, chiar dacă există o catenă mai lungă fără ea. Numerotăm de la CH2= (C1), iar radicalii se scriu alfabetic: etil la C2 și metil la C3.
+
+## Structura alchenelor
+? M 2 p37 G
+@ Cristina, 45 de ani, profesoară de chimie
+» „Am o fișă cu structura etenei pentru elevi.”
+Muffy spune: „Legătura dublă are o legătură σ și una π. Atomul de carbon din dubla legătură formează trei legături σ coplanare, la 120°. Lungimea legăturii duble C=C este 1,54 Å. Rotația în jurul dublei legături este liberă.” Ce poate păstra Cristina CORECT pe fișă?
++ legătura dublă este formată dintr-o legătură σ și una π
++ carbonul din dubla legătură formează trei legături σ coplanare, la 120°
+- lungimea legăturii duble C=C este 1,54 Å
+- rotația în jurul dublei legături este liberă
+- legătura π este mai puternică decât legătura σ
+= Legătura dublă C=C are 1,33 Å (1,54 Å este legătura simplă). Legătura π împiedică rotația liberă și e mai slabă decât σ, de aceea alchenele sunt reactive.
+
+? S 2 p37 Q
+@ Mihai, 30 de ani, inginer
+» „De ce alchenele reacționează mult mai ușor decât alcanii?”
+Ce îi explici lui Mihai?
++ legătura π este mai slabă decât legătura σ și se rupe ușor
+- alchenele au doar legături σ
+- alchenele sunt solubile în apă
+- alchenele au mai mulți atomi de hidrogen decât alcanii
+- legătura dublă este mai lungă decât cea simplă
+= În reacțiile alchenelor se rupe legătura π, mai slabă, iar atomii de carbon formează noi legături σ, mai stabile.
+
+## Izomeria alchenelor
+? S 2 p38 D
+@ Ana, 27 de ani, laborantă
+» „Am trei flacoane cu formula C4H8. Ce fel de izomeri sunt?”
+& etichetele | 1-butenă CH2=CH–CH2–CH3; 2-butenă CH3–CH=CH–CH3; izobutenă CH2=C(CH3)–CH3.
+Ce relație există între flaconul cu 1-butenă și cel cu 2-butenă al Anei?
++ sunt izomeri de poziție, diferă prin poziția dublei legături
+- sunt izomeri de catenă
+- sunt omologi
+- sunt izomeri de funcțiune
+- sunt aceeași substanță
+= Au aceeași catenă liniară, dar dubla legătură e în poziții diferite, deci sunt izomeri de poziție. 1-Butena și izobutena sunt izomeri de catenă.
+
+? S 3 p38 R
+@ Corina, 38 de ani, inginer chimist
+» „Furnizorul îmi vinde 2-butenă «cis» și «trans», dar 1-butenă într-o singură variantă. De ce?”
+! intrebare | Îi amintești de condiția pentru izomeria geometrică.
+Ce îi explici Corinei: când are o alchenă izomeri geometrici?
++ când fiecare atom de carbon al dublei legături are doi substituenți diferiți
+- când alchena are cel puțin 3 atomi de carbon
+- când dubla legătură e la capătul catenei
+- când are ramificații
+- orice alchenă are izomeri geometrici
+= La 1-butenă, C1 are doi atomi de H identici, deci nu are izomeri geometrici. La 2-butenă, fiecare carbon al dublei legături are un H și un CH3, deci apar cis și trans.
+
+? M 3 p38 D
+@ Radu, 42 de ani, chimist la rafinărie
+» „Am o listă de alchene și vreau să știu care au izomeri cis-trans.”
+& lista lui Radu | 2-butenă; 1-butenă; 3-hexenă; 2-pentenă; 2-metilpropenă.
+Care alchene din lista lui Radu au izomeri cis-trans?
++ 2-butena
++ 3-hexena
++ 2-pentena
+- 1-butena
+- 2-metilpropena
+= 2-Butena, 3-hexena și 2-pentena au la fiecare carbon al dublei legături doi substituenți diferiți. 1-Butena are =CH2 la capăt, iar 2-metilpropena are două grupe CH3 pe același carbon.
+
+? S 2 p38 R
+@ Ana, 27 de ani, laborantă
+» „Comand etaloane pentru toate alchenele C5H10, fără să socotesc cis și trans. Câte flacoane îmi trebuie?”
+! laborator | Încearcă toate catenele de 5 atomi (liniară și ramificate) și toate pozițiile dublei legături.
+Câte flacoane trebuie să comande Ana?
++ 5
+- 3
+- 4
+- 6
+- 2
+= Sunt 1-pentena, 2-pentena, 2-metil-1-butena, 3-metil-1-butena și 2-metil-2-butena. Socotind și cis și trans la 2-pentenă, ar fi 6.
+
+? S 2 p54 L
+@ Radu, 42 de ani, chimist la rafinărie
+» „Într-o fracțiune am hexene cu catenă liniară. Câți izomeri de poziție pot fi acolo?”
+! laborator | Dubla legătură poate fi între C1–C2, C2–C3 sau C3–C4; celelalte poziții se repetă din celălalt capăt.
+Câți izomeri de poziție poate avea fracțiunea lui Radu?
++ 3
+- 2
+- 4
+- 5
+- 6
+= Sunt 1-hexena, 2-hexena și 3-hexena. Poziția 4 este de fapt 2, numerotând din celălalt capăt.
+
+## Proprietăți fizice
+? S 2 p39 D
+@ Radu, 42 de ani, chimist la rafinărie
+» „Am un tabel cu punctele de fierbere ale butenelor. De ce cis fierbe mai sus decât trans?”
+& tabelul | cis-2-butenă: p.f. +3,7 °C; trans-2-butenă: p.f. +0,96 °C.
+Ce îi explici corect lui Radu despre tabel?
++ izomerul cis are punctul de fierbere și densitatea mai mari decât izomerul trans
+- izomerul trans are întotdeauna punctul de fierbere mai mare
+- izomerii cis și trans au aceleași proprietăți fizice
+- izomerul cis este solid, iar trans gazos
+- izomerul cis este solubil în apă
+= Punctul de fierbere și densitatea sunt mai mari la izomerul cis. În schimb, izomerii trans au, în general, puncte de topire mai înalte și solubilități mai mici.
+
+? S 2 p39 Q
+@ Andrei, 24 de ani, vânzător de fructe
+» „Etena e gaz sau lichid? Cum o folosesc în depozit?”
+Ce stare de agregare are etena lui Andrei și ce alte alchene sunt gaze?
++ C2–C4: etena, propena și cele 4 butene izomere
+- doar etena
+- toate alchenele până la C18
+- alchenele superioare
+- nicio alchenă
+= Alchenele C2–C4 sunt gaze, cele până la C18 lichide, iar cele superioare solide. Etena e gaz, deci se folosește în camere închise de coacere.
+
+? M 2 p39 G
+@ Monica
+» „Am vărsat o alchenă lichidă în chiuveta cu apă de la laborator. Se dizolvă?”
+Muffy îi spune: „Alchenele sunt insolubile în apă. Ele se dizolvă în solvenți organici, ca cloroformul, benzenul sau alcanii. Au puncte de fierbere puțin mai mari decât alcanii cu același număr de atomi de C. Au densități mai mici decât alcanii corespunzători.” Ce îi spui CORECT Monicăi?
++ alchenele sunt insolubile în apă
++ alchenele se dizolvă în solvenți organici
+- au puncte de fierbere puțin mai mari decât alcanii corespunzători
+- au densități mai mici decât alcanii corespunzători
+- propena este solubilă în apă
+= Punctele de fierbere ale alchenelor sunt puțin mai coborâte decât ale alcanilor, iar densitățile sunt mai mari decât ale alcanilor corespunzători.
+
+## Reacții de adiție
+? S 2 p40 I
+@ Bianca, 34 de ani, tehnician într-un laborator de sinteză
+» „La noi, propena trece cu hidrogen peste nichel fin divizat și iese alt gaz. Ce reacție e asta?”
+!- lupa | Gazul care iese e incolor, la fel ca propena.
+!+ laborator | Pe catalizatorul de Ni, la cald și sub presiune, hidrogenul se adiționează la legăturile duble C=C.
+!- intrebare | Bianca spune că instalația merge de dimineață fără probleme.
+Ce reacție are loc în laboratorul Biancăi?
++ hidrogenarea, în cataliză eterogenă (Ni, Pt sau Pd), cu formarea alcanului corespunzător
+- substituția, cu formarea unui derivat halogenat
+- polimerizarea, cu formarea polietenei
+- oxidarea, cu formarea unui diol
+- arderea, cu formarea de CO2
+= Hidrogenul se adiționează la dubla legătură în prezența metalelor fin divizate (Ni, Pt, Pd), iar din alchenă rezultă alcanul corespunzător. Cataliza este eterogenă, pentru că catalizatorul e solid, iar reactanții sunt gaze sau lichide.
+
+? C 2 p40 L
+@ Ana, 27 de ani, laborantă
+» „Hidrogenez 2,8 g de etenă. Ce volum de H2 îmi trebuie?”
+! laborator | CH2=CH2 + H2 → CH3–CH3 (Ni); M(C2H4) = 28 g/mol; volumul molar 22,4 L/mol.
+Ce volum de H2 (c.n.) îi trebuie Anei?
++ 2,24 L
+- 22,4 L
+- 4,48 L
+- 1,12 L
+- 0,224 L
+= 2,8 g de etenă înseamnă 0,1 mol, iar fiecare mol adiționează un mol de H2. 0,1 × 22,4 = 2,24 L de H2.
+
+? C 3 p53 Q
+@ Ana, 27 de ani, laborantă
+» „Am o alchenă necunoscută: 1,4 g din ea adiționează 0,56 L de H2. Ce alchenă e?”
+! laborator | O alchenă adiționează un mol de H2 la un mol; volumul molar 22,4 L/mol.
+Ce alchenă are Ana în flacon?
++ C4H8
+- C3H6
+- C2H4
+- C5H10
+- C6H12
+= 0,56 L de H2 înseamnă 0,025 mol, deci 0,025 mol de alchenă. M = 1,4 / 0,025 = 56 g/mol. 14n = 56 dă n = 4, adică C4H8.
+
+? S 2 p41 L
+@ Elisa, 31 de ani, farmacistă
+» „Am barbotat gaz printr-o soluție brun-roșcată de brom și s-a decolorat.”
+! laborator | Soluția de Br2 în CCl4, brun-roșcată, devine incoloră.
+Ce produs s-a format în eprubeta Elisei, dacă gazul a fost etena?
++ 1,2-dibromoetan
+- bromoetan
+- 1,1-dibromoetan
+- bromometan
+- etan
+= Bromul se adiționează la dubla legătură și formează un derivat dihalogenat vicinal, CH2Br–CH2Br. Decolorarea soluției de brom e folosită la recunoașterea alchenelor.
+
+? C 2 p53 L
+@ Ana, 27 de ani, laborantă
+» „Am trecut 5,6 g de etenă prin apă de brom 2%. Ce masă de soluție se decolorează?”
+! laborator | CH2=CH2 + Br2 → CH2Br–CH2Br; M(Br2) = 160 g/mol.
+Ce masă de apă de brom 2% decolorează Ana?
++ 1 600 g
+- 32 g
+- 160 g
+- 3 200 g
+- 800 g
+= 5,6 g de etenă înseamnă 0,2 mol, deci 0,2 mol de Br2, adică 32 g. Soluția 2%: 32 / 0,02 = 1 600 g.
+
+? C 2 p53 L
+@ Radu, 42 de ani, chimist la rafinărie
+» „Un amestec de etan și etenă a trecut prin apă de brom, iar masa vasului a crescut cu 2,8 g. Câtă etenă era?”
+! laborator | Doar etena reacționează și rămâne în vas; etanul trece mai departe.
+Ce volum de etenă (c.n.) era în amestecul lui Radu?
++ 2,24 L
+- 4,48 L
+- 1,12 L
+- 22,4 L
+- 0,56 L
+= Creșterea de masă este chiar masa etenei reținute: 2,8 g, adică 0,1 mol, deci 2,24 L. Etanul, fiind alcan, nu reacționează cu bromul.
+
+? S 2 p41 O
+@ Cristina, 45 de ani, profesoară de chimie
+» „Le arăt elevilor care halogen se adiționează cel mai ușor la alchene.”
+Halogeni: 1 – Br2; 2 – I2; 3 – Cl2. În ce ordine le arată Cristina elevilor, descrescător după tendința de adiție?
++ 3 – 1 – 2
+- 2 – 1 – 3
+- 1 – 3 – 2
+- 3 – 2 – 1
+- 1 – 2 – 3
+= Clorul se adiționează cel mai ușor, apoi bromul, iar iodul cel mai greu: Cl2 > Br2 > I2.
+
+? S 2 p42 O
+@ Cristina, 45 de ani, profesoară de chimie
+» „Și la hidracizi, care se adiționează cel mai ușor?”
+Hidracizi: 1 – HCl; 2 – HI; 3 – HBr. În ce ordine îi arată Cristina, descrescător după reactivitate?
++ 2 – 3 – 1
+- 1 – 3 – 2
+- 3 – 2 – 1
+- 2 – 1 – 3
+- 1 – 2 – 3
+= La hidracizi ordinea este inversă față de halogeni: HI > HBr > HCl.
+
+? S 2 p42 D
+@ Doamna Elena, 68 de ani, fostă asistentă stomatologică
+» „Pe vremuri foloseam un spray rece, kelen, la anestezie locală.”
+& eticheta spray-ului | „Kelen (clorură de etil), anestezic local. Se obține prin adiția HCl la etenă.”
+Ce formulă are substanța din spray-ul doamnei Elena?
++ CH3–CH2–Cl
+- CH2Cl–CH2Cl
+- CH2=CH–Cl
+- CH3Cl
+- CHCl3
+= Prin adiția HCl la etenă se obține cloroetanul (clorura de etil), CH3–CH2–Cl. CH2=CH–Cl este clorura de vinil, monomerul PVC-ului.
+
+? C 2 p54 R
+@ Doamna Elena, 68 de ani, fostă asistentă stomatologică
+» „Câtă etenă trebuie pentru 12,9 g de kelen?”
+! laborator | CH2=CH2 + HCl → CH3–CH2–Cl; M(C2H5Cl) = 64,5 g/mol; randament 100%.
+Ce volum de etenă (c.n.) îi trebuie doamnei Elena?
++ 4,48 L
+- 2,24 L
+- 6,72 L
+- 12,9 L
+- 22,4 L
+= 12,9 g de cloroetan înseamnă 0,2 mol, deci și 0,2 mol de etenă. 0,2 × 22,4 = 4,48 L.
+
+? S 2 p42 R
+@ Ana, 27 de ani, laborantă
+» „Am trecut HCl prin propenă. Ce produs trebuie să caut în balon?”
+! intrebare | Îi amintești regula lui Markovnikov.
+Ce produs găsește Ana majoritar?
++ 2-cloropropan, CH3–CH(Cl)–CH3
+- 1-cloropropan, CH2Cl–CH2–CH3
+- 1,2-dicloropropan
+- clorură de alil
+- 2-cloropropenă
+= După regula lui Markovnikov, hidrogenul se fixează la carbonul dublei legături cu mai mulți atomi de H (CH2=), iar clorul la celălalt. Se formează clorura de izopropil.
+
+? S 3 p42 L
+@ Bianca, 34 de ani, tehnician într-un laborator de sinteză
+» „Adiționez HBr la 1-butenă. Ce scriu pe eticheta produsului?”
+! laborator | 1-Butena: CH2=CH–CH2–CH3; C1 are 2 atomi de H, C2 are unul.
+Ce scrie Bianca pe etichetă, conform regulii lui Markovnikov?
++ 2-bromobutan
+- 1-bromobutan
+- 1,2-dibromobutan
+- 2-bromo-1-butenă
+- bromură de alil
+= Hidrogenul se leagă de C1 (cu mai mulți H), iar bromul de C2: CH3–CH(Br)–CH2–CH3, adică 2-bromobutan.
+
+? S 2 p43 Q
+@ Monica
+» „Din ce se poate face alcoolul izopropilic din sticluța de dezinfectant?”
+Ce alcool se obține din propenă și apă (cu H2SO4), ca în sticluța Monicăi?
++ 2-propanol (alcool izopropilic), conform regulii lui Markovnikov
+- 1-propanol
+- propan
+- propanal
+- 1,2-propandiol
+= Apa se adiționează după regula lui Markovnikov: H la CH2=, iar –OH la carbonul din mijloc. Rezultă un alcool secundar, 2-propanolul.
+
+## Polimerizarea și masele plastice
+? S 2 p43 Q
+@ Fratele
+» „Cum se face o pungă de plastic din gaz?”
+Ce îi explici Fratelui despre punga lui?
++ unirea multor molecule de monomer, prin ruperea legăturilor π, într-o macromoleculă
+- ruperea unei molecule mari în molecule mici
+- arderea alchenelor
+- adiția apei la alchene
+- înlocuirea unui atom de H cu clor
+= La polimerizare se rupe legătura π din fiecare monomer și se formează noi legături σ C–C. Din etenă se obține polietena, folosită și la pungi.
+
+? C 2 p44 L
+@ Radu, 42 de ani, tehnolog la o fabrică de pungi
+» „Polietena noastră are masa molară medie 56 000 g/mol. Care e gradul de polimerizare?”
+! laborator | n = M(polimer) / M(monomer); M(C2H4) = 28 g/mol.
+Ce grad de polimerizare are polietena din fabrica lui Radu?
++ 2 000
+- 1 500
+- 56 000
+- 28
+- 200
+= Gradul de polimerizare este numărul de molecule de monomer din macromoleculă: 56 000 / 28 = 2 000.
+
+? C 2 p44 Q
+@ Radu, 42 de ani, tehnolog la o fabrică de pungi
+» „Introducem 5 kg de etenă, dar doar 90% polimerizează. Câtă polietenă iese?”
+! laborator | La polimerizare, masa monomerului transformat este egală cu masa polimerului obținut.
+Ce masă de polietenă iese în fabrica lui Radu?
++ 4,5 kg
+- 5 kg
+- 0,5 kg
+- 4,05 kg
+- 9 kg
+= La polimerizare nu se pierde masă: din 90% din 5 kg, adică 4,5 kg de etenă, rezultă 4,5 kg de polietenă.
+
+? C 2 p51 L
+@ Andrei, 24 de ani, instalator
+» „Țevile de PVC sunt făcute dintr-un polimer cu masa molară medie 62 500 g/mol. Care e gradul de polimerizare?”
+! laborator | Monomerul este clorura de vinil, CH2=CH–Cl; mase atomice C = 12, H = 1, Cl = 35,5.
+Ce grad de polimerizare are PVC-ul din țevile lui Andrei?
++ 1 000
+- 625
+- 2 000
+- 1 250
+- 62 500
+= M(CH2=CHCl) = 24 + 3 + 35,5 = 62,5 g/mol. Gradul de polimerizare: 62 500 / 62,5 = 1 000.
+
+? M 2 p51 D
+@ Doamna Rodica, 50 de ani, bucătăreasă
+» „Am o fișă cu polimerii din bucătăria mea.”
+& fișa | Tigaie cu strat antiaderent; cutie din polistiren expandat; țeavă de scurgere; folie alimentară.
+Ce scrie corect doamna Rodica pe fișa ei?
++ stratul antiaderent al tigăii – politetrafluoroetena (teflon)
++ ambalajul ușor, izolator – polistiren expandat
++ țevile și tuburile – policlorură de vinil (PVC)
+- teflonul este inflamabil
+- polistirenul se obține din propenă
+= Teflonul e inert chimic, chiar la cald, și nu e inflamabil. Polistirenul se obține din stiren (CH2=CH–C6H5), iar din propenă se obține polipropena.
+
+? M 2 p51 G
+@ Monica
+» „Vreau să topesc o cutie de plastic ca să-i dau altă formă. Merge cu orice plastic?”
+Muffy îi spune: „Plastomerii suferă deformații permanente. Elastomerii se deformează doar temporar. Termoplastele se înmoaie la încălzire și se întăresc la răcire. Termorigidele se topesc ușor la încălzire.” Ce îi spui CORECT Monicăi?
++ plastomerii pot suferi deformații permanente
++ elastomerii pot fi deformați doar temporar
++ termoplastele se înmoaie la încălzire și se întăresc la răcire
+- termorigidele se topesc ușor la încălzire
+- elastomerii nu au elasticitate
+= Termorigidele nu se topesc la încălzire, de aceea se prelucrează doar la rece. Elastomerii au o elasticitate mare.
+
+? S 2 p50 I
+@ Domnul Paul, 63 de ani, grădinar
+» „Arunc toate sticlele de plastic la gunoiul menajer. E vreo problemă?”
+!- lupa | Sticlele sunt curate și goale.
+!- laborator | Sticlele sunt din polietenă, un plastic obișnuit.
+!+ intrebare | Afli că nu separă deloc deșeurile de plastic.
+De ce e o problemă ce face domnul Paul cu sticlele de plastic?
++ nu sunt biodegradabile, deci trebuie colectate separat și distruse sau reciclate
+- sunt foarte scumpe
+- sunt conductori electrici buni
+- se descompun în câteva zile în sol
+- nu rezistă la apă
+= Masele plastice nu se degradează biologic, așa că deșeurile trebuie colectate separat și reciclate industrial. Printre avantaje sunt prețul redus, rezistența și proprietățile izolatoare.
+
+? S 2 p51 R
+@ Corina, 38 de ani, inginer chimist
+» „Avem flacoane pentru alcool concentrat. Din ce plastic ar trebui să fie?”
+! intrebare | Îi amintești ce polimer recomandă manualul pentru contactul cu alcoolul etilic concentrat.
+Din ce polimer ar trebui să fie flacoanele Corinei?
++ polipropena
+- polistirenul expandat
+- PVC-ul
+- polietena de presiune joasă
+- cauciucul natural
+= Polipropena are proprietăți asemănătoare polietenei, se poate trage în fire și este recomandată pentru articole în contact cu alcoolul concentrat: folii, flacoane, seringi.
+
+? S 2 p51 Q
+@ Mihai, 30 de ani, inginer
+» „Cum depinde polietena de presiunea la care e făcută?”
+Ce îi spui lui Mihai despre polietena făcută la presiune mai mare?
++ are densitate și elasticitate mai mici, dar rezistență mai mare la agenți chimici
+- are densitate și elasticitate mai mari
+- nu mai este un polimer
+- devine conductoare electric
+- se dizolvă în apă
+= Cu cât presiunea de polimerizare e mai mare, cu atât densitatea și elasticitatea polietenei scad, iar rezistența la agenții chimici crește.
+
+? S 2 p52 D
+@ Domnul Paul, 63 de ani, pescar
+» „Am citit că pentru petrolul de pe mare se folosește un polimer care îl absoarbe.”
+& articolul | „Poli(izobutena) se îmbibă cu fracțiuni petroliere, iar masa vâscoasă plutește și se îndepărtează ușor. Polimerul se poate regenera.”
+Din ce monomer se face polimerul din articolul domnului Paul?
++ 2-metilpropenă, CH2=C(CH3)–CH3
+- 1-butenă, CH2=CH–CH2–CH3
+- propenă
+- etenă
+- stiren
+= Izobutena este 2-metilpropena. Polimerul ei absoarbe petrolul, plutește și poate fi apoi îndepărtat, iar petrolul se recuperează prin distilare.
+
+## Oxidarea alchenelor
+? S 2 p45 L
+@ Ana, 27 de ani, laborantă
+» „Am barbotat etenă într-o soluție violetă de KMnO4 cu Na2CO3. S-a decolorat și a apărut un precipitat brun.”
+! laborator | Soluția violetă se decolorează; se depune un precipitat brun de MnO2.
+Ce produs organic s-a format în eprubeta Anei?
++ 1,2-etandiol (glicol), prin oxidare blândă
+- CO2 și apă
+- acid acetic
+- etanol
+- 1,2-dibromoetan
+= Cu reactiv Bayer (KMnO4 în mediu neutru sau slab bazic) se rupe doar legătura π și se formează un diol vicinal. Din etenă rezultă glicolul, iar MnO2 este precipitatul brun.
+
+? C 3 p47 R
+@ Bianca, 34 de ani, tehnician într-un laborator de sinteză
+» „Oxidez blând 0,3 mol de propenă cu KMnO4 0,5 M. Ce volum de soluție pregătesc?”
+! laborator | 3CH2=CH–CH3 + 2KMnO4 + 4H2O → 3CH2(OH)–CH(OH)–CH3 + 2MnO2 + 2KOH.
+Ce volum de soluție de KMnO4 0,5 M pregătește Bianca?
++ 400 mL
+- 600 mL
+- 200 mL
+- 300 mL
+- 150 mL
+= Raportul molar propenă : KMnO4 este 3 : 2, deci 0,3 mol de propenă consumă 0,2 mol de KMnO4. V = 0,2 / 0,5 = 0,4 L = 400 mL.
+
+? C 3 p47 L
+@ Bianca, 34 de ani, tehnician într-un laborator de sinteză
+» „Și câți grame de diol obțin din cele 0,3 mol de propenă?”
+! laborator | Produsul este 1,2-propandiol, C3H8O2; mase atomice C = 12, H = 1, O = 16.
+Ce masă de 1,2-propandiol obține Bianca?
++ 22,8 g
+- 15,2 g
+- 7,6 g
+- 12,6 g
+- 76 g
+= M(C3H8O2) = 36 + 8 + 32 = 76 g/mol. Din fiecare mol de propenă rezultă un mol de diol: 0,3 × 76 = 22,8 g.
+
+? S 2 p46 L
+@ Cristina, 45 de ani, profesoară de chimie
+» „Vreau să arăt cum se calculează N.O. al carbonului din propenă, CH2=CH–CH3.”
+! laborator | Regula: fiecare legătură C–H dă –1, legătura C–C dă 0, legătura C–heteroatom dă +1.
+Ce numere de oxidare scrie Cristina pe tablă, de la CH2= spre CH3?
++ –2, –1, –3
+- –1, –2, –3
+- –2, 0, –3
+- –3, –1, –2
+- +2, +1, +3
+= CH2= are două legături C–H: –2. =CH– are una: –1. –CH3 are trei: –3.
+
+? M 3 p47 D
+@ Radu, 42 de ani, chimist
+» „Am o fișă cu produșii oxidării energice a alchenelor (K2Cr2O7 / H2SO4).”
+& fișa lui Radu | „Carbon =CH2 → CO2 + H2O. Carbon =CH–R → R–COOH. Carbon =C(R)–R' → cetonă R–CO–R'.”
+Ce poate prezice Radu corect, folosind fișa?
++ 2-butena formează numai acid acetic
++ 2-metilpropena formează acetonă, CO2 și apă
++ propena formează acid acetic, CO2 și apă
+- 2-butena formează CO2 și apă
+- 2-metil-2-butena formează doar acid acetic
+= 2-Metil-2-butena, (CH3)2C=CH–CH3, are un carbon fără H, care dă acetonă, și unul cu un H, care dă acid acetic. Restul afirmațiilor urmează direct regulile din fișă.
+
+? S 3 p48 L
+@ Ana, 27 de ani, laborantă
+» „Am oxidat energic o alchenă și am obținut acid propanoic și propanonă (acetonă). Ce alchenă era?”
+! laborator | Fragmentele: CH3–CH2–CH= și =C(CH3)–CH3.
+Ce alchenă a oxidat Ana?
++ 2-metil-2-pentenă
+- 2-metil-1-pentenă
+- 3-hexenă
+- 2-hexenă
+- 4-metil-2-pentenă
+= Unim fragmentele prin dubla legătură: CH3–CH2–CH=C(CH3)–CH3. Catena cea mai lungă are 5 atomi, cu dubla legătură la C2 și metil la C2: 2-metil-2-pentenă.
+
+? C 3 p49 Q
+@ Radu, 42 de ani, chimist
+» „Oxidez energic 0,1 mol de 2-metil-1-butenă cu KMnO4 0,4 M în H2SO4. Ce volum consum?”
+! laborator | 5CH2=C(CH3)–CH2–CH3 + 8KMnO4 + 12H2SO4 → 5CO2 + 5CH3–CO–CH2–CH3 + 4K2SO4 + 8MnSO4 + 17H2O.
+Ce volum de soluție de KMnO4 0,4 M consumă Radu?
++ 400 mL
+- 160 mL
+- 250 mL
+- 800 mL
+- 200 mL
+= Raportul alchenă : KMnO4 este 5 : 8, deci 0,1 mol de alchenă consumă 0,16 mol de KMnO4. V = 0,16 / 0,4 = 0,4 L = 400 mL.
+
+? S 2 p49 Q
+@ Domnul Vasile, 58 de ani, șofer
+» „Dacă etena arde bine, de ce nu se folosește drept combustibil, ca butanul?”
+Ce îi răspunzi domnului Vasile?
++ la temperatura de ardere pot avea loc reacții de polimerizare
+- nu ard deloc
+- nu degajă căldură la ardere
+- formează doar negru de fum
+- sunt solide la temperatura camerei
+= Alchenele ard, dar la temperatura de ardere pot polimeriza. Din același motiv trebuie evitată prezența alchenelor în benzină.
+
+? C 2 p49 L
+@ Elisa, 31 de ani, farmacistă
+» „Ard 5,6 L de etenă. Cât aer îmi trebuie? Aerul are 20% oxigen.”
+! laborator | C2H4 + 3O2 → 2CO2 + 2H2O; volume în condiții normale.
+Ce volum de aer îi trebuie Elisei?
++ 84 L
+- 16,8 L
+- 28 L
+- 42 L
+- 168 L
+= Fiecare volum de etenă consumă 3 volume de O2, deci 16,8 L O2. Aerul cu 20% O2: 16,8 × 5 = 84 L.
+
+## Substituția alilică și importanța alchenelor
+? S 3 p49 R
+@ Radu, 42 de ani, chimist la o fabrică de glicerină
+» „Pornim de la propenă și clor la 500 °C. Ce obținem?”
+! intrebare | Îi amintești că la temperatură ridicată se substituie H din poziția vecină dublei legături.
+Ce produs obține fabrica lui Radu?
++ clorura de alil, CH2=CH–CH2–Cl
+- 1,2-dicloropropan
+- 2-cloropropan
+- clorura de vinil
+- 1-cloropropan
+= La 500–600 °C nu are loc adiția, ci substituția hidrogenului din poziția alilică. Clorura de alil se folosește la obținerea industrială a glicerinei.
+
+? S 1 p50 I
+@ Andrei, 24 de ani, vânzător de fructe
+» „Bananele verzi se coc mult mai repede în camera unde introduc un anumit gaz.”
+!- lupa | Coaja bananelor nu are pete.
+!+ intrebare | Afli că gazul folosit este o alchenă cu doi atomi de carbon.
+!- laborator | În cameră e umiditatea obișnuită pentru fructe.
+Ce gaz folosește Andrei în camera de coacere?
++ etena
+- metanul
+- acetilena
+- propanul
+- dioxidul de carbon
+= Etena stimulează procesele vegetative: încolțirea semințelor, înflorirea și coacerea fructelor și legumelor.
+
+? M 2 p50 D
+@ Andrei, 24 de ani, mecanic auto
+» „Antigelul din mașină e etilenglicol. Am citit că se face din etenă. Ce altceva se mai face?”
+& schema de pe internet | ETENĂ → etanol, etandiol (antigel), clorură de etil, 1,2-dicloroetan → clorură de vinil → PVC, polietenă.
+Ce îi spui corect lui Andrei despre produsele din etenă?
++ etanolul
++ etilenglicolul (etandiolul), folosit ca antigel
++ polietena
+- metanul
+- acetilena, prin polimerizare
+= Etena e materie primă pentru etanol, etilenglicol, oxid de etenă, clorură de etil, PVC (prin 1,2-dicloroetan și clorură de vinil) și polietenă.
+
+? C 2 p53 L
+@ Andrei, 24 de ani, vânzător de fructe
+» „Pe o butelie de la furnizor scrie doar «alchenă, densitate față de aer 1,937». Ce gaz e?”
+! laborator | Masa molară medie a aerului este 28,9 g/mol; alchenele au formula CnH2n.
+Ce gaz e în butelia lui Andrei?
++ C4H8
+- C3H6
+- C2H4
+- C5H10
+- C4H10
+= M = 1,937 × 28,9 ≈ 56 g/mol, iar 14n = 56 dă n = 4: C4H8. C4H10 este butanul, un alcan.
+
+? C 1 p53 R
+@ Ana, 27 de ani, laborantă
+» „Trei probe de alchene diferite au același procent de carbon. E o greșeală?”
+! laborator | Toate alchenele au formula CnH2n, deci raportul C:H este constant.
+Ce procent de carbon a găsit Ana în toate cele trei probe?
++ 85,71%
+- 75,00%
+- 80,00%
+- 92,31%
+- 14,29%
+= În (CH2)n, la fiecare 14 g sunt 12 g de carbon: 12 / 14 × 100 = 85,71%. Nu e o greșeală, toate alchenele au aceeași compoziție procentuală.
+
+? C 1 p53 L
+@ Bianca, 34 de ani, tehnician într-un laborator de sinteză
+» „Analiza arată că alchena din flaconul meu are 9 atomi în moleculă. Care e?”
+! laborator | Alchena CnH2n are 3n atomi.
+Ce alchenă are Bianca în flacon?
++ propena, C3H6
+- etena, C2H4
+- butena, C4H8
+- propanul, C3H8
+- propina, C3H4
+= 3n = 9 dă n = 3, deci C3H6, propena.

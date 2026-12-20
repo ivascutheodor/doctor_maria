@@ -1,0 +1,1041 @@
+@chapter bio_02_sistemul_nervos
+@materie biologie
+@titlu Sistemul nervos
+@pagini 13-37
+@prefix bio02
+
+## Organizarea sistemului nervos
+? S 1 p13 Q
+@ Fratele
+» „Pot să-mi mișc mâna când vreau, dar inima nu o pot opri sau porni. De ce?”
+Ce parte a sistemului nervos îi comandă Fratelui mișcarea mâinii?
++ sistemul nervos somatic
+- sistemul nervos vegetativ simpatic
+- sistemul nervos vegetativ parasimpatic
+- plexurile intramurale
+- sistemul endocrin
+= Sistemul nervos somatic coordonează mușchii scheletici, deci mișcările voluntare. Inima, mușchii netezi și glandele sunt reglate de sistemul nervos vegetativ, pe care nu îl controlăm prin voință.
+
+? S 1 p13 D
+@ Doamna Elena, 68 de ani, pensionară
+» „Nepoata mi-a desenat sistemul nervos, dar a colorat cu roșu doar câteva părți. Ce înseamnă?”
+& desenul nepoatei | Cu roșu: creierul din cutia craniană și cordonul din coloana vertebrală. Cu albastru: firele care pleacă spre mâini, picioare și organe, plus mici noduri pe traseul lor.
+Ce a colorat nepoata doamnei Elena cu roșu?
++ sistemul nervos central: encefalul și măduva spinării
+- sistemul nervos periferic: nervii și ganglionii
+- doar emisferele cerebrale
+- nervii cranieni și nervii spinali
+- encefalul și nervii cranieni
+= SNC înseamnă encefal și măduva spinării, protejate de craniu și coloană. Nervii, ganglionii și plexurile colorate cu albastru formează sistemul nervos periferic.
+
+? M 2 p13 G
+@ Domnul Ion, 72 de ani, fost miner
+» „Neurologul zice că în măduva mea sunt «centri nervoși». Ce fac ei?”
+Muffy îi explică: „Orice centru nervos are un compartiment senzitiv, care primește informațiile de la receptori, și unul motor, care trimite comenzi la efectori. Activitatea senzitivă se poate desfășura complet separat de cea motorie. Funcția psihică apare la nivelul fiecărui segment medular.” Ce i-a spus Muffy CORECT domnului Ion?
++ compartimentul senzitiv primește informațiile culese de receptori
++ compartimentul motor transmite comenzile la efectori
+- activitatea senzitivă se poate desfășura complet separat de cea motorie
+- funcția psihică apare la nivelul fiecărui segment medular
+- un centru nervos are doar compartiment motor
+= Primele două sunt corecte. Separarea dintre senzitiv și motor e doar schematică, pentru că orice activitate senzitivă are și manifestări motorii. Funcția psihică apare la nivelul emisferelor cerebrale, nu în măduvă.
+
+## Neuronul
+? S 2 p13 I
+@ Ana, 27 de ani, laborantă
+» „Am o lamă cu un ganglion de pe rădăcina posterioară a unui nerv spinal. Ce fel de neuroni o să găsesc?”
+!- lupa | Cu lupa, ganglionul se vede doar ca o mică umflătură pe rădăcină.
+!+ microscop | Neuroni rotunzi, fiecare cu o singură prelungire care se desparte în formă de „T”.
+!- laborator | Fișa lamei arată doar data recoltării și colorația.
+Ce tip de neuron vede Ana?
++ pseudounipolar
+- bipolar
+- multipolar stelat
+- piramidal
+- fusiform
+= Ganglionul spinal are neuroni pseudounipolari: o singură prelungire care se împarte în „T”, cu o ramură spre periferie și una spre măduvă. Neuronii bipolari au două prelungiri care pleacă din poli opuși.
+
+? M 2 p13 L
+@ Ana, 27 de ani, laborantă
+» „Am primit mai multe probe și trebuie să le pun pe raftul «neuroni bipolari». Care intră acolo?”
+! microscop | Neuronii au câte două prelungiri care pleacă din poli opuși ai corpului celular.
+Din ce structuri pot proveni probele cu neuroni bipolari?
++ ganglionul spiral Corti
++ ganglionul vestibular Scarpa
++ mucoasa olfactivă
+- coarnele anterioare ale măduvei spinării
+- ganglionul spinal
+= Neuronii bipolari se află în ganglionii Corti și Scarpa, în retină și în mucoasa olfactivă. Coarnele anterioare au neuroni multipolari, iar ganglionul spinal are neuroni pseudounipolari.
+
+? S 2 p13 D
+@ Bunicul Petre, 75 de ani
+» „Neurologul zice că mi s-au afectat neuronii «piramidali» și de aceea mișc greu mâna.”
+& fișa neurologului | „Leziune a neuronilor piramidali, de comandă a mișcării voluntare.”
+Unde s-a produs leziunea bunicului Petre?
++ în zonele motorii ale scoarței cerebrale
+- în coarnele anterioare ale măduvei
+- în ganglionii spinali
+- în stratul profund al scoarței cerebrale
+- în retină
+= Neuronii stelați sunt în coarnele anterioare, cei sferici sau ovalari în ganglionii spinali, cei piramidali în zonele motorii ale scoarței, iar cei fusiformi în stratul profund al scoarței.
+
+? S 2 p14 Q
+@ Mama
+» „Am citit că un neuron poate avea și un metru lungime. Cum e posibil?”
+Ce prelungire a neuronilor Mamei poate fi atât de lungă?
++ axonul
+- dendrita
+- butonul terminal
+- corpul celular
+- corpusculul Nissl
+= Axonul este o prelungire unică și poate ajunge la un metru, de exemplu de la măduvă până la degetele piciorului. Dendritele sunt de obicei scurte și ramificate.
+
+? M 2 p14 G
+@ Sofia, 8 ani
+» „Când mă înțep la deget, cum merge «semnalul» printr-un neuron?”
+Muffy îi explică: „Axonul este unic și conduce impulsul celulifug. Dendritele sunt de obicei mai multe și conduc impulsul celulipet. Axonul conduce impulsul spre corpul neuronului.” Ce îi spui CORECT Sofiei?
++ axonul este unic și conduce impulsul celulifug
++ dendritele conduc impulsul celulipet
+- axonul conduce impulsul spre corpul neuronului
+- dendritele lipsesc la toți neuronii
+- axonul nu are ramificații terminale
+= Muffy s-a contrazis: axonul duce impulsul de la corpul neuronului spre periferie (celulifug). Dendritele aduc impulsul spre corp (celulipet). Axonul se termină cu ramificații și butoni terminali.
+
+? S 2 p14 L
+@ Radu, 42 de ani, zidar
+» „Mi s-a spus că la capătul nervilor sunt niște «butoni». Ce conțin?”
+! microscop | La microscopul electronic, butonul terminal apare plin de vezicule mici.
+Ce se află în butonii terminali ai nervilor lui Radu?
++ vezicule cu mediatori chimici, neurofibrile și mitocondrii
+- corpi Nissl și centrozom
+- teacă Henle
+- miofibrile și reticul sarcoplasmatic
+- doar nuclei
+= Butonii terminali sunt capetele ramificațiilor axonului. Veziculele lor conțin mediatori chimici, care transmit impulsul la sinapsă. Butonii mai conțin neurofibrile și mitocondrii.
+
+? M 3 p14 R
+@ Cristina, 45 de ani, asistentă medicală
+» „Un pacient m-a întrebat ce rol au neuronii care nu sunt nici senzitivi, nici motori.”
+! intrebare | Îi amintești clasificarea funcțională a neuronilor din manual.
+Ce tipuri de neuroni are pacientul Cristinei, după funcție?
++ receptori (somatosenzitivi și viscerosenzitivi)
++ motori (somatomotori și visceromotori)
++ intercalari (de asociație)
+- pseudounipolari
+- piramidali
+= După funcție, neuronii sunt receptori, motori și intercalari. Cei intercalari fac legătura între neuronii senzitivi și cei motori. „Pseudounipolar” arată numărul de prelungiri, iar „piramidal” forma.
+
+## Nevroglia și teaca de mielină
+? M 2 p14 G
+@ Domnul Paul, 63 de ani, grădinar
+» „Doctorul zice că nervii din piciorul meu au mielină, la fel ca cei din creier. E aceeași?”
+Muffy îi explică: „În SNP mielina e produsă de celulele Schwann, iar în SNC de oligodendrocite. O celulă Schwann învelește mai mulți axoni. Mielina este un izolator care accelerează conducerea.” Ce îi spui CORECT domnului Paul?
++ în SNP mielina este produsă de celulele Schwann
++ în SNC mielina este produsă de oligodendrocite
++ mielina are rol de izolator electric și accelerează conducerea
+- o celulă Schwann învelește mai mulți axoni
+- fibrele postganglionare vegetative au teacă de mielină groasă
+= Greșeala e la celula Schwann: ea învelește un singur axon, pe când un oligodendrocit din SNC învelește mai mulți. Axonii foarte subțiri și fibrele postganglionare nu au mielină.
+
+? S 2 p14 D
+@ Ana, 27 de ani, laborantă
+» „Am o micrografie a unui axon din SNP. Ce sunt strangulările de pe el?”
+& micrografie | Axon învelit de teaca de mielină, întreruptă la intervale regulate, între două celule Schwann vecine.
+Cum se numesc zonele în care mielina este întreruptă?
++ noduri Ranvier
+- butoni terminali
+- corpi Nissl
+- sinapse axo-axonice
+- teci Henle
+= Teaca de mielină din SNP nu e continuă. Între două celule Schwann rămâne o strangulare, nodul Ranvier, și acolo apare potențialul de acțiune în conducerea saltatorie.
+
+? M 2 p15 I
+@ Domnul Paul, 63 de ani, grădinar
+» „Doctorul a zis că vecinul meu are o tumoră în creier, din celulele «de sprijin». Ce sunt?”
+!- analize | Pe buletinul vecinului scrie doar „tumoră glială”, fără explicații.
+!+ intrebare | Îți amintești ce spune manualul despre celulele gliale: sunt mult mai multe decât neuronii și, spre deosebire de aceștia, se divid.
+!- stetoscop | Domnul Paul e îngrijorat; inima îi bate puțin mai repede.
+Ce îi spui corect domnului Paul despre celulele din care a crescut tumora vecinului?
++ sunt de aproximativ 10 ori mai numeroase decât neuronii
++ se divid intens și pot da naștere tumorilor din SNC
++ microglia are rol fagocitar
+- conțin neurofibrile și corpi Nissl
+- nu au niciun rol în formarea mielinei
+= Nevrogliile susțin, hrănesc și protejează neuronii, unele formează mielina, iar microglia fagocitează. Pentru că se divid, din ele pot apărea tumorile SNC. Nu au neurofibrile și nici corpi Nissl.
+
+## Conducerea impulsului nervos
+? S 2 p15 Q
+@ Fratele
+» „Am atins oala fierbinte și mi-am tras mâna înainte să simt durerea. Cum merge atât de repede?”
+De ce a ajuns impulsul atât de repede din mâna Fratelui la măduvă?
++ saltatoriu, de la un nod Ranvier la altul, cu viteze de până la 100 m/s
+- continuu, din aproape în aproape, cu circa 10 m/s
+- în ambele sensuri, pentru că mielina conduce curentul
+- doar prin sinapse electrice
+- mai lent decât în fibrele amielinice
+= Mielina izolează axonul, deci potențialul apare doar la nodurile Ranvier și „sare” de la unul la altul. Astfel impulsul atinge circa 100 m/s, față de circa 10 m/s în fibrele fără mielină.
+
+? S 3 p15 G
+@ Tudor, 16 ani, elev
+» „De ce impulsul nu se întoarce înapoi pe axon?”
+Muffy răspunde: „Pentru că mielina blochează sensul invers.” Tudor întreabă despre un axon fără mielină. Care este explicația CORECTĂ?
++ în spatele impulsului membrana este în perioada refractară absolută și nu poate fi excitată din nou
+- nodurile Ranvier sunt orientate într-un singur sens
+- canalele de K+ lipsesc în sensul opus
+- sinapsele electrice opresc întoarcerea
+- axonii amielinici conduc în ambele sensuri, la nesfârșit
+= Explicația lui Muffy nu merge la axonii fără mielină. Zona prin care tocmai a trecut impulsul e în perioada refractară absolută, deci un nou potențial poate apărea doar în zona din față.
+
+## Sinapsa
+? M 2 p15 D
+@ Bianca, 19 ani, balerină
+» „Kinetoterapeutul mi-a dat o fișă despre «placa motorie». Ce e?”
+& fișa kinetoterapeutului | „Placa motorie: legătura dintre terminația unui neuron motor și o fibră musculară striată. Transmiterea se face chimic, într-un singur sens.”
+Ce îi explici corect Biancăi despre placa ei motorie?
++ sinapsa este conexiunea funcțională dintre un neuron și o altă celulă
++ sinapsa neuromusculară se numește placă motorie
++ la sinapsele chimice transmiterea se face într-un singur sens
+- în SNP a doua celulă este întotdeauna un neuron
+- sinapsele chimice nu au fantă sinaptică
+= Sinapsa leagă un neuron de altă celulă: în SNC de alt neuron, în SNP și de o fibră musculară sau o celulă secretorie. Sinapsa chimică are membrană presinaptică, fantă și membrană postsinaptică, iar transmiterea e unidirecțională.
+
+? S 2 p16 R
+@ Domnul Vasile, 58 de ani, șofer de autobuz
+» „Am citit despre «mesagerii» dintre neuroni. Care e cel mai folosit?”
+! intrebare | Îi spui că se cunosc peste 40 de mediatori chimici, dar unul e mult mai răspândit decât ceilalți.
+Ce mediator îi numești domnului Vasile?
++ acetilcolina
+- noradrenalina
+- adrenalina
+- monoxidul de azot
+- dopamina
+= Acetilcolina este cel mai răspândit mediator. O găsim, de exemplu, la placa motorie și în ganglionii vegetativi, între fibrele pre- și postganglionare.
+
+? M 3 p16 L
+@ Ana, 27 de ani, laborantă
+» „Am înregistrat sinapse în care curentul trece direct între celule. Unde le pot găsi?”
+! microscop | Două celule de dimensiuni asemănătoare sunt alipite, fără fantă largă și fără vezicule.
+Din ce țesut poate proveni preparatul Anei?
++ în miocard
++ în mușchiul neted
+- la placa motorie
+- în aproape toate sinapsele din SNC
+- în ganglionii vegetativi
+= Sinapsele electrice leagă direct celule de aceeași mărime și se găsesc în miocard, în mușchiul neted și în unele regiuni ale creierului. Placa motorie, aproape toate sinapsele SNC și ganglionii vegetativi folosesc sinapse chimice.
+
+? S 3 p16 D
+@ Ana, 27 de ani, laborantă
+» „Am înregistrat un neuron atins de două terminații. Separat nu răspundea, împreună da.”
+& înregistrarea Anei | Două terminații presinaptice vecine eliberează mediator în același timp. Potențialele postsinaptice produse se adună pe aceeași membrană.
+Ce fenomen a înregistrat Ana?
++ sumația spațială
+- sumația temporală
+- oboseala sinaptică
+- conducerea saltatorie
+- inhibiția de stingere
+= Sumația spațială adună potențiale venite din locuri diferite, de la terminații vecine. Sumația temporală adună potențiale venite din aceeași fibră, la intervale scurte.
+
+? S 2 p17 Q
+@ Monica
+» „Beau trei cafele pe zi în sesiune și simt că-mi zbârnâie nervii. De ce?”
+Ce îi explici Monicăi?
++ cofeina crește excitabilitatea sinapselor, iar unele anestezice o scad
+- cofeina scade excitabilitatea sinapselor
+- cofeina blochează complet transmiterea sinaptică
+- anestezicele cresc excitabilitatea sinapselor
+- medicamentele nu pot influența sinapsele
+= Manualul dă exemple de substanțe care influențează sinapsele: cofeina le crește excitabilitatea, iar unele anestezice o scad. De aceea cafeaua „te trezește”.
+
+? S 3 p16 I
+@ Luca, 12 ani, jucător de fotbal
+» „La antrenament, după multe repetări ale aceluiași exercițiu, parcă nu mai pot.”
+!- stetoscop | Puls crescut după antrenament, dar regulat.
+!- analize | Glicemia e normală, deci nu e de la foame.
+!+ intrebare | Îți amintești că, la stimulare repetată și rapidă, descărcările neuronului postsinaptic scad brusc după un timp.
+Ce se petrece în sinapsele lui Luca după multe repetări rapide?
++ epuizarea depozitelor de mediator chimic din terminația presinaptică
+- distrugerea tecii de mielină
+- blocarea canalelor de K+
+- creșterea numărului de receptori postsinaptici
+- inactivarea pompei de Na+/K+ din dendrite
+= Când o sinapsă e stimulată des și repede, rezervele de mediator se golesc și transmiterea slăbește. Este un mecanism de protecție împotriva suprastimulării.
+
+## Reflexul și arcul reflex
+? S 1 p17 O
+@ Fratele
+» „M-am înțepat într-un ghimpe și am tras piciorul. Ce s-a întâmplat pe drum?”
+Componentele arcului reflex: 1 – efectorul (mușchiul); 2 – calea aferentă; 3 – receptorul din piele; 4 – calea eferentă; 5 – centrul nervos. Pe ce drum a mers impulsul la Fratele, în ordine?
++ 3 – 2 – 5 – 4 – 1
+- 3 – 4 – 5 – 2 – 1
+- 2 – 3 – 5 – 4 – 1
+- 3 – 5 – 2 – 4 – 1
+- 1 – 2 – 5 – 4 – 3
+= Receptorul preia stimulul, calea aferentă îl duce la centru, centrul îl prelucrează, calea eferentă trimite comanda, iar efectorul răspunde. Aferent înseamnă spre centru, eferent înseamnă de la centru.
+
+? M 2 p18 G
+@ Domnul Vasile, 58 de ani, șofer de autobuz
+» „Doctorul zice că am «senzori» interni care îmi simt tensiunea. Ce alți senzori de felul ăsta am?”
+Muffy enumeră: „Baroreceptorii, chemoreceptorii din viscere, receptorii pentru tact din piele și fusurile neuromusculare sunt interoreceptori.” Care receptori ai domnului Vasile sunt CORECT numiți interoreceptori?
++ baroreceptorii
++ chemoreceptorii din viscere
+- receptorii pentru tact din piele
+- fusurile neuromusculare
+- celulele cu conuri
+= Interoreceptorii primesc stimuli din interiorul organismului, cum fac baroreceptorii și chemoreceptorii viscerali. Receptorii pentru tact sunt exteroreceptori, iar fusurile neuromusculare sunt proprioreceptori.
+
+? S 2 p18 R
+@ Andrei, 24 de ani, curier
+» „M-am tăiat la deget și m-a durut abia după ce a început să sângereze.”
+! lupa | Tăietură superficială, țesut lezat în jurul ei.
+Ce le-a stimulat lui Andrei receptorii de durere (de aceea se numesc chemoreceptori)?
++ sunt stimulați de substanțe chimice eliberate de celulele distruse
+- sunt stimulați de lumină
+- răspund doar la variații de temperatură
+- sunt stimulați de deformarea membranei celulare
+- se află doar în mugurii gustativi
+= Celulele lezate eliberează substanțe chimice, care excită terminațiile pentru durere. De aceea manualul îi încadrează pe nociceptori la chemoreceptori.
+
+? S 2 p18 Q
+@ Mama
+» „Când intru în bucătărie simt mirosul de cozonac, dar după câteva minute nu-l mai simt. Am răcit?”
+Ce îi explici mamei?
++ receptorii olfactivi sunt fazici: își scad activitatea deși stimulul continuă
+- receptorii olfactivi sunt tonici: răspund constant cât durează stimulul
+- mirosul dispare pentru că receptorii sunt distruși
+- receptorii olfactivi sunt mecanoreceptori
+- doar receptorii vizuali se adaptează
+= Receptorii fazici se adaptează repede, așa că după câteva minute nu mai simți mirosul. Receptorii tonici, ca cei vizuali, au o activitate relativ constantă cât timp durează stimulul.
+
+? M 2 p18 I
+@ Sofia, 8 ani
+» „Când mă mângâie mama simt, când mă gâdilă simt, când mă strânge simt. Cum?”
+!+ lupa | Pielea Sofiei e sănătoasă; îi explici că în piele sunt receptori stimulați de deformarea membranei.
+!- intrebare | Sofia râde și spune că „simte cu tot corpul”.
+!- stetoscop | Inima Sofiei bate puțin mai repede de la râs.
+Ce receptori din pielea Sofiei simt mângâierea, gâdilatul și strânsul?
++ receptorii pentru tact
++ receptorii pentru vibrații
++ receptorii pentru presiune
+- mugurii gustativi
+- celulele cu bastonașe
+= Mecanoreceptorii sunt stimulați de deformarea membranei celulare: tact, vibrații, presiune. Mugurii gustativi sunt chemoreceptori, iar bastonașele sunt fotoreceptori.
+
+## Măduva spinării: structură și meninge
+? S 1 p18 D
+@ Domnul Vasile, 58 de ani, șofer de autobuz
+» „Am o radiografie a coloanei și doctorul a desenat unde se termină măduva.”
+& desen pe radiografie | Săgeata de sus: gaura occipitală, unde iese primul nerv cervical. Săgeata de jos: o vertebră lombară.
+Între ce repere de pe radiografia domnului Vasile se întinde măduva?
++ de la gaura occipitală (emergența nervului C1) până la vertebra L2
+- de la vertebra T1 până la vertebra L5
+- de la vertebra C2 până la vertebra S2
+- de la punte până la coccis
+- de la vertebra C1 până la vertebra L5
+= Măduva nu ocupă tot canalul vertebral. Începe la gaura occipitală și se termină în dreptul vertebrei L2, unde se continuă cu conul medular și filum terminale.
+
+? S 2 p19 Q
+@ Fratele
+» „Mâine îmi fac o puncție lombară. Nu-mi înțeapă măduva?”
+Ce structură se află sub vertebra L2, în locul măduvei?
++ coada de cal, formată de nervii lombari și sacrali
+- dilatația lombară
+- plexul brahial
+- lanțul simpatic paravertebral
+- trunchiul cerebral
+= Sub L2 măduva se termină cu conul medular și filum terminale. În jurul lor coboară nervii lombari și sacrali, aproape verticali, formând coada de cal. De aceea puncția se face sub L2.
+
+? S 2 p19 O
+@ Andrei, 24 de ani, curier
+» „Am un RMN la coloană. Ce învelișuri are măduva mea, de la os spre ea?”
+Straturi: 1 – arahnoida; 2 – dura mater; 3 – pia mater; 4 – spațiul epidural. În ce ordine apar pe RMN-ul lui Andrei, de la os spre măduvă?
++ 4 – 2 – 1 – 3
+- 2 – 4 – 1 – 3
+- 4 – 1 – 2 – 3
+- 4 – 2 – 3 – 1
+- 3 – 1 – 2 – 4
+= Lângă os e spațiul epidural, apoi dura mater (fibroasă), arahnoida și, lipită de măduvă, pia mater. Lichidul cefalorahidian se află între arahnoidă și pia mater.
+
+? M 2 p19 G
+@ Doamna Rodica, 50 de ani, croitoreasă
+» „La spital mi-au scos lichid din coloană. De unde l-au luat?”
+Muffy explică: „Lichidul cefalorahidian e în spațiul epidural. Arahnoida aderă la măduvă și pătrunde în șanțuri. Dura mater e fibroasă. Pia mater e conjunctivo-vasculară, cu rol nutritiv.” Ce îi spui CORECT doamnei Rodica?
++ dura mater este fibroasă
++ pia mater este conjunctivo-vasculară, cu rol nutritiv
+- lichidul cefalorahidian se află în spațiul epidural
+- arahnoida aderă la măduvă și pătrunde în șanțuri
+- pia mater este situată la exterior, lângă os
+= Muffy a încurcat două lucruri: LCR se află între arahnoidă și pia mater, iar pia mater, nu arahnoida, aderă la măduvă și pătrunde în șanțuri.
+
+? M 3 p19 L
+@ Ana, 27 de ani, laborantă
+» „Am o secțiune transversală prin măduvă. Ce găsesc în fiecare corn?”
+! microscop | Substanța cenușie are formă de fluture, cu coarne anterioare late și scurte și coarne posterioare înguste și lungi. În centru se vede un canal.
+Ce afirmații despre substanța cenușie sunt corecte?
++ coarnele anterioare conțin neuroni somatomotori, ai căror axoni formează rădăcina ventrală
++ coarnele posterioare conțin deutoneuronii căilor senzitive
++ canalul central este canalul ependimar, care conține LCR
+- protoneuronul căilor senzitive se află în cornul posterior
+- coarnele posterioare sunt mai late și mai scurte decât cele anterioare
+= Coarnele anterioare sunt motorii, iar cele posterioare senzitive, cu deutoneuronul. Protoneuronul e în ganglionul spinal, în afara măduvei. Canalul ependimar din comisura cenușie conține LCR.
+
+? S 2 p19 R
+@ Mihai, 30 de ani, maratonist
+» „La efort transpir și inima o ia la galop. De unde vin comenzile simpatice din măduvă?”
+! intrebare | Îi amintești că neuronii simpatici preganglionari se află în coarnele laterale ale măduvei.
+Din ce regiuni ale măduvei lui Mihai pleacă aceste comenzi simpatice?
++ cervicală inferioară, toracală și lombară superioară
+- cervicală superioară, toracală inferioară și lombară
+- doar sacrală
+- cervicală și toracală superioară
+- toracală inferioară și sacrală
+= Coarnele laterale conțin neuronii simpatici preganglionari, deci apar acolo unde sunt centrii simpatici: în regiunea cervicală inferioară, toracală și lombară superioară.
+
+## Căile ascendente
+? S 2 p20 I
+@ Mama
+» „Am pus mâna pe calorifer și am simțit fierbințeala abia după o clipă.”
+!- lupa | Pe palmă se vede o mică înroșire, fără bășici.
+!+ intrebare | Îi explici că sensibilitatea termică și dureroasă urcă din măduvă pe partea opusă, printr-un fascicul din cordonul lateral.
+!- stetoscop | Inima Mamei bate normal; s-a speriat doar puțin.
+Unde a făcut sinapsă în măduvă impulsul de căldură al Mamei și pe ce cale a urcat?
++ în cornul posterior al măduvei; axonul lui formează fasciculul spinotalamic lateral, în cordonul lateral opus
+- în nucleii gracilis și cuneat din bulb
+- în ganglionul spinal
+- în talamus
+- în cornul anterior al măduvei
+= Calea termică și dureroasă are protoneuronul în ganglionul spinal, deutoneuronul în cornul posterior (axonul trece în cordonul lateral opus) și al treilea neuron în talamus, cu proiecție în aria somestezică I.
+
+? S 2 p21 R
+@ Sofia, 8 ani
+» „Când mă atinge cineva ușor pe mână, simt că e acolo, dar nu știu exact unde.”
+! lupa | Sensibilitate tactilă păstrată; tactul simțit este grosier, nu fin.
+Ce receptori din pielea Sofiei au fost stimulați de atingerea ușoară (tact protopatic)?
++ corpusculii Meissner și discurile tactile Merkel
+- corpusculii neurotendinoși Golgi
+- fusurile neuromusculare
+- doar corpusculii Ruffini
+- celulele cu conuri
+= Tactul protopatic pornește de la corpusculii Meissner și discurile Merkel și urcă prin fasciculul spinotalamic anterior. Corpusculii Golgi și Ruffini țin de sensibilitatea kinestezică.
+
+? M 3 p21 D
+@ Domnul Ion, 72 de ani, fost miner
+» „Neurologul zice că am o problemă pe calea cordoanelor posterioare. Am citit pe internet, dar nu știu ce e adevărat.”
+& ce a notat domnul Ion de pe internet | „Sensibilitatea kinestezică și tactilă fină urcă prin cordonul posterior. Fascicule: Goll și Burdach. Deutoneuronul: în bulb. Încrucișare: în bulb. Fasciculul cuneat: în măduva lombară.”
+Ce a notat corect domnul Ion?
++ axonii protoneuronilor formează fasciculele gracilis (Goll) și cuneat (Burdach)
++ deutoneuronii se află în nucleii gracilis și cuneat din bulb
++ axonii deutoneuronilor se încrucișează în bulb și formează lemniscul medial
+- fasciculul cuneat apare în măduva lombară
+- încrucișarea are loc în măduvă, la fiecare segment
+= La această cale protoneuronul trimite axonul direct în cordonul posterior, iar încrucișarea are loc în bulb, după deutoneuron. Fasciculul cuneat există doar în măduva toracală superioară și cervicală.
+
+? S 3 p21 L
+@ Ana, 27 de ani, laborantă
+» „Urmăresc un fascicul care pleacă din fusurile neuromusculare și ajunge la cerebel fără să se încrucișeze.”
+! microscop | Fasciculul urcă de aceeași parte și străbate doar bulbul înainte de a intra în cerebel.
+Prin ce structură intră acest fascicul (spinocerebelos dorsal) în cerebel?
++ prin pedunculul cerebelos inferior
+- prin pedunculul cerebelos superior
+- prin pedunculul cerebelos mijlociu
+- prin talamus
+- prin lemniscul medial
+= Fasciculul spinocerebelos dorsal (direct) rămâne de aceeași parte și intră prin pedunculul inferior. Cel ventral (încrucișat) urcă până în mezencefal și intră prin pedunculul superior.
+
+? S 2 p21 Q
+@ Bianca, 19 ani, balerină
+» „Cum știe corpul meu, fără să mă uit, cât de întinși îmi sunt mușchii la piruetă?”
+Ce receptori îi spun cerebelului Biancăi cât de întinși sunt mușchii?
++ fusurile neuromusculare
+- discurile Merkel
+- terminațiile nervoase libere din piele
+- corpusculii Meissner
+- baroreceptorii
+= Fusurile neuromusculare informează cerebelul, prin fasciculele spinocerebeloase, despre starea de întindere a mușchilor. Așa poate coordona cerebelul mișcarea fără să privești.
+
+? S 3 p21 G
+@ Doamna Elena, 68 de ani, pensionară
+» „De ce nu-mi simt stomacul sau ficatul, dacă sunt și ei plini de nervi?”
+Muffy spune: „Sensibilitatea viscerală devine conștientă la orice stimul și are proiecție precisă în cortex.” Care este afirmația CORECTĂ?
++ calea sensibilității interoceptive este multisinaptică, iar proiecția ei în cortex este difuză
+- receptorii ei se află doar în piele
+- nu are neuron în talamus
+- urcă prin lemniscul medial, direct în cortex
+- devine conștientă în mod normal, la orice stimul
+= În mod normal viscerele nu se simt; doar în condiții anormale pot da durere. Calea are al treilea neuron în talamus, e multisinaptică, iar proiecția ei în cortex e difuză.
+
+## Căile descendente
+? M 2 p22 D
+@ Ioana, 35 de ani, profesoară de sport
+» „Tata a avut un accident vascular și nu-și mai mișcă bine mâna. Am găsit un rezumat pe un forum.”
+& rezumatul de pe forum | „Calea piramidală pornește din ariile motorii ale scoarței, comandă mișcările voluntare, iar circa 75% din fibre se încrucișează în bulb. Restul de 25% coboară direct și nu se mai încrucișează niciodată.”
+Ce este corect în rezumatul citit de Ioana?
++ pornește din ariile motorie, premotorie, motorie suplimentară și motorie secundară
++ aproximativ 75% din fibre se încrucișează în bulb, formând fasciculul corticospinal lateral
++ controlează motilitatea voluntară
+- fibrele directe nu se mai încrucișează niciodată
+- are originea în nucleii bazali
+= Rezumatul greșește doar la final: fibrele directe (circa 25%) coboară în cordonul anterior și se încrucișează apoi segmentar, în măduvă. Nucleii bazali țin de căile extrapiramidale.
+
+? S 2 p23 R
+@ Bunicul Petre, 75 de ani
+» „De când am avut problema la creier, pe stânga, nu-mi mai pot mișca bine mâna dreaptă.”
+! lupa | Forță scăzută la mâna dreaptă; mâna stângă se mișcă normal.
+Câți neuroni are calea care comandă mâna bunicului și unde se află cel de execuție?
++ doi: unul cortical, de comandă, și unul periferic, în cornul anterior al măduvei sau în nucleii motori ai nervilor cranieni
+- doi: unul în ganglionul spinal și unul în talamus
+- trei, ultimul fiind în talamus
+- unul singur, de la cortex direct la mușchi
+- doi: unul în cerebel și unul în nucleul roșu
+= Calea piramidală are un neuron central, cortical, de comandă, și unul periferic, de execuție. Pentru că fibrele se încrucișează, o leziune pe stânga afectează partea dreaptă a corpului.
+
+? M 3 p23 G
+@ Bianca, 19 ani, balerină
+» „Cum îmi țin echilibrul fără să mă gândesc?”
+Muffy spune: „Mișcările automate sunt controlate de căile extrapiramidale. Ele trec prin nucleii bazali și cuprind fasciculele rubrospinal, reticulospinal și vestibulospinal. Au doar doi neuroni și ajung direct la mușchi.” Ce îi explici CORECT Biancăi?
++ căile extrapiramidale controlează motilitatea involuntară automată și semiautomată
++ trec prin nucleii bazali (corpii striați)
++ cuprind fasciculele rubrospinal, reticulospinal și vestibulospinal
+- au doar doi neuroni, ca și calea piramidală
+- ajung direct la mușchi, fără neuronii din cornul anterior
+= Căile extrapiramidale au mai multe stații (nuclei bazali, nucleul roșu, substanța neagră, formația reticulată) și ajung tot la neuronii motori din cornul anterior. Ele reglează tonusul, postura și echilibrul.
+
+## Nervii spinali
+? S 1 p23 L
+@ Tudor, 16 ani, elev
+» „Am de numărat nervii spinali pe o planșă: 8 cervicali, 12 toracali, 5 lombari, 5 sacrali și 1 coccigian.”
+! lupa | Toți nervii de pe planșă sunt desenați pe o singură parte și trebuie socotiți perechi.
+Câte perechi de nervi spinali are, așadar, corpul lui Tudor?
++ 31
+- 12
+- 33
+- 30
+- 24
+= 8 + 12 + 5 + 5 + 1 = 31 de perechi. Numărul 12 corespunde perechilor de nervi cranieni.
+
+? M 2 p23 Q
+@ Fratele
+» „Dacă un nerv spinal e și senzitiv și motor, cum se despart fibrele?”
+Ce îi explici corect Fratelui despre rădăcinile nervilor lui spinali?
++ rădăcina anterioară este motorie
++ rădăcina posterioară este senzitivă și are pe traiect ganglionul spinal
++ trunchiul nervului spinal este mixt
+- rădăcina anterioară are pe traiect ganglionul spinal
+- trunchiul nervului conține doar fibre somatomotorii
+= Fibrele motorii ies prin rădăcina anterioară, iar cele senzitive intră prin rădăcina posterioară, unde se află ganglionul spinal. După ce rădăcinile se unesc, trunchiul nervului devine mixt.
+
+? S 2 p23 O
+@ Mihai, 30 de ani, maratonist
+» „La start inima mea se accelerează. Cum iese comanda simpatică din măduvă spre ganglion?”
+Etape: 1 – trece prin ramura comunicantă albă; 2 – pleacă din neuronul visceromotor din cornul lateral; 3 – ajunge în ganglionul paravertebral; 4 – iese prin rădăcina anterioară. Ce drum face comanda lui Mihai, în ordine?
++ 2 – 4 – 1 – 3
+- 4 – 2 – 1 – 3
+- 2 – 1 – 4 – 3
+- 2 – 4 – 3 – 1
+- 1 – 2 – 4 – 3
+= Fibra preganglionară pornește din cornul lateral, iese prin rădăcina anterioară și trece prin comunicanta albă (albă de la mielină) până în ganglionul paravertebral. Fibra postganglionară se întoarce în nerv prin comunicanta cenușie.
+
+? S 2 p23 I
+@ Radu, 42 de ani, zidar
+» „Mă doare între coaste, pe o linie, când mă răsucesc.”
+!- stetoscop | Plămânii se aud normal când respiră adânc.
+!+ lupa | Durerea urmează traiectul unui spațiu intercostal, de la coloană spre stern.
+!- analize | Hemoleucogramă normală.
+Ce nerv al lui Radu urmează traiectul durerii?
++ nervii intercostali
+- plexul brahial
+- plexul cervical
+- coada de cal
+- lanțul simpatic
+= În regiunea toracală ramurile ventrale rămân separate și formează nervii intercostali. În celelalte regiuni ele se unesc în plexuri (cervical, brahial, lombar, sacral).
+
+## Funcțiile măduvei spinării
+? S 2 p24 R
+@ Luca, 12 ani, jucător de fotbal
+» „La vizita medicală doctorul m-a lovit cu un ciocănel sub genunchi și piciorul a sărit singur.”
+! lupa | Reflexul apare imediat după lovirea tendonului de sub rotulă.
+Ce fel de reflex i-a testat doctorul lui Luca?
++ miotatic, monosinaptic, cu receptorii în fusurile neuromusculare
+- nociceptiv, polisinaptic
+- vegetativ, cu centrul în cornul lateral
+- condiționat, cu centrul în cortex
+- monosinaptic, cu receptorii în piele
+= Lovirea tendonului întinde mușchiul, iar fusurile neuromusculare trimit impulsul la măduvă. Există o singură sinapsă, între neuronul senzitiv și cel motor. Aceste reflexe mențin tonusul și poziția corpului.
+
+? M 2 p25 Q
+@ Sofia, 8 ani
+» „M-am înțepat la deget cu acul și mâna a fugit singură. De ce?”
+Ce s-a petrecut CORECT în reflexul care i-a retras mâna Sofiei?
++ este un reflex de apărare
++ centrii lui sunt polisinaptici
++ efectorul este mușchiul flexor care retrage membrul
+- are o singură sinapsă
+- receptorii lui sunt fusurile neuromusculare
+= Retragerea mâinii de la durere e un reflex nociceptiv, de apărare. Receptorii sunt mai ales terminații libere din piele, centrul are mai mulți neuroni, iar efectorul e un mușchi flexor.
+
+? S 3 p25 L
+@ Monica
+» „La lucrări practice am stimulat o broască spinală cu acid. La 0,7% și-a flectat și piciorul celălalt.”
+! laborator | La 0,5% s-a flectat doar membrul stimulat. La 0,7% s-a flectat și membrul opus, simetric.
+Ce lege a lui Pflüger a observat Monica la 0,7%?
++ legea simetriei
+- legea localizării
+- legea unilateralității
+- legea iradierii
+- legea generalizării
+= Răspunsul crește cu concentrația acidului: localizare, unilateralitate (0,5%), simetrie (0,7%, apare și membrul opus), iradiere (1%, toate extremitățile) și generalizare (2%, convulsii).
+
+? S 3 p25 O
+@ Ana, 27 de ani, laborantă
+» „Am notat rezultatele cu broasca spinală, dar am amestecat legile.”
+Legile lui Pflüger: 1 – iradierea; 2 – unilateralitatea; 3 – generalizarea; 4 – localizarea; 5 – simetria. În ce ordine le-a observat Ana, crescând concentrația acidului?
++ 4 – 2 – 5 – 1 – 3
+- 2 – 4 – 5 – 1 – 3
+- 4 – 5 – 2 – 1 – 3
+- 4 – 2 – 1 – 5 – 3
+- 4 – 2 – 5 – 3 – 1
+= La concentrații mici răspunde doar segmentul stimulat (localizare), apoi tot membrul (unilateralitate), apoi și membrul opus (simetrie), apoi toate extremitățile (iradiere) și în final apar convulsii (generalizare).
+
+? M 2 p25 D
+@ Domnul Paul, 63 de ani, grădinar
+» „Am o fișă de la neurolog: «leziune medulară; reflexele cu centru în măduvă vor fi urmărite». Ce reflexe sunt acelea?”
+& fișa neurologului | „Se urmăresc reflexele vegetative cu centru medular.”
+Ce reflexe ale domnului Paul ar putea fi afectate de leziunea din măduvă?
++ reflexul de micțiune
++ reflexul de defecație
++ reflexele cardioacceleratoare
+- reflexul de deglutiție
+- reflexul de vomă
+= Măduva are centrii unor reflexe vegetative: vasomotorii, sudorale, pupilodilatatoare, cardioacceleratoare, de micțiune, de defecație și sexuale. Deglutiția și voma au centrii în trunchiul cerebral.
+
+## Trunchiul cerebral și nervii cranieni
+? S 1 p26 O
+@ Tudor, 16 ani, elev
+» „Construiesc un model de creier din plastilină. În ce ordine pun etajele trunchiului cerebral, de jos în sus?”
+Etaje: 1 – mezencefalul; 2 – bulbul; 3 – puntea lui Varolio. În ce ordine le pune Tudor, de jos în sus?
++ 2 – 3 – 1
+- 1 – 3 – 2
+- 3 – 2 – 1
+- 2 – 1 – 3
+- 3 – 1 – 2
+= Trunchiul cerebral continuă măduva: jos e bulbul (măduva prelungită), deasupra puntea lui Varolio, iar sus mezencefalul. Cerebelul e legat de trunchi prin pedunculi, dar nu face parte din el.
+
+? M 2 p26 G
+@ Doamna Elena, 68 de ani, pensionară
+» „Doctorul zice că unii nervi din capul meu duc și senzații, și comenzi. Care sunt?”
+Muffy spune: „Nervii cranieni micști sunt trigemenul (V), facialul (VII), vagul (X) și hipoglosul (XII).” Care dintre nervii numiți doamnei Elena sunt într-adevăr micști?
++ trigemenul (V)
++ facialul (VII)
++ vagul (X)
+- hipoglosul (XII)
+- vestibulocohlearul (VIII)
+= Nervii micști sunt V, VII, IX și X. Hipoglosul (XII) e motor, iar nervii I, II și VIII sunt senzoriali.
+
+? M 3 p26 L
+@ Ana, 27 de ani, laborantă
+» „Trebuie să marchez pe o machetă nervii cranieni care duc și fibre parasimpatice.”
+! laborator | Pe machetă sunt etichetați nervii III, V, VII, IX și X.
+Pe care dintre nervii de pe macheta Anei trebuie pusă eticheta „parasimpatic”?
++ III (oculomotor)
++ VII (facial)
++ IX (glosofaringian)
++ X (vag)
+- V (trigemen)
+= Parasimpaticul cranian folosește nervii III, VII, IX și X. Trigemenul e nerv mixt, dar nu are fibre parasimpatice proprii.
+
+? S 2 p27 R
+@ Mama
+» „Dimineață nu-mi mai puteam încreți fruntea pe o parte și colțul gurii nu se ridica.”
+! lupa | Pe o jumătate a feței mimica e ștearsă: fruntea nu se încrețește, iar colțul gurii coboară.
+Ce nerv al Mamei nu funcționează bine?
++ nervul facial (VII)
+- nervul trigemen (V)
+- nervul hipoglos (XII)
+- nervul abducens (VI)
+- nervul accesor (XI)
+= Fibrele motorii ale facialului inervează mușchii mimicii. Trigemenul inervează mușchii masticatori și dă sensibilitatea pielii feței, iar hipoglosul inervează limba.
+
+? S 2 p27 I
+@ Domnul Vasile, 58 de ani, șofer de autobuz
+» „Când mă uit spre stânga, ochiul stâng nu mai merge spre ureche.”
+!- intrebare | Domnul Vasile spune că vede dublu de o săptămână și se teme să conducă.
+!- analize | Glicemie și hemoleucogramă normale.
+!+ lupa | Ochiul stâng nu poate fi rotit în afară; celelalte mișcări sunt păstrate.
+Ce nerv al domnului Vasile este afectat?
++ nervul abducens (VI)
+- nervul oculomotor (III)
+- nervul trohlear (IV)
+- nervul optic (II)
+- ramura oftalmică a trigemenului
+= Abducensul inervează dreptul extern, care rotește ochiul în afară. Trohlearul inervează oblicul superior, iar oculomotorul ceilalți mușchi ai ochiului și ridicătorul pleoapei.
+
+? M 3 p27 D
+@ Doamna Rodica, 50 de ani, croitoreasă
+» „Am o scrisoare de la stomatolog despre un nerv al feței. Nu înțeleg nimic.”
+& scrisoarea stomatologului | „Nervul trigemen: sensibilitatea pielii feței și a dinților; comanda mușchilor masticatori. Are trei ramuri: oftalmică, maxilară și mandibulară.”
+Ce îi explici corect doamnei Rodica despre nervul din scrisoare?
++ protoneuronul fibrelor senzitive se află în ganglionul trigeminal
++ fibrele motorii inervează mușchii masticatori
++ ramura mandibulară este mixtă
+- ramura oftalmică este motorie
+- fibrele motorii au originea în bulb
+= Trigemenul e mixt: senzitiv pentru fața și dinții (protoneuron în ganglionul trigeminal) și motor pentru mușchii masticatori (nucleu motor în punte). Ramurile oftalmică și maxilară sunt senzitive, cea mandibulară e mixtă.
+
+? S 2 p28 Q
+@ Monica
+» „Când mănânc ceva amar, îl simt mai ales în spatele limbii. Cine duce gustul de acolo?”
+Ce nerv duce gustul amar din spatele limbii Monicăi?
++ nervul glosofaringian (IX)
+- nervul facial (VII)
+- nervul vag (X)
+- nervul hipoglos (XII)
+- nervul trigemen (V)
+= Gustul e împărțit între trei nervi: facialul pentru corpul limbii, glosofaringianul pentru treimea posterioară și vagul pentru baza rădăcinii limbii.
+
+? S 2 p28 R
+@ Andrei, 24 de ani, curier
+» „Mi s-a umflat glanda de lângă ureche și gura mi-e uscată pe partea aia.”
+! lupa | Glanda parotidă este mărită, în fața urechii.
+Ce nerv îi trimite glandei umflate a lui Andrei comanda parasimpatică de secreție?
++ nervul glosofaringian (IX)
+- nervul facial (VII)
+- nervul vag (X)
+- nervul trigemen (V)
+- nervul hipoglos (XII)
+= Glosofaringianul trimite fibre parasimpatice, din nucleul salivator inferior, la parotidă. Facialul inervează glandele lacrimale, submandibulare și sublinguale.
+
+? M 2 p28 G
+@ Ioana, 35 de ani, profesoară de sport
+» „Am o contractură la gât și la umăr. Ce nerv comandă mușchii ăștia?”
+Muffy spune: „Nervul accesor (XI) e motor, are o rădăcină bulbară și una spinală, iar ramura lui externă inervează sternocleidomastoidianul și trapezul. Tot el inervează și limba.” Ce îi spui CORECT Ioanei?
++ nervul accesor este nerv motor
++ are o rădăcină bulbară și una spinală
++ prin ramura externă inervează mușchii sternocleidomastoidian și trapez
+- inervează musculatura limbii
+- este un nerv senzorial
+= Greșeala lui Muffy: limba e inervată de hipoglos (XII), nu de accesor. Restul e corect.
+
+? S 2 p26 Q
+@ Tudor, 16 ani, elev
+» „Nervii din cap sunt la fel ca cei din coloană?”
+Prin ce se deosebesc nervii cranieni de nervii spinali?
++ nu au dispoziție metamerică și nu au cele două rădăcini, dorsală și ventrală
+- fac parte din sistemul nervos central
+- sunt toți nervi micști
+- nu au fibre parasimpatice
+- își au toți originea în măduva spinării
+= Nervii cranieni aparțin SNP, dar nu sunt aranjați segment cu segment și nu au cele două rădăcini tipice. Unii au fibre parasimpatice (III, VII, IX, X).
+
+? S 2 p26 I
+@ Bunicul Petre, 75 de ani
+» „Mă înec des când înghit, iar uneori tușesc fără să vreau.”
+!- stetoscop | După ce s-a înecat cu apă, se aud câteva zgomote în plămâni.
+!+ intrebare | Îți amintești că deglutiția și tusea sunt reflexe care au centrii în același etaj al nevraxului.
+!- lupa | Gura și gâtul bunicului arată normal, fără răni.
+Unde se află centrii reflexelor tulburate la bunicul Petre și ce alte reflexe au centrul tot acolo?
++ salivator, de deglutiție, de tuse și de clipire
+- de micțiune și de defecație
+- rotulian și ahilian
+- doar de mers
+- reflexele condiționate
+= Trunchiul cerebral are centrii multor reflexe: salivator, deglutiție, vomă, tuse, strănut, masticator, cardiace, clipire, lacrimal, pupilare. Micțiunea și defecația au centrii în măduvă.
+
+## Cerebelul
+? M 2 p29 D
+@ Ana, 27 de ani, laborantă
+» „Am primit o piesă anatomică pentru muzeul facultății. E cerebelul?”
+& fotografie de la disecție | Organ în formă de fluture, în fosa posterioară a craniului, cu o porțiune mediană și două emisfere. Pe secțiune, substanța albă are aspect de arbore.
+Ce afirmații despre piesa Anei sunt corecte?
++ ocupă fosa posterioară a craniului
++ are o porțiune mediană, vermisul, și două emisfere cerebeloase
++ pedunculii cerebeloși mijlocii conțin numai fibre aferente
+- este separat de emisferele cerebrale prin corpul calos
+- substanța cenușie se află doar în interior
+= Cerebelul e separat de emisferele cerebrale prin cortul cerebelului, o prelungire a durei mater. Are scoarță cenușie la exterior și substanță albă în interior, numită arborele vieții.
+
+? S 2 p29 Q
+@ Fratele
+» „Am văzut un documentar: un animal fără cerebel nu mai stătea bine în picioare. De ce?”
+Ce simptome a avut animalul din documentarul Fratelui?
++ astenie, astazie și atonie
+- paralizie definitivă a tuturor mușchilor
+- pierderea vederii
+- pierderea mirosului
+- convulsii generalizate
+= Fără cerebel scade forța (astenie), apar tulburări ale stării în picioare (astazie) și scade tonusul (atonie). După câteva luni, scoarța cerebrală compensează parțial.
+
+? S 2 p29 R
+@ Domnul Ion, 72 de ani, fost miner
+» „Pe RMN scrie că am o leziune mică în «arhicerebel». Unde e asta?”
+! intrebare | Îi amintești cei trei lobi ai cerebelului și cărui lob îi corespunde fiecare parte.
+În ce lob al cerebelului este leziunea domnului Ion?
++ lobului floculonodular
+- lobului anterior
+- lobului posterior
+- vermisului superior
+- arborelui vieții
+= Lobul anterior corespunde paleocerebelului, cel posterior neocerebelului, iar lobul floculonodular arhicerebelului.
+
+## Diencefalul
+? S 2 p29 G
+@ Monica
+» „Toate simțurile trec prin talamus, nu?”
+Muffy spune: „Da, toate sensibilitățile, fără excepție, au releu în talamus.” Ce îi spui CORECT Monicăi?
++ talamusul este releu pentru toate sensibilitățile, cu excepția celei olfactive, vizuale și auditive
+- talamusul este releu doar pentru sensibilitatea olfactivă
+- sensibilitățile tactilă și termică ocolesc talamusul
+- talamusul este releu doar pentru sensibilitatea interoceptivă
+- talamusul nu este releu pentru nicio sensibilitate
+= Talamusul e stația sinaptică a aproape tuturor sensibilităților, cu trei excepții: olfactivă, vizuală și auditivă. Cea vizuală și cea auditivă au releul în metatalamus.
+
+? S 2 p30 R
+@ Mama
+» „Ba îmi e frig, ba îmi e cald, și mă trezesc noaptea fără motiv.”
+! termometru | 36,6 °C, temperatură normală în momentul consultului.
+Ce structură din creierul Mamei coordonează termoreglarea și ritmul somn–veghe?
++ hipotalamusul
+- talamusul
+- epitalamusul
+- cerebelul
+- bulbul
+= Hipotalamusul este centrul superior care coordonează metabolismul, secreția endocrină, termoreglarea, foamea, setea, sațietatea și ritmul somn–veghe.
+
+? S 3 p30 D
+@ Ana, 27 de ani, laborantă
+» „Am o etichetă care s-a șters pe un borcan: «...talamus, conține glanda pineală».”
+& eticheta | „Partea diencefalului care conține epifiza (glanda pineală).”
+Ce structură este descrisă pe etichetă?
++ epitalamusul
+- hipotalamusul
+- metatalamusul
+- talamusul
+- nucleii bazali
+= Diencefalul are talamus, metatalamus (releu vizual și auditiv), hipotalamus și epitalamus. Epitalamusul conține epifiza. Hipofiza e legată de hipotalamus.
+
+## Emisferele cerebrale
+? S 2 p30 O
+@ Tudor, 16 ani, elev
+» „Trebuie să colorez lobii pe un creier văzut din lateral, din față spre spate.”
+Lobi pe fața laterală: 1 – occipital; 2 – frontal; 3 – parietal. În ce ordine îi colorează Tudor, din față spre spate, deasupra fisurii laterale?
++ 2 – 3 – 1
+- 3 – 2 – 1
+- 1 – 3 – 2
+- 2 – 1 – 3
+- 3 – 1 – 2
+= Lobul frontal e înaintea șanțului central (Rolando), cel parietal înapoia lui, deasupra fisurii laterale, iar lobul occipital e cel mai posterior. Lobul temporal e sub fisura laterală (Sylvius).
+
+? M 3 p30 L
+@ Ana, 27 de ani, laborantă
+» „Pregătesc o piesă de creier secționată între emisfere. Ce trebuie să etichetez pe fața medială?”
+! lupa | Fața medială a emisferei, expusă după secțiune.
+Ce elemente etichetează Ana pe fața medială?
++ șanțul corpului calos
++ scizura calcarină
+- șanțul olfactiv
+- girii orbitali
+- fisura laterală Sylvius, ca element principal
+= Pe fața medială se văd șanțul corpului calos și scizura calcarină. Șanțul olfactiv și girii orbitali sunt pe fața bazală, iar fisura laterală pe fața laterală.
+
+? M 2 p31 I
+@ Doamna Elena, 68 de ani, pensionară
+» „Cum comunică între ele cele două jumătăți ale creierului?”
+!- lupa | Doamna Elena merge și vorbește normal.
+!+ intrebare | Îi explici că fibrele care leagă cele două emisfere se numesc comisurale.
+!- analize | Analizele ei de sânge sunt bune.
+Prin ce formațiuni comunică cele două emisfere ale doamnei Elena?
++ corpul calos
++ fornixul (trigonul cerebral)
++ comisura albă anterioară
+- nucleul roșu
+- fasciculul piramidal
+= Fibrele comisurale leagă emisferele între ele: corpul calos, fornixul și comisura albă anterioară. Fasciculul piramidal e format din fibre de proiecție, iar nucleul roșu e substanță cenușie din mezencefal.
+
+? S 2 p30 Q
+@ Monica
+» „Eu sunt stângace. De ce zice manualul că emisfera stângă e mai mare?”
+Ce explicație dă manualul?
++ activitatea mai complexă a membrului superior drept și localizarea centrului vorbirii în emisfera stângă, la dreptaci
+- emisfera stângă conține cerebelul
+- emisfera dreaptă nu are lob occipital
+- emisfera stângă conține ventriculul IV
+- emisfera stângă controlează doar viscerele
+= La dreptaci, mâna dreaptă, mai activă, este comandată de emisfera stângă, unde se află și centrul vorbirii. De aceea emisfera stângă e mai dezvoltată.
+
+## Scoarța cerebrală și reflexele condiționate
+? M 2 p31 G
+@ Doamna Rodica, 50 de ani, croitoreasă
+» „Doctorul zice că emoțiile mele vin dintr-o scoarță «veche» a creierului. Ce e?”
+Muffy îi explică: „Paleocortexul are două straturi, face parte din sistemul limbic și se ocupă de emoții și instincte. Tot el e sediul memoriei și gândirii.” Ce îi spui CORECT doamnei Rodica?
++ paleocortexul are două straturi celulare
++ face parte din sistemul limbic
++ este sediul proceselor afectiv-emoționale și al comportamentului instinctiv
+- paleocortexul este sediul activității nervoase superioare (memorie, gândire)
+- paleocortexul are șase straturi
+= Greșeala e la final: activitatea nervoasă superioară ține de neocortex, care are șase straturi. Paleocortexul se ocupă de emoții și instincte.
+
+? M 3 p31 Q
+@ Fratele
+» „Vreau ca cățelul meu să vină când sun dintr-un clopoțel. Ce trebuie să fac?”
+Ce trebuie să facă Fratele ca să formeze reflexul la cățel?
++ asocierea stimulului indiferent cu cel absolut
++ stimulul indiferent să preceadă stimulul absolut
++ animalul să fie flămând (dominanța)
++ repetarea, de 10–30 de ori
+- stimulul absolut să fie dat înaintea celui indiferent
+= Pavlov a arătat patru condiții: asociere, precesiune (clopoțelul întâi, mâncarea apoi), dominanță și repetare. Dacă mâncarea vine înaintea clopoțelului, precesiunea nu e respectată.
+
+? S 2 p32 R
+@ Fratele
+» „Cățelul venea la clopoțel, dar de o lună nu-i mai dau nimic și acum nu mai vine.”
+! intrebare | Afli că clopoțelul a sunat des în ultima lună, fără ca după el să urmeze mâncarea.
+De ce nu mai vine cățelul Fratelui la clopoțel?
++ reflexele condiționate se închid în cortex și se sting dacă nu sunt întărite din când în când
+- reflexele condiționate sunt înnăscute și nu se pot pierde
+- reflexele condiționate se închid în măduva spinării
+- reflexele condiționate apar fără stimul absolut
+- câinele și-a pierdut auzul
+= Reflexele condiționate sunt învățate și se închid în cortex. Dacă stimulul condițional nu mai e întărit de cel absolut, apare inhibiția de stingere.
+
+? S 3 p32 D
+@ Monica
+» „Am o fișă cu tipurile de inhibiție și nu știu unde se încadrează cea internă.”
+& fișa Monicăi | „Inhibiție internă: de stingere, de întârziere, de diferențiere. Inhibiție externă: supraliminară de protecție, prin inducție negativă.”
+Ce îi explici Monicăi despre inhibiția internă din fișa ei?
++ apare în interiorul focarului cortical activ și este specifică scoarței cerebrale
+- este produsă de stimuli din afara focarului cortical activ
+- cuprinde inhibiția supraliminară de protecție
+- este un proces pasiv
+- apare doar în măduva spinării
+= Inhibiția internă apare chiar în focarul activ și e specifică scoarței. Inhibiția externă vine din afara focarului. Ambele sunt procese active.
+
+## Sistemul nervos vegetativ
+? M 2 p33 G
+@ Cristina, 45 de ani, asistentă medicală
+» „Un pacient cu o leziune a măduvei sacrale mă întreabă dacă și-a pierdut tot parasimpaticul.”
+Muffy spune: „Centrii parasimpatici sunt în nucleii din trunchiul cerebral, în măduva sacrală S2–S4 și în coarnele laterale ale măduvei toracale.” Ce îi poate spune CORECT Cristina pacientului?
++ în nucleii parasimpatici din trunchiul cerebral
++ în măduva sacrală S2–S4
+- în coarnele laterale ale măduvei toracale
+- în lanțurile simpatice paravertebrale
+- doar în măduva lombară superioară
+= Parasimpaticul are un etaj cranian (trunchiul cerebral, prin nervii III, VII, IX, X) și unul sacral (S2–S4). Coarnele laterale toracale conțin centrii simpatici.
+
+? S 2 p33 I
+@ Ana, 27 de ani, laborantă
+» „Am două preparate cu ganglioni vegetativi. La unul ganglionul e lângă coloană, la celălalt chiar în peretele organului.”
+!- lupa | Cu ochiul liber, ambii ganglioni par doar niște noduri mici.
+!- intrebare | Ana îți spune că a primit preparatele de la o colegă, fără notițe.
+!+ microscop | Primul preparat: ganglion latero-vertebral, cu fibra dinaintea lui scurtă și cea de după lungă.
+Ce arată primul preparat al Anei despre fibrele simpatice?
++ fibra preganglionară este scurtă, iar cea postganglionară lungă
+- fibra preganglionară este lungă, iar cea postganglionară scurtă
+- fibra preganglionară este amielinică
+- sinapsa se face în ganglioni intramurali
+- simpaticul nu are fibre postganglionare
+= Ganglionii simpatici sunt lângă coloană, deci fibra preganglionară e scurtă și cea postganglionară lungă. La parasimpatic e invers: ganglionii sunt lângă organ sau în peretele lui.
+
+? M 3 p33 D
+@ Ana, 27 de ani, laborantă
+» „Am un tabel cu mediatorii găsiți în probele mele din SNV. E normal ce am găsit?”
+& tabelul Anei | Ganglion simpatic: acetilcolină. Ganglion parasimpatic: acetilcolină. Organ – simpatic: de obicei noradrenalină. Organ – parasimpatic: acetilcolină.
+Ce afirmații despre probele Anei sunt corecte?
++ între fibra preganglionară și cea postganglionară se eliberează acetilcolină, la ambele sisteme
++ majoritatea fibrelor postganglionare simpatice eliberează noradrenalină
++ fibrele postganglionare parasimpatice eliberează acetilcolină
+- toate fibrele postganglionare simpatice eliberează noradrenalină, fără excepție
+- sinapsele cu acetilcolină se numesc adrenergice
+= Tabelul e corect. În ganglioni ambele sisteme folosesc acetilcolina, iar la organ simpaticul eliberează de obicei noradrenalină. Există și câteva fibre simpatice care eliberează acetilcolină sau alte substanțe. Sinapsele cu acetilcolină se numesc colinergice.
+
+? S 2 p35 R
+@ Monica
+» „Înainte de examen inima îmi bate să-mi sară din piept.”
+! stetoscop | Frecvență cardiacă crescută; pupilele Monicăi sunt dilatate.
+Ce sistem îi accelerează Monicăi inima și îi dilată pupilele?
++ simpaticul, care dilată pupila și crește frecvența cardiacă
+- parasimpaticul, care contractă pupila
+- parasimpaticul, care crește frecvența cardiacă
+- simpaticul, care contractă pupila
+- sistemul somatic, prin calea piramidală
+= Simpaticul pregătește corpul pentru „luptă sau fugă”: dilată pupila (midriază) și crește frecvența, conducerea și forța inimii. Parasimpaticul face mioză și rărește bătăile inimii.
+
+? M 3 p35 L
+@ Ana, 27 de ani, laborantă
+» „Fac un experiment cu stimularea parasimpaticului. Ce trebuie să notez că s-a întâmplat?”
+! laborator | Se stimulează fibrele parasimpatice ale mai multor organe.
+Ce trebuie să noteze Ana că s-a întâmplat?
++ contracția pupilei (mioză)
++ creșterea motilității tubului digestiv
++ constricția bronhiilor
++ contracția mușchiului detrusor al vezicii urinare
+- stimularea glicogenolizei hepatice
+= Parasimpaticul e sistemul de „odihnă și digestie”: mioză, motilitate intestinală crescută, bronhoconstricție și golirea vezicii. Glicogenoliza hepatică e stimulată de simpatic.
+
+? S 2 p34 G
+@ Mihai, 30 de ani, maratonist
+» „Transpir mult la alergare. Care sistem îmi comandă glandele sudoripare?”
+Muffy spune: „Toate organele primesc dublă inervație, simpatică și parasimpatică.” Ce îi spui CORECT lui Mihai?
++ unele structuri, ca medulosuprarenala și glandele sudoripare, primesc doar inervație simpatică
+- inima nu primește inervație parasimpatică
+- stomacul primește doar inervație simpatică
+- vezica urinară nu are inervație parasimpatică
+- glanda parotidă nu are inervație parasimpatică
+= Câteva structuri au doar inervație simpatică: medulosuprarenala, glandele sudoripare, mușchii firelor de păr și majoritatea vaselor. Pe ele simpaticul le reglează crescând sau scăzând stimularea.
+
+? S 3 p34 Q
+@ Fratele
+» „Când mi-e frică, gura mi se usucă, iar saliva e lipicioasă. La masă, saliva e apoasă. De ce?”
+Cum lucrează simpaticul și parasimpaticul pe glandele salivare ale Fratelui?
++ complementar
+- antagonist
+- cooperant
+- exclusiv simpatic
+- exclusiv parasimpatic
+= La salivă cele două sisteme se completează: simpaticul dă salivă vâscoasă, parasimpaticul salivă apoasă. Antagonismul se vede la pupilă, iar cooperarea la micțiune și la aparatul reproducător.
+
+? S 2 p33 O
+@ Bianca, 19 ani, balerină
+» „Înainte de spectacol inima o ia la galop. Cum ajunge comanda până la inimă?”
+Etape: 1 – fibra postganglionară ajunge la miocard; 2 – neuronul preganglionar din măduvă trimite impulsul; 3 – sinapsa în ganglionul vegetativ. Ce drum face comanda la Bianca, în ordine?
++ 2 – 3 – 1
+- 3 – 2 – 1
+- 2 – 1 – 3
+- 1 – 3 – 2
+- 3 – 1 – 2
+= Calea eferentă vegetativă are doi neuroni: preganglionarul pornește din centru, face sinapsă într-un ganglion vegetativ, iar fibra postganglionară ajunge la efector (miocard, mușchi neted sau glandă).
+
+## Noțiuni de igienă și patologie
+? S 2 p36 R
+@ Domnul Paul, 63 de ani, grădinar
+» „Vecinul meu are tensiunea mare de ani de zile și acum a avut o hemoragie la creier.”
+! intrebare | Afli că vecinul avea hipertensiune arterială veche.
+Ce a provocat, cel mai probabil, hemoragia vecinului domnului Paul?
++ ruperea unui vas ateromatos la o persoană cu hipertensiune arterială
+- o infecție virală a meningelor
+- o reacție la o proteină străină
+- epuizarea mediatorilor chimici
+- stimularea excesivă a celulei nervoase
+= Hemoragiile cerebrale apar de obicei prin ruperea unui vas ateromatos la hipertensivi, mai rar prin anevrisme, malformații sau traumatisme. Inflamația meningelor este meningita.
+
+? S 2 p36 I
+@ Doamna Rodica, 50 de ani, croitoreasă
+» „Nepotul meu a fost internat cu febră și ceafă înțepenită. Doctorii au zis că i s-au inflamat «învelișurile» creierului.”
+!- termometru | Nepotul avea 39 °C: are o infecție, dar febra nu arată unde.
+!+ analize | Lichidul cefalorahidian arată semne de infecție bacteriană.
+!- lupa | Pe piele nu are pete sau răni.
+Ce are nepotul doamnei Rodica?
++ meningită
+- encefalită
+- epilepsie
+- comă
+- hemoragie cerebrală
+= Meningita este inflamația meningelor, de cauză bacteriană sau virală. Encefalita este inflamația acută a creierului, de obicei virală.
+
+? S 2 p37 D
+@ Mama
+» „O colegă de-a mea are crize: cade brusc, își pierde cunoștința și se zbate. Am o fișă de la neurolog.”
+& fișa neurologului | „Atacuri recurente, cu debut brusc, pierderea conștienței și activitate motorie necontrolată. Afecțiune cronică.”
+Ce afecțiune are colega Mamei?
++ epilepsie
+- convulsii izolate în febră
+- comă
+- encefalită
+- meningită
+= Epilepsia e o boală cronică, cu atacuri recurente, produsă de stimularea excesivă a celulei nervoase. Convulsiile izolate (de exemplu în febră) nu sunt epilepsie, iar coma e starea în care pacientul nu poate fi trezit.
