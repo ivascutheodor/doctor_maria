@@ -286,8 +286,8 @@
 <ellipse cx="510" cy="320" rx="20" ry="30" transform="rotate(-26 510 320)" fill="#f7f5f0" stroke="#7aa59a" stroke-width="4"/>
 <path d="M510,320 l0,-16 M510,320 l9,8" stroke="#3d3550" stroke-width="2.5" stroke-linecap="round" transform="rotate(-26 510 320)"/>
 <g transform="matrix(1 0.5 0 1 651.8 260.2) scale(0.82)">
-<rect x="0" y="0" width="250" height="56" rx="14" fill="#f7f5f0" stroke="#8fc7b8" stroke-width="4"/>
-<text x="142" y="37" text-anchor="middle" font-size="25" font-weight="800" fill="#4a7f74">Clinica lui Muffy</text>
+<rect x="0" y="0" width="170" height="56" rx="14" fill="#f7f5f0" stroke="#8fc7b8" stroke-width="4"/>
+<text x="102" y="37" text-anchor="middle" font-size="25" font-weight="800" fill="#4a7f74">Clinica</text>
 <g transform="translate(10,12) scale(0.9)"><path d="M16,30 C-6,14 4,-2 16,8 C28,-2 38,14 16,30Z" fill="#d9535f"/><rect x="13" y="7" width="6" height="16" fill="#fff"/><rect x="8" y="12" width="16" height="6" fill="#fff"/></g>
 </g>
 <polygon points="656.6,421.3 771.8,478.9 771.8,392.5 656.6,334.9" fill="#262a38" stroke="#3d3550" stroke-opacity="0.25" stroke-width="1.2" stroke-linejoin="round"/>

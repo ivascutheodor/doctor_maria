@@ -1,4 +1,4 @@
-// Laboratorul lui Muffy — the chemistry room.
+// Laborator — the chemistry room.
 //
 // The game now has two "scenes": the clinic and the lab. A scene is just a layer
 // of the page with its own picture, characters and buttons. Switching scenes means

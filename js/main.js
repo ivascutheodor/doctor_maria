@@ -1,4 +1,4 @@
-// Clinica lui Muffy — start of the game.
+// Clinica — start of the game.
 //
 // The game is "event-driven": nothing runs in a loop. The page waits, and when
 // Maria taps something, a function runs and changes the screen. Animations are

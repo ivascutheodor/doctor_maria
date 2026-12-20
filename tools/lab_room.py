@@ -201,9 +201,9 @@ out.append(f'<g transform="matrix(1 -0.5 0 1 {gx:.1f} {gy:.1f})">'
            f'<text x="35" y="18" text-anchor="middle" font-size="11" font-weight="800" fill="#6f63b8">ATENȚIE</text></g>')
 
 # ---------- right wall: sign, periodic table, shelf with reagent bottles ----------
-on_rwall(0.7, 6.3, f'<g transform="scale(0.72)">'
-         f'<rect x="0" y="0" width="340" height="56" rx="14" fill="{WHITE}" stroke="#a9a3ee" stroke-width="4"/>'
-         f'<text x="196" y="37" text-anchor="middle" font-size="24" font-weight="800" fill="#5d56a8">Laboratorul lui Muffy</text>'
+on_rwall(0.7, 6.3, f'<g transform="scale(0.85)">'
+         f'<rect x="0" y="0" width="210" height="56" rx="14" fill="{WHITE}" stroke="#a9a3ee" stroke-width="4"/>'
+         f'<text x="128" y="37" text-anchor="middle" font-size="24" font-weight="800" fill="#5d56a8">Laborator</text>'
          f'<g transform="translate(12,8)"><path d="M12,2 h12 v12 l11,22 q2,4 -2,4 h-30 q-4,0 -2,-4 l11,-22Z" fill="#fff" stroke="#5d56a8" stroke-width="3" stroke-linejoin="round"/>'
          f'<path d="M6,30 l5,-10 h14 l5,10 q1,3 -2,3 h-20 q-3,0 -2,-3Z" fill="{MINT}"/></g></g>')
 # periodic table: grid of tiny coloured squares in the real 18-column shape (first 4 rows)
@@ -392,18 +392,25 @@ dst = pathlib.Path(__file__).resolve().parent.parent / "assets" / "laborator.svg
 dst.write_text("\n".join(out), encoding="utf-8")
 print("ok", dst, len(out))
 
-# ---------- Muffy in the lab: the same sprite with safety goggles pushed up on her forehead ----------
-src = (dst.parent / "muffy.svg").read_text(encoding="utf-8")
-goggles = """  <!-- LAB GOGGLES pushed up on the forehead (added by tools/lab_room.py) -->
+# ---------- Muffy and Maria in the lab: the same sprites, wearing safety goggles ----------
+# Lenses are see-through (fill-opacity), so the eyes stay visible behind them.
+def goggles(cx1, cx2, cy, w, h, strap_l, strap_r, stroke):
+    return f"""  <!-- LAB GOGGLES over the eyes (added by tools/lab_room.py) -->
   <g>
-    <path d="M262,330 C300,300 480,300 518,330" stroke="#6f63b8" stroke-width="12" fill="none" stroke-linecap="round"/>
-    <rect x="300" y="296" width="80" height="56" rx="24" fill="#bfe3f5" fill-opacity="0.85" stroke="#4f4791" stroke-width="7"/>
-    <rect x="400" y="296" width="80" height="56" rx="24" fill="#bfe3f5" fill-opacity="0.85" stroke="#4f4791" stroke-width="7"/>
-    <path d="M380,322 h20" stroke="#4f4791" stroke-width="7"/>
-    <path d="M314,312 q10,-8 24,-6 M414,312 q10,-8 24,-6" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.85"/>
+    <path d="M{strap_l},{cy} L{cx1 - w / 2},{cy} M{cx2 + w / 2},{cy} L{strap_r},{cy}" stroke="#6f63b8" stroke-width="{stroke * 1.6:.0f}" stroke-linecap="round"/>
+    <rect x="{cx1 - w / 2}" y="{cy - h / 2}" width="{w}" height="{h}" rx="{h * 0.42:.0f}" fill="#bfe3f5" fill-opacity="0.35" stroke="#4f4791" stroke-width="{stroke}"/>
+    <rect x="{cx2 - w / 2}" y="{cy - h / 2}" width="{w}" height="{h}" rx="{h * 0.42:.0f}" fill="#bfe3f5" fill-opacity="0.35" stroke="#4f4791" stroke-width="{stroke}"/>
+    <path d="M{cx1 + w / 2},{cy - h * 0.1:.0f} L{cx2 - w / 2},{cy - h * 0.1:.0f}" stroke="#4f4791" stroke-width="{stroke}"/>
+    <path d="M{cx1 - w * 0.32:.0f},{cy - h * 0.22:.0f} q{w * 0.12:.0f},-{h * 0.14:.0f} {w * 0.28:.0f},-{h * 0.1:.0f} M{cx2 - w * 0.32:.0f},{cy - h * 0.22:.0f} q{w * 0.12:.0f},-{h * 0.14:.0f} {w * 0.28:.0f},-{h * 0.1:.0f}" stroke="#fff" stroke-width="{stroke * 0.8:.0f}" fill="none" stroke-linecap="round" opacity="0.9"/>
   </g>
 """
-marker = "  <!-- RAISED PAW"
-assert marker in src, "muffy.svg changed: find a new place for the goggles"
-(dst.parent / "muffy_lab.svg").write_text(src.replace(marker, goggles + marker, 1), encoding="utf-8")
-print("ok muffy_lab.svg")
+
+def with_goggles(src_name, dst_name, marker, g):
+    src = (dst.parent / src_name).read_text(encoding="utf-8")
+    assert marker in src, f"{src_name} changed: find a new place for the goggles"
+    (dst.parent / dst_name).write_text(src.replace(marker, g + marker, 1), encoding="utf-8")
+    print("ok", dst_name)
+
+# Muffy's eyes are at (322, 418) and (458, 418); Maria's at (344, 320) and (436, 320)
+with_goggles("muffy.svg", "muffy_lab.svg", "  <!-- RAISED PAW", goggles(322, 458, 416, 104, 96, 236, 544, 7))
+with_goggles("maria.svg", "maria_lab.svg", "  <!-- HAIR, top", goggles(344, 436, 320, 84, 66, 272, 508, 5))

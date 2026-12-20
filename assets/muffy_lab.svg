@@ -113,13 +113,13 @@
     <path d="M556,476 L584,470"/><path d="M560,504 L588,504"/><path d="M554,530 L580,536"/>
   </g>
 
-  <!-- LAB GOGGLES pushed up on the forehead (added by tools/lab_room.py) -->
+  <!-- LAB GOGGLES over the eyes (added by tools/lab_room.py) -->
   <g>
-    <path d="M262,330 C300,300 480,300 518,330" stroke="#6f63b8" stroke-width="12" fill="none" stroke-linecap="round"/>
-    <rect x="300" y="296" width="80" height="56" rx="24" fill="#bfe3f5" fill-opacity="0.85" stroke="#4f4791" stroke-width="7"/>
-    <rect x="400" y="296" width="80" height="56" rx="24" fill="#bfe3f5" fill-opacity="0.85" stroke="#4f4791" stroke-width="7"/>
-    <path d="M380,322 h20" stroke="#4f4791" stroke-width="7"/>
-    <path d="M314,312 q10,-8 24,-6 M414,312 q10,-8 24,-6" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.85"/>
+    <path d="M236,416 L270.0,416 M510.0,416 L544,416" stroke="#6f63b8" stroke-width="11" stroke-linecap="round"/>
+    <rect x="270.0" y="368.0" width="104" height="96" rx="40" fill="#bfe3f5" fill-opacity="0.35" stroke="#4f4791" stroke-width="7"/>
+    <rect x="406.0" y="368.0" width="104" height="96" rx="40" fill="#bfe3f5" fill-opacity="0.35" stroke="#4f4791" stroke-width="7"/>
+    <path d="M374.0,406 L406.0,406" stroke="#4f4791" stroke-width="7"/>
+    <path d="M289,395 q12,-13 29,-10 M425,395 q12,-13 29,-10" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.9"/>
   </g>
   <!-- RAISED PAW waving hello: shows the pink "toe beans" from the photo -->
   <path d="M452,664 C480,640 520,600 548,548" fill="none" stroke="#5f5f6b" stroke-width="62" stroke-linecap="round"/>

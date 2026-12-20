@@ -180,13 +180,13 @@ out.append(f'<ellipse cx="{cx_:.0f}" cy="{cy_:.0f}" rx="20" ry="30" transform="r
 out.append(f'<path d="M{cx_:.0f},{cy_:.0f} l0,-16 M{cx_:.0f},{cy_:.0f} l9,8" stroke="#3d3550" stroke-width="2.5" stroke-linecap="round" transform="rotate(-26 {cx_:.0f} {cy_:.0f})"/>')
 
 # ---------- right wall: clinic sign, ECG screen, anatomy poster ----------
-# sign "Clinica lui Muffy" with a heart + paw (wall-aligned using a skew transform)
+# sign "Clinica" with a heart + paw (wall-aligned using a skew transform)
 sx0, sy0 = P(1.1, 0.02, 6.05)
 # an affine transform that maps the flat sign onto the right wall plane:
 # moving +1 in local x follows the wall (U, U/2), moving +1 in local y goes straight down
 out.append(f'<g transform="matrix(1 0.5 0 1 {sx0:.1f} {sy0:.1f}) scale(0.82)">')
-out.append(f'<rect x="0" y="0" width="250" height="56" rx="14" fill="{WHITE}" stroke="#8fc7b8" stroke-width="4"/>')
-out.append(f'<text x="142" y="37" text-anchor="middle" font-size="25" font-weight="800" fill="#4a7f74">Clinica lui Muffy</text>')
+out.append(f'<rect x="0" y="0" width="170" height="56" rx="14" fill="{WHITE}" stroke="#8fc7b8" stroke-width="4"/>')
+out.append(f'<text x="102" y="37" text-anchor="middle" font-size="25" font-weight="800" fill="#4a7f74">Clinica</text>')
 out.append(f'<g transform="translate(10,12) scale(0.9)"><path d="M16,30 C-6,14 4,-2 16,8 C28,-2 38,14 16,30Z" fill="{RED}"/><rect x="13" y="7" width="6" height="16" fill="#fff"/><rect x="8" y="12" width="16" height="6" fill="#fff"/></g>')
 out.append('</g>')
 # ECG / heart monitor (modern flat screen)
