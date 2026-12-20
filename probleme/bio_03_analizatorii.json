@@ -30,11 +30,20 @@
    "dificultate": 1,
    "format": "intrebarea_pacientului",
    "pacient": "Fratele",
-   "plangere": "„Ochiul vede, dar profa zice că «vedem cu creierul». Cum adică?”",
-   "indicii": [],
+   "plangere": "„M-am lovit la ceafă la fotbal și de atunci văd încețoșat, deși ochii nu mă dor deloc.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Ochii arată normal; pupilele reacționează la lumină."
+    },
+    {
+     "unealta": "intrebare",
+     "text": "Lovitura a fost în spatele capului, unde se află lobul occipital."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Din ce segmente e alcătuit analizatorul cu care vede Fratele?",
+   "enunt": "Din ce segmente e alcătuit analizatorul vizual al Fratelui, care poate fi afectat și departe de ochi?",
    "variante": {
     "A": "periferic, intermediar și central",
     "B": "senzitiv și motor",
@@ -56,8 +65,13 @@
    "dificultate": 2,
    "format": "muffy_a_gresit",
    "pacient": "Domnul Vasile, 58 de ani, șofer de autobuz",
-   "plangere": "„Când conduc noaptea, un claxon mă trezește de-a binelea, nu doar îl aud. Cum?”",
-   "indicii": [],
+   "plangere": "„Am ațipit puțin la volan pe autostradă și m-a trezit de-a binelea un claxon, nu doar l-am auzit.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Domnul Vasile spune că după claxon a fost complet treaz câteva minute."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy îi explică: „Impulsul merge pe două căi. Calea directă are puține sinapse, conduce rapid și se proiectează într-o arie specifică. Calea indirectă, sistemul reticular ascendent activator, conduce tot rapid și se proiectează într-o arie specifică.” Ce îi spui CORECT domnului Vasile?",
@@ -92,7 +106,7 @@
    "dificultate": 1,
    "format": "consultatie_rapida",
    "pacient": "Sofia, 8 ani",
-   "plangere": "„M-am zgâriat la genunchi, dar n-a curs sânge, doar s-a albit pielea.”",
+   "plangere": "„M-am zgâriat la genunchi pe asfalt, dar n-a curs sânge, doar s-a albit pielea.”",
    "indicii": [
     {
      "unealta": "lupa",
@@ -123,13 +137,15 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Domnul Paul, 63 de ani, grădinar",
-   "plangere": "„Dermatologul mi-a dat o planșă cu straturile pielii, dar nu știu ce scrie la «derm».”",
-   "indicii": [],
+   "plangere": "„Am un neg pe mână și dermatologul zice că trebuie scos «până în derm». Mi-e frică.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Planșa dermatologului: sub epiderm e un strat cu vase, terminații nervoase, fire de păr și canale de glande; mai jos, țesut gras."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "planșa dermatologului",
-    "text": "Epiderm: strat germinativ profund, strat cornos superficial. Derm: vase, terminații nervoase, fire de păr, canale de glande; strat papilar și strat reticular. Hipoderm: țesut conjunctiv lax și celule adipoase."
-   },
+   "document": null,
    "enunt": "Ce îi explici corect domnului Paul despre dermul lui?",
    "afirmatii": {
     "1": "conține bulbii firelor de păr și glomerulii glandelor sudoripare",
@@ -162,16 +178,16 @@
    "dificultate": 1,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am făcut amprentele colegilor cu tuș pe hârtie și toate sunt diferite. De unde vin desenele?”",
+   "plangere": "„Un pacient și-a ars vârfurile degetelor și acum amprentele lui nu mai deblochează telefonul.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Pe hârtie apar linii fine, curbe, diferite de la o persoană la alta."
+     "unealta": "lupa",
+     "text": "Pe degetele sănătoase se văd linii fine, curbe, diferite de la o persoană la alta; pe cele arse, liniile s-au șters."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce formațiuni ale pielii colegilor au lăsat amprentele pe hârtia Anei?",
+   "enunt": "Ce formațiuni ale pielii formează amprentele?",
    "variante": {
     "A": "stratul cornos al epidermului",
     "B": "stratul reticular al dermului",
@@ -193,7 +209,7 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Bianca, 19 ani, balerină",
-   "plangere": "„Simt prin vârfurile picioarelor vibrațiile muzicii din podea.”",
+   "plangere": "„Simt prin tălpi vibrațiile muzicii din podea, chiar dacă nu aud bine muzica.”",
    "indicii": [],
    "investigatii": [
     {
@@ -203,7 +219,7 @@
     },
     {
      "unealta": "intrebare",
-     "text": "Îți amintești că receptorii pentru vibrații sunt cei mai mari corpusculi, situați profund, în hipoderm, și se adaptează foarte repede.",
+     "text": "Afli că senzația apare doar cât timp podeaua vibrează și dispare imediat ce se oprește.",
      "util": true
     },
     {
@@ -235,8 +251,13 @@
    "dificultate": 2,
    "format": "muffy_a_gresit",
    "pacient": "Doamna Elena, 68 de ani, pensionară",
-   "plangere": "„Simt și cald, și rece, și atingere, și presiune. Câte feluri de receptori am în piele?”",
-   "indicii": [],
+   "plangere": "„După un accident vascular simt mai greu rece pe mâna dreaptă, dar caldul îl simt bine.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Doamna Elena spune că simte bine și atingerea."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy spune: „Corpusculii Ruffini sunt considerați receptori pentru cald, iar corpusculii Krause pentru rece. Receptorii pentru cald sunt mai numeroși decât cei pentru rece. Receptorii tactili sunt mai numeroși în pielea cu păr.” Ce îi spui CORECT doamnei Elena?",
@@ -271,8 +292,17 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Andrei, 24 de ani, curier",
-   "plangere": "„Mi-a căzut o cutie pe picior acum o oră și parcă mă doare tot mai tare. Nu trebuia să mă obișnuiesc?”",
-   "indicii": [],
+   "plangere": "„Mi-a căzut o cutie pe picior acum o oră și parcă mă doare tot mai tare.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Degetul mare e învinețit și umflat."
+    },
+    {
+     "unealta": "intrebare",
+     "text": "Andrei spune că durerea nu a scăzut deloc de la lovire."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "De ce o doare tot mai tare pe Andrei, în loc să se obișnuiască?",
@@ -301,7 +331,11 @@
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Pe deget e o mică arsură."
+     "text": "Pe deget e o mică bășică."
+    },
+    {
+     "unealta": "intrebare",
+     "text": "Mama spune că a simțit întâi căldură, apoi o înțepătură."
     }
    ],
    "investigatii": null,
@@ -328,7 +362,7 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am ținut mâna cinci minute în apă rece și acum mi-e frig în palmă.”",
+   "plangere": "„Am ținut mâna cinci minute în apă rece ca să-mi treacă o lovitură, iar acum palma îmi e înghețată.”",
    "indicii": [
     {
      "unealta": "laborator",
@@ -359,13 +393,15 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Bunicul Petre, 75 de ani",
-   "plangere": "„M-am fript la deget cu apă clocotită. Nepoata mi-a dat o fișă despre piele.”",
-   "indicii": [],
+   "plangere": "„M-am fript la deget cu apă clocotită și m-a durut tare, deși bășica e doar la suprafață.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Bășica e în stratul de la suprafață al pielii, fără sânge."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "fișa nepoatei",
-    "text": "„În epiderm nu pătrund vase. Epidermul conține totuși terminații nervoase.”"
-   },
+   "document": null,
    "enunt": "Ce structuri din epidermul bunicului au simțit arsura, deși epidermul nu are vase?",
    "variante": {
     "A": "terminațiile nervoase libere, arborizații dendritice ale neuronilor din ganglionii spinali",
@@ -388,7 +424,7 @@
    "dificultate": 3,
    "format": "alege_investigatia",
    "pacient": "Monica",
-   "plangere": "„Simt două vârfuri de compas pe limbă chiar dacă sunt foarte apropiate, dar pe spate le simt ca unul singur.”",
+   "plangere": "„După un accident simt pe spate o singură înțepătură când medicul mă atinge cu două ace, dar pe limbă le simt pe amândouă.”",
    "indicii": [],
    "investigatii": [
     {
@@ -430,11 +466,16 @@
    "dificultate": 2,
    "format": "pune_in_ordine",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Am de măsurat acuitatea tactilă cu un compas la lucrări. Cum fac?”",
-   "indicii": [],
+   "plangere": "„Am amorțeli la degete după ce am stat mult la calculator, iar medicul vrea să-mi măsoare sensibilitatea.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Medicul a scos un compas cu vârfuri boante."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Pași: 1 – aflu distanța cea mai mică la care vârfurile sunt simțite separat; 2 – aplic simultan cele două vârfuri ale compasului pe piele; 3 – apropii treptat vârfurile între ele. În ce ordine îi măsori lui Tudor acuitatea tactilă?",
+   "enunt": "Pași: 1 – afli distanța cea mai mică la care vârfurile sunt simțite separat; 2 – aplici simultan cele două vârfuri ale compasului pe piele; 3 – apropii treptat vârfurile între ele. În ce ordine măsori acuitatea tactilă a lui Tudor?",
    "variante": {
     "A": "1 – 2 – 3",
     "B": "3 – 2 – 1",
@@ -456,8 +497,17 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Ioana, 35 de ani, profesoară de sport",
-   "plangere": "„Când ridic o greutate prea mare, mușchiul parcă «cedează» singur. Ce mă protejează?”",
-   "indicii": [],
+   "plangere": "„Am încercat să ridic o greutate prea mare și brațul a «cedat» singur, l-am lăsat jos fără să vreau.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Brațul nu e lovit; mușchiul e întreg."
+    },
+    {
+     "unealta": "intrebare",
+     "text": "Ioana spune că mușchiul s-a relaxat brusc, de la sine."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce receptori o protejează pe Ioana când greutatea e prea mare?",
@@ -482,13 +532,15 @@
    "dificultate": 3,
    "format": "dosarul_pacientului",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am o biopsie musculară cu un fus neuromuscular. Ce trebuie să notez pe raport?”",
-   "indicii": [],
+   "plangere": "„Un pacient are crampe și am primit biopsia lui musculară, în care se vede un fus neuromuscular.”",
+   "indicii": [
+    {
+     "unealta": "microscop",
+     "text": "O formațiune cu 5–10 fibre modificate, într-o capsulă conjunctivă, alături de fibrele musculare obișnuite. Capetele sunt contractile, centrul are nuclei și nu se contractă."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "ce vede Ana la microscop",
-    "text": "Fus neuromuscular: 5–10 fibre modificate, într-o capsulă conjunctivă, paralele cu fibrele musculare obișnuite. Capetele sunt contractile, centrul are nuclei și nu se contractă."
-   },
+   "document": null,
    "enunt": "Ce notează Ana corect pe raport?",
    "afirmatii": {
     "1": "fibrele din interiorul lui se numesc fibre intrafusale",
@@ -521,8 +573,13 @@
    "dificultate": 3,
    "format": "pune_in_ordine",
    "pacient": "Mihai, 30 de ani, maratonist",
-   "plangere": "„Cum îmi păstrează mușchii tonusul când stau doar în picioare?”",
-   "indicii": [],
+   "plangere": "„Stau ore întregi în picioare la start și mușchii nu mi se înmoaie, deși nu mă gândesc la ei.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Mușchii gambei sunt ușor încordați chiar în repaus."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Etape: 1 – se contractă fibrele extrafusale; 2 – motoneuronii gama contractă capetele fibrelor intrafusale; 3 – se întinde porțiunea centrală și se stimulează fibrele senzitive; 4 – impulsul ajunge la motoneuronul alfa. Ce se petrece în mușchii lui Mihai, în ordine?",
@@ -547,11 +604,11 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Luca, 12 ani, jucător de fotbal",
-   "plangere": "„M-am lovit la genunchi și mă doare în interiorul articulației.”",
+   "plangere": "„M-am lovit la genunchi la meci și mă doare în interiorul articulației când îl îndoi.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Durere la mișcarea genunchiului, fără rană pe piele."
+     "text": "Durere la mișcarea genunchiului, fără rană și fără vânătaie pe piele."
     }
    ],
    "investigatii": null,
@@ -578,8 +635,13 @@
    "dificultate": 2,
    "format": "muffy_a_gresit",
    "pacient": "Bianca, 19 ani, balerină",
-   "plangere": "„Cu ochii închiși știu exact unde îmi e piciorul. Ce mă informează?”",
-   "indicii": [],
+   "plangere": "„M-am lovit la gleznă și, cu ochii închiși, nu-mi mai dau seama bine cum îmi țin piciorul.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Bianca spune că înainte de lovitură știa exact poziția piciorului, chiar și pe întuneric."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy spune: „Receptorii kinestezici se află în mușchi, tendoane, articulații, periost și ligamente. În periost și articulații sunt corpusculii Vater–Pacini, identici cu cei din piele. Corpusculii Ruffini din capsula articulară simt poziția. Receptorii kinestezici sunt în epiderm.” Ce îi spui CORECT Biancăi?",
@@ -614,8 +676,17 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Mama",
-   "plangere": "„Am răcit și nu mai simt niciun miros, nici măcar al cafelei. De ce?”",
-   "indicii": [],
+   "plangere": "„Am răcit și nu mai simt niciun miros, nici măcar al cafelei.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Mucoasa nazală e umflată; nasul e înfundat."
+    },
+    {
+     "unealta": "intrebare",
+     "text": "Mama respiră doar pe gură."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Unde se află receptorii olfactivi ai Mamei, la care mirosul nu mai ajunge?",
@@ -640,7 +711,7 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am o lamă cu mucoasă olfactivă. Ce tip de neuroni sunt receptorii?”",
+   "plangere": "„Un pacient și-a pierdut mirosul după o lovitură la cap. Am primit o lamă cu mucoasă olfactivă normală, pentru comparație.”",
    "indicii": [
     {
      "unealta": "microscop",
@@ -671,11 +742,16 @@
    "dificultate": 2,
    "format": "pune_in_ordine",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Vreau să desenez drumul mirosului de la nas până în creier.”",
-   "indicii": [],
+   "plangere": "„M-am lovit la cap și de atunci nu mai simt mirosul cozonacului. Medicul zice că «drumul mirosului» s-a întrerupt.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Medicul a spus că lovitura a fost la baza craniului, în spatele nasului."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Stații: 1 – bulbul olfactiv (celulele mitrale); 2 – celulele bipolare din mucoasa olfactivă; 3 – fața medială a lobului temporal; 4 – lama ciuruită a etmoidului; 5 – tractul olfactiv. Pe ce drum merge mirosul cozonacului la Tudor, în ordine?",
+   "enunt": "Stații: 1 – bulbul olfactiv (celulele mitrale); 2 – celulele bipolare din mucoasa olfactivă; 3 – fața medială a lobului temporal; 4 – lama ciuruită a etmoidului; 5 – tractul olfactiv. Pe ce drum merge, normal, mirosul cozonacului, în ordine?",
    "variante": {
     "A": "2 – 4 – 1 – 3 – 5",
     "B": "2 – 4 – 5 – 1 – 3",
@@ -697,8 +773,13 @@
    "dificultate": 2,
    "format": "muffy_a_gresit",
    "pacient": "Radu, 42 de ani, zidar",
-   "plangere": "„De ce unele lucruri miros și altele nu?”",
-   "indicii": [],
+   "plangere": "„Lucrez cu var și ciment și de ani buni nu mai simt bine mirosurile.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Mucoasa nazală e uscată și iritată."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy spune: „Ca să fie mirosită, o substanță trebuie să fie volatilă și solubilă. Omul poate deosebi până la 10 000 de mirosuri. Există circa 50 de mirosuri primare. Calea olfactivă trece prin talamus.” Ce îi spui CORECT lui Radu?",
@@ -733,13 +814,15 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Doamna Rodica, 50 de ani, croitoreasă",
-   "plangere": "„Pe butelia de gaz scrie că i s-a adăugat ceva ca să miroasă. De ce, dacă metanul nu miroase?”",
-   "indicii": [],
+   "plangere": "„Azi-noapte m-a trezit un miros urât de gaz și am descoperit că se scurgea butelia. Noroc că am simțit!”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Eticheta buteliei: „Gazul conține un odorizant, în cantitate foarte mică.”"
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "eticheta buteliei",
-    "text": "„Gazul conține un odorizant: mercaptan, în cantitate foarte mică.”"
-   },
+   "document": null,
    "enunt": "De ce i s-a adăugat mercaptan gazului din butelia doamnei Rodica?",
    "variante": {
     "A": "pentru că avem o sensibilitate olfactivă foarte mare la mercaptan, deci detectăm ușor gazul scăpat",
@@ -772,7 +855,7 @@
     },
     {
      "unealta": "lupa",
-     "text": "Fosele nazale sunt pline de mucus gros.",
+     "text": "Fosele nazale sunt pline de secreții groase, lipicioase.",
      "util": true
     },
     {
@@ -804,11 +887,11 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Fratele",
-   "plangere": "„Mi-am ars limba cu ciocolata caldă și acum nu mai simt gustul în vârful limbii.”",
+   "plangere": "„Mi-am ars limba cu ciocolată caldă și acum nu mai simt gust în vârful limbii, dar o simt aspră.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Pe vârful limbii papilele fungiforme sunt iritate."
+     "text": "Pe vârful limbii, papilele în formă de ciupercă sunt iritate; cele fine, ca niște fire, sunt neatinse."
     }
    ],
    "investigatii": null,
@@ -835,11 +918,20 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Sofia, 8 ani",
-   "plangere": "„De ce zahărul are gust doar când îl pun pe limbă, dar o bilă de sticlă nu are niciun gust?”",
-   "indicii": [],
+   "plangere": "„Am gura uscată de la febră și nu simt deloc gustul bomboanei, decât după ce beau apă.”",
+   "indicii": [
+    {
+     "unealta": "termometru",
+     "text": "38 °C."
+    },
+    {
+     "unealta": "lupa",
+     "text": "Limba e uscată."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "De ce simte Sofia gustul zahărului, dar nu și al bilei de sticlă?",
+   "enunt": "De ce simte Sofia gustul bomboanei doar după ce bea apă? Ce condiție trebuie să îndeplinească o substanță ca să aibă gust?",
    "variante": {
     "A": "să fie volatilă",
     "B": "să fie colorată",
@@ -850,7 +942,7 @@
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Doar substanțele dizolvate în apă sau salivă stimulează mugurii gustativi. Bila de sticlă nu se dizolvă, deci nu are gust.",
+   "explicatie_muffy": "Doar substanțele dizolvate în apă sau în salivă stimulează mugurii gustativi. Pe limba uscată de febră, bomboana nu se dizolvă, deci nu are gust până când Sofia nu bea apă.",
    "pagina": 43,
    "pachet": 5
   },
@@ -861,11 +953,16 @@
    "dificultate": 3,
    "format": "pune_in_ordine",
    "pacient": "Sofia, 8 ani",
-   "plangere": "„Când mănânc o căpșună, cum ajunge gustul ei la creier?”",
-   "indicii": [],
+   "plangere": "„Am avut o infecție la ureche și de atunci căpșunile au alt gust pe o parte a limbii.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Medicul a spus că infecția a iritat un nerv care trece prin ureche spre limbă."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Stații: 1 – talamusul; 2 – ganglionii anexați nervilor VII, IX, X; 3 – aria gustativă, din partea inferioară a girului postcentral; 4 – nucleul solitar din bulb. Pe ce drum merge gustul căpșunii, în ordine?",
+   "enunt": "Stații: 1 – talamusul; 2 – ganglionii anexați nervilor VII, IX, X; 3 – aria gustativă, din partea inferioară a girului postcentral; 4 – nucleul solitar din bulb. Pe ce drum merge, normal, gustul căpșunii, în ordine?",
    "variante": {
     "A": "4 – 2 – 1 – 3",
     "B": "1 – 2 – 4 – 3",
@@ -887,11 +984,16 @@
    "dificultate": 3,
    "format": "muffy_a_gresit",
    "pacient": "Monica",
-   "plangere": "„Cum «simte» limba sarea?”",
-   "indicii": [],
+   "plangere": "„Pun prea multă sare în mâncare și tot mi se pare nesărată, de când am răcit.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Limba e acoperită de un strat alb."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy spune: „Substanțele se leagă de proteine receptoare din membrana microvililor și deschid canale ionice. Intră ionii de potasiu și depolarizează celula. Apare potențialul de receptor.” Ce se petrece CORECT pe limba Monicăi?",
+   "enunt": "Muffy spune: „Substanțele se leagă de proteine receptoare din membrana microvililor și deschid canale ionice. Intră ionii de potasiu și depolarizează celula. Apare potențialul de receptor.” Ce se petrece CORECT în celula gustativă?",
    "afirmatii": {
     "1": "se deschid canale ionice",
     "2": "intră ionii de potasiu și depolarizează celula",
@@ -923,13 +1025,15 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Domnul Vasile, 58 de ani, șofer de autobuz",
-   "plangere": "„Am o fișă de la un curs de degustare: praguri pentru zahăr și pentru chinină.”",
-   "indicii": [],
+   "plangere": "„Simt amarul cafelei chiar și când e foarte diluată, dar zahărul trebuie să-l pun mult ca să-l simt.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Fișa de la un curs de degustare: pragul la 24 °C – zahăr 1 g/L; chinină (amar) 0,005 g/L."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "fișa de la curs",
-    "text": "Pragul gustativ, la 24 °C: zahăr – 1 g/L; chinină (amar) – 0,005 g/L."
-   },
+   "document": null,
    "enunt": "Ce arată valorile de pe fișa domnului Vasile?",
    "variante": {
     "A": "pragul este mai ridicat pentru substanțele dulci și mai scăzut pentru cele amare",
@@ -952,11 +1056,11 @@
    "dificultate": 1,
    "format": "consultatie_rapida",
    "pacient": "Mama",
-   "plangere": "„Dacă mănânc ceva acru, îmi lasă gura apă. De ce?”",
+   "plangere": "„Ori de câte ori mănânc ceva acru, îmi lasă gura apă, chiar dacă nu mi-e foame.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Mama spune că i se întâmplă de fiecare dată când gustă lămâie."
+     "text": "Mama spune că i se întâmplă de fiecare dată când gustă lămâie, de când se știe."
     }
    ],
    "investigatii": null,
@@ -983,7 +1087,7 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Bunicul Petre, 75 de ani",
-   "plangere": "„Văd tot mai încețoșat, ca printr-un geam aburit. Medicul zice că lentila din ochiul meu nu mai e limpede.”",
+   "plangere": "„Văd tot mai încețoșat, ca printr-un geam aburit.”",
    "indicii": [],
    "investigatii": [
     {
@@ -993,7 +1097,7 @@
     },
     {
      "unealta": "lupa",
-     "text": "În spatele pupilei se vede o lentilă biconvexă, albicioasă.",
+     "text": "În spatele pupilei se vede o lentilă albicioasă, opacă.",
      "util": true
     },
     {
@@ -1025,13 +1129,15 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Doamna Elena, 68 de ani, pensionară",
-   "plangere": "„Oftalmologul zice că am o inflamație în «tunica medie» a ochiului. Ce cuprinde ea?”",
-   "indicii": [],
+   "plangere": "„Am ochiul roșu și mă doare la lumină. Oftalmologul zice că am o inflamație în «tunica medie» a ochiului.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Planșa oftalmologului: ochiul are trei învelișuri, iar inflamația e în cel din mijloc, cel vascular."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "planșa oftalmologului",
-    "text": "Tunica externă: sclerotica, corneea. Tunica medie: coroida, corpul ciliar, irisul. Tunica internă: retina."
-   },
+   "document": null,
    "enunt": "Ce structuri ale ochiului doamnei Elena fac parte din tunica medie?",
    "afirmatii": {
     "1": "coroida",
@@ -1065,11 +1171,16 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Luca, 12 ani, jucător de fotbal",
-   "plangere": "„Mi-a intrat un fir de praf în ochi și m-a durut foarte tare, deși corneea e transparentă. De ce?”",
-   "indicii": [],
+   "plangere": "„Mi-a intrat un fir de praf în ochi și m-a durut foarte tare, deși nu sângerează nimic.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Pe suprafața transparentă din fața ochiului se vede un fir mic de praf; ochiul lăcrimează."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "De ce l-a durut atât de tare pe Luca un fir de praf pe cornee?",
+   "enunt": "De ce l-a durut atât de tare pe Luca firul de praf?",
    "variante": {
     "A": "corneea conține fotoreceptori",
     "B": "corneea nu are vase de sânge, dar are numeroase fibre nervoase",
@@ -1091,8 +1202,13 @@
    "dificultate": 2,
    "format": "muffy_a_gresit",
    "pacient": "Domnul Ion, 72 de ani, fost miner",
-   "plangere": "„Mi se face o operație pe ochi. Doctorul mi-a explicat ce e acolo, dar am uitat.”",
-   "indicii": [],
+   "plangere": "„Mi se face o operație pe ochi pentru cataractă. Doctorul mi-a explicat ce e acolo, dar am uitat tot.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Domnul Ion e emoționat și cere să-i reamintești."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy încearcă să-i amintească: „Sclerotica e opacă și reprezintă 5/6 din tunica fibroasă. Pe ea se inseră mușchii extrinseci. Irisul are în mijloc pupila. Procesele ciliare secretă corpul vitros.” Ce îi spui CORECT domnului Ion?",
@@ -1127,11 +1243,11 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Doamna Rodica, 50 de ani, croitoreasă",
-   "plangere": "„Mi s-a spus că am «tensiune mare în ochi», pentru că un lichid din ochi nu se scurge destul.”",
+   "plangere": "„Mă doare ochiul și văd cercuri colorate în jurul becurilor. Mi s-a spus că am «tensiune mare în ochi».”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Presiunea intraoculară este crescută; umoarea apoasă se acumulează."
+     "text": "Presiunea din ochi e crescută, pentru că lichidul din camera anterioară nu se scurge destul."
     }
    ],
    "investigatii": null,
@@ -1158,8 +1274,13 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Fratele",
-   "plangere": "„Noaptea văd stelele mai bine dacă nu mă uit drept la ele. Ce ciudat!”",
-   "indicii": [],
+   "plangere": "„La tabără, noaptea, văd stelele slabe doar dacă mă uit puțin pe lângă ele, nu drept.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Fratele spune că ziua vede perfect."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "De ce nu vede Fratele bine stelele slabe când le privește direct?",
@@ -1184,16 +1305,16 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am numărat fotoreceptorii pe un model de retină. Ce cifre ar trebui să obțin?”",
+   "plangere": "„Un pacient vede prost noaptea. Am un model de retină normală pentru comparație.”",
    "indicii": [
     {
      "unealta": "microscop",
-     "text": "Pe model sunt două tipuri de fotoreceptori, cu prelungiri în formă de bastonaș și de con."
+     "text": "Pe model sunt două tipuri de fotoreceptori, cu prelungiri de forme diferite."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce trebuie să noteze Ana corect pe model?",
+   "enunt": "Ce trebuie să noteze Ana corect despre fotoreceptori?",
    "afirmatii": {
     "1": "celulele cu bastonașe sunt circa 125 de milioane",
     "2": "celulele cu conuri sunt 6–7 milioane",
@@ -1227,13 +1348,15 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Monica",
-   "plangere": "„La un test la oftalmolog mi-a dispărut un punct din imagine. Doctorul a scris ceva pe fișă.”",
-   "indicii": [],
+   "plangere": "„La un test la oftalmolog mi-a dispărut un punct din imagine când am închis un ochi. M-am speriat.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Fișa oftalmologului: punctul a dispărut când imaginea a căzut puțin medial și inferior de fovee, în locul de unde pleacă nervul optic."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "fișa oftalmologului",
-    "text": "„Punct fără elemente fotosensibile, situat medial și inferior de pata galbenă, unde iese nervul optic.”"
-   },
+   "document": null,
    "enunt": "În ce structură a ochiului Monicăi a căzut imaginea punctului dispărut?",
    "variante": {
     "A": "macula lutea",
@@ -1256,8 +1379,13 @@
    "dificultate": 2,
    "format": "pune_in_ordine",
    "pacient": "Luca, 12 ani, jucător de fotbal",
-   "plangere": "„Când văd mingea, cum pleacă imaginea din ochi spre creier?”",
-   "indicii": [],
+   "plangere": "„Nu mai prind mingea așa repede ca înainte, iar oftalmologul zice că retina mea e sănătoasă.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Fundul de ochi arată normal."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Celule: 1 – celulele multipolare (ganglionare); 2 – celulele cu conuri și bastonașe; 3 – celulele bipolare. Prin ce celule ale retinei lui Luca trece impulsul, în ordine?",
@@ -1282,8 +1410,13 @@
    "dificultate": 2,
    "format": "pune_in_ordine",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Ce străbate lumina în ochi până ajunge la retină?”",
-   "indicii": [],
+   "plangere": "„Am fost lovit la ochi cu o minge, iar medicul a verificat dacă lumina mai trece prin tot ochiul până la retină.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Corneea, camera anterioară și cristalinul sunt clare."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Medii refringente: 1 – cristalinul; 2 – corneea; 3 – corpul vitros; 4 – umoarea apoasă. În ce ordine le străbate lumina în ochiul lui Tudor?",
@@ -1308,7 +1441,7 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Ioana, 35 de ani, profesoară de sport",
-   "plangere": "„Oftalmologul mi-a spus câte dioptrii au corneea și cristalinul meu. Cât face ochiul întreg?”",
+   "plangere": "„Mi se face o operație de cataractă și trebuie aleasă o lentilă artificială. Oftalmologul mi-a spus câte dioptrii are fiecare parte a ochiului.”",
    "indicii": [
     {
      "unealta": "laborator",
@@ -1339,8 +1472,13 @@
    "dificultate": 3,
    "format": "muffy_a_gresit",
    "pacient": "Monica",
-   "plangere": "„Când citesc mult de aproape, mă obosesc ochii. Ce lucrează acolo?”",
-   "indicii": [],
+   "plangere": "„Când citesc mult de aproape, mă dor ochii și mă ia durerea de cap.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Monica spune că, privind departe, durerea trece."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy explică: „Când privești aproape, mușchiul ciliar se relaxează, ligamentul suspensor se întinde, iar cristalinul se aplatizează.” Ce se întâmplă CORECT în acomodarea pentru aproape?",
@@ -1381,6 +1519,10 @@
     {
      "unealta": "intrebare",
      "text": "Mama are 50 de ani și până de curând citea fără probleme."
+    },
+    {
+     "unealta": "lupa",
+     "text": "Ochii arată sănătoși."
     }
    ],
    "investigatii": null,
@@ -1407,14 +1549,16 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Doamna Elena, 68 de ani, pensionară",
-   "plangere": "„Am două definiții pe o fișă și nu le pot ține minte.”",
-   "indicii": [],
+   "plangere": "„Văd bine departe, dar la 68 de ani nu mai pot citi ziarul de aproape nici cu brațul întins.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Fișa oftalmologului: punctul cel mai apropiat de vedere clară e mult mai departe decât la tineri; vederea la distanță e normală."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "fișa doamnei Elena",
-    "text": "„Punctul cel mai apropiat la care vedem clar cu efort maxim de acomodare: 25 cm la tineri. Punctul cel mai apropiat la care vedem clar fără efort: 6 m la tineri.”"
-   },
-   "enunt": "Cum se numește punctul din fișa doamnei Elena în care vede clar fără efort?",
+   "document": null,
+   "enunt": "Cum se numește punctul cel mai apropiat la care un ochi normal vede clar fără efort de acomodare?",
    "variante": {
     "A": "fovea centralis",
     "B": "punct remotum",
@@ -1436,8 +1580,13 @@
    "dificultate": 3,
    "format": "intrebarea_pacientului",
    "pacient": "Monica",
-   "plangere": "„Când ridic ochii din carte spre fereastră, ochiul se reglează singur. Cine îi dă comanda?”",
-   "indicii": [],
+   "plangere": "„Citesc mult și, când ridic ochii din carte spre fereastră, văd încețoșat câteva secunde.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Monica spune că imaginea se clarifică singură, fără să facă nimic."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce centri reglează acomodarea ochilor Monicăi?",
@@ -1467,7 +1616,7 @@
    "investigatii": [
     {
      "unealta": "lupa",
-     "text": "Fratele își apropie mult cartea de ochi ca să citească.",
+     "text": "Fratele își apropie mult cartea de ochi ca să citească și miji ochii la tablă.",
      "util": true
     },
     {
@@ -1504,7 +1653,7 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Doamna Rodica, 50 de ani, croitoreasă",
-   "plangere": "„Trebuie să țin acul departe de ochi ca să-l văd.”",
+   "plangere": "„Trebuie să țin acul departe de ochi ca să-l văd, iar seara mă dor ochii.”",
    "indicii": [
     {
      "unealta": "intrebare",
@@ -1535,13 +1684,15 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Monica",
-   "plangere": "„Am primit rețetă de ochelari cu lentile cilindrice. Ce am?”",
-   "indicii": [],
+   "plangere": "„Văd literele «strâmbe» și unele linii mai clare decât altele, indiferent cât de aproape țin cartea.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Rețeta oftalmologului: o cornee cu mai multe raze de curbură; lentile cilindrice."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "rețeta oftalmologului",
-    "text": "„Corneea are mai multe raze de curbură; un meridian are putere de convergență anormală. Lentile cilindrice.”"
-   },
+   "document": null,
    "enunt": "Ce viciu de refracție are Monica?",
    "variante": {
     "A": "cataractă",
@@ -1574,7 +1725,7 @@
     },
     {
      "unealta": "intrebare",
-     "text": "Îi explici că la întuneric pigmentul vizual se reface, iar vitamina A se transformă în retinen.",
+     "text": "Afli că după câteva minute începe să distingă obiectele, din ce în ce mai bine.",
      "util": true
     },
     {
@@ -1606,8 +1757,13 @@
    "dificultate": 3,
    "format": "muffy_a_gresit",
    "pacient": "Bianca, 19 ani, balerină",
-   "plangere": "„Când se sting reflectoarele, văd scena doar în gri. Ce pigmenți am în ochi?”",
-   "indicii": [],
+   "plangere": "„Când se sting reflectoarele pe scenă, văd decorurile doar în nuanțe de gri.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Bianca spune că, în lumină, culorile sunt perfecte."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy îi explică: „Bastonașele conțin rodopsină, iar conurile trei feluri de iodopsine. Lumina descompune pigmentul în retinen și opsină. Retinenul diferă de la un pigment la altul, iar opsina e comună.” Ce îi spui CORECT Biancăi?",
@@ -1642,11 +1798,15 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Bunicul Petre, 75 de ani",
-   "plangere": "„Mănânc puțin și, de o vreme, nu mai văd deloc la apus.”",
+   "plangere": "„Mănânc foarte puțin de când am rămas singur și, de o vreme, nu mai văd deloc la apus.”",
    "indicii": [
     {
      "unealta": "analize",
      "text": "Nivel scăzut de vitamina A."
+    },
+    {
+     "unealta": "intrebare",
+     "text": "Bunicul spune că ziua vede bine."
     }
    ],
    "investigatii": null,
@@ -1674,12 +1834,18 @@
    "format": "dosarul_pacientului",
    "pacient": "Domnul Ion, 72 de ani, fost miner",
    "plangere": "„Ziua, în soare, văd tot mai prost. Noaptea mă descurc.”",
-   "indicii": [],
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Ochii arată sănătoși."
+    },
+    {
+     "unealta": "intrebare",
+     "text": "Domnul Ion spune că lumina puternică îl orbește."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "fișa medicului",
-    "text": "„Vedere diurnă redusă; vederea nocturnă păstrată.”"
-   },
+   "document": null,
    "enunt": "Ce termen a scris medicul pe fișa domnului Ion?",
    "variante": {
     "A": "prezbiopie",
@@ -1702,8 +1868,13 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Fratele",
-   "plangere": "„Prietenul meu confundă roșul cu verdele la semafor. Ce are?”",
-   "indicii": [],
+   "plangere": "„Prietenul meu a trecut pe roșu cu bicicleta și zice că nu deosebește roșul de verde la semafor.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Prietenul Fratelui spune că are problema de mic, la fel ca un unchi de-al lui."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce îi spui corect Fratelui despre prietenul lui?",
@@ -1738,7 +1909,7 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Proiectez pe ecran cele trei culori primare cu aceeași intensitate, suprapuse.”",
+   "plangere": "„Un pacient vede totul cu altă nuanță. Am proiectat pe ecran culorile primare suprapuse, ca să testez vederea normală.”",
    "indicii": [
     {
      "unealta": "laborator",
@@ -1769,11 +1940,16 @@
    "dificultate": 2,
    "format": "pune_in_ordine",
    "pacient": "Sofia, 8 ani",
-   "plangere": "„Când mă uit la bradul de Crăciun, cum ajunge imaginea din ochi la creier?”",
-   "indicii": [],
+   "plangere": "„M-am lovit la ceafă când m-am dat cu sania și acum văd bradul de Crăciun încețoșat.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Ochii arată normal."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Stații: 1 – corpul geniculat extern (metatalamus); 2 – chiasma optică; 3 – lobul occipital, în jurul scizurii calcarine; 4 – nervul optic; 5 – tractul optic. Pe ce drum merge imaginea bradului, în ordine?",
+   "enunt": "Stații: 1 – corpul geniculat extern (metatalamus); 2 – chiasma optică; 3 – lobul occipital, în jurul scizurii calcarine; 4 – nervul optic; 5 – tractul optic. Pe ce drum merge, normal, imaginea bradului, în ordine?",
    "variante": {
     "A": "4 – 5 – 2 – 1 – 3",
     "B": "4 – 2 – 5 – 3 – 1",
@@ -1795,8 +1971,13 @@
    "dificultate": 3,
    "format": "muffy_a_gresit",
    "pacient": "Domnul Paul, 63 de ani, grădinar",
-   "plangere": "„Medicul zice că am o umflătură care apasă pe chiasma optică. Ce fibre trec pe acolo?”",
-   "indicii": [],
+   "plangere": "„Mă lovesc de uși pe ambele părți, pentru că nu văd ce e lateral. Medicul zice că am o umflătură care apasă pe chiasma optică.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Pierderea vederii e pe partea dinspre tâmplă, la ambii ochi."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy îi explică: „Se încrucișează axonii din câmpul extern (temporal) al retinei. Nervul optic conține fibre de la ambii ochi, iar tractul optic fibre de la un singur ochi.” Ce îi spui CORECT domnului Paul?",
@@ -1837,6 +2018,10 @@
     {
      "unealta": "intrebare",
      "text": "Afli că literele sunt văzute clar, dar cuvintele nu au sens pentru el."
+    },
+    {
+     "unealta": "lupa",
+     "text": "Ochii fratelui sunt sănătoși."
     }
    ],
    "investigatii": null,
@@ -1863,11 +2048,16 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Luca, 12 ani, jucător de fotbal",
-   "plangere": "„Dacă închid un ochi, nu mai prind bine mingea. De ce am nevoie de amândoi?”",
-   "indicii": [],
+   "plangere": "„De când am un ochi pansat după o lovitură, nu mai prind bine mingea și apreciez greșit distanțele.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Ochiul drept e acoperit cu pansament; cel stâng e sănătos."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce pierde Luca atunci când închide un ochi?",
+   "enunt": "Ce a pierdut Luca de când vede doar cu un ochi?",
    "variante": {
     "A": "acomodarea pentru aproape",
     "B": "adaptarea la întuneric",
@@ -1889,7 +2079,7 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am un pacient care vede cu fiecare ochi, dar nu apreciază bine distanțele. Ce funcție verific?”",
+   "plangere": "„Am un pacient care vede cu fiecare ochi, dar nu apreciază bine distanțele și vede uneori dublu.”",
    "indicii": [
     {
      "unealta": "laborator",
@@ -1920,7 +2110,7 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Sofia, 8 ani",
-   "plangere": "„Când mama aprinde lumina dimineața, mă dor ochii și pupilele se fac mici.”",
+   "plangere": "„Când mama aprinde lumina dimineața, mă dor ochii și mijesc.”",
    "indicii": [],
    "investigatii": [
     {
@@ -1935,7 +2125,7 @@
     },
     {
      "unealta": "lupa",
-     "text": "Luminezi ochiul cu lanterna: pupila se strânge în câteva secunde.",
+     "text": "Luminezi ochiul cu lanterna: orificiul negru din mijlocul ochiului se strânge în câteva secunde.",
      "util": true
     }
    ],
@@ -1962,11 +2152,16 @@
    "dificultate": 3,
    "format": "pune_in_ordine",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Când aprind lumina în camera întunecată, pupilele mi se strâng. Cum se întâmplă asta?”",
-   "indicii": [],
+   "plangere": "„După o lovitură la cap, pupila mea stângă nu se mai strânge la lumină, iar cea dreaptă da.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Pupila stângă rămâne mare la lanternă."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Etapele reflexului fotomotor: 1 – comanda pleacă pe fibrele parasimpatice ale nervului oculomotor (III); 2 – lumina stimulează fotoreceptorii din retină; 3 – centrul reflexului fotomotor din trunchiul cerebral primește informația; 4 – impulsul pleacă pe nervul optic; 5 – se contractă mușchiul circular al irisului (mioză). În ce ordine?",
+   "enunt": "Etapele reflexului fotomotor normal: 1 – comanda pleacă pe fibrele parasimpatice ale nervului oculomotor (III); 2 – lumina stimulează fotoreceptorii din retină; 3 – centrul reflexului fotomotor din trunchiul cerebral primește informația; 4 – impulsul pleacă pe nervul optic; 5 – se contractă mușchiul circular al irisului (mioză). În ce ordine?",
    "variante": {
     "A": "2 – 3 – 4 – 1 – 5",
     "B": "2 – 4 – 1 – 3 – 5",
@@ -1988,14 +2183,16 @@
    "dificultate": 3,
    "format": "dosarul_pacientului",
    "pacient": "Bunicul Petre, 75 de ani",
-   "plangere": "„Medicul mi-a atins ochiul cu vată și am clipit imediat. Mi-a scris ceva pe fișă.”",
-   "indicii": [],
+   "plangere": "„Medicul mi-a atins ochiul cu vată și am clipit imediat. Mi-e frică să nu fi zgâriat ceva.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Partea transparentă din fața ochiului e intactă și clară."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "fișa de la oftalmologie",
-    "text": "„Cornee transparentă, foarte sensibilă la atingere.”"
-   },
-   "enunt": "Ce îi explici corect bunicului despre corneea lui?",
+   "document": null,
+   "enunt": "Ce îi explici corect bunicului despre partea atinsă cu vata?",
    "variante": {
     "A": "este o parte a tunicii vasculare, alături de iris",
     "B": "este porțiunea transparentă, anterioară, a tunicii fibroase, fără vase de sânge, dar cu multe fibre nervoase",
@@ -2017,8 +2214,13 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Fratele",
-   "plangere": "„În avion mi s-au înfundat urechile, iar după ce am înghițit s-au desfundat. Cum?”",
-   "indicii": [],
+   "plangere": "„În avion mi s-au înfundat urechile și mă dureau la aterizare. După ce am înghițit, s-au desfundat.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Timpanul arată normal acum."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce structură i-a desfundat Fratelui urechile când a înghițit?",
@@ -2043,11 +2245,16 @@
    "dificultate": 2,
    "format": "pune_in_ordine",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Vreau să desenez oscioarele urechii medii, de la timpan spre urechea internă.”",
-   "indicii": [],
+   "plangere": "„Am o infecție la ureche și medicul a spus că s-ar putea să fie afectate oscioarele.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Fișa: inflamație în urechea medie."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Oscioare: 1 – scărița; 2 – ciocanul; 3 – nicovala. În ce ordine le desenează Tudor, de la timpan spre fereastra ovală?",
+   "enunt": "Oscioare: 1 – scărița; 2 – ciocanul; 3 – nicovala. În ce ordine se află, de la timpan spre fereastra ovală?",
    "variante": {
     "A": "2 – 3 – 1",
     "B": "2 – 1 – 3",
@@ -2069,11 +2276,11 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Ioana, 35 de ani, profesoară de sport",
-   "plangere": "„La concertul rock nu m-au durut urechile, deși era foarte tare. Ce m-a protejat?”",
+   "plangere": "„Am stat lângă boxe la un concert rock și nu m-au durut urechile, deși sunetul era enorm.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Îi amintești că două oscioare au fiecare câte un mușchi."
+     "text": "Ioana spune că sunetul a fost puternic de la început, nu a crescut brusc."
     }
    ],
    "investigatii": null,
@@ -2100,13 +2307,15 @@
    "dificultate": 3,
    "format": "dosarul_pacientului",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am o secțiune prin melc și trebuie să notez ce lichid e în fiecare compartiment.”",
-   "indicii": [],
+   "plangere": "„Un pacient are amețeli și auz scăzut. Am o secțiune normală prin melc și trebuie să notez lichidele, pentru comparație.”",
+   "indicii": [
+    {
+     "unealta": "microscop",
+     "text": "Secțiunea arată trei compartimente: unul sus, unul jos și unul între ele, pe care stă organul Corti."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "secțiune prin melc",
-    "text": "Compartimentul de sus: rampa vestibulară. Compartimentul de jos: rampa timpanică. Între ele: canalul cohlear, pe a cărui membrană bazilară stă organul Corti."
-   },
+   "document": null,
    "enunt": "Ce notează Ana corect pe secțiune?",
    "afirmatii": {
     "1": "rampa vestibulară conține perilimfă",
@@ -2140,8 +2349,13 @@
    "dificultate": 2,
    "format": "pune_in_ordine",
    "pacient": "Monica",
-   "plangere": "„Cum ajunge muzica din căști până la celulele auditive?”",
-   "indicii": [],
+   "plangere": "„După ce am ascultat muzică tare la căști, aud un țiuit și sunetele parcă înfundate.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Timpanul e intact."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Etape: 1 – vibrează membrana bazilară; 2 – vibrează timpanul; 3 – vibrează lanțul de oscioare; 4 – se transmite vibrația ferestrei ovale, perilimfei și endolimfei; 5 – cilii celulelor auditive se deformează la contactul cu membrana tectoria. Pe ce drum merge muzica la Monica, în ordine?",
@@ -2176,7 +2390,7 @@
     },
     {
      "unealta": "intrebare",
-     "text": "Îți amintești că fiecare zonă a membranei bazilare rezonează cu alte frecvențe.",
+     "text": "Afli că aude bine sunetele joase, dar pe cele înalte nu le mai aude deloc.",
      "util": true
     },
     {
@@ -2208,8 +2422,13 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Sofia, 8 ani",
-   "plangere": "„Câinele meu aude fluierul special, dar eu nu. De ce?”",
-   "indicii": [],
+   "plangere": "„Câinele meu tresare la fluierul special, dar eu nu aud nimic. Am crezut că aud prost.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Urechile Sofiei sunt curate, timpanul normal."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce sunete poate auzi Sofia?",
@@ -2234,8 +2453,13 @@
    "dificultate": 2,
    "format": "muffy_a_gresit",
    "pacient": "Ioana, 35 de ani, profesoară de sport",
-   "plangere": "„Recunosc vocea fiecărui elev, chiar dacă vorbesc la fel de tare și pe aceeași notă. Cum?”",
-   "indicii": [],
+   "plangere": "„Am răgușit și elevii nu mă recunosc la telefon, deși vorbesc la fel de tare și pe aceeași notă.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Ioana spune că vocea ei sună „altfel”, mai aspră."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy îi explică: „Înălțimea sunetului depinde de frecvență, intensitatea de amplitudine, iar timbrul de frecvență.” Ce îi spui CORECT Ioanei?",
@@ -2270,7 +2494,7 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Fac o schemă cu calea acustică și am patru neuroni. Unde e al treilea?”",
+   "plangere": "„Un pacient aude, dar nu înțelege ce i se spune, după un accident vascular. Fac o schemă cu calea acustică.”",
    "indicii": [
     {
      "unealta": "laborator",
@@ -2301,16 +2525,16 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Mama",
-   "plangere": "„Cum îmi dau seama de unde sună telefonul, dacă nu-l văd?”",
+   "plangere": "„De când am o otită pe stânga, nu-mi mai dau seama de unde sună telefonul.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Mama aude cu ambele urechi."
+     "unealta": "lupa",
+     "text": "Urechea stângă e înfundată; dreapta e normală."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Cum își dă seama Mama de unde sună telefonul?",
+   "enunt": "Cum își dă seama, în mod normal, Mama de unde sună telefonul?",
    "variante": {
     "A": "doar intensitatea sunetului într-o singură ureche",
     "B": "decalajul în timp și diferența de intensitate cu care sunetul ajunge la cele două urechi",
@@ -2332,8 +2556,13 @@
    "dificultate": 2,
    "format": "intrebarea_pacientului",
    "pacient": "Fratele",
-   "plangere": "„În lift simt când pornește și când se oprește, dar nu și când merge constant. De ce?”",
-   "indicii": [],
+   "plangere": "„În lift mi se face rău când pornește și când se oprește, dar nu și când merge constant.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Fratele spune că nu are probleme pe scări."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce simt receptorii din utricula și sacula Fratelui în lift?",
@@ -2358,7 +2587,7 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Bianca, 19 ani, balerină",
-   "plangere": "„Când fac piruete, simt cum mi se rotește capul. Ce simte rotația?”",
+   "plangere": "„Când fac piruete, simt cum mi se rotește capul și după ce mă opresc.”",
    "indicii": [],
    "investigatii": [
     {
@@ -2368,7 +2597,7 @@
     },
     {
      "unealta": "intrebare",
-     "text": "Îi explici că la rotație lichidul din niște canale rămâne în urmă, din inerție, și înclină o cupolă gelatinoasă.",
+     "text": "Afli că senzația apare la începutul și la sfârșitul rotației, nu în timpul unei rotații constante.",
      "util": true
     },
     {
@@ -2400,14 +2629,16 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Doamna Rodica, 50 de ani, croitoreasă",
-   "plangere": "„Am amețeli când mă aplec. Medicul mi-a explicat ceva despre «otolite».”",
-   "indicii": [],
+   "plangere": "„Am amețeli când mă aplec sau mă întorc în pat. Medicul mi-a explicat ceva despre «pietricele din ureche».”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Medicul a spus că niște granule mici din urechea internă s-au deplasat."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "ce a scris medicul",
-    "text": "„Otolite: granule de carbonat de calciu și magneziu, în membrana otolitică a maculelor. Când capul stă nemișcat, apasă prin greutate pe cili.”"
-   },
-   "enunt": "Ce îi explici corect doamnei Rodica despre otolitele ei?",
+   "document": null,
+   "enunt": "Ce îi explici corect doamnei Rodica despre otolite?",
    "afirmatii": {
     "1": "sunt granule de carbonat de calciu și magneziu",
     "2": "informează centrii despre poziția capului față de gravitație, chiar când capul stă nemișcat",
@@ -2441,7 +2672,7 @@
    "dificultate": 3,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Urmăresc fasciculele care pleacă din nucleii vestibulari. Ce controlează fiecare?”",
+   "plangere": "„Un pacient cu amețeli are și ochii care «fug» singuri și nu poate sta drept. Urmăresc fasciculele care pleacă din nucleii vestibulari.”",
    "indicii": [
     {
      "unealta": "laborator",
@@ -2483,8 +2714,13 @@
    "dificultate": 2,
    "format": "muffy_a_gresit",
    "pacient": "Doamna Elena, 68 de ani, pensionară",
-   "plangere": "„Mă clatin când mă ridic repede. E de vină doar urechea?”",
-   "indicii": [],
+   "plangere": "„Mă clatin când mă ridic repede și mai ales pe întuneric.”",
+   "indicii": [
+    {
+     "unealta": "intrebare",
+     "text": "Doamna Elena spune că pe lumină se descurcă mult mai bine."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy spune: „Simțul vestibular este singurul simț al echilibrului.” Ce îi spui CORECT doamnei Elena?",
@@ -2514,6 +2750,10 @@
     {
      "unealta": "termometru",
      "text": "38,4 °C."
+    },
+    {
+     "unealta": "lupa",
+     "text": "Timpanul e roșu și bombat."
     }
    ],
    "investigatii": null,
@@ -2540,12 +2780,12 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Am bubițe pe față, în jurul firelor de păr, și pielea mi e grasă.”",
+   "plangere": "„Am coșuri pe față, în jurul firelor de păr, și pielea îmi e grasă.”",
    "indicii": [],
    "investigatii": [
     {
      "unealta": "lupa",
-     "text": "Leziunile sunt în jurul foliculilor firelor de păr; pielea e lucioasă, unsuroasă.",
+     "text": "Leziunile sunt în jurul firelor de păr; pielea e lucioasă, unsuroasă.",
      "util": true
     },
     {
@@ -2582,14 +2822,16 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Monica",
-   "plangere": "„Am o bășicuță pe buză care revine din când în când. Medicul spune că e doar în stratul de la suprafață al pielii.”",
-   "indicii": [],
+   "plangere": "„Am o bășicuță pe buză care revine din când în când și mă ustură.”",
+   "indicii": [
+    {
+     "unealta": "analize",
+     "text": "Fișa medicului: leziune superficială, care nu sângerează."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "fișa medicului",
-    "text": "„Leziune superficială, limitată la epiderm.”"
-   },
-   "enunt": "Ce îi explici corect Monicăi despre epiderm?",
+   "document": null,
+   "enunt": "Ce îi explici corect Monicăi despre epiderm, stratul afectat?",
    "variante": {
     "A": "este un epiteliu pluristratificat keratinizat, fără vase, hrănit prin osmoză",
     "B": "este alcătuit din țesut conjunctiv lax cu celule adipoase",
@@ -2611,8 +2853,13 @@
    "dificultate": 2,
    "format": "muffy_a_gresit",
    "pacient": "Mihai, 30 de ani, maratonist",
-   "plangere": "„Mă mănâncă pielea între degetele de la picioare după alergări. Ce straturi are pielea mea?”",
-   "indicii": [],
+   "plangere": "„Mă mănâncă pielea între degetele de la picioare după alergări și s-a crăpat.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Piele albă, înmuiată, cu fisuri superficiale, fără sânge."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Muffy spune: „Pielea are trei straturi: epidermul, dermul și hipodermul. Epidermul este un epiteliu pluristratificat keratinizat. În hipoderm se află bulbii firelor de păr și glomerulii glandelor sudoripare. Epidermul e bogat în vase de sânge.” Ce îi spui CORECT lui Mihai?",
@@ -2649,7 +2896,12 @@
    "format": "intrebarea_pacientului",
    "pacient": "Mama",
    "plangere": "„Mi s-au înroșit ochii după ce am stat lângă florile din grădină, iar acum mă deranjează lumina puternică.”",
-   "indicii": [],
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Ochii sunt roșii; pupilele se strâng normal la lumină."
+    }
+   ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce tunică a ochiului Mamei conține irisul, care reglează cantitatea de lumină ce ajunge la retină?",
@@ -2679,6 +2931,10 @@
     {
      "unealta": "lupa",
      "text": "Mucoasa nazală este umflată și congestionată."
+    },
+    {
+     "unealta": "intrebare",
+     "text": "Doamna Rodica respiră greu pe nas."
     }
    ],
    "investigatii": null,

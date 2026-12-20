@@ -7,8 +7,10 @@
 ## Organizarea analizatorilor
 ? S 1 p38 Q
 @ Fratele
-» „Ochiul vede, dar profa zice că «vedem cu creierul». Cum adică?”
-Din ce segmente e alcătuit analizatorul cu care vede Fratele?
+» „M-am lovit la ceafă la fotbal și de atunci văd încețoșat, deși ochii nu mă dor deloc.”
+! lupa | Ochii arată normal; pupilele reacționează la lumină.
+! intrebare | Lovitura a fost în spatele capului, unde se află lobul occipital.
+Din ce segmente e alcătuit analizatorul vizual al Fratelui, care poate fi afectat și departe de ochi?
 + periferic, intermediar și central
 - receptor, efector și centru
 - aferent, eferent și asociativ
@@ -18,7 +20,8 @@ Din ce segmente e alcătuit analizatorul cu care vede Fratele?
 
 ? K 2 p38 G
 @ Domnul Vasile, 58 de ani, șofer de autobuz
-» „Când conduc noaptea, un claxon mă trezește de-a binelea, nu doar îl aud. Cum?”
+» „Am ațipit puțin la volan pe autostradă și m-a trezit de-a binelea un claxon, nu doar l-am auzit.”
+! intrebare | Domnul Vasile spune că după claxon a fost complet treaz câteva minute.
 Muffy îi explică: „Impulsul merge pe două căi. Calea directă are puține sinapse, conduce rapid și se proiectează într-o arie specifică. Calea indirectă, sistemul reticular ascendent activator, conduce tot rapid și se proiectează într-o arie specifică.” Ce îi spui CORECT domnului Vasile?
 + calea directă are puține sinapse și conduce rapid
 + calea directă se proiectează într-o arie corticală specifică
@@ -29,7 +32,7 @@ Muffy îi explică: „Impulsul merge pe două căi. Calea directă are puține 
 ## Pielea
 ? S 1 p38 R
 @ Sofia, 8 ani
-» „M-am zgâriat la genunchi, dar n-a curs sânge, doar s-a albit pielea.”
+» „M-am zgâriat la genunchi pe asfalt, dar n-a curs sânge, doar s-a albit pielea.”
 ! lupa | Zgârietura e foarte superficială, doar în stratul de la suprafață.
 De ce nu sângerează zgârietura Sofiei?
 + în epiderm nu pătrund vase de sânge; el se hrănește prin osmoză din lichidul intercelular
@@ -41,8 +44,8 @@ De ce nu sângerează zgârietura Sofiei?
 
 ? K 2 p38 D
 @ Domnul Paul, 63 de ani, grădinar
-» „Dermatologul mi-a dat o planșă cu straturile pielii, dar nu știu ce scrie la «derm».”
-& planșa dermatologului | Epiderm: strat germinativ profund, strat cornos superficial. Derm: vase, terminații nervoase, fire de păr, canale de glande; strat papilar și strat reticular. Hipoderm: țesut conjunctiv lax și celule adipoase.
+» „Am un neg pe mână și dermatologul zice că trebuie scos «până în derm». Mi-e frică.”
+! analize | Planșa dermatologului: sub epiderm e un strat cu vase, terminații nervoase, fire de păr și canale de glande; mai jos, țesut gras.
 Ce îi explici corect domnului Paul despre dermul lui?
 + are un strat papilar, spre epiderm, și unul reticular, spre hipoderm
 + stratul reticular conține fascicule groase de fibre de colagen și elastice
@@ -52,9 +55,9 @@ Ce îi explici corect domnului Paul despre dermul lui?
 
 ? S 1 p38 L
 @ Ana, 27 de ani, laborantă
-» „Am făcut amprentele colegilor cu tuș pe hârtie și toate sunt diferite. De unde vin desenele?”
-! laborator | Pe hârtie apar linii fine, curbe, diferite de la o persoană la alta.
-Ce formațiuni ale pielii colegilor au lăsat amprentele pe hârtia Anei?
+» „Un pacient și-a ars vârfurile degetelor și acum amprentele lui nu mai deblochează telefonul.”
+! lupa | Pe degetele sănătoase se văd linii fine, curbe, diferite de la o persoană la alta; pe cele arse, liniile s-au șters.
+Ce formațiuni ale pielii formează amprentele?
 + crestele papilare, formate de papilele dermice
 - stratul cornos al epidermului
 - glandele sebacee
@@ -65,9 +68,9 @@ Ce formațiuni ale pielii colegilor au lăsat amprentele pe hârtia Anei?
 ## Receptorii cutanați
 ? S 2 p38 I
 @ Bianca, 19 ani, balerină
-» „Simt prin vârfurile picioarelor vibrațiile muzicii din podea.”
+» „Simt prin tălpi vibrațiile muzicii din podea, chiar dacă nu aud bine muzica.”
 !- lupa | Tălpile Biancăi au bătături de la vârfuri, dar pielea e sănătoasă.
-!+ intrebare | Îți amintești că receptorii pentru vibrații sunt cei mai mari corpusculi, situați profund, în hipoderm, și se adaptează foarte repede.
+!+ intrebare | Afli că senzația apare doar cât timp podeaua vibrează și dispare imediat ce se oprește.
 !- analize | Analizele de sânge sunt normale.
 Ce receptori din picioarele Biancăi simt vibrațiile podelei?
 + corpusculii Vater–Pacini
@@ -79,7 +82,8 @@ Ce receptori din picioarele Biancăi simt vibrațiile podelei?
 
 ? K 2 p39 G
 @ Doamna Elena, 68 de ani, pensionară
-» „Simt și cald, și rece, și atingere, și presiune. Câte feluri de receptori am în piele?”
+» „După un accident vascular simt mai greu rece pe mâna dreaptă, dar caldul îl simt bine.”
+! intrebare | Doamna Elena spune că simte bine și atingerea.
 Muffy spune: „Corpusculii Ruffini sunt considerați receptori pentru cald, iar corpusculii Krause pentru rece. Receptorii pentru cald sunt mai numeroși decât cei pentru rece. Receptorii tactili sunt mai numeroși în pielea cu păr.” Ce îi spui CORECT doamnei Elena?
 + corpusculii Ruffini sunt considerați receptori pentru cald
 + corpusculii Krause sunt considerați receptori pentru rece
@@ -89,7 +93,9 @@ Muffy spune: „Corpusculii Ruffini sunt considerați receptori pentru cald, iar
 
 ? S 2 p39 Q
 @ Andrei, 24 de ani, curier
-» „Mi-a căzut o cutie pe picior acum o oră și parcă mă doare tot mai tare. Nu trebuia să mă obișnuiesc?”
+» „Mi-a căzut o cutie pe picior acum o oră și parcă mă doare tot mai tare.”
+! lupa | Degetul mare e învinețit și umflat.
+! intrebare | Andrei spune că durerea nu a scăzut deloc de la lovire.
 De ce o doare tot mai tare pe Andrei, în loc să se obișnuiască?
 + se adaptează puțin sau deloc, iar persistența stimulului poate crește intensitatea senzației
 - se adaptează foarte repede, ca receptorii olfactivi
@@ -101,7 +107,8 @@ De ce o doare tot mai tare pe Andrei, în loc să se obișnuiască?
 ? S 2 p39 R
 @ Mama
 » „Am atins tava scoasă din cuptor și m-a ars, nu doar am simțit cald.”
-! lupa | Pe deget e o mică arsură.
+! lupa | Pe deget e o mică bășică.
+! intrebare | Mama spune că a simțit întâi căldură, apoi o înțepătură.
 Ce receptori din degetul Mamei au fost stimulați de tava fierbinte?
 + și receptorii pentru durere (algoreceptorii)
 - doar receptorii pentru rece
@@ -112,7 +119,7 @@ Ce receptori din degetul Mamei au fost stimulați de tava fierbinte?
 
 ? S 2 p39 L
 @ Ana, 27 de ani, laborantă
-» „Am ținut mâna cinci minute în apă rece și acum mi-e frig în palmă.”
+» „Am ținut mâna cinci minute în apă rece ca să-mi treacă o lovitură, iar acum palma îmi e înghețată.”
 ! laborator | Apa din vas are 15 °C.
 Ce receptori din derm au transmis Anei senzația de rece?
 + corpusculii Krause
@@ -124,8 +131,8 @@ Ce receptori din derm au transmis Anei senzația de rece?
 
 ? S 2 p39 D
 @ Bunicul Petre, 75 de ani
-» „M-am fript la deget cu apă clocotită. Nepoata mi-a dat o fișă despre piele.”
-& fișa nepoatei | „În epiderm nu pătrund vase. Epidermul conține totuși terminații nervoase.”
+» „M-am fript la deget cu apă clocotită și m-a durut tare, deși bășica e doar la suprafață.”
+! lupa | Bășica e în stratul de la suprafață al pielii, fără sânge.
 Ce structuri din epidermul bunicului au simțit arsura, deși epidermul nu are vase?
 + terminațiile nervoase libere, arborizații dendritice ale neuronilor din ganglionii spinali
 - corpusculii Vater–Pacini, aflați în epiderm
@@ -137,7 +144,7 @@ Ce structuri din epidermul bunicului au simțit arsura, deși epidermul nu are v
 ## Câmpul receptor și acuitatea tactilă
 ? S 3 p39 I
 @ Monica
-» „Simt două vârfuri de compas pe limbă chiar dacă sunt foarte apropiate, dar pe spate le simt ca unul singur.”
+» „După un accident simt pe spate o singură înțepătură când medicul mă atinge cu două ace, dar pe limbă le simt pe amândouă.”
 !- lupa | Pielea limbii și a spatelui arată normal.
 !- intrebare | Monica spune că a făcut testul cu ochii închiși, de mai multe ori.
 !+ laborator | Cu esteziometrul Weber: pe vârful limbii pragul e de 2 mm, pe toracele posterior de 50 mm.
@@ -151,8 +158,9 @@ De ce Monica distinge vârfurile pe limbă, dar nu pe spate?
 
 ? S 2 p40 O
 @ Tudor, 16 ani, elev
-» „Am de măsurat acuitatea tactilă cu un compas la lucrări. Cum fac?”
-Pași: 1 – aflu distanța cea mai mică la care vârfurile sunt simțite separat; 2 – aplic simultan cele două vârfuri ale compasului pe piele; 3 – apropii treptat vârfurile între ele. În ce ordine îi măsori lui Tudor acuitatea tactilă?
+» „Am amorțeli la degete după ce am stat mult la calculator, iar medicul vrea să-mi măsoare sensibilitatea.”
+! intrebare | Medicul a scos un compas cu vârfuri boante.
+Pași: 1 – afli distanța cea mai mică la care vârfurile sunt simțite separat; 2 – aplici simultan cele două vârfuri ale compasului pe piele; 3 – apropii treptat vârfurile între ele. În ce ordine măsori acuitatea tactilă a lui Tudor?
 + 2 – 3 – 1
 - 1 – 2 – 3
 - 3 – 2 – 1
@@ -163,7 +171,9 @@ Pași: 1 – aflu distanța cea mai mică la care vârfurile sunt simțite separ
 ## Analizatorul kinestezic
 ? S 2 p41 Q
 @ Ioana, 35 de ani, profesoară de sport
-» „Când ridic o greutate prea mare, mușchiul parcă «cedează» singur. Ce mă protejează?”
+» „Am încercat să ridic o greutate prea mare și brațul a «cedat» singur, l-am lăsat jos fără să vreau.”
+! lupa | Brațul nu e lovit; mușchiul e întreg.
+! intrebare | Ioana spune că mușchiul s-a relaxat brusc, de la sine.
 Ce receptori o protejează pe Ioana când greutatea e prea mare?
 + corpusculii neurotendinoși Golgi, de la joncțiunea mușchi–tendon
 - corpusculii Meissner din derm
@@ -174,8 +184,8 @@ Ce receptori o protejează pe Ioana când greutatea e prea mare?
 
 ? K 3 p41 D
 @ Ana, 27 de ani, laborantă
-» „Am o biopsie musculară cu un fus neuromuscular. Ce trebuie să notez pe raport?”
-& ce vede Ana la microscop | Fus neuromuscular: 5–10 fibre modificate, într-o capsulă conjunctivă, paralele cu fibrele musculare obișnuite. Capetele sunt contractile, centrul are nuclei și nu se contractă.
+» „Un pacient are crampe și am primit biopsia lui musculară, în care se vede un fus neuromuscular.”
+! microscop | O formațiune cu 5–10 fibre modificate, într-o capsulă conjunctivă, alături de fibrele musculare obișnuite. Capetele sunt contractile, centrul are nuclei și nu se contractă.
 Ce notează Ana corect pe raport?
 + fibrele din interiorul lui se numesc fibre intrafusale
 + fibrele intrafusale sunt dispuse paralel cu cele extrafusale
@@ -185,7 +195,8 @@ Ce notează Ana corect pe raport?
 
 ? S 3 p41 O
 @ Mihai, 30 de ani, maratonist
-» „Cum îmi păstrează mușchii tonusul când stau doar în picioare?”
+» „Stau ore întregi în picioare la start și mușchii nu mi se înmoaie, deși nu mă gândesc la ei.”
+! lupa | Mușchii gambei sunt ușor încordați chiar în repaus.
 Etape: 1 – se contractă fibrele extrafusale; 2 – motoneuronii gama contractă capetele fibrelor intrafusale; 3 – se întinde porțiunea centrală și se stimulează fibrele senzitive; 4 – impulsul ajunge la motoneuronul alfa. Ce se petrece în mușchii lui Mihai, în ordine?
 + 2 – 3 – 4 – 1
 - 3 – 2 – 4 – 1
@@ -196,8 +207,8 @@ Etape: 1 – se contractă fibrele extrafusale; 2 – motoneuronii gama contract
 
 ? S 2 p41 R
 @ Luca, 12 ani, jucător de fotbal
-» „M-am lovit la genunchi și mă doare în interiorul articulației.”
-! lupa | Durere la mișcarea genunchiului, fără rană pe piele.
+» „M-am lovit la genunchi la meci și mă doare în interiorul articulației când îl îndoi.”
+! lupa | Durere la mișcarea genunchiului, fără rană și fără vânătaie pe piele.
 Ce receptori din genunchiul lui Luca transmit durerea?
 + terminațiile nervoase libere din capsula articulară
 - corpusculii Ruffini din capsula articulară
@@ -208,7 +219,8 @@ Ce receptori din genunchiul lui Luca transmit durerea?
 
 ? K 2 p40 G
 @ Bianca, 19 ani, balerină
-» „Cu ochii închiși știu exact unde îmi e piciorul. Ce mă informează?”
+» „M-am lovit la gleznă și, cu ochii închiși, nu-mi mai dau seama bine cum îmi țin piciorul.”
+! intrebare | Bianca spune că înainte de lovitură știa exact poziția piciorului, chiar și pe întuneric.
 Muffy spune: „Receptorii kinestezici se află în mușchi, tendoane, articulații, periost și ligamente. În periost și articulații sunt corpusculii Vater–Pacini, identici cu cei din piele. Corpusculii Ruffini din capsula articulară simt poziția. Receptorii kinestezici sunt în epiderm.” Ce îi spui CORECT Biancăi?
 + receptorii kinestezici se află în mușchi, tendoane, articulații, periost și ligamente
 + în periost și articulații se află corpusculi Vater–Pacini, identici cu cei din piele
@@ -219,7 +231,9 @@ Muffy spune: „Receptorii kinestezici se află în mușchi, tendoane, articula�
 ## Analizatorul olfactiv
 ? S 2 p42 Q
 @ Mama
-» „Am răcit și nu mai simt niciun miros, nici măcar al cafelei. De ce?”
+» „Am răcit și nu mai simt niciun miros, nici măcar al cafelei.”
+! lupa | Mucoasa nazală e umflată; nasul e înfundat.
+! intrebare | Mama respiră doar pe gură.
 Unde se află receptorii olfactivi ai Mamei, la care mirosul nu mai ajunge?
 + în partea postero-superioară a foselor nazale, în mucoasa olfactivă
 - în partea inferioară a foselor nazale, la nări
@@ -230,7 +244,7 @@ Unde se află receptorii olfactivi ai Mamei, la care mirosul nu mai ajunge?
 
 ? S 2 p42 L
 @ Ana, 27 de ani, laborantă
-» „Am o lamă cu mucoasă olfactivă. Ce tip de neuroni sunt receptorii?”
+» „Un pacient și-a pierdut mirosul după o lovitură la cap. Am primit o lamă cu mucoasă olfactivă normală, pentru comparație.”
 ! microscop | Celule cu o dendrită scurtă și groasă, terminată cu o veziculă cu cili, și un axon care pleacă de la polul opus.
 Ce celule vede Ana pe lamă?
 + celule bipolare, care sunt și primul neuron al căii
@@ -242,8 +256,9 @@ Ce celule vede Ana pe lamă?
 
 ? S 2 p42 O
 @ Tudor, 16 ani, elev
-» „Vreau să desenez drumul mirosului de la nas până în creier.”
-Stații: 1 – bulbul olfactiv (celulele mitrale); 2 – celulele bipolare din mucoasa olfactivă; 3 – fața medială a lobului temporal; 4 – lama ciuruită a etmoidului; 5 – tractul olfactiv. Pe ce drum merge mirosul cozonacului la Tudor, în ordine?
+» „M-am lovit la cap și de atunci nu mai simt mirosul cozonacului. Medicul zice că «drumul mirosului» s-a întrerupt.”
+! intrebare | Medicul a spus că lovitura a fost la baza craniului, în spatele nasului.
+Stații: 1 – bulbul olfactiv (celulele mitrale); 2 – celulele bipolare din mucoasa olfactivă; 3 – fața medială a lobului temporal; 4 – lama ciuruită a etmoidului; 5 – tractul olfactiv. Pe ce drum merge, normal, mirosul cozonacului, în ordine?
 + 2 – 4 – 1 – 5 – 3
 - 2 – 1 – 4 – 5 – 3
 - 4 – 2 – 1 – 5 – 3
@@ -253,7 +268,8 @@ Stații: 1 – bulbul olfactiv (celulele mitrale); 2 – celulele bipolare din m
 
 ? K 2 p42 G
 @ Radu, 42 de ani, zidar
-» „De ce unele lucruri miros și altele nu?”
+» „Lucrez cu var și ciment și de ani buni nu mai simt bine mirosurile.”
+! lupa | Mucoasa nazală e uscată și iritată.
 Muffy spune: „Ca să fie mirosită, o substanță trebuie să fie volatilă și solubilă. Omul poate deosebi până la 10 000 de mirosuri. Există circa 50 de mirosuri primare. Calea olfactivă trece prin talamus.” Ce îi spui CORECT lui Radu?
 + substanța trebuie să fie solubilă, ca să traverseze mucusul
 + există aproximativ 50 de mirosuri primare
@@ -263,8 +279,8 @@ Muffy spune: „Ca să fie mirosită, o substanță trebuie să fie volatilă ș
 
 ? S 2 p43 D
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „Pe butelia de gaz scrie că i s-a adăugat ceva ca să miroasă. De ce, dacă metanul nu miroase?”
-& eticheta buteliei | „Gazul conține un odorizant: mercaptan, în cantitate foarte mică.”
+» „Azi-noapte m-a trezit un miros urât de gaz și am descoperit că se scurgea butelia. Noroc că am simțit!”
+! intrebare | Eticheta buteliei: „Gazul conține un odorizant, în cantitate foarte mică.”
 De ce i s-a adăugat mercaptan gazului din butelia doamnei Rodica?
 + pentru că avem o sensibilitate olfactivă foarte mare la mercaptan, deci detectăm ușor gazul scăpat
 - pentru că mercaptanul face metanul mai puțin inflamabil
@@ -277,7 +293,7 @@ De ce i s-a adăugat mercaptan gazului din butelia doamnei Rodica?
 @ Ana, 27 de ani, laborantă
 » „Am răcit și am mucus mult în nas. Nu mai simt mirosul cafelei, deși cafeaua e chiar sub nasul meu.”
 !- intrebare | Ana spune că aude și vede normal.
-!+ lupa | Fosele nazale sunt pline de mucus gros.
+!+ lupa | Fosele nazale sunt pline de secreții groase, lipicioase.
 !- microscop | Mucusul conține câteva celule descuamate, nimic deosebit.
 Ce condiție necesară mirosului nu mai este îndeplinită la Ana?
 + substanța odorantă nu mai poate traversa stratul de mucus ca să ajungă la celulele olfactive
@@ -290,8 +306,8 @@ Ce condiție necesară mirosului nu mai este îndeplinită la Ana?
 ## Analizatorul gustativ
 ? S 2 p43 R
 @ Fratele
-» „Mi-am ars limba cu ciocolata caldă și acum nu mai simt gustul în vârful limbii.”
-! lupa | Pe vârful limbii papilele fungiforme sunt iritate.
+» „Mi-am ars limba cu ciocolată caldă și acum nu mai simt gust în vârful limbii, dar o simt aspră.”
+! lupa | Pe vârful limbii, papilele în formă de ciupercă sunt iritate; cele fine, ca niște fire, sunt neatinse.
 Fratele se întreabă dacă toate papilele lui simt gustul. Ce papile NU au muguri gustativi?
 + papilele filiforme
 - papilele fungiforme
@@ -302,19 +318,22 @@ Fratele se întreabă dacă toate papilele lui simt gustul. Ce papile NU au mugu
 
 ? S 2 p43 Q
 @ Sofia, 8 ani
-» „De ce zahărul are gust doar când îl pun pe limbă, dar o bilă de sticlă nu are niciun gust?”
-De ce simte Sofia gustul zahărului, dar nu și al bilei de sticlă?
+» „Am gura uscată de la febră și nu simt deloc gustul bomboanei, decât după ce beau apă.”
+! termometru | 38 °C.
+! lupa | Limba e uscată.
+De ce simte Sofia gustul bomboanei doar după ce bea apă? Ce condiție trebuie să îndeplinească o substanță ca să aibă gust?
 + să fie solubilă în apă sau în salivă
 - să fie volatilă
 - să fie colorată
 - să fie solidă
 - să fie fierbinte
-= Doar substanțele dizolvate în apă sau salivă stimulează mugurii gustativi. Bila de sticlă nu se dizolvă, deci nu are gust.
+= Doar substanțele dizolvate în apă sau în salivă stimulează mugurii gustativi. Pe limba uscată de febră, bomboana nu se dizolvă, deci nu are gust până când Sofia nu bea apă.
 
 ? S 3 p43 O
 @ Sofia, 8 ani
-» „Când mănânc o căpșună, cum ajunge gustul ei la creier?”
-Stații: 1 – talamusul; 2 – ganglionii anexați nervilor VII, IX, X; 3 – aria gustativă, din partea inferioară a girului postcentral; 4 – nucleul solitar din bulb. Pe ce drum merge gustul căpșunii, în ordine?
+» „Am avut o infecție la ureche și de atunci căpșunile au alt gust pe o parte a limbii.”
+! intrebare | Medicul a spus că infecția a iritat un nerv care trece prin ureche spre limbă.
+Stații: 1 – talamusul; 2 – ganglionii anexați nervilor VII, IX, X; 3 – aria gustativă, din partea inferioară a girului postcentral; 4 – nucleul solitar din bulb. Pe ce drum merge, normal, gustul căpșunii, în ordine?
 + 2 – 4 – 1 – 3
 - 4 – 2 – 1 – 3
 - 2 – 1 – 4 – 3
@@ -324,8 +343,9 @@ Stații: 1 – talamusul; 2 – ganglionii anexați nervilor VII, IX, X; 3 – a
 
 ? K 3 p43 G
 @ Monica
-» „Cum «simte» limba sarea?”
-Muffy spune: „Substanțele se leagă de proteine receptoare din membrana microvililor și deschid canale ionice. Intră ionii de potasiu și depolarizează celula. Apare potențialul de receptor.” Ce se petrece CORECT pe limba Monicăi?
+» „Pun prea multă sare în mâncare și tot mi se pare nesărată, de când am răcit.”
+! lupa | Limba e acoperită de un strat alb.
+Muffy spune: „Substanțele se leagă de proteine receptoare din membrana microvililor și deschid canale ionice. Intră ionii de potasiu și depolarizează celula. Apare potențialul de receptor.” Ce se petrece CORECT în celula gustativă?
 + se deschid canale ionice
 + apare potențialul de receptor
 - intră ionii de potasiu și depolarizează celula
@@ -334,8 +354,8 @@ Muffy spune: „Substanțele se leagă de proteine receptoare din membrana micro
 
 ? S 2 p44 D
 @ Domnul Vasile, 58 de ani, șofer de autobuz
-» „Am o fișă de la un curs de degustare: praguri pentru zahăr și pentru chinină.”
-& fișa de la curs | Pragul gustativ, la 24 °C: zahăr – 1 g/L; chinină (amar) – 0,005 g/L.
+» „Simt amarul cafelei chiar și când e foarte diluată, dar zahărul trebuie să-l pun mult ca să-l simt.”
+! analize | Fișa de la un curs de degustare: pragul la 24 °C – zahăr 1 g/L; chinină (amar) 0,005 g/L.
 Ce arată valorile de pe fișa domnului Vasile?
 + pragul este mai ridicat pentru substanțele dulci și mai scăzut pentru cele amare
 - pragul este mai scăzut pentru substanțele dulci
@@ -346,8 +366,8 @@ Ce arată valorile de pe fișa domnului Vasile?
 
 ? S 1 p43 R
 @ Mama
-» „Dacă mănânc ceva acru, îmi lasă gura apă. De ce?”
-! intrebare | Mama spune că i se întâmplă de fiecare dată când gustă lămâie.
+» „Ori de câte ori mănânc ceva acru, îmi lasă gura apă, chiar dacă nu mi-e foame.”
+! intrebare | Mama spune că i se întâmplă de fiecare dată când gustă lămâie, de când se știe.
 Ce face gustul acru al lămâii în gura Mamei?
 + declanșează reflex necondiționat secreția glandelor digestive
 - controlează echilibrul corpului
@@ -359,9 +379,9 @@ Ce face gustul acru al lămâii în gura Mamei?
 ## Globul ocular
 ? S 2 p45 I
 @ Bunicul Petre, 75 de ani
-» „Văd tot mai încețoșat, ca printr-un geam aburit. Medicul zice că lentila din ochiul meu nu mai e limpede.”
+» „Văd tot mai încețoșat, ca printr-un geam aburit.”
 !- intrebare | Bunicul spune că poartă ochelari de citit de 20 de ani.
-!+ lupa | În spatele pupilei se vede o lentilă biconvexă, albicioasă.
+!+ lupa | În spatele pupilei se vede o lentilă albicioasă, opacă.
 !- analize | Glicemie normală.
 Ce îi explici corect bunicului despre lentila lui?
 + este cristalinul, o lentilă biconvexă transparentă, situată între iris și corpul vitros, hrănită prin difuziune
@@ -373,8 +393,8 @@ Ce îi explici corect bunicului despre lentila lui?
 
 ? K 2 p44 D
 @ Doamna Elena, 68 de ani, pensionară
-» „Oftalmologul zice că am o inflamație în «tunica medie» a ochiului. Ce cuprinde ea?”
-& planșa oftalmologului | Tunica externă: sclerotica, corneea. Tunica medie: coroida, corpul ciliar, irisul. Tunica internă: retina.
+» „Am ochiul roșu și mă doare la lumină. Oftalmologul zice că am o inflamație în «tunica medie» a ochiului.”
+! analize | Planșa oftalmologului: ochiul are trei învelișuri, iar inflamația e în cel din mijloc, cel vascular.
 Ce structuri ale ochiului doamnei Elena fac parte din tunica medie?
 + coroida
 + corpul ciliar
@@ -384,8 +404,9 @@ Ce structuri ale ochiului doamnei Elena fac parte din tunica medie?
 
 ? S 2 p44 Q
 @ Luca, 12 ani, jucător de fotbal
-» „Mi-a intrat un fir de praf în ochi și m-a durut foarte tare, deși corneea e transparentă. De ce?”
-De ce l-a durut atât de tare pe Luca un fir de praf pe cornee?
+» „Mi-a intrat un fir de praf în ochi și m-a durut foarte tare, deși nu sângerează nimic.”
+! lupa | Pe suprafața transparentă din fața ochiului se vede un fir mic de praf; ochiul lăcrimează.
+De ce l-a durut atât de tare pe Luca firul de praf?
 + corneea nu are vase de sânge, dar are numeroase fibre nervoase
 - corneea are multe vase de sânge
 - corneea conține fotoreceptori
@@ -395,7 +416,8 @@ De ce l-a durut atât de tare pe Luca un fir de praf pe cornee?
 
 ? K 2 p44 G
 @ Domnul Ion, 72 de ani, fost miner
-» „Mi se face o operație pe ochi. Doctorul mi-a explicat ce e acolo, dar am uitat.”
+» „Mi se face o operație pe ochi pentru cataractă. Doctorul mi-a explicat ce e acolo, dar am uitat tot.”
+! intrebare | Domnul Ion e emoționat și cere să-i reamintești.
 Muffy încearcă să-i amintească: „Sclerotica e opacă și reprezintă 5/6 din tunica fibroasă. Pe ea se inseră mușchii extrinseci. Irisul are în mijloc pupila. Procesele ciliare secretă corpul vitros.” Ce îi spui CORECT domnului Ion?
 + pe sclerotică se inseră mușchii extrinseci ai globului ocular
 + irisul are în mijloc un orificiu, pupila
@@ -405,8 +427,8 @@ Muffy încearcă să-i amintească: „Sclerotica e opacă și reprezintă 5/6 d
 
 ? S 2 p44 R
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „Mi s-a spus că am «tensiune mare în ochi», pentru că un lichid din ochi nu se scurge destul.”
-! analize | Presiunea intraoculară este crescută; umoarea apoasă se acumulează.
+» „Mă doare ochiul și văd cercuri colorate în jurul becurilor. Mi s-a spus că am «tensiune mare în ochi».”
+! analize | Presiunea din ochi e crescută, pentru că lichidul din camera anterioară nu se scurge destul.
 Ce structură a ochiului produce umoarea apoasă care se acumulează la doamna Rodica?
 + procesele ciliare ale corpului ciliar
 - cristalinul
@@ -418,7 +440,8 @@ Ce structură a ochiului produce umoarea apoasă care se acumulează la doamna R
 ## Retina și fotoreceptorii
 ? S 2 p45 Q
 @ Fratele
-» „Noaptea văd stelele mai bine dacă nu mă uit drept la ele. Ce ciudat!”
+» „La tabără, noaptea, văd stelele slabe doar dacă mă uit puțin pe lângă ele, nu drept.”
+! intrebare | Fratele spune că ziua vede perfect.
 De ce nu vede Fratele bine stelele slabe când le privește direct?
 + în fovea centralis există numai conuri, adaptate pentru lumină intensă, nu bastonașe
 - în fovea centralis există numai bastonașe
@@ -429,9 +452,9 @@ De ce nu vede Fratele bine stelele slabe când le privește direct?
 
 ? K 2 p45 L
 @ Ana, 27 de ani, laborantă
-» „Am numărat fotoreceptorii pe un model de retină. Ce cifre ar trebui să obțin?”
-! microscop | Pe model sunt două tipuri de fotoreceptori, cu prelungiri în formă de bastonaș și de con.
-Ce trebuie să noteze Ana corect pe model?
+» „Un pacient vede prost noaptea. Am un model de retină normală pentru comparație.”
+! microscop | Pe model sunt două tipuri de fotoreceptori, cu prelungiri de forme diferite.
+Ce trebuie să noteze Ana corect despre fotoreceptori?
 + celulele cu bastonașe sunt circa 125 de milioane
 + celulele cu conuri sunt 6–7 milioane
 + bastonașele sunt adaptate pentru vederea nocturnă
@@ -440,8 +463,8 @@ Ce trebuie să noteze Ana corect pe model?
 
 ? S 2 p45 D
 @ Monica
-» „La un test la oftalmolog mi-a dispărut un punct din imagine. Doctorul a scris ceva pe fișă.”
-& fișa oftalmologului | „Punct fără elemente fotosensibile, situat medial și inferior de pata galbenă, unde iese nervul optic.”
+» „La un test la oftalmolog mi-a dispărut un punct din imagine când am închis un ochi. M-am speriat.”
+! analize | Fișa oftalmologului: punctul a dispărut când imaginea a căzut puțin medial și inferior de fovee, în locul de unde pleacă nervul optic.
 În ce structură a ochiului Monicăi a căzut imaginea punctului dispărut?
 + pata oarbă
 - fovea centralis
@@ -452,7 +475,8 @@ Ce trebuie să noteze Ana corect pe model?
 
 ? S 2 p45 O
 @ Luca, 12 ani, jucător de fotbal
-» „Când văd mingea, cum pleacă imaginea din ochi spre creier?”
+» „Nu mai prind mingea așa repede ca înainte, iar oftalmologul zice că retina mea e sănătoasă.”
+! lupa | Fundul de ochi arată normal.
 Celule: 1 – celulele multipolare (ganglionare); 2 – celulele cu conuri și bastonașe; 3 – celulele bipolare. Prin ce celule ale retinei lui Luca trece impulsul, în ordine?
 + 2 – 3 – 1
 - 3 – 2 – 1
@@ -464,7 +488,8 @@ Celule: 1 – celulele multipolare (ganglionare); 2 – celulele cu conuri și b
 ## Mediile refringente și acomodarea
 ? S 2 p45 O
 @ Tudor, 16 ani, elev
-» „Ce străbate lumina în ochi până ajunge la retină?”
+» „Am fost lovit la ochi cu o minge, iar medicul a verificat dacă lumina mai trece prin tot ochiul până la retină.”
+! lupa | Corneea, camera anterioară și cristalinul sunt clare.
 Medii refringente: 1 – cristalinul; 2 – corneea; 3 – corpul vitros; 4 – umoarea apoasă. În ce ordine le străbate lumina în ochiul lui Tudor?
 + 2 – 4 – 1 – 3
 - 4 – 2 – 1 – 3
@@ -475,7 +500,7 @@ Medii refringente: 1 – cristalinul; 2 – corneea; 3 – corpul vitros; 4 – 
 
 ? S 2 p45 L
 @ Ioana, 35 de ani, profesoară de sport
-» „Oftalmologul mi-a spus câte dioptrii au corneea și cristalinul meu. Cât face ochiul întreg?”
+» „Mi se face o operație de cataractă și trebuie aleasă o lentilă artificială. Oftalmologul mi-a spus câte dioptrii are fiecare parte a ochiului.”
 ! laborator | Corneea are aproximativ 40 de dioptrii, iar cristalinul aproximativ 20 de dioptrii.
 Ce putere are aparatul dioptric al Ioanei, considerat o singură lentilă?
 + aproximativ 60 de dioptrii, cu centrul optic la 17 mm în fața retinei
@@ -487,7 +512,8 @@ Ce putere are aparatul dioptric al Ioanei, considerat o singură lentilă?
 
 ? K 3 p45 G
 @ Monica
-» „Când citesc mult de aproape, mă obosesc ochii. Ce lucrează acolo?”
+» „Când citesc mult de aproape, mă dor ochii și mă ia durerea de cap.”
+! intrebare | Monica spune că, privind departe, durerea trece.
 Muffy explică: „Când privești aproape, mușchiul ciliar se relaxează, ligamentul suspensor se întinde, iar cristalinul se aplatizează.” Ce se întâmplă CORECT în acomodarea pentru aproape?
 + mușchiul ciliar se contractă
 + fibrele ligamentului suspensor se relaxează
@@ -499,6 +525,7 @@ Muffy explică: „Când privești aproape, mușchiul ciliar se relaxează, liga
 @ Mama
 » „Nu mai pot citi prețurile din magazin fără să țin bonul departe de ochi.”
 ! intrebare | Mama are 50 de ani și până de curând citea fără probleme.
+! lupa | Ochii arată sănătoși.
 De ce nu mai poate Mama citi bonul de aproape?
 + prezbiopia: cu vârsta cristalinul devine mai gros și mai puțin elastic
 - miopia: retina se află la peste 17 mm de centrul optic
@@ -509,9 +536,9 @@ De ce nu mai poate Mama citi bonul de aproape?
 
 ? S 2 p46 D
 @ Doamna Elena, 68 de ani, pensionară
-» „Am două definiții pe o fișă și nu le pot ține minte.”
-& fișa doamnei Elena | „Punctul cel mai apropiat la care vedem clar cu efort maxim de acomodare: 25 cm la tineri. Punctul cel mai apropiat la care vedem clar fără efort: 6 m la tineri.”
-Cum se numește punctul din fișa doamnei Elena în care vede clar fără efort?
+» „Văd bine departe, dar la 68 de ani nu mai pot citi ziarul de aproape nici cu brațul întins.”
+! analize | Fișa oftalmologului: punctul cel mai apropiat de vedere clară e mult mai departe decât la tineri; vederea la distanță e normală.
+Cum se numește punctul cel mai apropiat la care un ochi normal vede clar fără efort de acomodare?
 + punct remotum
 - punct proxim
 - fovea centralis
@@ -521,7 +548,8 @@ Cum se numește punctul din fișa doamnei Elena în care vede clar fără efort?
 
 ? S 3 p46 Q
 @ Monica
-» „Când ridic ochii din carte spre fereastră, ochiul se reglează singur. Cine îi dă comanda?”
+» „Citesc mult și, când ridic ochii din carte spre fereastră, văd încețoșat câteva secunde.”
+! intrebare | Monica spune că imaginea se clarifică singură, fără să facă nimic.
 Ce centri reglează acomodarea ochilor Monicăi?
 + centrii corticali și coliculii cvadrigemeni superiori, prin nucleul parasimpatic anexat nervului oculomotor
 - cerebelul, prin pedunculii cerebeloși
@@ -534,7 +562,7 @@ Ce centri reglează acomodarea ochilor Monicăi?
 ? S 2 p46 I
 @ Fratele
 » „Nu văd tabla din ultima bancă, dar pe telefon văd perfect.”
-!+ lupa | Fratele își apropie mult cartea de ochi ca să citească.
+!+ lupa | Fratele își apropie mult cartea de ochi ca să citească și miji ochii la tablă.
 !- intrebare | Fratele spune că stă mult pe telefon și că nu-l dor ochii.
 !- analize | Fierul și hemoglobina din sânge sunt normale.
 Ce viciu de refracție are Fratele și cu ce se corectează?
@@ -547,7 +575,7 @@ Ce viciu de refracție are Fratele și cu ce se corectează?
 
 ? S 2 p46 R
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „Trebuie să țin acul departe de ochi ca să-l văd.”
+» „Trebuie să țin acul departe de ochi ca să-l văd, iar seara mă dor ochii.”
 ! intrebare | Afli că are această problemă de când era tânără, nu de curând.
 Ce viciu de refracție are doamna Rodica și cum se corectează?
 + hipermetropie, corectată cu lentile convergente
@@ -559,8 +587,8 @@ Ce viciu de refracție are doamna Rodica și cum se corectează?
 
 ? S 2 p46 D
 @ Monica
-» „Am primit rețetă de ochelari cu lentile cilindrice. Ce am?”
-& rețeta oftalmologului | „Corneea are mai multe raze de curbură; un meridian are putere de convergență anormală. Lentile cilindrice.”
+» „Văd literele «strâmbe» și unele linii mai clare decât altele, indiferent cât de aproape țin cartea.”
+! analize | Rețeta oftalmologului: o cornee cu mai multe raze de curbură; lentile cilindrice.
 Ce viciu de refracție are Monica?
 + astigmatism
 - miopie
@@ -574,7 +602,7 @@ Ce viciu de refracție are Monica?
 @ Mihai, 30 de ani, maratonist
 » „Când intru din soare într-o cameră întunecată, nu văd nimic câteva minute.”
 !- lupa | Ochii lui Mihai arată sănătoși, cu pupile egale.
-!+ intrebare | Îi explici că la întuneric pigmentul vizual se reface, iar vitamina A se transformă în retinen.
+!+ intrebare | Afli că după câteva minute începe să distingă obiectele, din ce în ce mai bine.
 !- stetoscop | Puls normal după alergare.
 Ce se petrece în retina lui Mihai de începe să vadă treptat?
 + adaptarea la întuneric: crește cantitatea de pigment vizual din conuri și bastonașe
@@ -586,7 +614,8 @@ Ce se petrece în retina lui Mihai de începe să vadă treptat?
 
 ? K 3 p46 G
 @ Bianca, 19 ani, balerină
-» „Când se sting reflectoarele, văd scena doar în gri. Ce pigmenți am în ochi?”
+» „Când se sting reflectoarele pe scenă, văd decorurile doar în nuanțe de gri.”
+! intrebare | Bianca spune că, în lumină, culorile sunt perfecte.
 Muffy îi explică: „Bastonașele conțin rodopsină, iar conurile trei feluri de iodopsine. Lumina descompune pigmentul în retinen și opsină. Retinenul diferă de la un pigment la altul, iar opsina e comună.” Ce îi spui CORECT Biancăi?
 + bastonașele conțin un singur pigment, rodopsina
 + pigmentul vizual se descompune în retinen și opsină
@@ -596,8 +625,9 @@ Muffy îi explică: „Bastonașele conțin rodopsină, iar conurile trei feluri
 
 ? S 2 p47 R
 @ Bunicul Petre, 75 de ani
-» „Mănânc puțin și, de o vreme, nu mai văd deloc la apus.”
+» „Mănânc foarte puțin de când am rămas singur și, de o vreme, nu mai văd deloc la apus.”
 ! analize | Nivel scăzut de vitamina A.
+! intrebare | Bunicul spune că ziua vede bine.
 Ce funcție a ochilor bunicului e afectată de lipsa vitaminei A?
 + adaptarea la întuneric
 - acomodarea pentru aproape
@@ -609,7 +639,8 @@ Ce funcție a ochilor bunicului e afectată de lipsa vitaminei A?
 ? S 3 p47 D
 @ Domnul Ion, 72 de ani, fost miner
 » „Ziua, în soare, văd tot mai prost. Noaptea mă descurc.”
-& fișa medicului | „Vedere diurnă redusă; vederea nocturnă păstrată.”
+! lupa | Ochii arată sănătoși.
+! intrebare | Domnul Ion spune că lumina puternică îl orbește.
 Ce termen a scris medicul pe fișa domnului Ion?
 + hemeralopie
 - nictalopie
@@ -620,7 +651,8 @@ Ce termen a scris medicul pe fișa domnului Ion?
 
 ? K 2 p47 Q
 @ Fratele
-» „Prietenul meu confundă roșul cu verdele la semafor. Ce are?”
+» „Prietenul meu a trecut pe roșu cu bicicleta și zice că nu deosebește roșul de verde la semafor.”
+! intrebare | Prietenul Fratelui spune că are problema de mic, la fel ca un unchi de-al lui.
 Ce îi spui corect Fratelui despre prietenul lui?
 + persoana nu are din naștere conuri pentru una dintre culorile fundamentale
 + apare aproape exclusiv la bărbați
@@ -630,7 +662,7 @@ Ce îi spui corect Fratelui despre prietenul lui?
 
 ? S 2 p47 L
 @ Ana, 27 de ani, laborantă
-» „Proiectez pe ecran cele trei culori primare cu aceeași intensitate, suprapuse.”
+» „Un pacient vede totul cu altă nuanță. Am proiectat pe ecran culorile primare suprapuse, ca să testez vederea normală.”
 ! laborator | Lumină roșie, verde și albastră, suprapuse în proporții egale.
 Ce culoare va vedea Ana pe ecran și de ce?
 + alb, pentru că cele trei tipuri de conuri sunt stimulate egal
@@ -643,8 +675,9 @@ Ce culoare va vedea Ana pe ecran și de ce?
 ## Calea optică și aria vizuală
 ? S 2 p47 O
 @ Sofia, 8 ani
-» „Când mă uit la bradul de Crăciun, cum ajunge imaginea din ochi la creier?”
-Stații: 1 – corpul geniculat extern (metatalamus); 2 – chiasma optică; 3 – lobul occipital, în jurul scizurii calcarine; 4 – nervul optic; 5 – tractul optic. Pe ce drum merge imaginea bradului, în ordine?
+» „M-am lovit la ceafă când m-am dat cu sania și acum văd bradul de Crăciun încețoșat.”
+! lupa | Ochii arată normal.
+Stații: 1 – corpul geniculat extern (metatalamus); 2 – chiasma optică; 3 – lobul occipital, în jurul scizurii calcarine; 4 – nervul optic; 5 – tractul optic. Pe ce drum merge, normal, imaginea bradului, în ordine?
 + 4 – 2 – 5 – 1 – 3
 - 4 – 5 – 2 – 1 – 3
 - 2 – 4 – 5 – 1 – 3
@@ -654,7 +687,8 @@ Stații: 1 – corpul geniculat extern (metatalamus); 2 – chiasma optică; 3 �
 
 ? K 3 p47 G
 @ Domnul Paul, 63 de ani, grădinar
-» „Medicul zice că am o umflătură care apasă pe chiasma optică. Ce fibre trec pe acolo?”
+» „Mă lovesc de uși pe ambele părți, pentru că nu văd ce e lateral. Medicul zice că am o umflătură care apasă pe chiasma optică.”
+! analize | Pierderea vederii e pe partea dinspre tâmplă, la ambii ochi.
 Muffy îi explică: „Se încrucișează axonii din câmpul extern (temporal) al retinei. Nervul optic conține fibre de la ambii ochi, iar tractul optic fibre de la un singur ochi.” Ce îi spui CORECT domnului Paul?
 + se încrucișează axonii din câmpul intern (nazal) al retinei
 + axonii din câmpul temporal trec în tractul optic de aceeași parte
@@ -666,6 +700,7 @@ Muffy îi explică: „Se încrucișează axonii din câmpul extern (temporal) a
 @ Domnul Paul, 63 de ani, grădinar
 » „Fratele meu a avut un accident la cap. Vede literele, dar nu înțelege ce citește.”
 ! intrebare | Afli că literele sunt văzute clar, dar cuvintele nu au sens pentru el.
+! lupa | Ochii fratelui sunt sănătoși.
 Ce arii ale fratelui domnului Paul au fost afectate?
 + ariile vizuale secundare (asociative), ceea ce produce afazia vizuală
 - aria vizuală primară, ceea ce produce orbirea
@@ -676,8 +711,9 @@ Ce arii ale fratelui domnului Paul au fost afectate?
 
 ? S 2 p48 Q
 @ Luca, 12 ani, jucător de fotbal
-» „Dacă închid un ochi, nu mai prind bine mingea. De ce am nevoie de amândoi?”
-Ce pierde Luca atunci când închide un ochi?
+» „De când am un ochi pansat după o lovitură, nu mai prind bine mingea și apreciez greșit distanțele.”
+! lupa | Ochiul drept e acoperit cu pansament; cel stâng e sănătos.
+Ce a pierdut Luca de când vede doar cu un ochi?
 + vederea în profunzime (stereoscopică)
 - vederea colorată
 - adaptarea la întuneric
@@ -687,7 +723,7 @@ Ce pierde Luca atunci când închide un ochi?
 
 ? S 2 p48 L
 @ Ana, 27 de ani, laborantă
-» „Am un pacient care vede cu fiecare ochi, dar nu apreciază bine distanțele. Ce funcție verific?”
+» „Am un pacient care vede cu fiecare ochi, dar nu apreciază bine distanțele și vede uneori dublu.”
 ! laborator | Testul arată că imaginile celor doi ochi nu se suprapun corect.
 Unde începe procesul de fuziune a imaginilor celor doi ochi?
 + la nivelul corpilor geniculați laterali
@@ -700,10 +736,10 @@ Unde începe procesul de fuziune a imaginilor celor doi ochi?
 ## Reflexele pupilar și cornean
 ? S 2 p46 I
 @ Sofia, 8 ani
-» „Când mama aprinde lumina dimineața, mă dor ochii și pupilele se fac mici.”
+» „Când mama aprinde lumina dimineața, mă dor ochii și mijesc.”
 !- intrebare | Mama spune că Sofia nu are febră și se joacă normal.
 !- analize | Hemoleucogramă normală.
-!+ lupa | Luminezi ochiul cu lanterna: pupila se strânge în câteva secunde.
+!+ lupa | Luminezi ochiul cu lanterna: orificiul negru din mijlocul ochiului se strânge în câteva secunde.
 Ce se contractă în ochii Sofiei când se aprinde lumina?
 + mușchii circulari ai irisului, producând mioză
 - mușchii radiari ai irisului, producând midriază
@@ -714,8 +750,9 @@ Ce se contractă în ochii Sofiei când se aprinde lumina?
 
 ? S 3 p47 O
 @ Tudor, 16 ani, elev
-» „Când aprind lumina în camera întunecată, pupilele mi se strâng. Cum se întâmplă asta?”
-Etapele reflexului fotomotor: 1 – comanda pleacă pe fibrele parasimpatice ale nervului oculomotor (III); 2 – lumina stimulează fotoreceptorii din retină; 3 – centrul reflexului fotomotor din trunchiul cerebral primește informația; 4 – impulsul pleacă pe nervul optic; 5 – se contractă mușchiul circular al irisului (mioză). În ce ordine?
+» „După o lovitură la cap, pupila mea stângă nu se mai strânge la lumină, iar cea dreaptă da.”
+! lupa | Pupila stângă rămâne mare la lanternă.
+Etapele reflexului fotomotor normal: 1 – comanda pleacă pe fibrele parasimpatice ale nervului oculomotor (III); 2 – lumina stimulează fotoreceptorii din retină; 3 – centrul reflexului fotomotor din trunchiul cerebral primește informația; 4 – impulsul pleacă pe nervul optic; 5 – se contractă mușchiul circular al irisului (mioză). În ce ordine?
 + 2 – 4 – 3 – 1 – 5
 - 2 – 3 – 4 – 1 – 5
 - 4 – 2 – 3 – 1 – 5
@@ -725,9 +762,9 @@ Etapele reflexului fotomotor: 1 – comanda pleacă pe fibrele parasimpatice ale
 
 ? S 3 p44 D
 @ Bunicul Petre, 75 de ani
-» „Medicul mi-a atins ochiul cu vată și am clipit imediat. Mi-a scris ceva pe fișă.”
-& fișa de la oftalmologie | „Cornee transparentă, foarte sensibilă la atingere.”
-Ce îi explici corect bunicului despre corneea lui?
+» „Medicul mi-a atins ochiul cu vată și am clipit imediat. Mi-e frică să nu fi zgâriat ceva.”
+! lupa | Partea transparentă din fața ochiului e intactă și clară.
+Ce îi explici corect bunicului despre partea atinsă cu vata?
 + este porțiunea transparentă, anterioară, a tunicii fibroase, fără vase de sânge, dar cu multe fibre nervoase
 - este o parte a tunicii vasculare, alături de iris
 - reprezintă 5/6 din tunica fibroasă
@@ -738,7 +775,8 @@ Ce îi explici corect bunicului despre corneea lui?
 ## Urechea și recepția auditivă
 ? S 2 p49 Q
 @ Fratele
-» „În avion mi s-au înfundat urechile, iar după ce am înghițit s-au desfundat. Cum?”
+» „În avion mi s-au înfundat urechile și mă dureau la aterizare. După ce am înghițit, s-au desfundat.”
+! lupa | Timpanul arată normal acum.
 Ce structură i-a desfundat Fratelui urechile când a înghițit?
 + trompa lui Eustachio, care leagă casa timpanului de nazofaringe
 - conductul auditiv extern
@@ -749,8 +787,9 @@ Ce structură i-a desfundat Fratelui urechile când a înghițit?
 
 ? S 2 p49 O
 @ Tudor, 16 ani, elev
-» „Vreau să desenez oscioarele urechii medii, de la timpan spre urechea internă.”
-Oscioare: 1 – scărița; 2 – ciocanul; 3 – nicovala. În ce ordine le desenează Tudor, de la timpan spre fereastra ovală?
+» „Am o infecție la ureche și medicul a spus că s-ar putea să fie afectate oscioarele.”
+! analize | Fișa: inflamație în urechea medie.
+Oscioare: 1 – scărița; 2 – ciocanul; 3 – nicovala. În ce ordine se află, de la timpan spre fereastra ovală?
 + 2 – 3 – 1
 - 1 – 3 – 2
 - 3 – 2 – 1
@@ -760,8 +799,8 @@ Oscioare: 1 – scărița; 2 – ciocanul; 3 – nicovala. În ce ordine le dese
 
 ? S 2 p49 R
 @ Ioana, 35 de ani, profesoară de sport
-» „La concertul rock nu m-au durut urechile, deși era foarte tare. Ce m-a protejat?”
-! intrebare | Îi amintești că două oscioare au fiecare câte un mușchi.
+» „Am stat lângă boxe la un concert rock și nu m-au durut urechile, deși sunetul era enorm.”
+! intrebare | Ioana spune că sunetul a fost puternic de la început, nu a crescut brusc.
 Ce mușchi a protejat-o pe Ioana de vibrațiile puternice?
 + mușchiul ciocanului
 - mușchiul scăriței
@@ -772,8 +811,8 @@ Ce mușchi a protejat-o pe Ioana de vibrațiile puternice?
 
 ? K 3 p49 D
 @ Ana, 27 de ani, laborantă
-» „Am o secțiune prin melc și trebuie să notez ce lichid e în fiecare compartiment.”
-& secțiune prin melc | Compartimentul de sus: rampa vestibulară. Compartimentul de jos: rampa timpanică. Între ele: canalul cohlear, pe a cărui membrană bazilară stă organul Corti.
+» „Un pacient are amețeli și auz scăzut. Am o secțiune normală prin melc și trebuie să notez lichidele, pentru comparație.”
+! microscop | Secțiunea arată trei compartimente: unul sus, unul jos și unul între ele, pe care stă organul Corti.
 Ce notează Ana corect pe secțiune?
 + rampa vestibulară conține perilimfă
 + rampa timpanică conține perilimfă
@@ -783,7 +822,8 @@ Ce notează Ana corect pe secțiune?
 
 ? S 2 p51 O
 @ Monica
-» „Cum ajunge muzica din căști până la celulele auditive?”
+» „După ce am ascultat muzică tare la căști, aud un țiuit și sunetele parcă înfundate.”
+! lupa | Timpanul e intact.
 Etape: 1 – vibrează membrana bazilară; 2 – vibrează timpanul; 3 – vibrează lanțul de oscioare; 4 – se transmite vibrația ferestrei ovale, perilimfei și endolimfei; 5 – cilii celulelor auditive se deformează la contactul cu membrana tectoria. Pe ce drum merge muzica la Monica, în ordine?
 + 2 – 3 – 4 – 1 – 5
 - 3 – 2 – 4 – 1 – 5
@@ -796,7 +836,7 @@ Etape: 1 – vibrează membrana bazilară; 2 – vibrează timpanul; 3 – vibre
 @ Bunicul Petre, 75 de ani
 » „Nu mai aud bine vocile subțiri ale nepoților, dar aud vocea groasă a fiului meu.”
 !- analize | Analizele bunicului sunt bune pentru vârsta lui.
-!+ intrebare | Îți amintești că fiecare zonă a membranei bazilare rezonează cu alte frecvențe.
+!+ intrebare | Afli că aude bine sunetele joase, dar pe cele înalte nu le mai aude deloc.
 !- lupa | Conductul auditiv extern e curat.
 Ce zonă a membranei bazilare a bunicului nu mai funcționează bine?
 + baza melcului
@@ -808,7 +848,8 @@ Ce zonă a membranei bazilare a bunicului nu mai funcționează bine?
 
 ? S 2 p51 Q
 @ Sofia, 8 ani
-» „Câinele meu aude fluierul special, dar eu nu. De ce?”
+» „Câinele meu tresare la fluierul special, dar eu nu aud nimic. Am crezut că aud prost.”
+! lupa | Urechile Sofiei sunt curate, timpanul normal.
 Ce sunete poate auzi Sofia?
 + sunete cu frecvența între 20 și 20 000 Hz
 - sunete cu frecvența între 2 și 200 Hz
@@ -819,7 +860,8 @@ Ce sunete poate auzi Sofia?
 
 ? K 2 p51 G
 @ Ioana, 35 de ani, profesoară de sport
-» „Recunosc vocea fiecărui elev, chiar dacă vorbesc la fel de tare și pe aceeași notă. Cum?”
+» „Am răgușit și elevii nu mă recunosc la telefon, deși vorbesc la fel de tare și pe aceeași notă.”
+! intrebare | Ioana spune că vocea ei sună „altfel”, mai aspră.
 Muffy îi explică: „Înălțimea sunetului depinde de frecvență, intensitatea de amplitudine, iar timbrul de frecvență.” Ce îi spui CORECT Ioanei?
 + înălțimea sunetului este determinată de frecvența undelor
 + intensitatea este determinată de amplitudine
@@ -829,7 +871,7 @@ Muffy îi explică: „Înălțimea sunetului depinde de frecvență, intensitat
 
 ? S 2 p50 L
 @ Ana, 27 de ani, laborantă
-» „Fac o schemă cu calea acustică și am patru neuroni. Unde e al treilea?”
+» „Un pacient aude, dar nu înțelege ce i se spune, după un accident vascular. Fac o schemă cu calea acustică.”
 ! laborator | Neuronul I: ganglionul spiral Corti. Neuronul II: nucleii cohleari din punte. Neuronul IV: corpul geniculat medial.
 Unde se află al treilea neuron al căii acustice?
 + în coliculul inferior
@@ -841,9 +883,9 @@ Unde se află al treilea neuron al căii acustice?
 
 ? S 2 p51 R
 @ Mama
-» „Cum îmi dau seama de unde sună telefonul, dacă nu-l văd?”
-! intrebare | Mama aude cu ambele urechi.
-Cum își dă seama Mama de unde sună telefonul?
+» „De când am o otită pe stânga, nu-mi mai dau seama de unde sună telefonul.”
+! lupa | Urechea stângă e înfundată; dreapta e normală.
+Cum își dă seama, în mod normal, Mama de unde sună telefonul?
 + decalajul în timp și diferența de intensitate cu care sunetul ajunge la cele două urechi
 - doar intensitatea sunetului într-o singură ureche
 - mișcarea otolitelor
@@ -854,7 +896,8 @@ Cum își dă seama Mama de unde sună telefonul?
 ## Analizatorul vestibular
 ? S 2 p52 Q
 @ Fratele
-» „În lift simt când pornește și când se oprește, dar nu și când merge constant. De ce?”
+» „În lift mi se face rău când pornește și când se oprește, dar nu și când merge constant.”
+! intrebare | Fratele spune că nu are probleme pe scări.
 Ce simt receptorii din utricula și sacula Fratelui în lift?
 + accelerația, nu viteza: utricula pe cea orizontală, sacula pe cea verticală
 - viteza de deplasare a corpului
@@ -865,9 +908,9 @@ Ce simt receptorii din utricula și sacula Fratelui în lift?
 
 ? S 2 p52 I
 @ Bianca, 19 ani, balerină
-» „Când fac piruete, simt cum mi se rotește capul. Ce simte rotația?”
+» „Când fac piruete, simt cum mi se rotește capul și după ce mă opresc.”
 !- stetoscop | Puls ușor crescut după exercițiu.
-!+ intrebare | Îi explici că la rotație lichidul din niște canale rămâne în urmă, din inerție, și înclină o cupolă gelatinoasă.
+!+ intrebare | Afli că senzația apare la începutul și la sfârșitul rotației, nu în timpul unei rotații constante.
 !- analize | Analizele Biancăi sunt bune.
 Ce receptori ai Biancăi simt rotația din piruetă?
 + crestele ampulare din canalele semicirculare
@@ -879,9 +922,9 @@ Ce receptori ai Biancăi simt rotația din piruetă?
 
 ? K 2 p52 D
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „Am amețeli când mă aplec. Medicul mi-a explicat ceva despre «otolite».”
-& ce a scris medicul | „Otolite: granule de carbonat de calciu și magneziu, în membrana otolitică a maculelor. Când capul stă nemișcat, apasă prin greutate pe cili.”
-Ce îi explici corect doamnei Rodica despre otolitele ei?
+» „Am amețeli când mă aplec sau mă întorc în pat. Medicul mi-a explicat ceva despre «pietricele din ureche».”
+! intrebare | Medicul a spus că niște granule mici din urechea internă s-au deplasat.
+Ce îi explici corect doamnei Rodica despre otolite?
 + sunt granule de carbonat de calciu și magneziu
 + informează centrii despre poziția capului față de gravitație, chiar când capul stă nemișcat
 + sunt mai dense decât endolimfa
@@ -890,7 +933,7 @@ Ce îi explici corect doamnei Rodica despre otolitele ei?
 
 ? K 3 p51 L
 @ Ana, 27 de ani, laborantă
-» „Urmăresc fasciculele care pleacă din nucleii vestibulari. Ce controlează fiecare?”
+» „Un pacient cu amețeli are și ochii care «fug» singuri și nu poate sta drept. Urmăresc fasciculele care pleacă din nucleii vestibulari.”
 ! laborator | Din nucleii vestibulari din bulb pleacă fibre spre măduvă, cerebel, nucleii nervilor oculomotori și talamus.
 Ce notează Ana corect despre rolul fiecărui fascicul?
 + fasciculul vestibulo-spinal – controlează tonusul muscular
@@ -901,7 +944,8 @@ Ce notează Ana corect despre rolul fiecărui fascicul?
 
 ? S 2 p52 G
 @ Doamna Elena, 68 de ani, pensionară
-» „Mă clatin când mă ridic repede. E de vină doar urechea?”
+» „Mă clatin când mă ridic repede și mai ales pe întuneric.”
+! intrebare | Doamna Elena spune că pe lumină se descurcă mult mai bine.
 Muffy spune: „Simțul vestibular este singurul simț al echilibrului.” Ce îi spui CORECT doamnei Elena?
 + simțul vestibular este o componentă a reglării echilibrului, alături de analizatorii kinestezic, vizual, tactil și de cerebel
 - echilibrul este reglat exclusiv de cerebel
@@ -915,6 +959,7 @@ Muffy spune: „Simțul vestibular este singurul simț al echilibrului.” Ce î
 @ Luca, 12 ani, jucător de fotbal
 » „După o răceală mă doare tare urechea și am febră.”
 ! termometru | 38,4 °C.
+! lupa | Timpanul e roșu și bombat.
 Prin ce structură comunică urechea medie a lui Luca cu nazofaringele, pe unde pot urca microbii de la răceală?
 + trompa lui Eustachio, care egalizează presiunea pe ambele fețe ale timpanului
 - conductul auditiv extern
@@ -925,8 +970,8 @@ Prin ce structură comunică urechea medie a lui Luca cu nazofaringele, pe unde 
 
 ? S 2 p38 I
 @ Tudor, 16 ani, elev
-» „Am bubițe pe față, în jurul firelor de păr, și pielea mi e grasă.”
-!+ lupa | Leziunile sunt în jurul foliculilor firelor de păr; pielea e lucioasă, unsuroasă.
+» „Am coșuri pe față, în jurul firelor de păr, și pielea îmi e grasă.”
+!+ lupa | Leziunile sunt în jurul firelor de păr; pielea e lucioasă, unsuroasă.
 !- intrebare | Tudor spune că se spală pe față în fiecare seară.
 !- analize | Glicemia lui Tudor e normală.
 În ce strat al pielii se află firele de păr și canalele glandelor exocrine ale lui Tudor?
@@ -939,9 +984,9 @@ Prin ce structură comunică urechea medie a lui Luca cu nazofaringele, pe unde 
 
 ? S 2 p38 D
 @ Monica
-» „Am o bășicuță pe buză care revine din când în când. Medicul spune că e doar în stratul de la suprafață al pielii.”
-& fișa medicului | „Leziune superficială, limitată la epiderm.”
-Ce îi explici corect Monicăi despre epiderm?
+» „Am o bășicuță pe buză care revine din când în când și mă ustură.”
+! analize | Fișa medicului: leziune superficială, care nu sângerează.
+Ce îi explici corect Monicăi despre epiderm, stratul afectat?
 + este un epiteliu pluristratificat keratinizat, fără vase, hrănit prin osmoză
 - este o pătură conjunctivă densă, cu vase de sânge și limfatice
 - conține bulbii firelor de păr și glomerulii glandelor sudoripare
@@ -951,7 +996,8 @@ Ce îi explici corect Monicăi despre epiderm?
 
 ? K 2 p38 G
 @ Mihai, 30 de ani, maratonist
-» „Mă mănâncă pielea între degetele de la picioare după alergări. Ce straturi are pielea mea?”
+» „Mă mănâncă pielea între degetele de la picioare după alergări și s-a crăpat.”
+! lupa | Piele albă, înmuiată, cu fisuri superficiale, fără sânge.
 Muffy spune: „Pielea are trei straturi: epidermul, dermul și hipodermul. Epidermul este un epiteliu pluristratificat keratinizat. În hipoderm se află bulbii firelor de păr și glomerulii glandelor sudoripare. Epidermul e bogat în vase de sânge.” Ce îi spui CORECT lui Mihai?
 + pielea are, de la suprafață spre profunzime, epiderm, derm și hipoderm
 + epidermul este un epiteliu pluristratificat keratinizat
@@ -962,6 +1008,7 @@ Muffy spune: „Pielea are trei straturi: epidermul, dermul și hipodermul. Epid
 ? S 2 p44 Q
 @ Mama
 » „Mi s-au înroșit ochii după ce am stat lângă florile din grădină, iar acum mă deranjează lumina puternică.”
+! lupa | Ochii sunt roșii; pupilele se strâng normal la lumină.
 Ce tunică a ochiului Mamei conține irisul, care reglează cantitatea de lumină ce ajunge la retină?
 + tunica medie, vasculară, formată din coroidă, corp ciliar și iris
 - tunica externă, fibroasă, formată din sclerotică și cornee
@@ -974,6 +1021,7 @@ Ce tunică a ochiului Mamei conține irisul, care reglează cantitatea de lumin�
 @ Doamna Rodica, 50 de ani, croitoreasă
 » „Mi-e nasul înfundat și îmi curge întruna. Nu mai simt mirosul florilor.”
 ! lupa | Mucoasa nazală este umflată și congestionată.
+! intrebare | Doamna Rodica respiră greu pe nas.
 Unde se află mucoasa olfactivă la care nu mai ajung mirosurile doamnei Rodica?
 + în partea postero-superioară a foselor nazale
 - pe limbă, în mugurii gustativi
