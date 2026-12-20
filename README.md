@@ -9,8 +9,13 @@ Screen, and to work offline.
 
 - **The clinic** opens at night with the lights off and Muffy asleep. A tap wakes
   her: the lights come on, she hops onto the rug and says „Bună dimineața, Dr. Maria!”.
-- **Round buttons** on the edges: *Sala de așteptare* and *Jurnal* work; *Laborator,
-  Grădina, Magazin, Calendar* are locked and Muffy says they are coming soon.
+- **Round buttons** on the edges: *Sala de așteptare*, *Jurnal* and *Laborator* work;
+  *Grădina, Magazin, Calendar* are locked and Muffy says they are coming soon.
+- **Laboratorul lui Muffy**: the chemistry room. It slides in from the clinic; Muffy wears
+  lab goggles, and today's **samples** stand on the bench as flasks to tap. The clinic gets
+  only biology patients (3 a day), the lab only chemistry samples (2 a day, like the
+  exam's 60/40 split). Both share bănuți, inimioare, packs of 10 and the first-try counters.
+  *Caietul de laborator* shows the chemistry books, with "Adu o probă de aici".
 - **Patient visits** with the real cases from `probleme/*.json`: complaint, examination
   tools or a document, the question with shuffled options, a gentle retry, Muffy's
   explanation and the textbook page.
@@ -45,6 +50,8 @@ once the game is hosted (for example on GitHub Pages).
 | `index.html` | The page: the clinic layers, counters, buttons, panels |
 | `css/joc.css` | All the looks and animations |
 | `js/main.js` | Starting the game, the clinic, the waiting room and the journal |
+| `js/laborator.js` | The lab scene: samples on the bench, "Probe de azi", going back to the clinic |
+| `css/laborator.css` | The lab's looks: slide-in, flame and bubbles, samples, lab-style visit |
 | `js/vizita.js` | One patient visit, step by step |
 | `js/cazuri.js` | Loads the case bank, packs of 10, counters, choosing patients, rewards |
 | `js/pacienti.js` | Patient portraits drawn with code |
@@ -55,6 +62,7 @@ once the game is hosted (for example on GitHub Pages).
 | `manifest.webmanifest` | Name, icon and full-screen mode for "Add to Home Screen" |
 | `assets/` | Sprites made from `concept/`, icons, the Nunito font (SIL Open Font License) |
 | `tools/make_assets.py` | Rebuilds `assets/*.svg` from the concept art |
+| `tools/lab_room.py` | Draws `assets/laborator.svg` and `assets/muffy_lab.svg` (Muffy with goggles) |
 | `tools/icons.js` | Rebuilds the Home Screen icons (`node tools/icons.js`) |
 | `probleme/` | The case bank (see its README) |
 | `concept/` | Concept art and its generators |

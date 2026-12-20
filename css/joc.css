@@ -55,6 +55,7 @@ button { font: inherit; color: inherit; touch-action: manipulation; cursor: poin
   background:
     radial-gradient(ellipse at 50% 42%, #3b4a86 0%, #283266 45%, var(--cer) 80%);
   overflow: hidden;
+  overflow: clip;   /* like hidden, but nothing (not even focus or a script) can scroll it: the falling snow is taller than the screen */
 }
 /* falling snow behind the room: two layers of dots that slide down forever */
 #joc::before, #joc::after {

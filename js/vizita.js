@@ -4,11 +4,10 @@
 // (examinare, intrebare, rezultat), and each tap moves it forward. Writing it this
 // way keeps the rules simple: in each step only that step's buttons do anything.
 
-import { caz, capitol, numePacient, eMultiplu, eGrupat, inregistreaza } from "./cazuri.js";
+import { caz, capitol, numePacient, eMultiplu, eGrupat, inregistreaza, coada, locCaz } from "./cazuri.js";
 import { rng, amesteca, alege, azi } from "./aleator.js";
 import { portret } from "./pacienti.js";
 import { el, $, ICOANE, UNELTE, icoanaUnealta, actualizeazaContoare, zboaraCastig, toast } from "./ui.js";
-import { s } from "./stare.js";
 
 const INTRO = {
   consultatie_rapida: "Hai să vedem ce putem afla. Folosește unealta de mai jos!",
@@ -19,6 +18,34 @@ const INTRO = {
   pune_in_ordine: "Aici contează ordinea. Pas cu pas!",
   laboratorul: "La treabă în laborator! Ia o foaie și un creion dacă ai nevoie.",
 };
+// In the lab the same visit becomes a sample on the bench: same steps, other words.
+const INTRO_LAB = {
+  proba_necunoscuta: "O probă misterioasă! Ce test ne spune ce e în ea?",
+  experiment_ratat: "Ceva n-a mers cum trebuia. Hai să aflăm de ce!",
+  eticheta_gresita: "Eticheta asta nu-mi inspiră încredere... Verificăm?",
+  caietul_lui_muffy: "Am scris în caiet, dar parcă m-am cam grăbit. Mă verifici?",
+  cantarul: "Aici vorbesc cifrele. Ia o foaie și un creion!",
+  reteta: "Contează ordinea pașilor. Pas cu pas!",
+  comanda: "Avem o comandă! Ce substanță ne trebuie?",
+  alege_investigatia: "Ce test facem? Unul singur ne lămurește.",
+  dosarul_pacientului: "Citește cu atenție ce scrie aici!",
+};
+const CUVINTE = {
+  clinica: {
+    inapoi: "‹ Înapoi în clinică", examinare: "Examinare", alege: "Alege o investigație",
+    document: "Documentul pacientului", intrebare: "Diagnosticul", urmatorul: "Următorul pacient ›",
+    inchide: "Înapoi în clinică", util: "Exact asta ne trebuia! Acum putem pune diagnosticul.",
+    control: (n) => `${n} a revenit la control. Îți amintești cazul?`,
+  },
+  laborator: {
+    inapoi: "‹ Înapoi în laborator", examinare: "Teste", alege: "Alege un test",
+    document: "Pe masa de lucru", intrebare: "Concluzia", urmatorul: "Următoarea probă ›",
+    inchide: "Înapoi în laborator", util: "Exact testul de care aveam nevoie! Acum putem trage concluzia.",
+    control: () => "Proba asta ne-a mai dat bătăi de cap. O lămurim acum?",
+  },
+};
+const LICHIDE = ["#a9a3ee", "#8fd0c0", "#f6c859", "#ff9fc6", "#9cc2ff", "#d9773a"];
+
 const BRAVO = [
   "Bravo, Dr. Maria! 🎉",
   "Exact! Ai ochi de doctor adevărat.",
@@ -28,23 +55,29 @@ const BRAVO = [
 const BRAVO_A_DOUA = ["Asta e! Ai reușit. 💛", "Gata, ai prins-o! Bravo! 🐾"];
 const CU_AJUTOR = "Nu-i nimic, așa se învață. Data viitoare o știi sigur! 💛";
 
-let laIesire = null;   // what to do when the visit closes (refresh the clinic)
+const laIesire = {};   // what to do when a visit closes, per room (refresh that room)
 
 export function deschideVizita(item, { laInchidere } = {}) {
-  if (laInchidere) laIesire = laInchidere;
   const p = caz(item.id);
   if (!p) return;
+  const loc = locCaz(p);
+  const lab = loc === "laborator";
+  const T = CUVINTE[loc];
+  if (laInchidere) laIesire[loc] = laInchidere;
   const cap = capitol(p.capitol);
   const { nume, detalii } = numePacient(p);
   const r = rng(`${azi()}:${p.id}`);
   const multiplu = eMultiplu(p);
+  const inchide = () => inchideVizita(loc);
 
   const radacina = $("#vizita");
   radacina.replaceChildren();
   radacina.hidden = false;
+  radacina.classList.toggle("in-lab", lab);
 
-  // ----- left column: the patient and Muffy -----
-  const poza = el("div", { class: "poza", html: portret(nume, "ingrijorat") });
+  // ----- left column: the patient (or, in the lab, the sample) and Muffy -----
+  const poza = el("div", { class: "poza", html: lab ? ICOANE.proba : portret(nume, "ingrijorat") });
+  if (lab) poza.style.setProperty("--lichid", alege(LICHIDE, rng(p.id)));
   const plangere = el("div", { class: "plangere" }, p.plangere);
   const bulaMuffy = el("div", { class: "bula" }, el("p"));
   // Muffy's bubble is replaced (not edited) each time she talks, so its pop-in animation replays
@@ -52,16 +85,16 @@ export function deschideVizita(item, { laInchidere } = {}) {
 
   radacina.append(
     el("header", {},
-      el("button", { class: "buton secundar", onclick: inchide }, "‹ Înapoi în clinică"),
+      el("button", { class: "buton secundar", onclick: inchide }, T.inapoi),
       el("span", { class: `eticheta ${p.materie}` }, cap.titlu),
       item.control && el("span", { class: "eticheta control" }, "Control"),
     ),
     el("div", { class: "stanga" },
       poza,
-      el("h2", {}, nume),
+      el("h2", {}, lab ? (nume === "Muffy" ? "Proba lui Muffy" : `Proba adusă de ${nume}`) : nume),
       detalii && el("p", { class: "detalii" }, detalii),
       plangere,
-      el("div", { class: "asistenta" }, el("img", { src: "assets/muffy.svg", alt: "Muffy" }), bulaMuffy),
+      el("div", { class: "asistenta" }, el("img", { src: lab ? "assets/muffy_lab.svg" : "assets/muffy.svg", alt: "Muffy" }), bulaMuffy),
     ),
   );
   const fisa = el("div", { class: "fisa" });
@@ -86,19 +119,19 @@ export function deschideVizita(item, { laInchidere } = {}) {
     });
   }
 
-  muffy(item.control ? `${nume} a revenit la control. Îți amintești cazul?` : INTRO[p.format] || "Hai să vedem!");
+  muffy(item.control ? T.control(nume) : (lab && INTRO_LAB[p.format]) || INTRO[p.format] || "Hai să vedem!");
 
   // ----- step 1: what the patient brought -----
   if (p.document) {
     fisa.append(el("section", {},
-      el("h3", {}, "Documentul pacientului"),
+      el("h3", {}, T.document),
       el("div", { class: "document" }, el("span", { class: "tip" }, p.document.tip), p.document.text),
     ));
   }
 
   // ----- step 2: examination -----
   if (p.format === "alege_investigatia" && p.investigatii?.length) {
-    const sec = el("section", {}, el("h3", {}, "Alege o investigație"));
+    const sec = el("section", {}, el("h3", {}, T.alege));
     const unelte = el("div", { class: "unelte" });
     const rezultate = el("div");
     for (const inv of amesteca(p.investigatii, r)) {
@@ -111,7 +144,7 @@ export function deschideVizita(item, { laInchidere } = {}) {
           unelte.querySelectorAll("button").forEach((x) => (x.disabled = true));
           b.classList.add("folosita");
           rezultate.append(el("div", { class: "indiciu", html: icoanaUnealta(inv.unealta) }, el("span", {}, inv.text)));
-          muffy("Exact asta ne trebuia! Acum putem pune diagnosticul.");
+          muffy(T.util);
           intrebare();
         } else {
           b.classList.add("neutila");
@@ -124,7 +157,7 @@ export function deschideVizita(item, { laInchidere } = {}) {
     sec.append(unelte, rezultate);
     adauga(sec);
   } else if (p.indicii?.length) {
-    const sec = el("section", {}, el("h3", {}, "Examinare"));
+    const sec = el("section", {}, el("h3", {}, T.examinare));
     const unelte = el("div", { class: "unelte" });
     const rezultate = el("div");
     let ramase = p.indicii.length;
@@ -195,7 +228,7 @@ export function deschideVizita(item, { laInchidere } = {}) {
     });
 
     const sec = el("section", {},
-      el("h3", {}, "Diagnosticul"),
+      el("h3", {}, T.intrebare),
       el("p", { class: "enunt" }, p.enunt),
       grupat && el("ol", { class: "afirmatii" },
         Object.keys(p.afirmatii).sort().map((n) => el("li", {}, el("span", { class: "nr" }, n), el("span", {}, p.afirmatii[n])))),
@@ -216,11 +249,16 @@ export function deschideVizita(item, { laInchidere } = {}) {
       verifica.remove();
 
       const castig = inregistreaza(p, rezultat, item.control);
-      poza.innerHTML = portret(nume, "vesel");
-      plangere.textContent = item.control ? "„Mulțumesc! Mă simt mult mai bine.”" : "„Mulțumesc, doamna doctor!”";
+      if (lab) {
+        poza.classList.add("lamurita");
+        plangere.textContent = rezultat === "cuAjutor" ? "Proba e lămurită. Data viitoare o rezolvi singură!" : "Proba e lămurită! ✨";
+      } else {
+        poza.innerHTML = portret(nume, "vesel");
+        plangere.textContent = item.control ? "„Mulțumesc! Mă simt mult mai bine.”" : "„Mulțumesc, doamna doctor!”";
+      }
       muffy(rezultat === "prima" ? alege(BRAVO, Math.random) : rezultat === "aDoua" ? alege(BRAVO_A_DOUA, Math.random) : CU_AJUTOR);
 
-      const urmatorul = s().zi.coada[0];
+      const urmatorul = coada(loc).coada[0];
       const final = el("section", {},
         el("h3", {}, "Muffy explică"),
         el("div", { class: "explicatie" },
@@ -231,8 +269,8 @@ export function deschideVizita(item, { laInchidere } = {}) {
           el("p", { style: "margin:0 0 .5rem" }, p.explicatie_muffy),
           el("b", {}, `📖 ${cap.titlu}, pagina ${p.pagina} din manual`)),
         el("div", { class: "actiuni" },
-          urmatorul && el("button", { class: "buton", onclick: () => deschideVizita(urmatorul) }, "Următorul pacient ›"),
-          el("button", { class: urmatorul ? "buton secundar" : "buton", onclick: inchide }, "Înapoi în clinică")),
+          urmatorul && el("button", { class: "buton", onclick: () => deschideVizita(urmatorul) }, T.urmatorul),
+          el("button", { class: urmatorul ? "buton secundar" : "buton", onclick: inchide }, T.inchide)),
       );
       adauga(final);
 
@@ -250,8 +288,8 @@ export function deschideVizita(item, { laInchidere } = {}) {
   }
 }
 
-function inchide() {
+function inchideVizita(loc) {
   $("#vizita").hidden = true;
   $("#vizita").replaceChildren();
-  if (laIesire) laIesire();
+  if (laIesire[loc]) laIesire[loc]();
 }

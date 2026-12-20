@@ -1,0 +1,116 @@
+/* Laboratorul lui Muffy — the lab scene. It reuses the clinic's layout rules
+   (same room size 1200 × 945, characters placed in % of the room) and only adds
+   what is new: the slide-in, the samples on the bench and the lab look of a visit. */
+
+.lab {
+  position: absolute; inset: 0; z-index: 15;
+  background: radial-gradient(ellipse at 50% 42%, #4a4a8e 0%, #2c2f6c 45%, var(--cer) 80%);
+  overflow: hidden; overflow: clip;
+  transform: translateX(100%);
+  /* a "transition": when the class changes, the browser animates between the two states */
+  transition: transform 0.6s cubic-bezier(.25, .8, .3, 1);
+}
+.lab.intra { transform: translateX(0); }
+/* the same falling snow as behind the clinic (see #joc::before in joc.css) */
+.lab::before {
+  content: ""; position: absolute; inset: -100% 0 0 0;
+  background-image:
+    radial-gradient(2px 2px at 15% 25%, #fff8 50%, transparent 51%),
+    radial-gradient(3px 3px at 35% 75%, #fff6 50%, transparent 51%),
+    radial-gradient(2px 2px at 60% 30%, #fff9 50%, transparent 51%),
+    radial-gradient(2.5px 2.5px at 85% 65%, #fff7 50%, transparent 51%),
+    radial-gradient(3px 3px at 75% 92%, #fff5 50%, transparent 51%);
+  background-size: 380px 380px;
+  animation: ninge 30s linear infinite;
+  will-change: transform; pointer-events: none;
+}
+.lab.pleaca { transform: translateX(100%); transition-duration: 0.45s; }
+
+#scena-lab {
+  position: absolute; z-index: 1;
+  left: 50%; top: 50%;
+  height: min(100%, calc((100vw - 2 * 7.5rem) * 945 / 1200));
+  aspect-ratio: 1200 / 945;
+  transform: translate(-50%, -50%);
+}
+#camera-lab svg { width: 100%; height: 100%; display: block; }
+
+/* the Bunsen flame flickers, the flask bubbles */
+.flacara { transform-box: fill-box; transform-origin: 50% 100%; animation: palpaie 0.9s ease-in-out infinite alternate; }
+@keyframes palpaie { from { transform: scale(1, 1); } to { transform: scale(0.88, 1.12); } }
+.fum { animation: urca 2.6s ease-in infinite; }
+.fum.f1 { animation-delay: -0.9s; }
+.fum.f2 { animation-delay: -1.7s; }
+@keyframes urca { 0% { transform: translateY(8px); opacity: 0; } 30% { opacity: 0.8; } 100% { transform: translateY(-26px); opacity: 0; } }
+
+#muffy-lab {
+  position: absolute; left: 53%; bottom: 20%; height: 23%;
+  transform: translateX(-50%); transform-origin: 50% 100%;
+  filter: drop-shadow(0 6px 4px rgba(60, 40, 60, 0.25));
+  cursor: pointer;
+}
+#muffy-lab.miau { animation: miau 0.5s ease; }
+#maria-lab {
+  position: absolute; left: 34%; bottom: 17%; height: 33%;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 6px 4px rgba(60, 40, 60, 0.22));
+  pointer-events: none;
+}
+#probe-banc { pointer-events: none; }
+/* Muffy talks from the floor on her right, so the bubble never hides the samples */
+#bula-lab {
+  left: 60.5%; bottom: 17%;
+  width: max-content; max-width: 33%;
+  transform-origin: 0 60%;
+  font-size: 1.05rem;
+}
+#bula-lab::after { left: -0.45rem; bottom: 1.4rem; }
+
+#lab-stanga { left: var(--st); }
+#lab-dreapta { right: var(--dr); }
+.lab .buton-rotund .cerc { border-color: #a9a3ee; }
+
+/* a sample on the bench: a flask with a label that gently bobs, asking to be tapped */
+.proba-banc {
+  position: absolute; pointer-events: auto;
+  transform: translate(-50%, -100%);
+  display: flex; flex-direction: column; align-items: center; gap: 0.15rem;
+  background: none; border: 0; padding: 0.3rem 0.3rem 0;
+}
+.proba-banc .sticla {
+  width: 3.2rem; height: 3.7rem; display: block;
+  filter: drop-shadow(0 0 0.5rem rgba(255, 246, 200, 0.9)) drop-shadow(0 3px 3px rgba(40, 30, 70, 0.3));
+  /* only the flask bobs; the button itself stays still, so it is easy to tap */
+  animation: pluteste 2.2s ease-in-out infinite;
+  animation-delay: inherit;
+}
+.proba-banc .sticla svg { width: 100%; height: 100%; }
+.eticheta-proba {
+  background: var(--hartie); color: #5a55a5; font-weight: 800; font-size: 0.75rem;
+  padding: 0.1rem 0.5rem; border-radius: 1rem; box-shadow: var(--umbra); white-space: nowrap;
+}
+.proba-banc:active .sticla { transform: scale(0.9); }
+@keyframes pluteste { 50% { transform: translateY(-0.4rem); } }
+
+.proba-mica { width: 3.6rem !important; height: 4.4rem !important; }
+.proba-mica svg { width: 100%; height: 100%; }
+
+/* the visit screen, lab edition */
+.vizita.in-lab {
+  background:
+    radial-gradient(circle at 15% 10%, #f6f2ff 0%, transparent 40%),
+    linear-gradient(160deg, #efedfb, #e6f3ef);
+}
+.vizita.in-lab .plangere { border-left: 0.35rem solid #a9a3ee; }
+.vizita.in-lab .plangere::before { display: none; }
+.vizita.in-lab .stanga .poza { width: 44%; }
+.vizita.in-lab .poza.lamurita svg { animation: lamurit 0.8s ease both; }
+@keyframes lamurit {
+  40% { transform: scale(1.12) rotate(-4deg); filter: drop-shadow(0 0 1rem #fff6c8); }
+  100% { transform: scale(1); filter: drop-shadow(0 0 0.6rem #fff6c8); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lab, .lab.pleaca { transition: none; }
+  .flacara, .fum, .proba-banc .sticla, .lab::before { animation: none; }
+}

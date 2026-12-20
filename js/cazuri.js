@@ -21,6 +21,18 @@ export const CAPITOLE = [
 ];
 
 export const PACIENTI_PE_ZI = 3;
+
+// Two rooms, one bank. The clinic gets the biology chapters as patients, the lab
+// gets the chemistry chapters as samples. Each room has its own queue for the day
+// and its own short history, but counters, packs and rewards are shared.
+// 3 patients + 2 samples a day mirrors the exam: 60 biology and 40 chemistry questions.
+export const LOCURI = {
+  clinica: { materie: "biologie", cheie: "zi", istoric: "istoric", peZi: PACIENTI_PE_ZI },
+  laborator: { materie: "chimie", cheie: "lab", istoric: "istoricLab", peZi: 2 },
+};
+export const locCaz = (p) => (p.materie === "chimie" ? "laborator" : "clinica");
+export const coada = (loc) => s()[LOCURI[loc].cheie];
+
 const banca = { capitole: [], dupaId: new Map() };
 
 // A case is usable only if it has a question, options and correct answers that exist.
@@ -134,37 +146,44 @@ function verificaPachete(cap) {
 
 // ---------- choosing patients without a noticeable pattern ----------
 
-function candidati(capId) {
-  const inCoada = new Set((s().zi?.coada || []).map((x) => x.id));
+// ids waiting in either room, so a case can never sit in both queues
+function inCozi() {
+  return new Set([...(s().zi?.coada || []), ...(s().lab?.coada || [])].map((x) => x.id));
+}
+
+function candidati(capId, loc) {
+  const inCoada = inCozi();
   const lista = [];
   for (const cap of banca.capitole) {
     if (capId && cap.chapter_id !== capId) continue;
+    if (cap.materie !== LOCURI[loc].materie) continue;
     for (const p of deblocate(cap)) if (!rezolvat(p.id) && !inCoada.has(p.id)) lista.push(p);
   }
   return lista;
 }
 
-function controaleScadente() {
+function controaleScadente(loc) {
   const zi = azi();
-  const inCoada = new Set((s().zi?.coada || []).map((x) => x.id));
+  const inCoada = inCozi();
   return Object.entries(s().cazuri)
-    .filter(([id, c]) => c.control && !c.control.facut && c.control.scadent <= zi && caz(id) && !inCoada.has(id))
+    .filter(([id, c]) => c.control && !c.control.facut && c.control.scadent <= zi && caz(id) && !inCoada.has(id) &&
+      caz(id).materie === LOCURI[loc].materie)
     .map(([id]) => caz(id));
 }
 
-function pacientiAzi() {
-  const z = s().zi;
+function pacientiAzi(loc) {
+  const z = coada(loc);
   return new Set([...z.coada, ...z.facute].map((x) => caz(x.id)).filter(Boolean).map((p) => numePacient(p).nume));
 }
 
 // Each rule is a filter. If no case passes all of them, we drop rules from the end
 // (the least important first) until something is left. This is a common trick in
 // games: "hard" rules that must hold and "soft" rules that are nice to have.
-function reguli(capId) {
-  const ist = s().istoric;
+function reguli(capId, loc) {
+  const ist = s()[LOCURI[loc].istoric];
   const ult = ist[ist.length - 1];
   const pen = ist[ist.length - 2];
-  const azi_ = pacientiAzi();
+  const azi_ = pacientiAzi(loc);
   return [
     (p) => !azi_.has(numePacient(p).nume),
     (p) => !ult || p.format !== ult.format,
@@ -177,8 +196,8 @@ function reguli(capId) {
   ];
 }
 
-function filtreaza(lista, capId) {
-  const r = reguli(capId);
+function filtreaza(lista, capId, loc) {
+  const r = reguli(capId, loc);
   for (let n = r.length; n >= 0; n--) {
     const ok = lista.filter((p) => r.slice(0, n).every((f) => f(p)));
     if (ok.length) return ok;
@@ -186,8 +205,8 @@ function filtreaza(lista, capId) {
   return lista;
 }
 
-function alegeCaz(r, capId) {
-  const pool = filtreaza(candidati(capId), capId);
+function alegeCaz(r, capId, loc) {
+  const pool = filtreaza(candidati(capId, loc), capId, loc);
   if (!pool.length) return null;
   // first the subject (biology and chemistry equally often), then a chapter
   // (so small chapters come up as often as big ones), then a case
@@ -201,16 +220,18 @@ function alegeCaz(r, capId) {
 }
 
 function noteazaIstoric(p) {
-  s().istoric.push({ id: p.id, capitol: p.capitol, format: p.format, subtema: p.subtema, dificultate: p.dificultate, multiplu: eMultiplu(p), grupat: eGrupat(p) });
-  s().istoric = s().istoric.slice(-8);
+  const k = LOCURI[locCaz(p)].istoric;
+  const ist = (s()[k] ||= []);
+  ist.push({ id: p.id, capitol: p.capitol, format: p.format, subtema: p.subtema, dificultate: p.dificultate, multiplu: eMultiplu(p), grupat: eGrupat(p) });
+  s()[k] = ist.slice(-8);
 }
 
-function adaugaInCoada(r, capId = null) {
-  const z = s().zi;
+function adaugaInCoada(r, capId, loc) {
+  const z = coada(loc);
   // at most one check-up ("control") a day, never as the very first patient
   const areControl = [...z.coada, ...z.facute].some((x) => x.control);
   if (!capId && !areControl && z.coada.length + z.facute.length >= 1) {
-    const ctl = filtreaza(controaleScadente(), null);
+    const ctl = filtreaza(controaleScadente(loc), null, loc);
     if (ctl.length) {
       const p = alege(ctl, r);
       z.coada.push({ id: p.id, control: true });
@@ -218,36 +239,41 @@ function adaugaInCoada(r, capId = null) {
       return p;
     }
   }
-  const p = alegeCaz(r, capId);
+  const p = alegeCaz(r, capId, loc);
   if (!p) return null;
   z.coada.push({ id: p.id, control: false });
   noteazaIstoric(p);
   return p;
 }
 
-// Called at every launch. A new day brings new patients; patients that were not
-// seen yesterday keep waiting (no one leaves angry).
-export function pregatesteZiua() {
+// Called at every launch, once per room. A new day brings new patients (or samples);
+// the ones not seen yesterday keep waiting (no one leaves angry).
+export function pregatesteZiua(loc = "clinica") {
   const st = s();
+  const L = LOCURI[loc];
   const zi = azi();
-  if (!st.zi || st.zi.data !== zi) {
-    const ramase = (st.zi?.coada || []).filter((x) => caz(x.id) && !rezolvat(x.id) || x.control);
-    st.zi = { data: zi, coada: ramase.slice(0, PACIENTI_PE_ZI), facute: [] };
+  const potrivit = (x) => caz(x.id) && caz(x.id).materie === L.materie;
+  if (!st[L.cheie] || st[L.cheie].data !== zi) {
+    const ramase = (st[L.cheie]?.coada || []).filter((x) => potrivit(x) && (!rezolvat(x.id) || x.control));
+    st[L.cheie] = { data: zi, coada: ramase.slice(0, L.peZi), facute: [] };
   }
-  st.zi.coada = st.zi.coada.filter((x) => caz(x.id));
-  const r = rng(`${zi}:zi`);
-  while (st.zi.coada.length + st.zi.facute.length < PACIENTI_PE_ZI) {
-    if (!adaugaInCoada(r)) break;
+  // older saves had chemistry patients in the clinic: they now wait in the lab instead
+  st[L.cheie].coada = st[L.cheie].coada.filter(potrivit);
+  const r = rng(`${zi}:${loc === "clinica" ? "zi" : "lab"}`);
+  while (st[L.cheie].coada.length + st[L.cheie].facute.length < L.peZi) {
+    if (!adaugaInCoada(r, null, loc)) break;
   }
   salveaza();
-  return st.zi;
+  return st[L.cheie];
 }
 
-// "Mai cheamă un pacient": one extra patient, optionally from a chosen chapter.
-export function cheamaInca(capId = null) {
-  const z = s().zi;
-  const r = rng(`${z.data}:extra:${z.coada.length + z.facute.length}:${capId}`);
-  const p = adaugaInCoada(r, capId);
+// "Mai cheamă un pacient" / "Mai adu o probă": one extra case, optionally from a
+// chosen chapter (the chapter decides the room).
+export function cheamaInca(capId = null, loc = "clinica") {
+  if (capId) loc = capitol(capId)?.materie === "chimie" ? "laborator" : "clinica";
+  const z = coada(loc);
+  const r = rng(`${z.data}:${loc === "clinica" ? "extra" : "extra-lab"}:${z.coada.length + z.facute.length}:${capId}`);
+  const p = adaugaInCoada(r, capId, loc);
   if (p && capId) {
     // put the chosen chapter's patient first in line
     const i = z.coada.findIndex((x) => x.id === p.id);
@@ -289,7 +315,7 @@ export function inregistreaza(p, rezultat, eControl) {
 
   st.banuti += castig.banuti;
   st.inimioare += castig.inimioare;
-  const z = st.zi;
+  const z = coada(locCaz(p));
   const i = z.coada.findIndex((x) => x.id === p.id);
   if (i >= 0) z.facute.push(...z.coada.splice(i, 1));
   salveaza();

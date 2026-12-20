@@ -15,6 +15,7 @@
   <link rel="icon" href="assets/icon-192.png">
   <title>Clinica lui Muffy</title>
   <link rel="stylesheet" href="css/joc.css">
+  <link rel="stylesheet" href="css/laborator.css">
   <script type="module" src="js/main.js"></script>
 </head>
 <body>
@@ -46,7 +47,20 @@
 
     <p id="indemn" hidden>Atinge ecranul ca s-o trezești pe Muffy</p>
 
-    <!-- panels that open over the clinic -->
+    <!-- the lab: a second scene that slides in over the clinic -->
+    <section id="lab" class="lab" hidden>
+      <div id="scena-lab">
+        <div id="camera-lab" class="strat"></div>
+        <img id="maria-lab" src="assets/maria.svg" alt="Dr. Maria">
+        <img id="muffy-lab" src="assets/muffy_lab.svg" alt="Muffy">
+        <div id="probe-banc" class="strat"></div>
+        <div id="bula-lab" class="bula" hidden><p></p></div>
+      </div>
+      <nav id="lab-stanga" class="butoane"></nav>
+      <nav id="lab-dreapta" class="butoane"></nav>
+    </section>
+
+    <!-- panels that open over the clinic (and the lab) -->
     <section id="panou" class="panou" hidden></section>
     <section id="vizita" class="vizita" hidden></section>
 
