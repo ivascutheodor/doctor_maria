@@ -32,18 +32,19 @@ function valid(p) {
 
 // Chemistry: "CH3–CH2" becomes "CH₃–CH₂" (digits right after an element or ")" go low).
 const MIC = "₀₁₂₃₄₅₆₇₈₉", SUS = "⁰¹²³⁴⁵⁶⁷⁸⁹";
-export function indici(text) {
-  return typeof text === "string"
-    ? text
-      .replace(/([A-Z][a-z]?)(\d*)\+/g, (_, a, n) => a + [...n].map((d) => SUS[d]).join("") + "⁺")   // ions: Pb²⁺
-      .replace(/([A-Z][a-z]?|\))(\d+)/g, (_, a, n) => a + [...n].map((d) => MIC[d]).join(""))
-    : text;
+// Ions get raised charges in every subject (Fe3+ -> Fe³⁺); only chemistry lowers digits.
+export function indici(text, chimie) {
+  if (typeof text !== "string") return text;
+  text = text.replace(/([A-Z][a-z]?)(\d*)\+/g, (_, a, n) => a + [...n].map((d) => SUS[d]).join("") + "⁺");
+  return chimie ? text.replace(/([A-Z][a-z]?|\))(\d+)/g, (_, a, n) => a + [...n].map((d) => MIC[d]).join("")) : text;
 }
-function formule(p) {
-  for (const k of ["plangere", "enunt", "explicatie_muffy"]) p[k] = indici(p[k]);
-  for (const l in p.variante) p.variante[l] = indici(p.variante[l]);
-  for (const x of [...(p.indicii || []), ...(p.investigatii || [])]) x.text = indici(x.text);
-  if (p.document) p.document.text = indici(p.document.text);
+function formule(p, chimie) {
+  const f = (t) => indici(t, chimie);
+  for (const k of ["plangere", "enunt", "explicatie_muffy"]) p[k] = f(p[k]);
+  for (const l in p.variante) p.variante[l] = f(p.variante[l]);
+  for (const n in p.afirmatii || {}) p.afirmatii[n] = f(p.afirmatii[n]);
+  for (const x of [...(p.indicii || []), ...(p.investigatii || [])]) x.text = f(x.text);
+  if (p.document) p.document.text = f(p.document.text);
 }
 
 export async function incarcaBanca() {
@@ -65,7 +66,7 @@ export async function incarcaBanca() {
       p.capitol = c.chapter_id;
       p.materie = c.materie;
       if (!p.pachet) p.pachet = Math.floor(i / 10) + 1;
-      if (c.materie === "chimie") formule(p);
+      formule(p, c.materie === "chimie");
       banca.dupaId.set(p.id, p);
     });
     banca.capitole.push({ ...c, probleme, nrPachete: Math.max(1, ...probleme.map((p) => p.pachet)) });
@@ -83,8 +84,13 @@ export function numePacient(p) {
   return { nume: nume.trim(), detalii: rest.join(",").trim() };
 }
 
+export function eGrupat(p) {
+  return p.tip === "grupat" && p.afirmatii && Object.keys(p.afirmatii).length > 0;
+}
+
+// several letters to tick (older bank format); grupat and simplu have one letter
 export function eMultiplu(p) {
-  return p.tip === "multiplu" || p.corecte.length > 1;
+  return !eGrupat(p) && (p.tip === "multiplu" || p.corecte.length > 1);
 }
 
 // ---------- progress per chapter ----------
@@ -167,6 +173,7 @@ function reguli(capId) {
     (p) => p.format !== "alege_investigatia" || !ist.slice(-4).some((h) => h.format === "alege_investigatia"),
     (p) => !(p.dificultate === 3 && ult && ult.dificultate === 3),
     (p) => !(eMultiplu(p) && ist.slice(-2).length === 2 && ist.slice(-2).every((h) => h.multiplu)),
+    (p) => !(eGrupat(p) && ist.slice(-2).length === 2 && ist.slice(-2).every((h) => h.grupat)),
   ];
 }
 
@@ -194,7 +201,7 @@ function alegeCaz(r, capId) {
 }
 
 function noteazaIstoric(p) {
-  s().istoric.push({ id: p.id, capitol: p.capitol, format: p.format, subtema: p.subtema, dificultate: p.dificultate, multiplu: eMultiplu(p) });
+  s().istoric.push({ id: p.id, capitol: p.capitol, format: p.format, subtema: p.subtema, dificultate: p.dificultate, multiplu: eMultiplu(p), grupat: eGrupat(p) });
   s().istoric = s().istoric.slice(-8);
 }
 
