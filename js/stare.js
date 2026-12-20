@@ -18,8 +18,10 @@ function stareNoua() {
     inimioare: 0,
     capitole: {},   // chapter_id -> { pachete: how many packs are unlocked }
     cazuri: {},     // case id -> { prima: true/false (first try right?), rezolvat, cand, control }
-    zi: null,       // { data, coada: [ids waiting today], facute: [ids done today], extra }
-    istoric: [],    // the last few cases, so the next pick can avoid patterns
+    zi: null,       // clinic: { data, coada: [ids waiting today], facute: [ids done today] }
+    lab: null,      // lab: the same shape, for today's chemistry samples
+    istoric: [],    // the last few clinic cases, so the next pick can avoid patterns
+    istoricLab: [], // the same for the lab (kept apart, so the two rooms don't block each other)
   };
 }
 

@@ -1,4 +1,4 @@
-// Clinica lui Muffy — start of the game.
+// Clinica — start of the game.
 //
 // The game is "event-driven": nothing runs in a loop. The page waits, and when
 // Maria taps something, a function runs and changes the screen. Animations are
@@ -11,6 +11,7 @@ import { deschideVizita } from "./vizita.js";
 import { portret } from "./pacienti.js";
 import { el, $, asteapta, ICOANE, actualizeazaContoare } from "./ui.js";
 import { alege } from "./aleator.js";
+import { initLaborator, deschideLaborator, probeAsteapta, probaDinCapitol } from "./laborator.js";
 
 const joc = $("#joc");
 let bulaTimer = null;
@@ -29,7 +30,7 @@ function spune(text, ms = 4200) {
 const BUTOANE = [
   { id: "sala", text: "Sala de așteptare", parte: "stanga", actiune: () => salaDeAsteptare() },
   { id: "jurnal", text: "Jurnal", parte: "stanga", actiune: () => jurnal() },
-  { id: "laborator", text: "Laborator", parte: "stanga", inCurand: "Laboratorul e încă în lucru. Acolo o să construim molecule, ca din piese LEGO! 🧪" },
+  { id: "laborator", text: "Laborator", parte: "stanga", actiune: () => deschideLaborator() },
   { id: "gradina", text: "Grădina", parte: "dreapta", inCurand: "Grădina doarme sub zăpadă. În curând plantăm mușețel, lavandă și mentă! 🌱" },
   { id: "magazin", text: "Magazin", parte: "dreapta", inCurand: "Magazinul se deschide în curând. Strânge bănuți pentru decorațiuni! 🎄" },
   { id: "calendar", text: "Calendar", parte: "dreapta", inCurand: "Calendarul cu abțibilduri vine în curând! 📅" },
@@ -54,11 +55,12 @@ function deseneazaButoane() {
 }
 
 function actualizeazaInsigna() {
-  const btn = $("#b-sala");
-  if (!btn) return;
-  btn.querySelector(".insigna")?.remove();
-  const n = s().zi?.coada.length || 0;
-  if (n) btn.append(el("span", { class: "insigna" }, n));
+  for (const [id, n] of [["#b-sala", s().zi?.coada.length || 0], ["#b-laborator", probeAsteapta()]]) {
+    const btn = $(id);
+    if (!btn) continue;
+    btn.querySelector(".insigna")?.remove();
+    if (n) btn.append(el("span", { class: "insigna" }, n));
+  }
 }
 
 // ---------- panels ----------
@@ -83,10 +85,8 @@ function inapoiInClinica() {
   actualizeazaInsigna();
   actualizeazaContoare();
   const n = s().zi.coada.length;
-  spune(n ? `Mai ${n === 1 ? "așteaptă un pacient" : `așteaptă ${n} pacienți`} în sală.` : alege([
-    "Ai terminat pacienții de azi! Sunt mândră de tine. 💛",
-    "Gata pe azi! Acum poți să te odihnești, sau să mai chemi un pacient. 🐾",
-  ], Math.random), 5000);
+  spune(n ? `${n === 1 ? "Te așteaptă un pacient" : `Te așteaptă ${n} pacienți`} în sală. Poți face oricâte vrei!` :
+    "Ai rezolvat toate cazurile de biologie! Sunt mândră de tine. 💛", 5000);
 }
 
 function salaDeAsteptare() {
@@ -100,13 +100,13 @@ function salaDeAsteptare() {
         el("b", {}, nume),
         detalii && el("small", {}, detalii),
         el("div", {},
-          el("span", { class: `eticheta ${p.materie}` }, p.materie === "chimie" ? "Chimie" : "Biologie"),
+          el("span", { class: "eticheta biologie" }, "Biologie"),
           item.control && " ",
           item.control && el("span", { class: "eticheta control" }, "Control"))));
   });
   const chemaInca = () => {
     const p = cheamaInca();
-    if (p) salaDeAsteptare(); else spune("Nu mai sunt pacienți noi deocamdată. 🐾");
+    if (p) salaDeAsteptare(); else spune("Ai rezolvat toate cazurile de biologie! 🎉");
     actualizeazaInsigna();
   };
   panou("Sala de așteptare",
@@ -114,12 +114,12 @@ function salaDeAsteptare() {
     coada.length
       ? el("div", { class: "pacienti" }, carduri)
       : el("div", { class: "gol" },
-          el("p", {}, "Ai consultat toți pacienții de azi! Muffy e foarte mândră de tine. 💛"),
+          el("p", {}, "Ai rezolvat toate cazurile de biologie! Muffy e foarte mândră de tine. 💛"),
           el("button", { class: "buton secundar", onclick: chemaInca }, "Mai cheamă un pacient")));
 }
 
 // The journal shows the shelf of textbooks: one book per chapter with its counter.
-function jurnal() {
+function jurnal(doar = null) {
   const raft = (materie, titlu, culoare) => el("div", { class: "raft" },
     el("h3", {}, titlu),
     el("div", { class: "carti" }, capitole().filter((c) => c.materie === materie).map((c) => {
@@ -134,17 +134,22 @@ function jurnal() {
             : `Pachetul ${pc.nr}: ${pc.rezolvate} din ${pc.total} rezolvate`),
           el("div", { class: "bara" }, el("i", { style: `width:${(100 * pc.rezolvate) / Math.max(1, pc.total)}%` }))),
         el("div", { class: "scor", title: "corecte din prima / cazuri deblocate" }, `${k.corecte}/${k.total}`),
-        el("button", { class: "buton secundar", onclick: () => {
+        el("button", { class: "buton secundar", onclick: async () => {
+          if (materie === "chimie") {
+            inchidePanou();
+            if (!(await probaDinCapitol(c.chapter_id))) spune("Ai rezolvat tot din capitolul ăsta! 🎉");
+            return;
+          }
           const p = cheamaInca(c.chapter_id);
           if (p) incepeVizita(s().zi.coada[0]);
           else spune("Ai rezolvat tot din capitolul ăsta! 🎉");
-        } }, "Cheamă un pacient de aici"));
+        } }, materie === "chimie" ? "Adu o probă de aici" : "Cheamă un pacient de aici"));
       return carte;
     })));
-  panou("Jurnalul meu medical",
+  panou(doar === "chimie" ? "Caietul de laborator" : "Jurnalul meu medical",
     "Numărul mare arată cazurile rezolvate corect din prima, din cele deblocate. Când termini un pachet de 10, se deblochează următorul.",
-    raft("biologie", "Biologie", "#8fd0c0"),
-    raft("chimie", "Chimie", "#a9a3ee"));
+    doar !== "chimie" && raft("biologie", "Biologie", "#8fd0c0"),
+    doar !== "biologie" && raft("chimie", "Chimie", "#a9a3ee"));
 }
 
 // ---------- start ----------
@@ -160,7 +165,13 @@ async function porneste() {
     incarcaBanca(),
   ]);
   $("#camera").innerHTML = svg;
-  pregatesteZiua();
+  pregatesteZiua("clinica");
+  pregatesteZiua("laborator");
+  initLaborator({
+    panou, inchidePanou,
+    jurnal: () => jurnal("chimie"),
+    laIesire: (ramaneInLab) => { actualizeazaInsigna(); if (!ramaneInLab) inapoiInClinica(); },
+  });
   actualizeazaContoare();
 
   await asteapta(1200);
