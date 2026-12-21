@@ -28,6 +28,23 @@ MINIM = {"bio_02_sistemul_nervos": 60, "bio_03_analizatorii": 60}
 MINIM_BIO, MINIM_CHIM = 40, 35
 MARIME_PACHET = 10
 MAX_TERMOMETRU = 1  # pe capitol, ca investigație greșită
+# Litera corectă la întrebările cu o singură variantă (simplu + calcul), Theo 21.12.2026:
+# toate cele cinci litere la fel de des și fără tipar vizibil.
+MAX_LA_RAND = 2                # aceeași literă de cel mult 2 ori la rând (în ordinea cazurilor)
+COTA_MIN, COTA_MAX = 0.17, 0.23  # pe tot setul, fiecare literă între 17% și 23%
+
+
+def tipar_litere(litere):
+    """Primul tipar vizibil din șir: o literă de 3+ ori la rând sau o „scară” de 4 cu același pas."""
+    idx = [LITERE.index(L) for L in litere]
+    for i in range(len(idx) - MAX_LA_RAND):
+        if len(set(idx[i:i + MAX_LA_RAND + 1])) == 1:
+            return f"{litere[i]} de {MAX_LA_RAND + 1} ori la rând de la cazul {i + 1}"
+    for i in range(len(idx) - 3):
+        pasi = {(idx[i + k + 1] - idx[i + k]) % 5 for k in range(3)}
+        if len(pasi) == 1 and pasi != {0}:
+            return f"scara {''.join(litere[i:i + 4])} de la cazul {i + 1}"
+    return None
 # Cheia complementului grupat, ca în caietele UMF „Carol Davila”: litera -> afirmațiile corecte
 TIPAR_GRUPAT = {"A": [[1, 2, 3]], "B": [[1, 3]], "C": [[2, 4]], "D": [[4]], "E": [[1, 2, 3, 4], []]}
 TIPURI = ("simplu", "grupat", "calcul")
@@ -108,6 +125,8 @@ def verifica_fisier(cale, ids, erori):
     if doc["materie"] not in ("biologie", "chimie"):
         err("materie invalidă")
     litere, formate, tipuri, dif = (collections.Counter() for _ in range(4))
+    simple, grupat = collections.Counter(), collections.Counter()
+    sir_simple = []  # literele corecte ale întrebărilor cu o variantă, în ordinea cazurilor
     texte_gresite, termometre = {}, [0]
     for p in doc["probleme"]:
         pid = p.get("id", "?")
@@ -207,6 +226,9 @@ def verifica_fisier(cale, ids, erori):
                 err(f"{pid}: situația e doar o întrebare; trebuie spus ce s-a întâmplat pe masa de lucru")
         for L in c:
             litere[L] += 1
+            (grupat if p["tip"] == "grupat" else simple)[L] += 1
+        if p["tip"] != "grupat" and len(c) == 1:
+            sir_simple.append(c[0])
         formate[fmt] += 1
         tipuri[p["tip"]] += 1
         dif[p["dificultate"]] += 1
@@ -239,8 +261,8 @@ def verifica_fisier(cale, ids, erori):
         pc = collections.Counter(x["pacient"].split(",")[0] for x in caz)
         if max(pc.values()) > 2:
             err(f"pachetul {k}: același pacient de mai mult de 2 ori {pc.most_common(1)}")
-        lt = collections.Counter(L for x in caz for L in x["corecte"])
-        if max(lt.values()) > sum(lt.values()) // 5 + 2:
+        lt = collections.Counter(L for x in caz if x["tip"] != "grupat" for L in x["corecte"])
+        if lt and max(lt.values()) > sum(lt.values()) // 5 + 2:
             err(f"pachetul {k}: litere corecte neechilibrate {dict(lt)}")
     if nrs:
         p1 = pachete[1]
@@ -253,23 +275,44 @@ def verifica_fisier(cale, ids, erori):
     minim = MINIM.get(cap, MINIM_BIO if doc["materie"] == "biologie" else MINIM_CHIM)
     if n < minim:
         err(f"doar {n} cazuri, ținta e minimum {minim}")
-    total_c = sum(litere.values())
-    if total_c and max(litere.values()) - min(litere[L] for L in LITERE) > max(2, total_c // 15):
-        err(f"litere corecte neechilibrate: {dict(litere)}")
-    return cap, doc["titlu"], n, litere, formate, tipuri, dif
+    # o variantă corectă: fiecare literă de același număr de ori (±1) și fără tipar
+    if simple and max(simple[L] for L in LITERE) - min(simple[L] for L in LITERE) > 1:
+        err(f"litere corecte neechilibrate la întrebările cu o variantă: "
+            f"{ {L: simple[L] for L in LITERE} } (diferența maximă permisă e 1)")
+    t = tipar_litere(sir_simple)
+    if t:
+        err(f"literele corecte la întrebările cu o variantă au un tipar: {t}")
+    return cap, doc["titlu"], n, litere, formate, tipuri, dif, simple, grupat
 
 
 def main():
     erori, ids, total = [], set(), 0
+    tot_simple, tot_grupat = collections.Counter(), collections.Counter()
     for cale in sorted(glob.glob(os.path.join(AICI, "*.json"))):
-        cap, titlu, n, litere, formate, tipuri, dif = verifica_fisier(cale, ids, erori)
+        cap, titlu, n, litere, formate, tipuri, dif, simple, grupat = verifica_fisier(cale, ids, erori)
         total += n
+        tot_simple.update(simple)
+        tot_grupat.update(grupat)
         print(f"\n{cap} — {titlu}: {n} cazuri (contor în joc: 0/{n})")
-        print("  litere corecte:", " ".join(f"{L}={litere[L]}" for L in LITERE))
+        print("  litere corecte, o variantă:", " ".join(f"{L}={simple[L]}" for L in LITERE),
+              "| grupat:", " ".join(f"{L}={grupat[L]}" for L in LITERE))
         print("  formate:", ", ".join(f"{k}={v}" for k, v in sorted(formate.items())))
         print("  tipuri:", dict(tipuri), " dificultăți:", dict(sorted(dif.items())))
         print(f"  pachete de câte {MARIME_PACHET}: {-(-n // MARIME_PACHET)} (Maria vede la început doar pachetul 1: 0/{min(n, MARIME_PACHET)})")
     print(f"\nTOTAL: {total} cazuri")
+    ns, ng = sum(tot_simple.values()), sum(tot_grupat.values())
+    print(f"  litere corecte, o variantă ({ns}):", " ".join(f"{L}={tot_simple[L]}" for L in LITERE))
+    print(f"  litere corecte, grupat ({ng}):", " ".join(f"{L}={tot_grupat[L]}" for L in LITERE))
+    for L in LITERE:
+        if ns and not COTA_MIN <= tot_simple[L] / ns <= COTA_MAX:
+            erori.append(f"TOTAL: litera {L} e corectă la {tot_simple[L]}/{ns} întrebări cu o variantă "
+                         f"({tot_simple[L] / ns:.0%}; trebuie între {COTA_MIN:.0%} și {COTA_MAX:.0%})")
+    # La grupat litera vine din câte afirmații sunt adevărate (A = 3, B/C = 2, D = 1, E = 0 sau 4),
+    # deci nu se poate amesteca: se schimbă doar rescriind afirmații. Aici doar avertizăm.
+    rare = [L for L in LITERE if ng and tot_grupat[L] / ng < 0.10]
+    if rare:
+        print(f"  atenție (grupat): literele {', '.join(rare)} sunt rare; ca să apară mai des trebuie "
+              "rescrise afirmații (A = 3 adevărate, D = doar a 4-a, E = toate sau niciuna)")
     if erori:
         print("\nERORI:")
         for e in erori:

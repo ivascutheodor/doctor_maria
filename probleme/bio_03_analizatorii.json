@@ -41,14 +41,14 @@
    "document": null,
    "enunt": "Ochii domnului Ion sunt sănătoși. Ce segment al analizatorului vizual este afectat?",
    "variante": {
-    "A": "segmentul central, aria din scoarță unde impulsul devine senzație",
-    "B": "cristalinul",
-    "C": "segmentul periferic, receptorul din retină",
-    "D": "segmentul intermediar, nervul optic",
-    "E": "corneea"
+    "A": "corneea",
+    "B": "segmentul central, aria din scoarță unde impulsul devine senzație",
+    "C": "segmentul intermediar, nervul optic",
+    "D": "cristalinul",
+    "E": "segmentul periferic, receptorul din retină"
    },
    "corecte": [
-    "A"
+    "B"
    ],
    "explicatie_muffy": "Orice analizator are un segment periferic (receptorul), unul intermediar (căile care conduc impulsul) și unul central (aria din scoarță unde impulsul devine senzație). De aceea „vedem cu creierul”: la domnul Ion ochii lucrează, dar aria vizuală nu.",
    "pagina": 38,
@@ -72,14 +72,14 @@
    "document": null,
    "enunt": "Atingerea ajunge la scoarță pe două căi. Ce este adevărat despre ele?",
    "afirmatii": {
-    "1": "calea directă are puține sinapse și conduce rapid",
-    "2": "calea indirectă conduce la fel de rapid",
-    "3": "calea directă se proiectează într-o arie corticală specifică",
-    "4": "calea indirectă se proiectează într-o arie specifică"
+    "1": "calea indirectă conduce la fel de rapid",
+    "2": "calea directă are puține sinapse și conduce rapid",
+    "3": "calea indirectă se proiectează într-o arie specifică",
+    "4": "calea directă se proiectează într-o arie corticală specifică"
    },
    "afirmatii_corecte": [
-    1,
-    3
+    2,
+    4
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -89,7 +89,7 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "B"
+    "C"
    ],
    "explicatie_muffy": "Calea directă e rapidă și precisă, de aceea domnul Vasile arată exact locul atins. Calea indirectă, prin sistemul reticular activator, conduce lent și se proiectează difuz pe scoarță, menținând starea de veghe.",
    "pagina": 38,
@@ -113,10 +113,10 @@
    "document": null,
    "enunt": "De ce nu sângerează zgârietura Sofiei?",
    "variante": {
-    "A": "pielea Sofiei nu are derm",
-    "B": "sângele circulă doar prin hipoderm",
-    "C": "epidermul are vase, dar sângele s-a coagulat instant",
-    "D": "zgârietura a ajuns în hipoderm, care nu are vase",
+    "A": "zgârietura a ajuns în hipoderm, care nu are vase",
+    "B": "pielea Sofiei nu are derm",
+    "C": "sângele circulă doar prin hipoderm",
+    "D": "epidermul are vase, dar sângele s-a coagulat instant",
     "E": "în epiderm nu pătrund vase de sânge; el se hrănește prin osmoză din lichidul intercelular"
    },
    "corecte": [
@@ -124,7 +124,7 @@
    ],
    "explicatie_muffy": "Epidermul e un epiteliu pluristratificat keratinizat, fără vase. El conține totuși terminații nervoase libere, de aceea zgârietura ustură. Vasele se află în derm.",
    "pagina": 38,
-   "pachet": 1
+   "pachet": 3
   },
   {
    "id": "bio03-004",
@@ -144,14 +144,14 @@
    "document": null,
    "enunt": "Tăietura domnului Paul a ajuns în derm. Ce este adevărat despre derm?",
    "afirmatii": {
-    "1": "în derm se află bulbii firelor de păr și glomerulii glandelor sudoripare",
-    "2": "are un strat papilar, spre epiderm, și unul reticular, spre hipoderm",
-    "3": "dermul este un epiteliu keratinizat",
-    "4": "stratul reticular conține fascicule groase de fibre de colagen și elastice"
+    "1": "are un strat papilar, spre epiderm, și unul reticular, spre hipoderm",
+    "2": "în derm se află bulbii firelor de păr și glomerulii glandelor sudoripare",
+    "3": "stratul reticular conține fascicule groase de fibre de colagen și elastice",
+    "4": "dermul este un epiteliu keratinizat"
    },
    "afirmatii_corecte": [
-    2,
-    4
+    1,
+    3
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -161,11 +161,11 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "C"
+    "B"
    ],
    "explicatie_muffy": "Dermul are două straturi: papilar (cu papilele dermice) și reticular (cu fibre groase), și conține vase de sânge. Bulbii firelor de păr și glomerulii glandelor sudoripare se află în hipoderm, iar epiteliul keratinizat este epidermul.",
    "pagina": 38,
-   "pachet": 3
+   "pachet": 2
   },
   {
    "id": "bio03-005",
@@ -185,18 +185,18 @@
    "document": null,
    "enunt": "Ce formațiuni ale pielii lui Andrei, care dau amprentele, au fost afectate?",
    "variante": {
-    "A": "glandele sudoripare",
-    "B": "unghiile",
+    "A": "corpusculii Vater–Pacini",
+    "B": "glandele sudoripare",
     "C": "bulbii firelor de păr",
-    "D": "crestele papilare, formate de papilele dermice",
-    "E": "corpusculii Vater–Pacini"
+    "D": "unghiile",
+    "E": "crestele papilare, formate de papilele dermice"
    },
    "corecte": [
-    "D"
+    "E"
    ],
    "explicatie_muffy": "În stratul papilar al dermului sunt papilele dermice. Pe degete ele formează crestele papilare, a căror întipărire dă amprentele. Dacă dermul nu e distrus, crestele se refac.",
    "pagina": 38,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio03-006",
@@ -228,13 +228,13 @@
    "enunt": "Ce receptori din tălpile Biancăi nu mai simt vibrațiile?",
    "variante": {
     "A": "corpusculii Krause",
-    "B": "corpusculii Meissner",
-    "C": "fusurile neuromusculare",
-    "D": "discurile Merkel",
-    "E": "corpusculii Vater–Pacini"
+    "B": "discurile Merkel",
+    "C": "corpusculii Vater–Pacini",
+    "D": "fusurile neuromusculare",
+    "E": "corpusculii Meissner"
    },
    "corecte": [
-    "E"
+    "C"
    ],
    "explicatie_muffy": "Corpusculii Vater–Pacini sunt cei mai mari corpusculi, se află în hipoderm, se adaptează foarte rapid și recepționează vibrațiile. Meissner și Merkel, mai superficiali, recepționează atingerea.",
    "pagina": 38,
@@ -299,14 +299,14 @@
    "document": null,
    "enunt": "De ce îl doare pe domnul Costel tot mai tare, în loc să se obișnuiască?",
    "variante": {
-    "A": "receptorii pentru durere se adaptează foarte repede",
+    "A": "receptorii pentru durere se adaptează puțin sau deloc, iar un stimul care persistă poate crește senzația",
     "B": "durerea e transmisă de corpusculii Vater–Pacini",
-    "C": "receptorii pentru durere se adaptează puțin sau deloc, iar un stimul care persistă poate crește senzația",
-    "D": "durerea scade întotdeauna după câteva minute",
-    "E": "receptorii pentru durere sunt doar în epiderm"
+    "C": "receptorii pentru durere sunt doar în epiderm",
+    "D": "receptorii pentru durere se adaptează foarte repede",
+    "E": "durerea scade întotdeauna după câteva minute"
    },
    "corecte": [
-    "C"
+    "A"
    ],
    "explicatie_muffy": "Receptorii pentru durere sunt mai ales terminații libere, stimulate de factori mecanici, termici și chimici. Ei se adaptează puțin sau deloc, iar un stimul care persistă poate face durerea mai puternică. Durerea are rol de alarmă.",
    "pagina": 39,
@@ -330,14 +330,14 @@
    "document": null,
    "enunt": "Ce receptori din degetele Mamei au fost stimulați de tava fierbinte, pe lângă cei pentru căldură?",
    "variante": {
-    "A": "fusurile neuromusculare",
-    "B": "corpusculii Vater–Pacini",
-    "C": "corpusculii Krause",
-    "D": "receptorii pentru durere (algoreceptorii)",
-    "E": "baroreceptorii"
+    "A": "corpusculii Krause",
+    "B": "baroreceptorii",
+    "C": "receptorii pentru durere (algoreceptorii)",
+    "D": "corpusculii Vater–Pacini",
+    "E": "fusurile neuromusculare"
    },
    "corecte": [
-    "D"
+    "C"
    ],
    "explicatie_muffy": "Receptorii termici sunt terminații libere subțiri, fără mielină. Temperaturile extreme stimulează și algoreceptorii, de aceea tava fierbinte doare.",
    "pagina": 39,
@@ -361,18 +361,18 @@
    "document": null,
    "enunt": "Ce receptori din dermul Anei îi transmit senzația de rece?",
    "variante": {
-    "A": "corpusculii Krause",
-    "B": "corpusculii Meissner",
-    "C": "corpusculii Ruffini",
-    "D": "discurile Merkel",
-    "E": "fusurile neuromusculare"
+    "A": "fusurile neuromusculare",
+    "B": "corpusculii Krause",
+    "C": "discurile Merkel",
+    "D": "corpusculii Ruffini",
+    "E": "corpusculii Meissner"
    },
    "corecte": [
-    "A"
+    "B"
    ],
    "explicatie_muffy": "În derm se află corpusculii Meissner, Krause și Ruffini. Corpusculii Ruffini sunt considerați receptori pentru cald, iar corpusculii Krause pentru rece. Meissner și Merkel sunt receptori tactili.",
    "pagina": 39,
-   "pachet": 3
+   "pachet": 1
   },
   {
    "id": "bio03-011",
@@ -392,14 +392,14 @@
    "document": null,
    "enunt": "Ce structuri din epidermul domnului Petre simt arsura, deși epidermul nu are vase?",
    "variante": {
-    "A": "terminațiile nervoase libere, arborizații dendritice ale neuronilor din ganglionii spinali",
-    "B": "bulbii firelor de păr",
+    "A": "glomerulii glandelor sudoripare",
+    "B": "fusurile neuromusculare",
     "C": "corpusculii Vater–Pacini",
-    "D": "glomerulii glandelor sudoripare",
-    "E": "fusurile neuromusculare"
+    "D": "bulbii firelor de păr",
+    "E": "terminațiile nervoase libere, arborizații dendritice ale neuronilor din ganglionii spinali"
    },
    "corecte": [
-    "A"
+    "E"
    ],
    "explicatie_muffy": "Epidermul e hrănit prin osmoză, fără vase, dar are terminații nervoase libere, care sunt receptori pentru durere. Corpusculii Vater–Pacini, bulbii firelor de păr și glomerulii glandelor sudoripare se află în hipoderm.",
    "pagina": 39,
@@ -434,9 +434,9 @@
    "document": null,
    "enunt": "De ce localizează domnul Gheorghe mult mai prost atingerea pe spate decât pe mână?",
    "variante": {
-    "A": "pe spate nu există receptori tactili",
-    "B": "pe spate receptorii sunt mai deși decât pe deget",
-    "C": "câmpurile receptoare au aceeași mărime peste tot",
+    "A": "pe spate receptorii sunt mai deși decât pe deget",
+    "B": "câmpurile receptoare au aceeași mărime peste tot",
+    "C": "pe spate nu există receptori tactili",
     "D": "suprafața câmpului receptor e invers proporțională cu densitatea receptorilor",
     "E": "atingerea de pe spate merge doar la cerebel"
    },
@@ -465,18 +465,18 @@
    "document": null,
    "enunt": "Ca să vezi dacă degetul Alexandrei și-a revenit, îi măsori acuitatea tactilă. Ce măsori, de fapt?",
    "variante": {
-    "A": "temperatura cea mai mică pe care o simte",
-    "B": "forța cu care strânge pumnul",
-    "C": "distanța cea mai mică la care două vârfuri aplicate simultan sunt simțite separat",
-    "D": "numărul de fire de păr de pe deget",
-    "E": "timpul în care simte durerea"
+    "A": "numărul de fire de păr de pe deget",
+    "B": "distanța cea mai mică la care două vârfuri aplicate simultan sunt simțite separat",
+    "C": "timpul în care simte durerea",
+    "D": "forța cu care strânge pumnul",
+    "E": "temperatura cea mai mică pe care o simte"
    },
    "corecte": [
-    "C"
+    "B"
    ],
    "explicatie_muffy": "Aplici ambele vârfuri ale unui compas, le apropii treptat și notezi distanța minimă la care încă le simți separat. Acea distanță, în milimetri, este acuitatea tactilă a regiunii.",
    "pagina": 40,
-   "pachet": 3
+   "pachet": 4
   },
   {
    "id": "bio03-014",
@@ -496,14 +496,14 @@
    "document": null,
    "enunt": "Ce receptori o protejează pe Ioana, oprind contracția când tendonul e întins prea tare?",
    "variante": {
-    "A": "corpusculii Meissner din piele",
-    "B": "corpusculii neurotendinoși Golgi, de la joncțiunea mușchi–tendon",
-    "C": "discurile Merkel",
-    "D": "fusurile neuromusculare din centrul mușchiului",
+    "A": "corpusculii neurotendinoși Golgi, de la joncțiunea mușchi–tendon",
+    "B": "fusurile neuromusculare din centrul mușchiului",
+    "C": "corpusculii Meissner din piele",
+    "D": "discurile Merkel",
     "E": "corpusculii Krause"
    },
    "corecte": [
-    "B"
+    "A"
    ],
    "explicatie_muffy": "Corpusculii Golgi sunt la joncțiunea mușchi–tendon și sunt stimulați de întinderea puternică a tendonului. Ei monitorizează continuu tensiunea și previn contracția excesivă sau alungirea exagerată a mușchiului.",
    "pagina": 41,
@@ -527,14 +527,14 @@
    "document": null,
    "enunt": "Tonusul mușchilor lui Ștefan e menținut cu ajutorul fusurilor neuromusculare. Ce este adevărat despre ele?",
    "afirmatii": {
-    "1": "fibrele din interiorul lor se numesc fibre intrafusale",
-    "2": "fibrele intrafusale primesc comenzi de la motoneuronii alfa",
-    "3": "fibrele intrafusale sunt dispuse paralel cu cele extrafusale",
-    "4": "porțiunea centrală a fibrelor intrafusale este contractilă"
+    "1": "fibrele intrafusale primesc comenzi de la motoneuronii alfa",
+    "2": "fibrele din interiorul lor se numesc fibre intrafusale",
+    "3": "porțiunea centrală a fibrelor intrafusale este contractilă",
+    "4": "fibrele intrafusale sunt dispuse paralel cu cele extrafusale"
    },
    "afirmatii_corecte": [
-    1,
-    3
+    2,
+    4
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -544,7 +544,7 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "B"
+    "C"
    ],
    "explicatie_muffy": "Fusul are 5–10 fibre intrafusale, paralele cu cele extrafusale. Capetele lor sunt contractile, iar centrul nu. Fibrele intrafusale primesc comenzi de la motoneuronii gama, iar fibrele extrafusale de la motoneuronii alfa.",
    "pagina": 41,
@@ -568,14 +568,14 @@
    "document": null,
    "enunt": "Tonusul mușchilor lui Mihai pornește când motoneuronii gama contractă capetele fibrelor intrafusale. Ce urmează?",
    "variante": {
-    "A": "se relaxează toate fibrele musculare",
-    "B": "fibrele extrafusale trimit impulsul înapoi la motoneuronii gama",
-    "C": "se contractă doar corpusculii Golgi",
-    "D": "impulsul merge direct la scoarță, fără măduvă",
-    "E": "se întinde porțiunea centrală, se stimulează fibrele senzitive, iar motoneuronul alfa contractă fibrele extrafusale"
+    "A": "fibrele extrafusale trimit impulsul înapoi la motoneuronii gama",
+    "B": "se contractă doar corpusculii Golgi",
+    "C": "se întinde porțiunea centrală, se stimulează fibrele senzitive, iar motoneuronul alfa contractă fibrele extrafusale",
+    "D": "se relaxează toate fibrele musculare",
+    "E": "impulsul merge direct la scoarță, fără măduvă"
    },
    "corecte": [
-    "E"
+    "C"
    ],
    "explicatie_muffy": "Motoneuronii gama contractă capetele fibrelor intrafusale, partea centrală se întinde și stimulează fibrele senzitive (anulospirale și „în floare”). Impulsul ajunge la motoneuronul alfa, care contractă fibrele extrafusale. Așa se menține tonusul.",
    "pagina": 41,
@@ -599,14 +599,14 @@
    "document": null,
    "enunt": "Ce receptori din genunchiul lui Luca transmit durerea?",
    "variante": {
-    "A": "terminațiile nervoase libere din capsula articulară",
-    "B": "discurile Merkel",
-    "C": "corpusculii Krause",
-    "D": "fusurile neuromusculare",
-    "E": "corpusculii Ruffini din capsula articulară"
+    "A": "discurile Merkel",
+    "B": "fusurile neuromusculare",
+    "C": "corpusculii Ruffini din capsula articulară",
+    "D": "corpusculii Krause",
+    "E": "terminațiile nervoase libere din capsula articulară"
    },
    "corecte": [
-    "A"
+    "E"
    ],
    "explicatie_muffy": "Terminațiile nervoase libere se ramifică în toată grosimea capsulei articulare și transmit durerea. Corpusculii Ruffini din capsulă recepționează poziția și mișcările articulației.",
    "pagina": 41,
@@ -672,18 +672,18 @@
    "document": null,
    "enunt": "Unde se află receptorii olfactivi ai Mamei, la care mirosul nu mai ajunge?",
    "variante": {
-    "A": "în faringe",
-    "B": "în sinusurile frontale",
-    "C": "în partea postero-superioară a foselor nazale, în mucoasa olfactivă",
-    "D": "chiar la intrarea în nări",
-    "E": "pe limbă"
+    "A": "în partea postero-superioară a foselor nazale, în mucoasa olfactivă",
+    "B": "pe limbă",
+    "C": "în sinusurile frontale",
+    "D": "în faringe",
+    "E": "chiar la intrarea în nări"
    },
    "corecte": [
-    "C"
+    "A"
    ],
    "explicatie_muffy": "Receptorii olfactivi ocupă partea de sus și din spate a foselor nazale. Substanța mirositoare trebuie să ajungă acolo și să se dizolve în mucus, iar când mucoasa e umflată de la răceală, mirosul se pierde.",
    "pagina": 42,
-   "pachet": 4
+   "pachet": 3
   },
   {
    "id": "bio03-020",
@@ -703,14 +703,14 @@
    "document": null,
    "enunt": "Primii neuroni ai căii mirosului s-au lezat la lovitură. Ce sunt ei?",
    "variante": {
-    "A": "neuronii pseudounipolari din ganglionul spinal",
-    "B": "celulele mitrale din bulbul olfactiv",
-    "C": "neuronii din talamus",
-    "D": "celulele gustative",
-    "E": "celulele bipolare din mucoasa olfactivă, ale căror axoni formează nervii olfactivi"
+    "A": "celulele gustative",
+    "B": "neuronii din talamus",
+    "C": "celulele bipolare din mucoasa olfactivă, ale căror axoni formează nervii olfactivi",
+    "D": "celulele mitrale din bulbul olfactiv",
+    "E": "neuronii pseudounipolari din ganglionul spinal"
    },
    "corecte": [
-    "E"
+    "C"
    ],
    "explicatie_muffy": "Receptorii olfactivi sunt celule bipolare: dendrita se termină cu butonul olfactiv cu cili, iar axonii formează nervii olfactivi. Celulele mitrale din bulbul olfactiv sunt al doilea neuron.",
    "pagina": 42,
@@ -735,17 +735,17 @@
    "enunt": "Pe unde trec axonii celulelor olfactive, rupți la fractura lui Tudor?",
    "variante": {
     "A": "prin trompa lui Eustachio",
-    "B": "prin talamus",
-    "C": "prin canalul optic",
-    "D": "prin lama ciuruită a etmoidului, spre bulbul olfactiv",
-    "E": "prin gaura occipitală, spre măduvă"
+    "B": "prin gaura occipitală, spre măduvă",
+    "C": "prin talamus",
+    "D": "prin canalul optic",
+    "E": "prin lama ciuruită a etmoidului, spre bulbul olfactiv"
    },
    "corecte": [
-    "D"
+    "E"
    ],
    "explicatie_muffy": "Axonii celulelor bipolare străbat lama ciuruită a etmoidului și fac sinapsă cu celulele mitrale din bulbul olfactiv. Axonii acestora formează tractul olfactiv, care se proiectează pe fața medială a lobului temporal.",
    "pagina": 42,
-   "pachet": 3
+   "pachet": 4
   },
   {
    "id": "bio03-022",
@@ -807,14 +807,14 @@
    "document": null,
    "enunt": "Cum și-a dat seama doamna Rodica de scurgere, deși metanul din rețeaua de gaz nu are miros?",
    "variante": {
-    "A": "metanul are un miros foarte puternic",
-    "B": "durerea de cap a fost semnalul, nu mirosul",
-    "C": "gazul a fost simțit de receptorii gustativi",
-    "D": "receptorii olfactivi simt orice gaz, chiar fără miros",
-    "E": "gazului i se adaugă mercaptan, la care avem o sensibilitate olfactivă foarte mare"
+    "A": "gazul a fost simțit de receptorii gustativi",
+    "B": "receptorii olfactivi simt orice gaz, chiar fără miros",
+    "C": "durerea de cap a fost semnalul, nu mirosul",
+    "D": "gazului i se adaugă mercaptan, la care avem o sensibilitate olfactivă foarte mare",
+    "E": "metanul are un miros foarte puternic"
    },
    "corecte": [
-    "E"
+    "D"
    ],
    "explicatie_muffy": "Metanul este inodor. Mercaptanul, un derivat organic al sulfului, se simte chiar la concentrații extrem de mici, de aceea un adaos infim ne avertizează imediat de o scurgere de gaz.",
    "pagina": 43,
@@ -849,14 +849,14 @@
    "document": null,
    "enunt": "Ce condiție necesară mirosului nu mai este îndeplinită la Ana?",
    "variante": {
-    "A": "celulele olfactive s-au transformat în celule gustative",
-    "B": "substanța nu mai e volatilă",
-    "C": "substanța mirositoare nu mai poate traversa stratul de mucus ca să ajungă la celulele olfactive",
-    "D": "aerul nu mai intră deloc în plămâni",
-    "E": "calea olfactivă nu mai trece prin talamus"
+    "A": "substanța nu mai e volatilă",
+    "B": "aerul nu mai intră deloc în plămâni",
+    "C": "celulele olfactive s-au transformat în celule gustative",
+    "D": "calea olfactivă nu mai trece prin talamus",
+    "E": "substanța mirositoare nu mai poate traversa stratul de mucus ca să ajungă la celulele olfactive"
    },
    "corecte": [
-    "C"
+    "E"
    ],
    "explicatie_muffy": "Ca să fie mirosită, o substanță trebuie să fie volatilă, să ajungă în nări și să fie solubilă, ca să traverseze stratul de mucus și să atingă celulele olfactive. Mucusul gros o oprește.",
    "pagina": 42,
@@ -880,14 +880,14 @@
    "document": null,
    "enunt": "Proeminențele aspre de pe limba Fratelui nu au muguri gustativi. Ce papile sunt?",
    "variante": {
-    "A": "papilele foliate",
-    "B": "papilele dermice",
-    "C": "papilele fungiforme",
-    "D": "papilele filiforme",
-    "E": "papilele caliciforme"
+    "A": "papilele dermice",
+    "B": "papilele filiforme",
+    "C": "papilele caliciforme",
+    "D": "papilele fungiforme",
+    "E": "papilele foliate"
    },
    "corecte": [
-    "D"
+    "B"
    ],
    "explicatie_muffy": "Mugurii gustativi se află în papilele caliciforme, fungiforme și foliate. Papilele filiforme, care dau limbii aspectul aspru, nu au muguri gustativi.",
    "pagina": 43,
@@ -911,14 +911,14 @@
    "document": null,
    "enunt": "De ce simte Sofia gustul bomboanei abia după ce bea apă?",
    "variante": {
-    "A": "febra distruge toți mugurii gustativi",
-    "B": "ca să aibă gust, o substanță trebuie să fie dizolvată în apă sau în salivă",
+    "A": "bomboana nu are deloc zahăr",
+    "B": "mugurii gustativi funcționează doar la rece",
     "C": "gustul dulce e simțit doar pe baza limbii",
-    "D": "mugurii gustativi funcționează doar la rece",
-    "E": "bomboana nu are deloc zahăr"
+    "D": "ca să aibă gust, o substanță trebuie să fie dizolvată în apă sau în salivă",
+    "E": "febra distruge toți mugurii gustativi"
    },
    "corecte": [
-    "B"
+    "D"
    ],
    "explicatie_muffy": "Doar substanțele dizolvate în apă sau în salivă stimulează mugurii gustativi. Pe limba uscată de febră, bomboana nu se dizolvă, deci nu are gust până când Sofia nu bea apă.",
    "pagina": 43,
@@ -942,14 +942,14 @@
    "document": null,
    "enunt": "Ce neuron al căii gustului se află în bulb, unde e leziunea domnului Petre?",
    "variante": {
-    "A": "celula gustativă",
+    "A": "al treilea neuron, în talamus",
     "B": "neuronii din aria gustativă",
-    "C": "al treilea neuron, în talamus",
-    "D": "primul neuron, în ganglionii nervilor VII, IX și X",
-    "E": "al doilea neuron (deutoneuronul), în nucleul solitar"
+    "C": "celula gustativă",
+    "D": "al doilea neuron (deutoneuronul), în nucleul solitar",
+    "E": "primul neuron, în ganglionii nervilor VII, IX și X"
    },
    "corecte": [
-    "E"
+    "D"
    ],
    "explicatie_muffy": "Protoneuronul e în ganglionii nervilor facial, glosofaringian și vag, deutoneuronul în nucleul solitar din bulb. Axonii urcă la talamus, iar de acolo impulsul ajunge în aria gustativă, în partea de jos a girului postcentral.",
    "pagina": 43,
@@ -1015,14 +1015,14 @@
    "document": null,
    "enunt": "Ce explică ce simte domnul Vasile?",
    "variante": {
-    "A": "pragul e mai scăzut pentru dulce decât pentru amar",
-    "B": "pragul e același pentru toate gusturile",
-    "C": "pragul gustativ e mai ridicat pentru dulce și mai scăzut pentru amar",
+    "A": "pragul e același pentru toate gusturile",
+    "B": "pragul gustativ e mai ridicat pentru dulce și mai scăzut pentru amar",
+    "C": "pragul e mai scăzut pentru dulce decât pentru amar",
     "D": "amarul nu are prag",
     "E": "cafeaua caldă are mai mult gust decât cea răcită"
    },
    "corecte": [
-    "C"
+    "B"
    ],
    "explicatie_muffy": "Simțim amarul la concentrații mult mai mici decât dulcele, de aceea un pic de zaț e suficient, iar zahărul trebuie pus mult. Băuturile prea calde sau prea reci nu au gust.",
    "pagina": 44,
@@ -1047,13 +1047,13 @@
    "enunt": "Ce face gustul acru al lămâii în gura domnului Ion?",
    "variante": {
     "A": "e un reflex condiționat, învățat",
-    "B": "declanșează reflex necondiționat secreția glandelor digestive, de exemplu saliva",
-    "C": "distruge mugurii gustativi",
-    "D": "oprește secreția salivară",
+    "B": "distruge mugurii gustativi",
+    "C": "oprește secreția salivară",
+    "D": "declanșează reflex necondiționat secreția glandelor digestive, de exemplu saliva",
     "E": "stimulează doar receptorii olfactivi"
    },
    "corecte": [
-    "B"
+    "D"
    ],
    "explicatie_muffy": "Gustul ne informează despre calitatea alimentelor și declanșează reflex secrețiile digestive, de exemplu saliva. Cele patru gusturi primare sunt acru, sărat, dulce și amar.",
    "pagina": 43,
@@ -1088,18 +1088,18 @@
    "document": null,
    "enunt": "Ce lentilă s-a opacifiat în ochiul domnului Petre?",
    "variante": {
-    "A": "corpul vitros, o masă gelatinoasă",
-    "B": "corneea, partea transparentă a tunicii externe",
-    "C": "retina, tunica internă",
-    "D": "cristalinul, o lentilă biconvexă între iris și corpul vitros, hrănită prin difuziune",
-    "E": "coroida, din tunica medie"
+    "A": "corneea, partea transparentă a tunicii externe",
+    "B": "retina, tunica internă",
+    "C": "cristalinul, o lentilă biconvexă între iris și corpul vitros, hrănită prin difuziune",
+    "D": "coroida, din tunica medie",
+    "E": "corpul vitros, o masă gelatinoasă"
    },
    "corecte": [
-    "D"
+    "C"
    ],
    "explicatie_muffy": "Cristalinul e o lentilă biconvexă, transparentă, între iris și corpul vitros, ținută de ligamentul suspensor. Nu are vase: se hrănește prin difuziune de la vasele proceselor ciliare. Opacifierea lui încețoșează vederea.",
    "pagina": 45,
-   "pachet": 6
+   "pachet": 5
   },
   {
    "id": "bio03-032",
@@ -1162,17 +1162,17 @@
    "enunt": "De ce l-a durut atât de tare pe Luca un fir atât de mic?",
    "variante": {
     "A": "corneea are multe vase de sânge, care s-au rupt",
-    "B": "firul a ajuns pe retină",
-    "C": "sclerotica e foarte bogat inervată",
-    "D": "corneea nu are terminații nervoase",
-    "E": "corneea nu are vase de sânge, dar are numeroase fibre nervoase"
+    "B": "sclerotica e foarte bogat inervată",
+    "C": "corneea nu are vase de sânge, dar are numeroase fibre nervoase",
+    "D": "firul a ajuns pe retină",
+    "E": "corneea nu are terminații nervoase"
    },
    "corecte": [
-    "E"
+    "C"
    ],
    "explicatie_muffy": "Corneea e transparentă tocmai pentru că nu are vase, dar e foarte bogat inervată, deci orice fir de praf doare. Atingerea ei declanșează reflexul cornean de clipire și lăcrimarea.",
    "pagina": 44,
-   "pachet": 7
+   "pachet": 6
   },
   {
    "id": "bio03-034",
@@ -1192,14 +1192,14 @@
    "document": null,
    "enunt": "Ce este adevărat despre ochiul lovit al domnului Ion?",
    "afirmatii": {
-    "1": "pe sclerotică se inseră mușchii extrinseci, care mișcă globul ocular",
-    "2": "procesele ciliare secretă corpul vitros",
-    "3": "irisul are în mijloc un orificiu, pupila",
-    "4": "sclerotica este transparentă"
+    "1": "procesele ciliare secretă corpul vitros",
+    "2": "pe sclerotică se inseră mușchii extrinseci, care mișcă globul ocular",
+    "3": "sclerotica este transparentă",
+    "4": "irisul are în mijloc un orificiu, pupila"
    },
    "afirmatii_corecte": [
-    1,
-    3
+    2,
+    4
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -1209,7 +1209,7 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "B"
+    "C"
    ],
    "explicatie_muffy": "Sclerotica, opacă, formează 5/6 din tunica fibroasă, iar pe ea se inseră mușchii extrinseci; de aceea ochiul lovit nu se mai mișcă bine. Irisul are în mijloc pupila. Procesele ciliare secretă umoarea apoasă, nu corpul vitros.",
    "pagina": 44,
@@ -1234,13 +1234,13 @@
    "enunt": "Lichidul care se acumulează în ochiul doamnei Rodica e umoarea apoasă. Ce structură o produce?",
    "variante": {
     "A": "corneea",
-    "B": "cristalinul",
-    "C": "retina",
-    "D": "procesele ciliare ale corpului ciliar",
+    "B": "procesele ciliare ale corpului ciliar",
+    "C": "cristalinul",
+    "D": "retina",
     "E": "sclerotica"
    },
    "corecte": [
-    "D"
+    "B"
    ],
    "explicatie_muffy": "Umoarea apoasă e un lichid incolor secretat de procesele ciliare, aglomerări capilare din corpul ciliar. Ea face parte din mediile refringente, alături de cornee, cristalin și corpul vitros.",
    "pagina": 44,
@@ -1264,14 +1264,14 @@
    "document": null,
    "enunt": "De ce nu vede Fratele steaua slabă când o privește direct?",
    "variante": {
-    "A": "conurile sunt cele mai sensibile la lumina slabă",
-    "B": "ochiul lui are miopie",
-    "C": "în fovea centralis sunt numai conuri, adaptate pentru lumină intensă, nu bastonașe",
-    "D": "fovea centralis e pata oarbă",
-    "E": "în fovea centralis sunt numai bastonașe"
+    "A": "în fovea centralis sunt numai bastonașe",
+    "B": "în fovea centralis sunt numai conuri, adaptate pentru lumină intensă, nu bastonașe",
+    "C": "fovea centralis e pata oarbă",
+    "D": "ochiul lui are miopie",
+    "E": "conurile sunt cele mai sensibile la lumina slabă"
    },
    "corecte": [
-    "C"
+    "B"
    ],
    "explicatie_muffy": "Când privești direct, imaginea cade pe fovea centralis, unde sunt numai conuri, adaptate pentru lumină puternică și culori. Bastonașele, mult mai sensibile la lumină slabă, sunt în restul retinei, de aceea steaua apare când te uiți pe lângă ea.",
    "pagina": 45,
@@ -1339,13 +1339,13 @@
    "enunt": "În ce loc al retinei Monicăi cade imaginea punctului care dispare?",
    "variante": {
     "A": "cristalinul",
-    "B": "pata galbenă",
-    "C": "fovea centralis",
-    "D": "pata oarbă, unde iese nervul optic",
-    "E": "irisul"
+    "B": "fovea centralis",
+    "C": "irisul",
+    "D": "pata galbenă",
+    "E": "pata oarbă, unde iese nervul optic"
    },
    "corecte": [
-    "D"
+    "E"
    ],
    "explicatie_muffy": "Pata oarbă e locul unde nervul optic iese din ochi și intră arterele. Acolo nu sunt fotoreceptori, deci un obiect a cărui imagine cade acolo nu se vede. E normal, la orice ochi.",
    "pagina": 45,
@@ -1369,18 +1369,18 @@
    "document": null,
    "enunt": "Ce celule ale retinei domnului Gheorghe, ai căror axoni formează nervul optic, s-au pierdut?",
    "variante": {
-    "A": "celulele cu bastonașe",
-    "B": "celulele multipolare (ganglionare), al doilea neuron al căii optice",
-    "C": "celulele mitrale",
-    "D": "celulele bipolare, primul neuron",
-    "E": "celulele cu conuri"
+    "A": "celulele mitrale",
+    "B": "celulele cu bastonașe",
+    "C": "celulele cu conuri",
+    "D": "celulele multipolare (ganglionare), al doilea neuron al căii optice",
+    "E": "celulele bipolare, primul neuron"
    },
    "corecte": [
-    "B"
+    "D"
    ],
    "explicatie_muffy": "Fotoreceptorii transformă lumina în impuls, celulele bipolare sunt primul neuron al căii optice, iar celulele multipolare sunt al doilea neuron. Axonii lor formează nervul optic.",
    "pagina": 45,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio03-040",
@@ -1400,14 +1400,14 @@
    "document": null,
    "enunt": "Lumina trece prin corneea zgâriată a lui Tudor. Prin ce trece apoi, în ordine, până la retină?",
    "variante": {
-    "A": "pupila, coroida, corpul vitros",
-    "B": "cristalinul, umoarea apoasă, corpul vitros",
-    "C": "umoarea apoasă, cristalinul, corpul vitros",
-    "D": "corpul vitros, cristalinul, umoarea apoasă",
-    "E": "sclerotica, coroida, retina"
+    "A": "umoarea apoasă, cristalinul, corpul vitros",
+    "B": "sclerotica, coroida, retina",
+    "C": "pupila, coroida, corpul vitros",
+    "D": "cristalinul, umoarea apoasă, corpul vitros",
+    "E": "corpul vitros, cristalinul, umoarea apoasă"
    },
    "corecte": [
-    "C"
+    "A"
    ],
    "explicatie_muffy": "Lumina trece prin cornee, umoarea apoasă din camera anterioară, cristalin și corpul vitros, apoi ajunge la retină. Orice zgârietură a corneei, primul mediu refringent, încețoșează imaginea.",
    "pagina": 45,
@@ -1432,13 +1432,13 @@
    "enunt": "Ochelarii de +2 dioptrii adaugă puțin la puterea ochiului Ioanei, dar o scapă de efort. Ce putere are aparatul dioptric al ochiului normal, considerat o singură lentilă?",
    "variante": {
     "A": "20 de dioptrii, cu centrul optic pe retină",
-    "B": "2 dioptrii",
-    "C": "aproximativ 60 de dioptrii, cu centrul optic la 17 mm în fața retinei",
-    "D": "100 de dioptrii",
-    "E": "6 dioptrii, cu centrul optic în cristalin"
+    "B": "aproximativ 60 de dioptrii, cu centrul optic la 17 mm în fața retinei",
+    "C": "100 de dioptrii",
+    "D": "6 dioptrii, cu centrul optic în cristalin",
+    "E": "2 dioptrii"
    },
    "corecte": [
-    "C"
+    "B"
    ],
    "explicatie_muffy": "Corneea și cristalinul dau împreună circa 60 de dioptrii (40 + 20), cu centrul optic la 17 mm în fața retinei. Ochelarii de +2 adaugă foarte puțin la această putere, dar destul cât ochiul să nu mai forțeze la citit.",
    "pagina": 45,
@@ -1504,14 +1504,14 @@
    "document": null,
    "enunt": "De ce nu mai poate Mama citi de aproape?",
    "variante": {
-    "A": "cataracta: cristalinul devine opac",
-    "B": "lipsa vitaminei A",
-    "C": "miopia: imaginea se formează înaintea retinei",
-    "D": "astigmatismul: corneea are mai multe raze de curbură",
-    "E": "prezbiopia: cu vârsta cristalinul devine mai gros și mai puțin elastic"
+    "A": "miopia: imaginea se formează înaintea retinei",
+    "B": "astigmatismul: corneea are mai multe raze de curbură",
+    "C": "prezbiopia: cu vârsta cristalinul devine mai gros și mai puțin elastic",
+    "D": "lipsa vitaminei A",
+    "E": "cataracta: cristalinul devine opac"
    },
    "corecte": [
-    "E"
+    "C"
    ],
    "explicatie_muffy": "Odată cu trecerea anilor cristalinul își pierde elasticitatea și nu se mai poate bomba suficient pentru aproape. Aceasta este prezbiopia, iar ea se corectează cu lentile convergente pentru citit.",
    "pagina": 46,
@@ -1535,14 +1535,14 @@
    "document": null,
    "enunt": "Îl sfătuiești pe Tudor să facă pauze în care privește departe, ca ochii lui să nu mai facă deloc efort de acomodare. Cât de departe trebuie să privească?",
    "variante": {
-    "A": "25 cm, punctul proxim",
-    "B": "17 mm",
-    "C": "1 m",
-    "D": "cel puțin 6 m, unde e punctul remotum al ochiului normal",
-    "E": "oriunde, acomodarea nu depinde de distanță"
+    "A": "1 m",
+    "B": "cel puțin 6 m, unde e punctul remotum al ochiului normal",
+    "C": "oriunde, acomodarea nu depinde de distanță",
+    "D": "25 cm, punctul proxim",
+    "E": "17 mm"
    },
    "corecte": [
-    "D"
+    "B"
    ],
    "explicatie_muffy": "La tineri, punctul proxim (cu acomodare maximă) e la 25 cm, iar punctul remotum (fără acomodare) e la 6 m. Privind la 6 m sau mai departe, mușchiul ciliar se relaxează complet.",
    "pagina": 46,
@@ -1567,13 +1567,13 @@
    "enunt": "Ce centri reglează acomodarea ochilor domnului Nicu?",
    "variante": {
     "A": "măduva spinării, prin fibre simpatice",
-    "B": "centrii corticali și coliculii cvadrigemeni superiori, prin nucleul parasimpatic anexat nervului oculomotor",
+    "B": "cerebelul, prin nervul facial",
     "C": "bulbul, prin nervul vag",
-    "D": "cerebelul, prin nervul facial",
-    "E": "hipotalamusul, prin hipofiză"
+    "D": "hipotalamusul, prin hipofiză",
+    "E": "centrii corticali și coliculii cvadrigemeni superiori, prin nucleul parasimpatic anexat nervului oculomotor"
    },
    "corecte": [
-    "B"
+    "E"
    ],
    "explicatie_muffy": "Acomodarea e un act reflex reglat de centrii corticali și de coliculii superiori. Comanda ajunge la mușchiul ciliar prin nucleul parasimpatic al nervului oculomotor (III), din mezencefal.",
    "pagina": 46,
@@ -1608,18 +1608,18 @@
    "document": null,
    "enunt": "Ce problemă de vedere are Fratele și cu ce se corectează?",
    "variante": {
-    "A": "miopie, corectată cu lentile convergente",
-    "B": "prezbiopie, corectată cu lentile divergente",
+    "A": "astigmatism, corectat cu lentile cilindrice",
+    "B": "miopie, corectată cu lentile convergente",
     "C": "hipermetropie, corectată cu lentile convergente",
-    "D": "astigmatism, corectat cu lentile cilindrice",
-    "E": "miopie, corectată cu lentile divergente"
+    "D": "miopie, corectată cu lentile divergente",
+    "E": "prezbiopie, corectată cu lentile divergente"
    },
    "corecte": [
-    "E"
+    "D"
    ],
    "explicatie_muffy": "Ochiul miop are retina la peste 17 mm de centrul optic, deci imaginea obiectelor îndepărtate se formează înaintea retinei. Persoana apropie obiectele, iar corecția se face cu lentile divergente.",
    "pagina": 46,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio03-047",
@@ -1640,13 +1640,13 @@
    "enunt": "Ce problemă de vedere are Sofia și cum se corectează?",
    "variante": {
     "A": "hipermetropie, corectată cu lentile divergente",
-    "B": "astigmatism, corectat cu lentile cilindrice",
-    "C": "daltonism, corectat cu lentile colorate",
-    "D": "hipermetropie, corectată cu lentile convergente",
+    "B": "daltonism, corectat cu lentile colorate",
+    "C": "hipermetropie, corectată cu lentile convergente",
+    "D": "astigmatism, corectat cu lentile cilindrice",
     "E": "miopie, corectată cu lentile divergente"
    },
    "corecte": [
-    "D"
+    "C"
    ],
    "explicatie_muffy": "La ochiul hipermetrop retina e la mai puțin de 17 mm de centrul optic: imaginile de aproape nu se formează clar, iar persoana depărtează obiectele ca să le vadă. Se corectează cu lentile convergente. Miopul, invers, vede clar aproape și încețoșat departe.",
    "pagina": 46,
@@ -1670,18 +1670,18 @@
    "document": null,
    "enunt": "Ce problemă de vedere are Monica?",
    "variante": {
-    "A": "daltonism",
-    "B": "astigmatism, pentru că corneea are mai multe raze de curbură",
+    "A": "astigmatism, pentru că corneea are mai multe raze de curbură",
+    "B": "daltonism",
     "C": "prezbiopie",
     "D": "miopie",
     "E": "hipermetropie"
    },
    "corecte": [
-    "B"
+    "A"
    ],
    "explicatie_muffy": "Astigmatismul apare când corneea are mai multe raze de curbură, deci imaginile punctelor dintr-un meridian sunt neclare. Se corectează cu lentile cilindrice.",
    "pagina": 46,
-   "pachet": 1
+   "pachet": 3
   },
   {
    "id": "bio03-049",
@@ -1712,14 +1712,14 @@
    "document": null,
    "enunt": "Ce se petrece în retina lui Mihai de începe să vadă treptat?",
    "variante": {
-    "A": "pupila se strânge",
-    "B": "cristalinul se opacifiază",
-    "C": "adaptarea la întuneric: crește cantitatea de pigment vizual din conuri și bastonașe",
-    "D": "conurile preiau vederea nocturnă",
+    "A": "adaptarea la întuneric: crește cantitatea de pigment vizual din conuri și bastonașe",
+    "B": "conurile preiau vederea nocturnă",
+    "C": "cristalinul se opacifiază",
+    "D": "pupila se strânge",
     "E": "pigmentul vizual se descompune complet"
    },
    "corecte": [
-    "C"
+    "A"
    ],
    "explicatie_muffy": "În întuneric retinenul și opsinele se recombină în pigmenți vizuali, iar vitamina A trece în retinen, deci sensibilitatea crește. Vederea nocturnă e asigurată de bastonașe, iar pupila se lărgește.",
    "pagina": 46,
@@ -1765,7 +1765,7 @@
    ],
    "explicatie_muffy": "Retinenul (derivat din vitamina A) e comun tuturor pigmenților, iar opsina diferă. Bastonașele au doar rodopsină și sunt mult mai sensibile decât conurile; unui bastonaș îi ajunge o singură cuantă de lumină.",
    "pagina": 46,
-   "pachet": 8
+   "pachet": 7
   },
   {
    "id": "bio03-051",
@@ -1785,18 +1785,18 @@
    "document": null,
    "enunt": "Ce funcție a ochilor domnului Petre e afectată de lipsa vitaminei A din alimentație?",
    "variante": {
-    "A": "acomodarea pentru aproape",
+    "A": "reflexul cornean",
     "B": "vederea culorilor la lumină puternică",
-    "C": "mișcările globilor oculari",
-    "D": "reflexul cornean",
-    "E": "adaptarea la întuneric"
+    "C": "adaptarea la întuneric",
+    "D": "acomodarea pentru aproape",
+    "E": "mișcările globilor oculari"
    },
    "corecte": [
-    "E"
+    "C"
    ],
    "explicatie_muffy": "Retinenul se formează din vitamina A. Fără ea, pigmentul vizual nu se reface și adaptarea la întuneric e compromisă.",
    "pagina": 47,
-   "pachet": 3
+   "pachet": 1
   },
   {
    "id": "bio03-052",
@@ -1816,18 +1816,18 @@
    "document": null,
    "enunt": "Ce funcție a ochilor domnului Ion e redusă?",
    "variante": {
-    "A": "vederea în profunzime",
-    "B": "vederea diurnă (hemeralopie), care ține de conuri",
+    "A": "mișcările ochilor",
+    "B": "vederea nocturnă (nictalopie), care ține de bastonașe",
     "C": "acomodarea pentru aproape",
-    "D": "mișcările ochilor",
-    "E": "vederea nocturnă (nictalopie), care ține de bastonașe"
+    "D": "vederea diurnă (hemeralopie), care ține de conuri",
+    "E": "vederea în profunzime"
    },
    "corecte": [
-    "B"
+    "D"
    ],
    "explicatie_muffy": "Reducerea vederii diurne se numește hemeralopie, iar a celei nocturne nictalopie. Vederea diurnă și a culorilor e asigurată de conuri, cea nocturnă de bastonașe. Atenție: așa le definește manualul; în multe cărți de medicină termenii apar invers.",
    "pagina": 47,
-   "pachet": 7
+   "pachet": 8
   },
   {
    "id": "bio03-053",
@@ -1847,14 +1847,14 @@
    "document": null,
    "enunt": "Ce este adevărat despre problema Fratelui?",
    "afirmatii": {
-    "1": "se datorează lipsei bastonașelor",
-    "2": "nu are din naștere conurile pentru una dintre culorile fundamentale",
-    "3": "culoarea lipsă e văzută mai strălucitor decât celelalte",
-    "4": "apare aproape exclusiv la bărbați"
+    "1": "nu are din naștere conurile pentru una dintre culorile fundamentale",
+    "2": "se datorează lipsei bastonașelor",
+    "3": "apare aproape exclusiv la bărbați",
+    "4": "culoarea lipsă e văzută mai strălucitor decât celelalte"
    },
    "afirmatii_corecte": [
-    2,
-    4
+    1,
+    3
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -1864,7 +1864,7 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "C"
+    "B"
    ],
    "explicatie_muffy": "Daltonismul e un defect al vederii cromatice, cu genă recesivă pe cromozomul X, de aceea apare mai ales la băieți, la circa 8% dintre bărbați. În locul culorii lipsă se vede un ton cenușiu.",
    "pagina": 47,
@@ -1888,14 +1888,14 @@
    "document": null,
    "enunt": "Ce ar trebui să vadă Irina pe ecran, dacă toate conurile ei lucrează normal?",
    "variante": {
-    "A": "negru, pentru că se anulează",
-    "B": "doar cele trei culori separat",
-    "C": "verde",
-    "D": "alb, pentru că cele trei tipuri de conuri sunt stimulate egal",
-    "E": "galben"
+    "A": "doar cele trei culori separat",
+    "B": "galben",
+    "C": "alb, pentru că cele trei tipuri de conuri sunt stimulate egal",
+    "D": "verde",
+    "E": "negru, pentru că se anulează"
    },
    "corecte": [
-    "D"
+    "C"
    ],
    "explicatie_muffy": "Stimularea egală a celor trei tipuri de conuri dă senzația de alb. Roșu, verde și albastru sunt culorile primare, din care se pot obține toate celelalte.",
    "pagina": 47,
@@ -1919,18 +1919,18 @@
    "document": null,
    "enunt": "De ce o leziune în chiasma optică îi strică domnului Nicu vederea laterală la ambii ochi?",
    "variante": {
-    "A": "în chiasmă se încrucișează fibrele din retina nazală, care primesc imaginile din câmpul lateral",
-    "B": "chiasma e aria vizuală primară",
+    "A": "chiasma e aria vizuală primară",
+    "B": "chiasma e în lobul frontal",
     "C": "chiasma conține doar fibre de la un singur ochi",
-    "D": "chiasma e în lobul frontal",
-    "E": "în chiasmă se încrucișează fibrele din retina temporală"
+    "D": "în chiasmă se încrucișează fibrele din retina temporală",
+    "E": "în chiasmă se încrucișează fibrele din retina nazală, care primesc imaginile din câmpul lateral"
    },
    "corecte": [
-    "A"
+    "E"
    ],
    "explicatie_muffy": "Nervul optic duce fibrele unui ochi la chiasmă. Acolo se încrucișează fibrele din jumătatea nazală a fiecărei retine, care primesc imaginile din partea laterală a câmpului vizual; apăsarea pe chiasmă le afectează pe amândouă.",
    "pagina": 47,
-   "pachet": 4
+   "pachet": 3
   },
   {
    "id": "bio03-056",
@@ -1993,10 +1993,10 @@
    "enunt": "Ce arii ale doamnei Viorica sunt afectate?",
    "variante": {
     "A": "aria vizuală primară, ceea ce produce orbirea",
-    "B": "aria auditivă",
-    "C": "cerebelul",
+    "B": "cerebelul",
+    "C": "aria gustativă",
     "D": "ariile vizuale secundare (asociative), ceea ce produce afazia vizuală",
-    "E": "aria gustativă"
+    "E": "aria auditivă"
    },
    "corecte": [
     "D"
@@ -2024,13 +2024,13 @@
    "enunt": "Ce a pierdut Luca de când vede doar cu un ochi?",
    "variante": {
     "A": "adaptarea la întuneric",
-    "B": "vederea în profunzime (stereoscopică)",
-    "C": "reflexul fotomotor",
-    "D": "vederea culorilor",
-    "E": "acomodarea pentru aproape"
+    "B": "vederea culorilor",
+    "C": "acomodarea pentru aproape",
+    "D": "vederea în profunzime (stereoscopică)",
+    "E": "reflexul fotomotor"
    },
    "corecte": [
-    "B"
+    "D"
    ],
    "explicatie_muffy": "Obiectele din câmpul binocular dau câte o imagine pe fiecare retină, iar imaginile fuzionează pe scoarță într-una singură. Aceasta permite aprecierea distanței, deci vederea în profunzime.",
    "pagina": 48,
@@ -2054,18 +2054,18 @@
    "document": null,
    "enunt": "Imaginile celor doi ochi ai Irinei ar trebui să se unească într-una singură. Unde începe procesul de fuziune?",
    "variante": {
-    "A": "în retină",
-    "B": "în cerebel",
-    "C": "la nivelul corpilor geniculați laterali",
-    "D": "în chiasma optică",
-    "E": "în cristalin"
+    "A": "în chiasma optică",
+    "B": "la nivelul corpilor geniculați laterali",
+    "C": "în retină",
+    "D": "în cristalin",
+    "E": "în cerebel"
    },
    "corecte": [
-    "C"
+    "B"
    ],
    "explicatie_muffy": "Partea comună a celor două câmpuri vizuale este câmpul binocular. Imaginile celor doi ochi fuzionează într-una singură dacă se formează în puncte corespondente. Fuziunea începe în corpii geniculați laterali și se încheie pe scoarță.",
    "pagina": 48,
-   "pachet": 1
+   "pachet": 3
   },
   {
    "id": "bio03-060",
@@ -2096,18 +2096,18 @@
    "document": null,
    "enunt": "Ce se contractă în ochii Sofiei când se aprinde lumina?",
    "variante": {
-    "A": "mușchii extrinseci ai ochiului",
-    "B": "mușchii radiari ai irisului, producând midriază",
-    "C": "mușchiul ciliar",
-    "D": "cristalinul",
-    "E": "mușchii circulari ai irisului, producând mioză"
+    "A": "mușchii circulari ai irisului, producând mioză",
+    "B": "mușchiul ciliar",
+    "C": "mușchii radiari ai irisului, producând midriază",
+    "D": "mușchii extrinseci ai ochiului",
+    "E": "cristalinul"
    },
    "corecte": [
-    "E"
+    "A"
    ],
    "explicatie_muffy": "La lumină puternică se contractă mușchii circulari ai irisului, iar pupila se micșorează (mioză). La întuneric se contractă mușchii radiari și apare midriaza. Centrii acestui reflex sunt în mezencefal.",
    "pagina": 46,
-   "pachet": 4
+   "pachet": 6
   },
   {
    "id": "bio03-061",
@@ -2127,14 +2127,14 @@
    "document": null,
    "enunt": "Domnul Mircea vede lumina, deci retina și nervul optic lucrează. Pe ce nerv ar trebui să vină comanda care strânge pupila?",
    "variante": {
-    "A": "pe nervul facial (VII)",
-    "B": "pe nervul optic (II)",
-    "C": "pe nervul trigemen (V)",
-    "D": "pe fibrele simpatice din măduva toracală",
-    "E": "pe fibrele parasimpatice ale nervului oculomotor (III)"
+    "A": "pe nervul trigemen (V)",
+    "B": "pe fibrele parasimpatice ale nervului oculomotor (III)",
+    "C": "pe nervul optic (II)",
+    "D": "pe nervul facial (VII)",
+    "E": "pe fibrele simpatice din măduva toracală"
    },
    "corecte": [
-    "E"
+    "B"
    ],
    "explicatie_muffy": "Lumina e captată de retină, impulsul merge pe nervul optic la centrul reflexului fotomotor din trunchiul cerebral, iar comanda vine pe fibrele parasimpatice ale nervului III la mușchiul circular al irisului, care micșorează pupila.",
    "pagina": 47,
@@ -2158,14 +2158,14 @@
    "document": null,
    "enunt": "Ce parte a ochiului domnului Petre atingi cu vata?",
    "variante": {
-    "A": "retina, membrana fotosensibilă",
-    "B": "sclerotica, opacă, fără fibre nervoase",
-    "C": "corneea, porțiunea transparentă, anterioară, a tunicii fibroase, fără vase, dar cu multe fibre nervoase",
-    "D": "cristalinul",
-    "E": "irisul, din tunica medie"
+    "A": "cristalinul",
+    "B": "irisul, din tunica medie",
+    "C": "sclerotica, opacă, fără fibre nervoase",
+    "D": "retina, membrana fotosensibilă",
+    "E": "corneea, porțiunea transparentă, anterioară, a tunicii fibroase, fără vase, dar cu multe fibre nervoase"
    },
    "corecte": [
-    "C"
+    "E"
    ],
    "explicatie_muffy": "Tunica fibroasă are sclerotica opacă (5/6) și corneea transparentă în față. Corneea nu are vase, dar are numeroase fibre nervoase, de aceea în mod normal atingerea ei declanșează clipitul.",
    "pagina": 44,
@@ -2189,14 +2189,14 @@
    "document": null,
    "enunt": "Ce structură i-a desfundat Fratelui urechile când a înghițit?",
    "variante": {
-    "A": "conductul auditiv extern",
-    "B": "trompa lui Eustachio, care leagă casa timpanului de nazofaringe",
-    "C": "fereastra ovală",
-    "D": "canalele semicirculare",
-    "E": "melcul"
+    "A": "melcul",
+    "B": "fereastra ovală",
+    "C": "canalele semicirculare",
+    "D": "conductul auditiv extern",
+    "E": "trompa lui Eustachio, care leagă casa timpanului de nazofaringe"
    },
    "corecte": [
-    "B"
+    "E"
    ],
    "explicatie_muffy": "Trompa lui Eustachio se deschide în peretele anterior al urechii medii și comunică cu nazofaringele. Când înghiți, aerul trece și presiunea se egalizează pe ambele fețe ale timpanului.",
    "pagina": 49,
@@ -2221,10 +2221,10 @@
    "enunt": "Ce oscior al doamnei Lucia s-a înțepenit?",
    "variante": {
     "A": "scărița",
-    "B": "timpanul",
+    "B": "melcul",
     "C": "ciocanul",
-    "D": "nicovala",
-    "E": "melcul"
+    "D": "timpanul",
+    "E": "nicovala"
    },
    "corecte": [
     "A"
@@ -2252,13 +2252,13 @@
    "enunt": "Ce mușchi a protejat-o pe Ioana de vibrațiile puternice?",
    "variante": {
     "A": "mușchiul ciliar",
-    "B": "mușchiul sternocleidomastoidian",
-    "C": "mușchiul scăriței",
-    "D": "mușchiul ciocanului",
-    "E": "diafragma"
+    "B": "mușchiul scăriței",
+    "C": "diafragma",
+    "D": "mușchiul sternocleidomastoidian",
+    "E": "mușchiul ciocanului"
    },
    "corecte": [
-    "D"
+    "E"
    ],
    "explicatie_muffy": "Mușchiul ciocanului diminuează vibrațiile puternice, iar mușchiul scăriței le amplifică pe cele slabe. Așa se reglează intensitatea undei sonore. (Așa spune manualul; în fiziologia actuală se consideră că ambii mușchi atenuează sunetele puternice.)",
    "pagina": 49,
@@ -2324,14 +2324,14 @@
    "document": null,
    "enunt": "Timpanul Monicăi e perforat și vibrează slab. Ce structură primește, imediat după timpan, vibrația sunetului?",
    "variante": {
-    "A": "trompa lui Eustachio",
-    "B": "canalele semicirculare",
-    "C": "membrana bazilară",
-    "D": "membrana tectoria",
-    "E": "lanțul de oscioare"
+    "A": "canalele semicirculare",
+    "B": "membrana tectoria",
+    "C": "trompa lui Eustachio",
+    "D": "lanțul de oscioare",
+    "E": "membrana bazilară"
    },
    "corecte": [
-    "E"
+    "D"
    ],
    "explicatie_muffy": "Unda sonoră pune în vibrație timpanul, apoi oscioarele, fereastra ovală, perilimfa și endolimfa. Membrana bazilară vibrează, iar cilii celulelor auditive se îndoaie la contactul cu membrana tectoria.",
    "pagina": 51,
@@ -2366,18 +2366,18 @@
    "document": null,
    "enunt": "Ce zonă a membranei bazilare a domnului Petre nu mai funcționează bine?",
    "variante": {
-    "A": "helicotrema",
+    "A": "mijlocul melcului",
     "B": "vârful melcului",
     "C": "fereastra rotundă",
-    "D": "baza melcului",
-    "E": "mijlocul melcului"
+    "D": "helicotrema",
+    "E": "baza melcului"
    },
    "corecte": [
-    "D"
+    "E"
    ],
    "explicatie_muffy": "Baza melcului rezonează cu frecvențele înalte (în jur de 15 000 Hz), mijlocul cu cele medii (5 000 Hz), iar vârful cu cele joase (20–500 Hz).",
    "pagina": 51,
-   "pachet": 3
+   "pachet": 2
   },
   {
    "id": "bio03-069",
@@ -2397,14 +2397,14 @@
    "document": null,
    "enunt": "Urechile Sofiei sunt în regulă. Ce sunete poate auzi omul?",
    "variante": {
-    "A": "doar sunete peste 20 000 Hz",
-    "B": "sunete cu frecvența între 20 și 20 000 Hz",
+    "A": "sunete cu frecvența între 20 și 20 000 Hz",
+    "B": "sunete între 500 și 1 000 Hz",
     "C": "doar sunete sub 20 Hz",
-    "D": "orice sunet, oricât de înalt",
-    "E": "sunete între 500 și 1 000 Hz"
+    "D": "doar sunete peste 20 000 Hz",
+    "E": "orice sunet, oricât de înalt"
    },
    "corecte": [
-    "B"
+    "A"
    ],
    "explicatie_muffy": "Urechea umană percepe frecvențe între 20 și 20 000 Hz. Fluierul pentru câini produce sunete mai înalte, pe care noi nu le auzim.",
    "pagina": 51,
@@ -2470,14 +2470,14 @@
    "document": null,
    "enunt": "Ce neuron al căii auzului se află în coliculul inferior?",
    "variante": {
-    "A": "celula auditivă din organul Corti",
-    "B": "al doilea neuron",
-    "C": "al treilea neuron",
-    "D": "primul neuron (protoneuronul)",
-    "E": "al patrulea neuron"
+    "A": "al patrulea neuron",
+    "B": "celula auditivă din organul Corti",
+    "C": "al doilea neuron",
+    "D": "al treilea neuron",
+    "E": "primul neuron (protoneuronul)"
    },
    "corecte": [
-    "C"
+    "D"
    ],
    "explicatie_muffy": "Calea acustică are protoneuronul în ganglionul Corti, al doilea neuron în nucleii cohleari din punte, al treilea în coliculul inferior și al patrulea în corpul geniculat medial. Se proiectează în girul temporal superior.",
    "pagina": 50,
@@ -2501,14 +2501,14 @@
    "document": null,
    "enunt": "Cum își dă seama Mama, în mod normal, de unde vine sunetul?",
    "variante": {
-    "A": "doar cu urechea stângă",
-    "B": "din decalajul în timp și din diferența de intensitate cu care sunetul ajunge la cele două urechi",
-    "C": "cu ajutorul canalelor semicirculare",
+    "A": "din decalajul în timp și din diferența de intensitate cu care sunetul ajunge la cele două urechi",
+    "B": "doar cu urechea stângă",
+    "C": "doar din înălțimea sunetului",
     "D": "din vibrațiile simțite în piele",
-    "E": "doar din înălțimea sunetului"
+    "E": "cu ajutorul canalelor semicirculare"
    },
    "corecte": [
-    "B"
+    "A"
    ],
    "explicatie_muffy": "Sunetul ajunge puțin mai devreme și puțin mai tare la urechea mai apropiată de sursă. Creierul compară cele două semnale și apreciază direcția; cu o ureche înfundată, comparația nu mai iese. După scoaterea dopului de ceară, Mama va auzi din nou direcția.",
    "pagina": 51,
@@ -2532,14 +2532,14 @@
    "document": null,
    "enunt": "De ce simte Fratele doar pornirea și oprirea liftului?",
    "variante": {
-    "A": "vederea simte singură mișcarea liftului",
+    "A": "receptorii din utriculă simt doar rotațiile",
     "B": "urechea internă simte doar viteza",
-    "C": "crestele ampulare simt urcarea liftului",
-    "D": "receptorii din utriculă și saculă simt accelerația, nu viteza constantă",
-    "E": "receptorii din utriculă simt doar rotațiile"
+    "C": "receptorii din utriculă și saculă simt accelerația, nu viteza constantă",
+    "D": "crestele ampulare simt urcarea liftului",
+    "E": "vederea simte singură mișcarea liftului"
    },
    "corecte": [
-    "D"
+    "C"
    ],
    "explicatie_muffy": "Receptorii maculari detectează accelerația, nu viteza. Liftul care urcă constant nu are accelerație, deci nu îl simți. Utricula detectează accelerația orizontală, iar sacula pe cea verticală.",
    "pagina": 52,
@@ -2574,18 +2574,18 @@
    "document": null,
    "enunt": "Ce receptori ai Biancăi simt rotația?",
    "variante": {
-    "A": "maculele din saculă",
-    "B": "organul Corti",
-    "C": "fusurile neuromusculare",
-    "D": "maculele din utriculă",
-    "E": "crestele ampulare din canalele semicirculare"
+    "A": "organul Corti",
+    "B": "crestele ampulare din canalele semicirculare",
+    "C": "maculele din utriculă",
+    "D": "fusurile neuromusculare",
+    "E": "maculele din saculă"
    },
    "corecte": [
-    "E"
+    "B"
    ],
    "explicatie_muffy": "Crestele ampulare din ampulele canalelor semicirculare detectează rotațiile. Endolimfa rămâne în urmă și înclină cupola, iar cilii celulelor senzoriale se îndoaie. Receptorii otolitici nu participă la accelerațiile circulare.",
    "pagina": 52,
-   "pachet": 5
+   "pachet": 4
   },
   {
    "id": "bio03-075",
@@ -2628,7 +2628,7 @@
    ],
    "explicatie_muffy": "Otolitele se află în membrana otolitică a maculelor din utriculă și saculă. Fiind mai dense decât endolimfa, ele apasă pe cili când capul stă nemișcat și sunt împinse în sens opus la accelerațiile liniare.",
    "pagina": 52,
-   "pachet": 2
+   "pachet": 3
   },
   {
    "id": "bio03-076",
@@ -2691,13 +2691,13 @@
    "enunt": "De ce se clatină doamna Elena mai ales pe întuneric?",
    "variante": {
     "A": "pe întuneric cerebelul se oprește",
-    "B": "simțul vestibular este singurul simț al echilibrului",
-    "C": "echilibrul e reglat de simțul vestibular împreună cu analizatorii kinestezic, vizual, tactil și cu cerebelul; fără vedere rămân mai puține informații",
-    "D": "canalele semicirculare funcționează doar la lumină",
-    "E": "echilibrul depinde doar de vedere"
+    "B": "echilibrul depinde doar de vedere",
+    "C": "canalele semicirculare funcționează doar la lumină",
+    "D": "echilibrul e reglat de simțul vestibular împreună cu analizatorii kinestezic, vizual, tactil și cu cerebelul; fără vedere rămân mai puține informații",
+    "E": "simțul vestibular este singurul simț al echilibrului"
    },
    "corecte": [
-    "C"
+    "D"
    ],
    "explicatie_muffy": "Simțul vestibular nu e singurul simț al echilibrului, ci una dintre componentele care îl reglează, alături de analizatorii kinestezic, vizual, tactil și de cerebel. Când lipsește vederea, celelalte trebuie să compenseze.",
    "pagina": 52,
@@ -2721,14 +2721,14 @@
    "document": null,
    "enunt": "Pe ce cale au urcat microbii de la răceală până în urechea medie a lui Luca?",
    "variante": {
-    "A": "prin melc",
-    "B": "prin nervul auditiv",
-    "C": "prin trompa lui Eustachio, care leagă urechea medie de nazofaringe",
-    "D": "prin conductul auditiv extern",
-    "E": "prin canalele semicirculare"
+    "A": "prin trompa lui Eustachio, care leagă urechea medie de nazofaringe",
+    "B": "prin conductul auditiv extern",
+    "C": "prin nervul auditiv",
+    "D": "prin canalele semicirculare",
+    "E": "prin melc"
    },
    "corecte": [
-    "C"
+    "A"
    ],
    "explicatie_muffy": "Urechea medie e o cavitate în stânca temporalului. Pe peretele ei anterior se deschide trompa lui Eustachio, prin care casa timpanului comunică cu nazofaringele; pe aici pot urca microbii de la răceală.",
    "pagina": 49,
@@ -2763,14 +2763,14 @@
    "document": null,
    "enunt": "În ce strat al pielii se află firele de păr și canalele glandelor exocrine ale lui Tudor?",
    "variante": {
-    "A": "în mușchii de sub piele",
-    "B": "doar în stratul cornos",
-    "C": "în cartilaj",
-    "D": "în derm, o pătură conjunctivă densă, cu vase de sânge și terminații nervoase",
-    "E": "în epiderm, care are vase de sânge"
+    "A": "în derm, o pătură conjunctivă densă, cu vase de sânge și terminații nervoase",
+    "B": "în epiderm, care are vase de sânge",
+    "C": "doar în stratul cornos",
+    "D": "în cartilaj",
+    "E": "în mușchii de sub piele"
    },
    "corecte": [
-    "D"
+    "A"
    ],
    "explicatie_muffy": "Dermul conține vase de sânge și limfatice, terminații nervoase și anexe cutanate: firele de păr și canalele glandelor exocrine. Epidermul nu are vase. Bulbii firelor de păr se află mai profund, în hipoderm.",
    "pagina": 38,
@@ -2794,14 +2794,14 @@
    "document": null,
    "enunt": "Arsura de soare a Monicăi a afectat doar stratul de la suprafață, care se descuamează. Ce este acest strat?",
    "variante": {
-    "A": "un epiteliu simplu cubic",
-    "B": "epidermul, un epiteliu pluristratificat keratinizat, fără vase, hrănit prin osmoză",
-    "C": "hipodermul, cu bulbii firelor de păr",
-    "D": "dermul, cu straturile papilar și reticular",
-    "E": "un țesut muscular"
+    "A": "un țesut muscular",
+    "B": "dermul, cu straturile papilar și reticular",
+    "C": "epidermul, un epiteliu pluristratificat keratinizat, fără vase, hrănit prin osmoză",
+    "D": "hipodermul, cu bulbii firelor de păr",
+    "E": "un epiteliu simplu cubic"
    },
    "corecte": [
-    "B"
+    "C"
    ],
    "explicatie_muffy": "Epidermul este un epiteliu pluristratificat keratinizat, cu stratul germinativ în profunzime și cel cornos la suprafață. Nu are vase și se hrănește prin osmoză din lichidul intercelular. Straturile papilar și reticular sunt ale dermului.",
    "pagina": 38,
@@ -2847,7 +2847,7 @@
    ],
    "explicatie_muffy": "În epiderm nu pătrund vase, el e hrănit prin osmoză; dacă bășica sângerează, rana a ajuns în derm, unde sunt vasele. Bulbii firelor de păr și glomerulii glandelor sudoripare sunt în hipoderm.",
    "pagina": 38,
-   "pachet": 6
+   "pachet": 7
   },
   {
    "id": "bio03-082",
@@ -2867,14 +2867,14 @@
    "document": null,
    "enunt": "Picăturile au blocat diafragma care reglează lumina ce intră în ochi. În ce tunică a ochiului se află ea?",
    "variante": {
-    "A": "în tunica internă, retina",
-    "B": "în cristalin",
-    "C": "în tunica externă, fibroasă",
+    "A": "în tunica externă, fibroasă",
+    "B": "în tunica medie, vasculară, formată din coroidă, corp ciliar și iris",
+    "C": "în cristalin",
     "D": "în corpul vitros",
-    "E": "în tunica medie, vasculară, formată din coroidă, corp ciliar și iris"
+    "E": "în tunica internă, retina"
    },
    "corecte": [
-    "E"
+    "B"
    ],
    "explicatie_muffy": "Tunica medie are, dinspre posterior spre anterior, coroida, corpul ciliar și irisul. Irisul e o diafragmă cu pupila în mijloc, care reglează cantitatea de lumină ce ajunge la retină.",
    "pagina": 44,
@@ -2898,14 +2898,14 @@
    "document": null,
    "enunt": "De ce o ajută pe doamna Rodica să tragă aer adânc pe nas ca să simtă mirosul?",
    "variante": {
-    "A": "aerul ajunge în urechea medie",
-    "B": "aerul ajunge mai repede pe vârful limbii",
-    "C": "aerul ajunge astfel în partea postero-superioară a foselor nazale, unde se află mucoasa olfactivă",
-    "D": "aerul ajunge în laringe",
-    "E": "aerul ajunge la receptorii de la intrarea în nări"
+    "A": "aerul ajunge astfel în partea postero-superioară a foselor nazale, unde se află mucoasa olfactivă",
+    "B": "aerul ajunge la receptorii de la intrarea în nări",
+    "C": "aerul ajunge mai repede pe vârful limbii",
+    "D": "aerul ajunge în urechea medie",
+    "E": "aerul ajunge în laringe"
    },
    "corecte": [
-    "C"
+    "A"
    ],
    "explicatie_muffy": "Mucoasa olfactivă se află în partea postero-superioară a foselor nazale, deasupra drumului obișnuit al aerului. Când tragem adânc aer pe nas, mai multe substanțe mirositoare ajung până acolo și se dizolvă în mucus.",
    "pagina": 42,

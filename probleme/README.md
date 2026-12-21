@@ -129,7 +129,9 @@ Scopul: Maria să nu observe niciun tipar. / Goal: Maria should never notice a p
    **Varied consultations, not a ritual:** at most 3 checks per case, and about half of the cases have none. Wrong checks are plausible for that patient. Show `alege_investigatia` at most about once every 5 cases.
 10. Fără pierdere, fără pedeapsă: o greșeală înseamnă doar că acel caz nu urcă în contor; Muffy explică blând. / No losing, no punishment.
 
-Literele corecte sunt deja echilibrate în fiecare capitol (A–E aproape egale), ca să nu existe o „literă preferată” nici înainte de amestecare.
+Literele corecte sunt deja echilibrate și în fișiere, ca să nu existe o „literă preferată” nici înainte de amestecare:
+- **o singură variantă (simplu, calcul):** în fiecare capitol fiecare literă A–E e corectă de același număr de ori (diferență de cel mult 1), în ordine întâmplătoare, fără aceeași literă de 3 ori la rând și fără „scări” (A B C D, E D C B...). Pe tot setul: A=93 B=94 C=93 D=94 E=94.
+- **grupat:** litera vine din câte afirmații sunt adevărate (A = 1, 2, 3; B = 1, 3; C = 2, 4; D = doar 4; E = toate sau niciuna), deci nu se poate amesteca; se pot alege doar B sau C când sunt două adevărate. Acum: A=86 B=41 C=39 D=4 E=14. D și E devin mai dese doar rescriind afirmații.
 Correct letters are already balanced in every chapter.
 
 ---
@@ -183,7 +185,7 @@ Enunțul întrebării
 
 Coduri format: `R` consultatie_rapida, `I` alege_investigatia, `D` dosarul_pacientului, `Q` intrebarea_pacientului, `G` muffy_a_gresit, `O` pune_in_ordine, `L` laboratorul.
 
-`verifica.py` controlează / checks: câmpurile obligatorii, 5 variante distincte, exact o literă corectă, la `grupat` 4 afirmații și litera potrivită cu cheia UMF, formatul și numărul de indicii, regula investigațiilor și a documentului, uneltele permise, id-uri unice, pachetele de 10 și amestecul din fiecare pachet, varietatea investigațiilor, minimul de cazuri pe capitol (biologie 40, sistemul nervos și analizatorii 60, chimie 35) și echilibrul literelor.
+`verifica.py` controlează / checks: câmpurile obligatorii, 5 variante distincte, exact o literă corectă, la `grupat` 4 afirmații și litera potrivită cu cheia UMF, formatul și numărul de indicii, regula investigațiilor și a documentului, uneltele permise, id-uri unice, pachetele de 10 și amestecul din fiecare pachet, varietatea investigațiilor, minimul de cazuri pe capitol (biologie 40, sistemul nervos și analizatorii 60, chimie 35) și echilibrul literelor (la o variantă: fiecare literă ±1 pe capitol, 17–23% pe tot setul, fără 3 la rând sau scări; la grupat doar avertisment).
 
 Toate valorile numerice din problemele de calcul au fost calculate cu scripturi Python, nu de mână.
 All numeric answers were computed with Python scripts, not by hand.
