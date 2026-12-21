@@ -6,7 +6,8 @@
 // (fast, works offline), and in the background it fetches a fresh copy for next
 // time ("stale-while-revalidate"). So updates arrive by themselves on the next launch.
 
-const CACHE = "clinica-v5";
+// Bump this name whenever files change, so the iPad downloads the new version.
+const CACHE = "clinica-v6";
 const FISIERE = [
   "./", "index.html", "manifest.webmanifest", "css/joc.css", "css/laborator.css", "css/gradina.css",
   "js/main.js", "js/stare.js", "js/aleator.js", "js/cazuri.js", "js/vizita.js", "js/pacienti.js", "js/ui.js", "js/laborator.js", "js/miscare.js",
@@ -25,7 +26,14 @@ const FISIERE = [
 ];
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FISIERE)).then(() => self.skipWaiting()));
+  // cache: "reload" skips the browser's own HTTP cache. GitHub Pages lets browsers keep
+  // files for 10 minutes, so without it a new version could be filled with old files
+  // (e.g. a new index.html next to an old main.js) and stay that way.
+  e.waitUntil(
+    caches.open(CACHE)
+      .then((c) => c.addAll(FISIERE.map((f) => new Request(f, { cache: "reload" }))))
+      .then(() => self.skipWaiting()),
+  );
 });
 
 self.addEventListener("activate", (e) => {
@@ -41,7 +49,7 @@ self.addEventListener("fetch", (e) => {
   e.respondWith(
     caches.open(CACHE).then(async (cache) => {
       const salvat = await cache.match(e.request, { ignoreSearch: true });
-      const proaspat = fetch(e.request)
+      const proaspat = fetch(e.request, { cache: "no-cache" })   // ask the server, not the HTTP cache
         .then((r) => { if (r.ok) cache.put(e.request, r.clone()); return r; })
         .catch(() => salvat);
       if (salvat) { e.waitUntil(proaspat); return salvat; }
