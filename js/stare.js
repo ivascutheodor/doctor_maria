@@ -24,6 +24,7 @@ function stareNoua() {
     istoricLab: [], // the same for the lab (kept apart, so the two rooms don't block each other)
     gradina: null,  // garden: { ghivece: [9 × null | { id, plantat, zile: [days watered], udat }], ierbar: { id: days } }
     cumparate: {},  // shop: item id -> when it was bought
+    scoase: {},     // bought things Maria took off / put away (still hers, free to put back)
   };
 }
 
