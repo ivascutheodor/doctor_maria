@@ -226,6 +226,7 @@
 .eticheta-pret svg { width: 1.15rem; height: 1.15rem; }
 .eticheta-pret.pal { opacity: 0.45; }
 .eticheta-pret.al-tau { background: #eef6ee; border-color: #8fc7b8; color: #4a7f74; }
+.eticheta-pret.in-dulap { background: #f3eee6; border-color: #cbb89c; color: #8a7a66; border-style: dashed; }
 .toate-florile {
   position: absolute; left: 53.3%; top: 91.2%; width: 35%; height: 5.9%;
   border: 3px solid #fff; border-radius: 2rem; background: var(--menta); color: #fff; font-weight: 900; font-size: 1.1rem;

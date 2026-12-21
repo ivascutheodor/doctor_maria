@@ -27,7 +27,9 @@ let blobVechi = null;
 
 export async function aplicaDecor() {
   const date = await incarcaDate();
-  const avem = s().cumparate || {};
+  // "avem" = bought AND not put away: only these are shown
+  const scoase = s().scoase || {};
+  const avem = Object.fromEntries(Object.entries(s().cumparate || {}).filter(([id]) => !scoase[id]));
 
   // room items
   const strat = $("#decor");

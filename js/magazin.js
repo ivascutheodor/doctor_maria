@@ -85,6 +85,15 @@ const arePret = (p) => (p.banuti ? s().banuti >= p.banuti : s().inimioare >= p.i
 const pretul = (cheie) => (cheie.startsWith("flori:") ? date.plante[cheie.slice(6)].pret : date.obiecte[cheie].pret);
 const numele = (cheie) => (cheie.startsWith("flori:") ? date.plante[cheie.slice(6)].nume : date.obiecte[cheie].nume);
 const alTau = (cheie) => !cheie.startsWith("flori:") && s().cumparate[cheie];
+// Bought things can be taken off / put away and put back, for free, as often as she likes.
+const PE_MUFFY = ["fundita", "pelerina", "coronita"];
+const peMuffy = (cheie) => PE_MUFFY.includes(cheie);
+const pusDeoparte = (cheie) => !!s().scoase?.[cheie];
+function textEticheta(cheie) {
+  if (cheie === "scrisoare") return "✓ a ta";
+  if (pusDeoparte(cheie)) return "în dulap";
+  return peMuffy(cheie) ? "✓ pe Muffy" : "✓ în clinică";
+}
 
 function desenLucru(cheie) {
   if (cheie.startsWith("flori:")) {
@@ -108,8 +117,8 @@ function deseneazaRafturi() {
     b.style.top = `${((y - inalt) / 945) * 100}%`;
     b.style.width = `${(lat / 1200) * 100}%`;
     b.style.height = `${(inalt / 945) * 100}%`;
-    const t = el("span", { class: `eticheta-pret${tau ? " al-tau" : arePret(p) ? "" : " pal"}`,
-      html: tau ? "<b>✓ al tău</b>" : (p.banuti ? ICOANE.banut : ICOANE.inimioara) + `<b>${p.banuti || p.inimioare}</b>` });
+    const t = el("span", { class: `eticheta-pret${tau ? ` al-tau${pusDeoparte(cheie) ? " in-dulap" : ""}` : arePret(p) ? "" : " pal"}`,
+      html: tau ? `<b>${textEticheta(cheie)}</b>` : (p.banuti ? ICOANE.banut : ICOANE.inimioara) + `<b>${p.banuti || p.inimioare}</b>` });
     t.style.left = `${(x / 1200) * 100}%`;
     t.style.top = `${(sus / 945) * 100}%`;
     t.addEventListener("click", () => cumpara(cheie));
@@ -160,10 +169,7 @@ const UNDE = {
 };
 function cumpara(cheie) {
   if (cheie === "scrisoare" && alTau(cheie)) return scrisoare();
-  if (alTau(cheie)) {
-    spune(`${numele(cheie)} e deja a ta! ${date.obiecte[cheie].mesaj}`, 4000);
-    return;
-  }
+  if (alTau(cheie)) return pusSauScos(cheie);
   if (cheie.startsWith("flori:")) return alegeFloare(cheie.slice(6));
   const o = date.obiecte[cheie];
   const p = o.pret;
@@ -195,6 +201,37 @@ async function confirma(cheie) {
   deseneazaRafturi();
   if (cheie === "scrisoare") { await asteapta(300); return scrisoare(); }
   spune(o.mesaj, 5000);
+}
+
+// A thing she already owns: show where it is and offer to take it off / put it back.
+function pusSauScos(cheie) {
+  const o = date.obiecte[cheie];
+  const deoparte = pusDeoparte(cheie);
+  const stare = deoparte ? "Acum stă în dulapul magazinului. Revine oricând vrei, gratis."
+    : peMuffy(cheie) ? "Muffy o poartă acum." : "Acum e în clinică.";
+  const actiune = peMuffy(cheie) ? (deoparte ? "Pune-o pe Muffy" : "Scoate-o de pe Muffy")
+    : (deoparte ? "Pune în clinică" : "Scoate din clinică");
+  ajutor.panou(o.nume, "Cumpărat deja. Poți să scoți și să pui la loc oricând, fără bănuți.",
+    el("div", { class: "alege-floare" },
+      el("div", { class: "stanga" }, el("span", { class: "desen mare", html: desenLucru(cheie) }), el("b", {}, o.nume)),
+      el("div", { class: "dreapta" },
+        el("p", { class: "rezumat" }, stare),
+        el("div", { class: "rand" },
+          el("button", { class: "buton", onclick: () => comuta(cheie) }, actiune),
+          el("button", { class: "buton secundar", onclick: ajutor.inchidePanou }, "Lasă așa")))));
+}
+
+function comuta(cheie) {
+  const scoase = (s().scoase ||= {});
+  const acumScos = !scoase[cheie];
+  if (acumScos) scoase[cheie] = true; else delete scoase[cheie];
+  salveaza();
+  ajutor.inchidePanou();
+  aplicaDecor();
+  deseneazaRafturi();
+  spune(acumScos
+    ? (peMuffy(cheie) ? "Gata, Muffy a pus-o deoparte. O găsești aici pe raft când o vrei înapoi." : `${numele(cheie)}: acum stă în dulap. De aici revine în clinică oricând.`)
+    : date.obiecte[cheie].mesaj, 4500);
 }
 
 // Theo's letter. The text is Theo's to write: edit SCRISOARE below.
