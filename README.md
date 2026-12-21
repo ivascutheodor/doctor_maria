@@ -18,9 +18,12 @@ Screen, and to work offline.
   A removed flower goes to the *Ierbar* with its days and can be replanted for free.
   Flowers are decoration only, never hints.
 - **Magazin**: a market stall; tap it for the shelves (Muffy, Camera, Flori, and a glass case
-  bought with inimioare). Bought things show up in the clinic (lamp, rug, picture, armchair,
-  snow globe, cushion, yarn) or on Muffy (bow, cape, crown). The letter from Theo is a
-  placeholder text in `js/magazin.js` (`SCRISOARE`).
+  bought with inimioare). 54 things in all (25 flowers aside): 23 for Muffy, 21 for the clinic,
+  10 rare ones in the glass case. Each shelf place keeps its thing until it is bought; the next
+  time Maria walks in, the next thing in line takes that place, so the shelves never empty.
+  Every thing has a *slot* (one rug, one hat, one picture on the wall...): the new one goes out,
+  the old one goes to **Dulapul meu**, where anything can be put on / taken off for free.
+  The letter from Theo is a placeholder text in `js/magazin.js` (`SCRISOARE`).
 - **Laborator**: the chemistry room. It slides in from the clinic; Maria and Muffy wear
   safety goggles, and today's **samples** stand on the bench as flasks to tap. The clinic gets
   only biology patients, the lab only chemistry samples, and there is **no daily limit**:
@@ -72,6 +75,7 @@ once the game is hosted (for example on GitHub Pages).
 | `js/magazin.js` | The shop: stall, shelves, price tags, buying, the letter |
 | `js/decor.js` | Puts bought things in the clinic and dresses Muffy |
 | `css/gradina.css` | Looks for the garden, close-up, catalogue and shop |
+| `tools/decor_noi.py` | Recipes for the 40 newer shop things: name, price, slot, drawing (shelf picture, and for Muffy what she wears) |
 | `tools/gradina_assets.py` | Rebuilds the garden/shop backdrops and `assets/gradina.json` (pots, 25 flowers by stage, shop items) from `concept/tools/garden_shop.py` |
 | `js/miscare.js` | Motion helpers: animated hiding, count-up numbers, flips, shake, confetti, Reduce Motion |
 | `sw.js` | Service worker: keeps the game working offline |
