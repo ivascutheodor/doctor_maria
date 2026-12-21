@@ -53,7 +53,9 @@ CHEIE_GRUPAT = {
 }
 TIPAR_GRUPAT = {"A": (1, 1, 1, 0), "B": (1, 0, 1, 0), "C": (0, 1, 0, 1), "D": (0, 0, 0, 1),
                 "E": None}  # E: (1,1,1,1) sau (0,0,0,0)
-UNELTE = {"stetoscop", "termometru", "intrebare", "lupa", "analize", "microscop", "laborator"}
+UNELTE = {"stetoscop", "termometru", "intrebare", "lupa", "analize", "microscop", "laborator",
+          # uneltele laboratorului (chimie)
+          "apa_de_brom", "permanganat", "flacara", "reactiv", "cantar", "caiet", "trusa"}
 # cod -> (nume format, număr minim și maxim de indicii)
 FORMATE = {
     "R": ("consultatie_rapida", 1, 1),
@@ -63,7 +65,15 @@ FORMATE = {
     "G": ("muffy_a_gresit", 0, 1),
     "O": ("pune_in_ordine", 0, 1),
     "L": ("laboratorul", 0, 2),
+    # Laboratorul (chimie, Theo 21.12.2026): pe masă e ceva nelămurit sau ceva n-a mers;
+    # Maria face 1-2 teste, apoi trage concluzia. Lab formats: a bench situation, 1-2 tests.
+    "N": ("proba_necunoscuta", 1, 2),
+    "X": ("experiment_ratat", 1, 2),
+    "E": ("eticheta_gresita", 1, 2),
+    "T": ("cantarul", 1, 2),
+    "O": ("comanda", 1, 2),
 }
+FORMATE_PE_MATERIE = {"biologie": set("RDLI"), "chimie": set("NXETOI")}
 # La biologie (Theo, 20.12.2026): nimic nu se dă de la început. Fiecare caz are 1-2 pași de
 # examinare, iar documentul pacientului apare doar ca rezultat al unei unelte, nu separat.
 # Biology: every case needs 1-2 examination steps and no up-front document.
@@ -170,10 +180,10 @@ def aseaza(meta, probleme):
                 sys.exit(f"{loc}: alege_investigatia cere 3 investigații, exact una utilă")
         elif p["investigatii"]:
             sys.exit(f"{loc}: investigații permise doar la formatul alege_investigatia")
-        if bio and p["document"] is not None:
-            sys.exit(f"{loc}: la biologie documentul se arată doar printr-o unealtă (rând !)")
-        if not bio and (p["format"] == "D") != (p["document"] is not None):
-            sys.exit(f"{loc}: documentul apare doar (și obligatoriu) la dosarul_pacientului")
+        if p["format"] not in FORMATE_PE_MATERIE.get(meta.get("materie"), FORMATE):
+            sys.exit(f"{loc}: formatul {fnume} nu se folosește la {meta.get('materie')}")
+        if p["document"] is not None:
+            sys.exit(f"{loc}: documentul se arată doar printr-o unealtă (rând !), nu de la început")
         if p["tip"] == "grupat":
             adev = [o for o in p["opt"] if o[0]]
             fals = [o for o in p["opt"] if not o[0]]

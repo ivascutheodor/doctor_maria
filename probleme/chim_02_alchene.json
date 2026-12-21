@@ -17,189 +17,106 @@
   {
    "id": "chim02-001",
    "subtema": "Definiție, serie omoloagă, denumire",
-   "tip": "simplu",
+   "tip": "grupat",
    "dificultate": 1,
-   "format": "intrebarea_pacientului",
+   "format": "proba_necunoscuta",
    "pacient": "Andrei, 24 de ani, vânzător de fructe",
-   "plangere": "„Am auzit că bananele se coc cu un gaz numit etenă. E rudă cu gazul de la aragaz?”",
-   "indicii": [],
+   "plangere": "„În depozitul de banane a rămas o butelie mică fără etichetă. Nu știu dacă e gazul de coacere sau metan de la centrală.”",
+   "indicii": [
+    {
+     "unealta": "apa_de_brom",
+     "text": "Gazul barbotat prin apa de brom o decolorează pe loc."
+    },
+    {
+     "unealta": "caiet",
+     "text": "Analiza dă formula moleculară C2H4."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce formulă generală are familia gazului care coace bananele lui Andrei?",
+   "enunt": "Ce este adevărat despre gazul din butelia lui Andrei?",
+   "afirmatii": {
+    "1": "molecula are o legătură dublă între atomii de carbon",
+    "2": "face parte din seria omoloagă cu formula generală CnH2n",
+    "3": "este etena, o alchenă",
+    "4": "este un alcan, ca metanul"
+   },
+   "afirmatii_corecte": [
+    1,
+    2,
+    3
+   ],
    "variante": {
-    "A": "CnH2n-2",
-    "B": "CnH2n",
-    "C": "CnH2n+2",
-    "D": "CnHn",
-    "E": "CnH2n+1"
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "B"
+    "A"
    ],
-   "explicatie_muffy": "Alchenele au o legătură dublă C=C și formula generală CnH2n (n ≥ 2). Metanul, din gazul de aragaz, e un alcan, CnH2n+2.",
+   "explicatie_muffy": "Decolorarea apei de brom arată o legătură dublă C=C. C2H4 este etena, primul termen al alchenelor, CnH2n. Metanul este un alcan, CnH2n+2, și nu decolorează apa de brom.",
    "pagina": 35,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "chim02-002",
    "subtema": "Definiție, serie omoloagă, denumire",
    "tip": "simplu",
    "dificultate": 1,
-   "format": "consultatie_rapida",
+   "format": "eticheta_gresita",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am un flacon cu CH2=CH–CH3. Cum îl etichetez?”",
+   "plangere": "„Pe un flacon cu gaz scrie «propan», dar gazul decolorează apa de brom. Ceva nu se leagă.”",
    "indicii": [
     {
-     "unealta": "lupa",
-     "text": "Pe flacon se vede formula CH2=CH–CH3."
+     "unealta": "apa_de_brom",
+     "text": "Culoarea brun-roșcată dispare imediat."
+    },
+    {
+     "unealta": "trusa",
+     "text": "Modelul moleculei: CH2=CH–CH3."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce nume scrie Ana pe flacon?",
+   "enunt": "Ce trebuie să scrie Ana pe eticheta corectă?",
    "variante": {
     "A": "etenă",
-    "B": "propină",
-    "C": "propenă",
+    "B": "propenă",
+    "C": "propan",
     "D": "1-butenă",
-    "E": "propan"
-   },
-   "corecte": [
-    "C"
-   ],
-   "explicatie_muffy": "Denumirea alchenelor se obține înlocuind sufixul „an” al alcanului cu „enă”: propan devine propenă. Pentru propenă nu e nevoie de indice de poziție.",
-   "pagina": 35,
-   "pachet": 2
-  },
-  {
-   "id": "chim02-003",
-   "subtema": "Definiție, serie omoloagă, denumire",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "dosarul_pacientului",
-   "pacient": "Elisa, 31 de ani, farmacistă",
-   "plangere": "„Am primit două butelii cu butene și trebuie să le etichetez diferit.”",
-   "indicii": [],
-   "investigatii": null,
-   "document": {
-    "tip": "formulele de pe butelii",
-    "text": "A: CH2=CH–CH2–CH3. B: CH3–CH=CH–CH3."
-   },
-   "enunt": "Ce etichete pune Elisa pe cele două butelii?",
-   "variante": {
-    "A": "A este 1-butenă, B este 2-butenă",
-    "B": "A este 1-butină, B este 2-butină",
-    "C": "A este 2-butenă, B este 1-butenă",
-    "D": "A este butan, B este butenă",
-    "E": "ambele se numesc butenă"
-   },
-   "corecte": [
-    "A"
-   ],
-   "explicatie_muffy": "De la al treilea termen al seriei, în nume se precizează poziția dublei legături, cu numărul cel mai mic posibil. A are dubla legătură la C1, B la C2.",
-   "pagina": 35,
-   "pachet": 4
-  },
-  {
-   "id": "chim02-004",
-   "subtema": "Definiție, serie omoloagă, denumire",
-   "tip": "simplu",
-   "dificultate": 3,
-   "format": "muffy_a_gresit",
-   "pacient": "Radu, 42 de ani, chimist la rafinărie",
-   "plangere": "„Un coleg a etichetat un bidon cu CH3–C(CH3)2–C(CH3)=CH–CH3 drept 2,2,3-trimetil-3-pentenă.”",
-   "indicii": [],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Muffy spune: „Numerotarea începe din stânga, pentru că acolo sunt mai multe ramificații.” Ce denumire CORECTĂ scrie Radu pe bidon?",
-   "variante": {
-    "A": "2,2,3-trimetil-2-pentenă",
-    "B": "2,3,3-trimetil-2-pentenă",
-    "C": "3,4,4-trimetil-3-pentenă",
-    "D": "3,4,4-trimetil-2-pentenă",
-    "E": "2,2,3-trimetil-3-pentenă"
-   },
-   "corecte": [
-    "D"
-   ],
-   "explicatie_muffy": "La alchene, catena se numerotează astfel încât dubla legătură să primească numărul cel mai mic. Numerotând din dreapta, dubla legătură e la C2, iar grupele metil la C3, C4 și C4.",
-   "pagina": 36,
-   "pachet": 4
-  },
-  {
-   "id": "chim02-005",
-   "subtema": "Definiție, serie omoloagă, denumire",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "intrebarea_pacientului",
-   "pacient": "Fratele",
-   "plangere": "„La PVC am auzit de «clorură de vinil». Ce e «vinil»?”",
-   "indicii": [],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce îi răspunzi Fratelui: ce radical e „vinilul”?",
-   "variante": {
-    "A": "–CH2– (metilen)",
-    "B": "CH3– (metil)",
-    "C": "CH2=CH–CH2– (propenil)",
-    "D": "CH3–CH2– (etil)",
-    "E": "CH2=CH– (etenil)"
-   },
-   "corecte": [
-    "E"
-   ],
-   "explicatie_muffy": "Vinilul este radicalul etenil, CH2=CH–. Radicalul CH2=CH–CH2– se numește alil (propenil).",
-   "pagina": 36,
-   "pachet": 1
-  },
-  {
-   "id": "chim02-006",
-   "subtema": "Definiție, serie omoloagă, denumire",
-   "tip": "simplu",
-   "dificultate": 3,
-   "format": "laboratorul",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Molecula CH3–CH2–C(=CH2)–CH(CH3)–CH2–CH3 are 6 atomi de C în linie. De ce nu e o hexenă?”",
-   "indicii": [
-    {
-     "unealta": "laborator",
-     "text": "Catena de 6 atomi nu trece prin dubla legătură C=CH2."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce denumire IUPAC scrie Ana pe flacon?",
-   "variante": {
-    "A": "4-metil-3-hexenă",
-    "B": "2-etil-3-metil-1-pentenă",
-    "C": "3-metilenă-4-metilhexan",
-    "D": "2-etil-3-metil-2-pentenă",
-    "E": "3-metil-2-etil-1-pentenă"
+    "E": "propină"
    },
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Catena de bază trebuie să conțină dubla legătură, chiar dacă există o catenă mai lungă fără ea. Numerotăm de la CH2= (C1), iar radicalii se scriu alfabetic: etil la C2 și metil la C3.",
-   "pagina": 36,
-   "pachet": 5
+   "explicatie_muffy": "Numele alchenei se obține din numele alcanului cu același număr de atomi de carbon, schimbând sufixul „an” cu „enă”: propan devine propenă. La propenă nu e nevoie de cifră pentru poziția dublei legături.",
+   "pagina": 35,
+   "pachet": 1
   },
   {
-   "id": "chim02-007",
-   "subtema": "Structura alchenelor",
+   "id": "chim02-003",
+   "subtema": "Definiție, serie omoloagă, denumire",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "muffy_a_gresit",
-   "pacient": "Cristina, 45 de ani, profesoară de chimie",
-   "plangere": "„Am o fișă cu structura etenei pentru elevi.”",
-   "indicii": [],
+   "format": "eticheta_gresita",
+   "pacient": "Elisa, 31 de ani, farmacistă",
+   "plangere": "„Mi-au venit două butelii cu butene, iar firma a lipit pe amândouă aceeași etichetă, «butenă».”",
+   "indicii": [
+    {
+     "unealta": "trusa",
+     "text": "Prima butelie: CH2=CH–CH2–CH3. A doua butelie: CH3–CH=CH–CH3."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy spune: „Legătura dublă are o legătură σ și una π. Atomul de carbon din dubla legătură formează trei legături σ coplanare, la 120°. Lungimea legăturii duble C=C este 1,54 Å. Rotația în jurul dublei legături este liberă.” Ce poate păstra Cristina CORECT pe fișă?",
+   "enunt": "Ce este adevărat despre cele două butelii ale Elisei?",
    "afirmatii": {
-    "1": "lungimea legăturii duble C=C este 1,54 Å",
-    "2": "legătura dublă este formată dintr-o legătură σ și una π",
-    "3": "rotația în jurul dublei legături este liberă",
-    "4": "carbonul din dubla legătură formează trei legături σ coplanare, la 120°"
+    "1": "cele două conțin aceeași substanță",
+    "2": "prima substanță este 1-butenă",
+    "3": "a doua substanță este tot 1-butenă",
+    "4": "a doua substanță este 2-butenă"
    },
    "afirmatii_corecte": [
     2,
@@ -215,111 +132,273 @@
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Legătura dublă C=C are 1,33 Å (1,54 Å este legătura simplă). Legătura π împiedică rotația liberă și e mai slabă decât σ, de aceea alchenele sunt reactive.",
-   "pagina": 37,
+   "explicatie_muffy": "De la al treilea termen al seriei, butena, numele trebuie să arate poziția dublei legături, cu cel mai mic număr posibil. În prima butelie dubla legătură pornește de la C1, în a doua de la C2. Sunt substanțe diferite, cu aceeași formulă C4H8.",
+   "pagina": 35,
+   "pachet": 4
+  },
+  {
+   "id": "chim02-004",
+   "subtema": "Definiție, serie omoloagă, denumire",
+   "tip": "simplu",
+   "dificultate": 3,
+   "format": "eticheta_gresita",
+   "pacient": "Domnul Radu, 42 de ani, chimist la rafinărie",
+   "plangere": "„Un bidon din depozit poartă eticheta «2,2,3-trimetil-3-pentenă», iar clientul spune că un asemenea nume nu poate fi corect.”",
+   "indicii": [
+    {
+     "unealta": "trusa",
+     "text": "Modelul din bidon: CH3–C(CH3)2–C(CH3)=CH–CH3."
+    },
+    {
+     "unealta": "caiet",
+     "text": "Numerotat din stânga, dubla legătură pornește de la C3; numerotat din dreapta, de la C2."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce denumire corectă pune domnul Radu pe bidon?",
+   "variante": {
+    "A": "3,4,4-trimetil-3-pentenă",
+    "B": "2,3,3-trimetil-2-pentenă",
+    "C": "2,2,3-trimetil-3-pentenă",
+    "D": "2,2,3-trimetil-2-pentenă",
+    "E": "3,4,4-trimetil-2-pentenă"
+   },
+   "corecte": [
+    "E"
+   ],
+   "explicatie_muffy": "La alchene, catena se numerotează astfel încât dubla legătură să primească cel mai mic număr, chiar dacă ramificațiile primesc numere mai mari. Din dreapta, dubla legătură e la C2, iar grupele metil la C3, C4 și C4.",
+   "pagina": 36,
+   "pachet": 5
+  },
+  {
+   "id": "chim02-005",
+   "subtema": "Definiție, serie omoloagă, denumire",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "comanda",
+   "pacient": "Domnul Aurel, 66 de ani, instalator",
+   "plangere": "„Am comandat monomerul pentru țevi de PVC, «clorură de vinil», și am trecut pe formular CH2=CH–CH2–Cl. Furnizorul mi-a returnat comanda.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "Nota furnizorului: „Formula trimisă de dvs. are trei atomi de carbon; ea corespunde clorurii de alil.”"
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce formulă trebuia să treacă domnul Aurel pe comandă?",
+   "variante": {
+    "A": "CH2=CH–CH2–Cl",
+    "B": "CH3–CH2–Cl",
+    "C": "CH3–Cl",
+    "D": "CH2=CH–Cl",
+    "E": "CH2Cl–CH2Cl"
+   },
+   "corecte": [
+    "D"
+   ],
+   "explicatie_muffy": "Vinilul este radicalul etenil, CH2=CH–, deci clorura de vinil este CH2=CH–Cl. Radicalul CH2=CH–CH2– se numește alil (propenil). CH3–CH2–Cl este clorura de etil.",
+   "pagina": 36,
    "pachet": 2
+  },
+  {
+   "id": "chim02-006",
+   "subtema": "Definiție, serie omoloagă, denumire",
+   "tip": "simplu",
+   "dificultate": 3,
+   "format": "proba_necunoscuta",
+   "pacient": "Ana, 27 de ani, laborantă",
+   "plangere": "„Un lichid fără etichetă decolorează apa de brom. Am construit molecula din analiză și nu pot să-i scriu numele.”",
+   "indicii": [
+    {
+     "unealta": "trusa",
+     "text": "Modelul: CH3–CH2–C(=CH2)–CH(CH3)–CH2–CH3."
+    },
+    {
+     "unealta": "caiet",
+     "text": "Catena cea mai lungă are 6 atomi de carbon, dar nu cuprinde dubla legătură."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce denumire IUPAC primește lichidul Anei?",
+   "variante": {
+    "A": "2-etil-3-metil-1-pentenă",
+    "B": "4-metil-3-hexenă",
+    "C": "3-metil-2-etil-1-pentenă",
+    "D": "3-metilen-4-metilhexan",
+    "E": "2-etil-3-metil-2-pentenă"
+   },
+   "corecte": [
+    "A"
+   ],
+   "explicatie_muffy": "Catena de bază a unei alchene trebuie să conțină dubla legătură, chiar dacă există o catenă mai lungă fără ea. Se numerotează de la CH2= (C1), iar radicalii se scriu în ordine alfabetică: etil la C2, metil la C3.",
+   "pagina": 36,
+   "pachet": 5
+  },
+  {
+   "id": "chim02-007",
+   "subtema": "Structura alchenelor",
+   "tip": "grupat",
+   "dificultate": 2,
+   "format": "experiment_ratat",
+   "pacient": "Cristina, 45 de ani, profesoară de chimie",
+   "plangere": "„Am construit etena din bile și tije, dar tija dublă dintre carboni nu mă lasă să răsucesc o jumătate a moleculei față de cealaltă.”",
+   "indicii": [
+    {
+     "unealta": "trusa",
+     "text": "Modelul are cei doi atomi de carbon și cei patru atomi de hidrogen în același plan, cu unghiuri de 120° la fiecare carbon."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce este adevărat despre legătura din modelul Cristinei?",
+   "afirmatii": {
+    "1": "legătura dublă C=C are aceeași lungime ca legătura simplă, 1,54 Å",
+    "2": "legătura dublă este formată dintr-o legătură σ și una π",
+    "3": "rotația în jurul legăturii duble este liberă, ca la alcani",
+    "4": "fiecare carbon al dublei legături formează trei legături σ coplanare"
+   },
+   "afirmatii_corecte": [
+    2,
+    4
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "C"
+   ],
+   "explicatie_muffy": "Legătura π împiedică rotația liberă în jurul dublei legături, de aceea modelul nu se răsucește. Legătura dublă C=C măsoară 1,33 Å, mai puțin decât legătura simplă C–C, de 1,54 Å.",
+   "pagina": 37,
+   "pachet": 3
   },
   {
    "id": "chim02-008",
    "subtema": "Structura alchenelor",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
+   "format": "experiment_ratat",
    "pacient": "Mihai, 30 de ani, inginer",
-   "plangere": "„De ce alchenele reacționează mult mai ușor decât alcanii?”",
-   "indicii": [],
+   "plangere": "„Am lăsat peste noapte o probă de propan și una de propenă, fiecare cu apă de brom, în aceleași condiții. Doar una s-a schimbat.”",
+   "indicii": [
+    {
+     "unealta": "apa_de_brom",
+     "text": "Eprubeta cu propenă e incoloră; cea cu propan a rămas brun-roșcată."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce îi explici lui Mihai?",
+   "enunt": "De ce a reacționat doar proba cu propenă a lui Mihai?",
    "variante": {
-    "A": "alchenele sunt solubile în apă",
-    "B": "alchenele au mai mulți atomi de hidrogen decât alcanii",
-    "C": "alchenele au doar legături σ",
-    "D": "legătura dublă este mai lungă decât cea simplă",
-    "E": "legătura π este mai slabă decât legătura σ și se rupe ușor"
+    "A": "propena are doar legături σ",
+    "B": "legătura dublă este mai lungă decât legătura simplă",
+    "C": "propena se dizolvă în apă, iar propanul nu",
+    "D": "legătura π din dubla legătură e mai slabă decât o legătură σ și se rupe ușor",
+    "E": "propena are mai mulți atomi de hidrogen decât propanul"
    },
    "corecte": [
-    "E"
+    "D"
    ],
-   "explicatie_muffy": "În reacțiile alchenelor se rupe legătura π, mai slabă, iar atomii de carbon formează noi legături σ, mai stabile.",
+   "explicatie_muffy": "În reacțiile alchenelor se rupe legătura π, mai slabă, iar atomii de carbon formează noi legături σ, mai stabile. Alcanii au numai legături σ și nu reacționează cu bromul în aceste condiții.",
    "pagina": 37,
    "pachet": 1
   },
   {
    "id": "chim02-009",
    "subtema": "Izomeria alchenelor",
-   "tip": "simplu",
+   "tip": "grupat",
    "dificultate": 2,
-   "format": "dosarul_pacientului",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am trei flacoane cu formula C4H8. Ce fel de izomeri sunt?”",
-   "indicii": [],
+   "format": "proba_necunoscuta",
+   "pacient": "Iulia, 29 de ani, studentă la chimie",
+   "plangere": "„Am trei flacoane cu gaz și pe toate scrie doar C4H8. Trebuie să le pun pe rafturi diferite, după cum sunt înrudite.”",
+   "indicii": [
+    {
+     "unealta": "trusa",
+     "text": "Flaconul 1: CH2=CH–CH2–CH3. Flaconul 2: CH3–CH=CH–CH3. Flaconul 3: CH2=C(CH3)–CH3."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "etichetele",
-    "text": "1-butenă CH2=CH–CH2–CH3; 2-butenă CH3–CH=CH–CH3; izobutenă CH2=C(CH3)–CH3."
+   "document": null,
+   "enunt": "Ce este adevărat despre flacoanele Iuliei?",
+   "afirmatii": {
+    "1": "primele două flacoane conțin izomeri de poziție",
+    "2": "prima și a treia substanță sunt izomeri de catenă",
+    "3": "toate trei au aceeași masă molară, 56 g/mol",
+    "4": "a doua și a treia substanță sunt omologi"
    },
-   "enunt": "Ce relație există între flaconul cu 1-butenă și cel cu 2-butenă al Anei?",
+   "afirmatii_corecte": [
+    1,
+    2,
+    3
+   ],
    "variante": {
-    "A": "sunt izomeri de poziție, diferă prin poziția dublei legături",
-    "B": "sunt omologi",
-    "C": "sunt aceeași substanță",
-    "D": "sunt izomeri de funcțiune",
-    "E": "sunt izomeri de catenă"
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Au aceeași catenă liniară, dar dubla legătură e în poziții diferite, deci sunt izomeri de poziție. 1-Butena și izobutena sunt izomeri de catenă.",
+   "explicatie_muffy": "Flacoanele 1 și 2 au aceeași catenă liniară, cu dubla legătură în poziții diferite: izomeri de poziție. Flaconul 3 are catenă ramificată: izomer de catenă cu primul. Fiind izomeri, au aceeași formulă, C4H8, deci aceeași masă molară; omologii diferă printr-o grupă CH2.",
    "pagina": 38,
-   "pachet": 3
+   "pachet": 4
   },
   {
    "id": "chim02-010",
    "subtema": "Izomeria alchenelor",
    "tip": "simplu",
    "dificultate": 3,
-   "format": "consultatie_rapida",
+   "format": "comanda",
    "pacient": "Corina, 38 de ani, inginer chimist",
-   "plangere": "„Furnizorul îmi vinde 2-butenă «cis» și «trans», dar 1-butenă într-o singură variantă. De ce?”",
+   "plangere": "„Am cerut în comandă «1-butenă cis» și «1-butenă trans», iar furnizorul mi-a scris că nu există. La 2-butenă mi-a oferit ambele.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Îi amintești de condiția pentru izomeria geometrică."
+     "unealta": "trusa",
+     "text": "La 1-butenă, primul carbon al dublei legături poartă doi atomi de hidrogen. La 2-butenă, fiecare carbon al dublei legături poartă un H și un CH3."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce îi explici Corinei: când are o alchenă izomeri geometrici?",
+   "enunt": "De ce furnizorul Corinei are cis și trans doar la 2-butenă?",
    "variante": {
-    "A": "când alchena are cel puțin 3 atomi de carbon",
-    "B": "orice alchenă are izomeri geometrici",
-    "C": "când are ramificații",
-    "D": "când fiecare atom de carbon al dublei legături are doi substituenți diferiți",
-    "E": "când dubla legătură e la capătul catenei"
+    "A": "izomerii geometrici apar doar la alchenele ramificate",
+    "B": "orice alchenă are izomeri geometrici, dar 1-butena e prea scumpă",
+    "C": "izomerii geometrici apar la orice alchenă cu cel puțin 3 atomi de carbon",
+    "D": "izomerii geometrici apar doar când dubla legătură e la capătul catenei",
+    "E": "izomerii geometrici apar doar când fiecare carbon al dublei legături are doi substituenți diferiți"
    },
    "corecte": [
-    "D"
+    "E"
    ],
-   "explicatie_muffy": "La 1-butenă, C1 are doi atomi de H identici, deci nu are izomeri geometrici. La 2-butenă, fiecare carbon al dublei legături are un H și un CH3, deci apar cis și trans.",
+   "explicatie_muffy": "La 1-butenă, C1 are doi atomi de H identici, deci schimbând părțile între ele nu se obține altă moleculă. La 2-butenă, fiecare carbon al dublei legături are un H și un CH3, așa că grupele CH3 pot fi de aceeași parte (cis) sau de părți opuse (trans).",
    "pagina": 38,
-   "pachet": 5
+   "pachet": 4
   },
   {
    "id": "chim02-011",
    "subtema": "Izomeria alchenelor",
    "tip": "grupat",
    "dificultate": 3,
-   "format": "dosarul_pacientului",
-   "pacient": "Radu, 42 de ani, chimist la rafinărie",
-   "plangere": "„Am o listă de alchene și vreau să știu care au izomeri cis-trans.”",
-   "indicii": [],
+   "format": "comanda",
+   "pacient": "Domnul Radu, 42 de ani, chimist la rafinărie",
+   "plangere": "„Laboratorul de control îmi cere câte două probe, cis și trans, din fiecare alchenă care le are. Pe lista de comandă am cinci alchene.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "Lista: 2-butenă; 1-butenă; 3-hexenă; 2-pentenă; 2-metilpropenă."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "lista lui Radu",
-    "text": "2-butenă; 1-butenă; 3-hexenă; 2-pentenă; 2-metilpropenă."
-   },
-   "enunt": "Care alchene din lista lui Radu au izomeri cis-trans?",
+   "document": null,
+   "enunt": "Pentru care alchene trebuie domnul Radu să comande două probe?",
    "afirmatii": {
     "1": "2-butena",
     "2": "3-hexena",
@@ -341,58 +420,27 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "2-Butena, 3-hexena și 2-pentena au la fiecare carbon al dublei legături doi substituenți diferiți. 1-Butena are =CH2 la capăt, iar 2-metilpropena are două grupe CH3 pe același carbon.",
+   "explicatie_muffy": "2-Butena, 3-hexena și 2-pentena au la fiecare carbon al dublei legături doi substituenți diferiți. 1-Butena are =CH2 la capăt, iar 2-metilpropena are două grupe CH3 pe același carbon, deci nu au izomeri cis-trans.",
    "pagina": 38,
-   "pachet": 4
+   "pachet": 5
   },
   {
    "id": "chim02-012",
    "subtema": "Izomeria alchenelor",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "consultatie_rapida",
+   "format": "comanda",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Comand etaloane pentru toate alchenele C5H10, fără să socotesc cis și trans. Câte flacoane îmi trebuie?”",
+   "plangere": "„Comand etaloane pentru toate alchenele C5H10, câte un flacon pentru fiecare structură; cis și trans le pun în același flacon.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Încearcă toate catenele de 5 atomi (liniară și ramificate) și toate pozițiile dublei legături."
+     "unealta": "trusa",
+     "text": "Ana încearcă pe model catena liniară și cele ramificate, cu toate pozițiile posibile ale dublei legături."
     }
    ],
    "investigatii": null,
    "document": null,
    "enunt": "Câte flacoane trebuie să comande Ana?",
-   "variante": {
-    "A": "2",
-    "B": "5",
-    "C": "6",
-    "D": "3",
-    "E": "4"
-   },
-   "corecte": [
-    "B"
-   ],
-   "explicatie_muffy": "Sunt 1-pentena, 2-pentena, 2-metil-1-butena, 3-metil-1-butena și 2-metil-2-butena. Socotind și cis și trans la 2-pentenă, ar fi 6.",
-   "pagina": 38,
-   "pachet": 4
-  },
-  {
-   "id": "chim02-013",
-   "subtema": "Izomeria alchenelor",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "laboratorul",
-   "pacient": "Radu, 42 de ani, chimist la rafinărie",
-   "plangere": "„Într-o fracțiune am hexene cu catenă liniară. Câți izomeri de poziție pot fi acolo?”",
-   "indicii": [
-    {
-     "unealta": "laborator",
-     "text": "Dubla legătură poate fi între C1–C2, C2–C3 sau C3–C4; celelalte poziții se repetă din celălalt capăt."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Câți izomeri de poziție poate avea fracțiunea lui Radu?",
    "variante": {
     "A": "4",
     "B": "5",
@@ -401,966 +449,69 @@
     "E": "6"
    },
    "corecte": [
-    "D"
+    "B"
    ],
-   "explicatie_muffy": "Sunt 1-hexena, 2-hexena și 3-hexena. Poziția 4 este de fapt 2, numerotând din celălalt capăt.",
+   "explicatie_muffy": "Sunt 1-pentena, 2-pentena, 2-metil-1-butena, 3-metil-1-butena și 2-metil-2-butena. Dacă s-ar număra separat și cis și trans la 2-pentenă, ar fi 6.",
+   "pagina": 38,
+   "pachet": 4
+  },
+  {
+   "id": "chim02-013",
+   "subtema": "Izomeria alchenelor",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "proba_necunoscuta",
+   "pacient": "Domnul Radu, 42 de ani, chimist la rafinărie",
+   "plangere": "„Dintr-o coloană a ieșit o fracțiune cu hexene neramificate. Aparatul vede mai multe vârfuri și nu știu câte substanțe să caut.”",
+   "indicii": [
+    {
+     "unealta": "trusa",
+     "text": "Pe catena de 6 atomi, dubla legătură poate fi mutată între C1–C2, C2–C3, C3–C4, C4–C5 sau C5–C6."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Câți izomeri de poziție pot fi în fracțiunea domnului Radu?",
+   "variante": {
+    "A": "6",
+    "B": "2",
+    "C": "4",
+    "D": "5",
+    "E": "3"
+   },
+   "corecte": [
+    "E"
+   ],
+   "explicatie_muffy": "Sunt 1-hexena, 2-hexena și 3-hexena. Pozițiile C4–C5 și C5–C6 sunt aceleași cu C2–C3 și C1–C2, numerotând din celălalt capăt.",
    "pagina": 54,
    "pachet": 1
   },
   {
    "id": "chim02-014",
    "subtema": "Proprietăți fizice",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "dosarul_pacientului",
-   "pacient": "Radu, 42 de ani, chimist la rafinărie",
-   "plangere": "„Am un tabel cu punctele de fierbere ale butenelor. De ce cis fierbe mai sus decât trans?”",
-   "indicii": [],
-   "investigatii": null,
-   "document": {
-    "tip": "tabelul",
-    "text": "cis-2-butenă: p.f. +3,7 °C; trans-2-butenă: p.f. +0,96 °C."
-   },
-   "enunt": "Ce îi explici corect lui Radu despre tabel?",
-   "variante": {
-    "A": "izomerul cis este solubil în apă",
-    "B": "izomerul cis este solid, iar trans gazos",
-    "C": "izomerul trans are întotdeauna punctul de fierbere mai mare",
-    "D": "izomerii cis și trans au aceleași proprietăți fizice",
-    "E": "izomerul cis are punctul de fierbere și densitatea mai mari decât izomerul trans"
-   },
-   "corecte": [
-    "E"
-   ],
-   "explicatie_muffy": "Punctul de fierbere și densitatea sunt mai mari la izomerul cis. În schimb, izomerii trans au, în general, puncte de topire mai înalte și solubilități mai mici.",
-   "pagina": 39,
-   "pachet": 3
-  },
-  {
-   "id": "chim02-015",
-   "subtema": "Proprietăți fizice",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "intrebarea_pacientului",
-   "pacient": "Andrei, 24 de ani, vânzător de fructe",
-   "plangere": "„Etena e gaz sau lichid? Cum o folosesc în depozit?”",
-   "indicii": [],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce stare de agregare are etena lui Andrei și ce alte alchene sunt gaze?",
-   "variante": {
-    "A": "alchenele superioare",
-    "B": "doar etena",
-    "C": "C2–C4: etena, propena și cele 4 butene izomere",
-    "D": "toate alchenele până la C18",
-    "E": "nicio alchenă"
-   },
-   "corecte": [
-    "C"
-   ],
-   "explicatie_muffy": "Alchenele C2–C4 sunt gaze, cele până la C18 lichide, iar cele superioare solide. Etena e gaz, deci se folosește în camere închise de coacere.",
-   "pagina": 39,
-   "pachet": 1
-  },
-  {
-   "id": "chim02-016",
-   "subtema": "Proprietăți fizice",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "muffy_a_gresit",
-   "pacient": "Monica",
-   "plangere": "„Am vărsat o alchenă lichidă în chiuveta cu apă de la laborator. Se dizolvă?”",
-   "indicii": [],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Muffy îi spune: „Alchenele sunt insolubile în apă. Ele se dizolvă în solvenți organici, ca cloroformul, benzenul sau alcanii. Au puncte de fierbere puțin mai mari decât alcanii cu același număr de atomi de C. Au densități mai mici decât alcanii corespunzători.” Ce îi spui CORECT Monicăi?",
-   "afirmatii": {
-    "1": "au puncte de fierbere puțin mai mari decât alcanii corespunzători",
-    "2": "alchenele sunt insolubile în apă",
-    "3": "au densități mai mici decât alcanii corespunzători",
-    "4": "alchenele se dizolvă în solvenți organici"
-   },
-   "afirmatii_corecte": [
-    2,
-    4
-   ],
-   "variante": {
-    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
-    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
-    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
-    "D": "dacă numai soluția 4 este corectă",
-    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
-   },
-   "corecte": [
-    "C"
-   ],
-   "explicatie_muffy": "Punctele de fierbere ale alchenelor sunt puțin mai coborâte decât ale alcanilor, iar densitățile sunt mai mari decât ale alcanilor corespunzători.",
-   "pagina": 39,
-   "pachet": 2
-  },
-  {
-   "id": "chim02-017",
-   "subtema": "Reacții de adiție",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "alege_investigatia",
-   "pacient": "Bianca, 34 de ani, tehnician într-un laborator de sinteză",
-   "plangere": "„La noi, propena trece cu hidrogen peste nichel fin divizat și iese alt gaz. Ce reacție e asta?”",
-   "indicii": [],
-   "investigatii": [
+   "format": "cantarul",
+   "pacient": "Domnul Petre, 55 de ani, tehnician la o stație de gaze",
+   "plangere": "„Am două butelii cu 2-butenă, cis și trans, cu etichetele dezlipite. Le-am pus pe masă una lângă alta.”",
+   "indicii": [
     {
-     "unealta": "lupa",
-     "text": "Gazul care iese e incolor, la fel ca propena.",
-     "util": false
+     "unealta": "caiet",
+     "text": "Fișa tehnică: un izomer fierbe la +3,7 °C, celălalt la +0,96 °C."
     },
     {
-     "unealta": "laborator",
-     "text": "Pe catalizatorul de Ni, la cald și sub presiune, hidrogenul se adiționează la legăturile duble C=C.",
-     "util": true
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Bianca spune că instalația merge de dimineață fără probleme.",
-     "util": false
-    }
-   ],
-   "document": null,
-   "enunt": "Ce reacție are loc în laboratorul Biancăi?",
-   "variante": {
-    "A": "polimerizarea, cu formarea polietenei",
-    "B": "hidrogenarea, în cataliză eterogenă (Ni, Pt sau Pd), cu formarea alcanului corespunzător",
-    "C": "oxidarea, cu formarea unui diol",
-    "D": "substituția, cu formarea unui derivat halogenat",
-    "E": "arderea, cu formarea de CO2"
-   },
-   "corecte": [
-    "B"
-   ],
-   "explicatie_muffy": "Hidrogenul se adiționează la dubla legătură în prezența metalelor fin divizate (Ni, Pt, Pd), iar din alchenă rezultă alcanul corespunzător. Cataliza este eterogenă, pentru că catalizatorul e solid, iar reactanții sunt gaze sau lichide.",
-   "pagina": 40,
-   "pachet": 1
-  },
-  {
-   "id": "chim02-018",
-   "subtema": "Reacții de adiție",
-   "tip": "calcul",
-   "dificultate": 2,
-   "format": "laboratorul",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Hidrogenez 2,8 g de etenă. Ce volum de H2 îmi trebuie?”",
-   "indicii": [
-    {
-     "unealta": "laborator",
-     "text": "CH2=CH2 + H2 → CH3–CH3 (Ni); M(C2H4) = 28 g/mol; volumul molar 22,4 L/mol."
+     "unealta": "cantar",
+     "text": "Lichefiat la rece, conținutul buteliei A e puțin mai dens decât al buteliei B."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce volum de H2 (c.n.) îi trebuie Anei?",
-   "variante": {
-    "A": "4,48 L",
-    "B": "0,224 L",
-    "C": "22,4 L",
-    "D": "1,12 L",
-    "E": "2,24 L"
-   },
-   "corecte": [
-    "E"
-   ],
-   "explicatie_muffy": "2,8 g de etenă înseamnă 0,1 mol, iar fiecare mol adiționează un mol de H2. 0,1 × 22,4 = 2,24 L de H2.",
-   "pagina": 40,
-   "pachet": 2
-  },
-  {
-   "id": "chim02-019",
-   "subtema": "Reacții de adiție",
-   "tip": "calcul",
-   "dificultate": 3,
-   "format": "intrebarea_pacientului",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am o alchenă necunoscută: 1,4 g din ea adiționează 0,56 L de H2. Ce alchenă e?”",
-   "indicii": [
-    {
-     "unealta": "laborator",
-     "text": "O alchenă adiționează un mol de H2 la un mol; volumul molar 22,4 L/mol."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce alchenă are Ana în flacon?",
-   "variante": {
-    "A": "C3H6",
-    "B": "C6H12",
-    "C": "C2H4",
-    "D": "C4H8",
-    "E": "C5H10"
-   },
-   "corecte": [
-    "D"
-   ],
-   "explicatie_muffy": "0,56 L de H2 înseamnă 0,025 mol, deci 0,025 mol de alchenă. M = 1,4 / 0,025 = 56 g/mol. 14n = 56 dă n = 4, adică C4H8.",
-   "pagina": 53,
-   "pachet": 5
-  },
-  {
-   "id": "chim02-020",
-   "subtema": "Reacții de adiție",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "laboratorul",
-   "pacient": "Elisa, 31 de ani, farmacistă",
-   "plangere": "„Am barbotat gaz printr-o soluție brun-roșcată de brom și s-a decolorat.”",
-   "indicii": [
-    {
-     "unealta": "laborator",
-     "text": "Soluția de Br2 în CCl4, brun-roșcată, devine incoloră."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce produs s-a format în eprubeta Elisei, dacă gazul a fost etena?",
-   "variante": {
-    "A": "1,2-dibromoetan",
-    "B": "etan",
-    "C": "bromometan",
-    "D": "1,1-dibromoetan",
-    "E": "bromoetan"
-   },
-   "corecte": [
-    "A"
-   ],
-   "explicatie_muffy": "Bromul se adiționează la dubla legătură și formează un derivat dihalogenat vicinal, CH2Br–CH2Br. Decolorarea soluției de brom e folosită la recunoașterea alchenelor.",
-   "pagina": 41,
-   "pachet": 5
-  },
-  {
-   "id": "chim02-021",
-   "subtema": "Reacții de adiție",
-   "tip": "calcul",
-   "dificultate": 2,
-   "format": "laboratorul",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am trecut 5,6 g de etenă prin apă de brom 2%. Ce masă de soluție se decolorează?”",
-   "indicii": [
-    {
-     "unealta": "laborator",
-     "text": "CH2=CH2 + Br2 → CH2Br–CH2Br; M(Br2) = 160 g/mol."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce masă de apă de brom 2% decolorează Ana?",
-   "variante": {
-    "A": "1 600 g",
-    "B": "32 g",
-    "C": "3 200 g",
-    "D": "800 g",
-    "E": "160 g"
-   },
-   "corecte": [
-    "A"
-   ],
-   "explicatie_muffy": "5,6 g de etenă înseamnă 0,2 mol, deci 0,2 mol de Br2, adică 32 g. Soluția 2%: 32 / 0,02 = 1 600 g.",
-   "pagina": 53,
-   "pachet": 4
-  },
-  {
-   "id": "chim02-022",
-   "subtema": "Reacții de adiție",
-   "tip": "calcul",
-   "dificultate": 2,
-   "format": "laboratorul",
-   "pacient": "Radu, 42 de ani, chimist la rafinărie",
-   "plangere": "„Un amestec de etan și etenă a trecut prin apă de brom, iar masa vasului a crescut cu 2,8 g. Câtă etenă era?”",
-   "indicii": [
-    {
-     "unealta": "laborator",
-     "text": "Doar etena reacționează și rămâne în vas; etanul trece mai departe."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce volum de etenă (c.n.) era în amestecul lui Radu?",
-   "variante": {
-    "A": "1,12 L",
-    "B": "2,24 L",
-    "C": "22,4 L",
-    "D": "4,48 L",
-    "E": "0,56 L"
-   },
-   "corecte": [
-    "B"
-   ],
-   "explicatie_muffy": "Creșterea de masă este chiar masa etenei reținute: 2,8 g, adică 0,1 mol, deci 2,24 L. Etanul, fiind alcan, nu reacționează cu bromul.",
-   "pagina": 53,
-   "pachet": 2
-  },
-  {
-   "id": "chim02-023",
-   "subtema": "Reacții de adiție",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "pune_in_ordine",
-   "pacient": "Cristina, 45 de ani, profesoară de chimie",
-   "plangere": "„Le arăt elevilor care halogen se adiționează cel mai ușor la alchene.”",
-   "indicii": [],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Halogeni: 1 – Br2; 2 – I2; 3 – Cl2. În ce ordine le arată Cristina elevilor, descrescător după tendința de adiție?",
-   "variante": {
-    "A": "2 – 1 – 3",
-    "B": "1 – 3 – 2",
-    "C": "1 – 2 – 3",
-    "D": "3 – 2 – 1",
-    "E": "3 – 1 – 2"
-   },
-   "corecte": [
-    "E"
-   ],
-   "explicatie_muffy": "Clorul se adiționează cel mai ușor, apoi bromul, iar iodul cel mai greu: Cl2 > Br2 > I2.",
-   "pagina": 41,
-   "pachet": 3
-  },
-  {
-   "id": "chim02-024",
-   "subtema": "Reacții de adiție",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "pune_in_ordine",
-   "pacient": "Cristina, 45 de ani, profesoară de chimie",
-   "plangere": "„Și la hidracizi, care se adiționează cel mai ușor?”",
-   "indicii": [],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Hidracizi: 1 – HCl; 2 – HI; 3 – HBr. În ce ordine îi arată Cristina, descrescător după reactivitate?",
-   "variante": {
-    "A": "3 – 2 – 1",
-    "B": "1 – 3 – 2",
-    "C": "1 – 2 – 3",
-    "D": "2 – 3 – 1",
-    "E": "2 – 1 – 3"
-   },
-   "corecte": [
-    "D"
-   ],
-   "explicatie_muffy": "La hidracizi ordinea este inversă față de halogeni: HI > HBr > HCl.",
-   "pagina": 42,
-   "pachet": 4
-  },
-  {
-   "id": "chim02-025",
-   "subtema": "Reacții de adiție",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "dosarul_pacientului",
-   "pacient": "Doamna Elena, 68 de ani, fostă asistentă stomatologică",
-   "plangere": "„Pe vremuri foloseam un spray rece, kelen, la anestezie locală.”",
-   "indicii": [],
-   "investigatii": null,
-   "document": {
-    "tip": "eticheta spray-ului",
-    "text": "„Kelen (clorură de etil), anestezic local. Se obține prin adiția HCl la etenă.”"
-   },
-   "enunt": "Ce formulă are substanța din spray-ul doamnei Elena?",
-   "variante": {
-    "A": "CH2=CH–Cl",
-    "B": "CHCl3",
-    "C": "CH3–CH2–Cl",
-    "D": "CH3Cl",
-    "E": "CH2Cl–CH2Cl"
-   },
-   "corecte": [
-    "C"
-   ],
-   "explicatie_muffy": "Prin adiția HCl la etenă se obține cloroetanul (clorura de etil), CH3–CH2–Cl. CH2=CH–Cl este clorura de vinil, monomerul PVC-ului.",
-   "pagina": 42,
-   "pachet": 4
-  },
-  {
-   "id": "chim02-026",
-   "subtema": "Reacții de adiție",
-   "tip": "calcul",
-   "dificultate": 2,
-   "format": "consultatie_rapida",
-   "pacient": "Doamna Elena, 68 de ani, fostă asistentă stomatologică",
-   "plangere": "„Câtă etenă trebuie pentru 12,9 g de kelen?”",
-   "indicii": [
-    {
-     "unealta": "laborator",
-     "text": "CH2=CH2 + HCl → CH3–CH2–Cl; M(C2H5Cl) = 64,5 g/mol; randament 100%."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce volum de etenă (c.n.) îi trebuie doamnei Elena?",
-   "variante": {
-    "A": "22,4 L",
-    "B": "2,24 L",
-    "C": "6,72 L",
-    "D": "12,9 L",
-    "E": "4,48 L"
-   },
-   "corecte": [
-    "E"
-   ],
-   "explicatie_muffy": "12,9 g de cloroetan înseamnă 0,2 mol, deci și 0,2 mol de etenă. 0,2 × 22,4 = 4,48 L.",
-   "pagina": 54,
-   "pachet": 5
-  },
-  {
-   "id": "chim02-027",
-   "subtema": "Reacții de adiție",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "consultatie_rapida",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am trecut HCl prin propenă. Ce produs trebuie să caut în balon?”",
-   "indicii": [
-    {
-     "unealta": "intrebare",
-     "text": "Îi amintești regula lui Markovnikov."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce produs găsește Ana majoritar?",
-   "variante": {
-    "A": "2-cloropropenă",
-    "B": "clorură de alil",
-    "C": "2-cloropropan, CH3–CH(Cl)–CH3",
-    "D": "1,2-dicloropropan",
-    "E": "1-cloropropan, CH2Cl–CH2–CH3"
-   },
-   "corecte": [
-    "C"
-   ],
-   "explicatie_muffy": "După regula lui Markovnikov, hidrogenul se fixează la carbonul dublei legături cu mai mulți atomi de H (CH2=), iar clorul la celălalt. Se formează clorura de izopropil.",
-   "pagina": 42,
-   "pachet": 3
-  },
-  {
-   "id": "chim02-028",
-   "subtema": "Reacții de adiție",
-   "tip": "simplu",
-   "dificultate": 3,
-   "format": "laboratorul",
-   "pacient": "Bianca, 34 de ani, tehnician într-un laborator de sinteză",
-   "plangere": "„Adiționez HBr la 1-butenă. Ce scriu pe eticheta produsului?”",
-   "indicii": [
-    {
-     "unealta": "laborator",
-     "text": "1-Butena: CH2=CH–CH2–CH3; C1 are 2 atomi de H, C2 are unul."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce scrie Bianca pe etichetă, conform regulii lui Markovnikov?",
-   "variante": {
-    "A": "1-bromobutan",
-    "B": "bromură de alil",
-    "C": "2-bromo-1-butenă",
-    "D": "2-bromobutan",
-    "E": "1,2-dibromobutan"
-   },
-   "corecte": [
-    "D"
-   ],
-   "explicatie_muffy": "Hidrogenul se leagă de C1 (cu mai mulți H), iar bromul de C2: CH3–CH(Br)–CH2–CH3, adică 2-bromobutan.",
-   "pagina": 42,
-   "pachet": 6
-  },
-  {
-   "id": "chim02-029",
-   "subtema": "Reacții de adiție",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "intrebarea_pacientului",
-   "pacient": "Monica",
-   "plangere": "„Din ce se poate face alcoolul izopropilic din sticluța de dezinfectant?”",
-   "indicii": [],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce alcool se obține din propenă și apă (cu H2SO4), ca în sticluța Monicăi?",
-   "variante": {
-    "A": "propanal",
-    "B": "2-propanol (alcool izopropilic), conform regulii lui Markovnikov",
-    "C": "propan",
-    "D": "1,2-propandiol",
-    "E": "1-propanol"
-   },
-   "corecte": [
-    "B"
-   ],
-   "explicatie_muffy": "Apa se adiționează după regula lui Markovnikov: H la CH2=, iar –OH la carbonul din mijloc. Rezultă un alcool secundar, 2-propanolul.",
-   "pagina": 43,
-   "pachet": 3
-  },
-  {
-   "id": "chim02-030",
-   "subtema": "Polimerizarea și masele plastice",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "intrebarea_pacientului",
-   "pacient": "Fratele",
-   "plangere": "„Cum se face o pungă de plastic din gaz?”",
-   "indicii": [],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce îi explici Fratelui despre punga lui?",
-   "variante": {
-    "A": "unirea multor molecule de monomer, prin ruperea legăturilor π, într-o macromoleculă",
-    "B": "înlocuirea unui atom de H cu clor",
-    "C": "arderea alchenelor",
-    "D": "ruperea unei molecule mari în molecule mici",
-    "E": "adiția apei la alchene"
-   },
-   "corecte": [
-    "A"
-   ],
-   "explicatie_muffy": "La polimerizare se rupe legătura π din fiecare monomer și se formează noi legături σ C–C. Din etenă se obține polietena, folosită și la pungi.",
-   "pagina": 43,
-   "pachet": 2
-  },
-  {
-   "id": "chim02-031",
-   "subtema": "Polimerizarea și masele plastice",
-   "tip": "calcul",
-   "dificultate": 2,
-   "format": "laboratorul",
-   "pacient": "Radu, 42 de ani, tehnolog la o fabrică de pungi",
-   "plangere": "„Polietena noastră are masa molară medie 56 000 g/mol. Care e gradul de polimerizare?”",
-   "indicii": [
-    {
-     "unealta": "laborator",
-     "text": "n = M(polimer) / M(monomer); M(C2H4) = 28 g/mol."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce grad de polimerizare are polietena din fabrica lui Radu?",
-   "variante": {
-    "A": "2 000",
-    "B": "1 500",
-    "C": "200",
-    "D": "56 000",
-    "E": "28"
-   },
-   "corecte": [
-    "A"
-   ],
-   "explicatie_muffy": "Gradul de polimerizare este numărul de molecule de monomer din macromoleculă: 56 000 / 28 = 2 000.",
-   "pagina": 44,
-   "pachet": 2
-  },
-  {
-   "id": "chim02-032",
-   "subtema": "Polimerizarea și masele plastice",
-   "tip": "calcul",
-   "dificultate": 2,
-   "format": "intrebarea_pacientului",
-   "pacient": "Radu, 42 de ani, tehnolog la o fabrică de pungi",
-   "plangere": "„Introducem 5 kg de etenă, dar doar 90% polimerizează. Câtă polietenă iese?”",
-   "indicii": [
-    {
-     "unealta": "laborator",
-     "text": "La polimerizare, masa monomerului transformat este egală cu masa polimerului obținut."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce masă de polietenă iese în fabrica lui Radu?",
-   "variante": {
-    "A": "4,05 kg",
-    "B": "4,5 kg",
-    "C": "5 kg",
-    "D": "9 kg",
-    "E": "0,5 kg"
-   },
-   "corecte": [
-    "B"
-   ],
-   "explicatie_muffy": "La polimerizare nu se pierde masă: din 90% din 5 kg, adică 4,5 kg de etenă, rezultă 4,5 kg de polietenă.",
-   "pagina": 44,
-   "pachet": 3
-  },
-  {
-   "id": "chim02-033",
-   "subtema": "Polimerizarea și masele plastice",
-   "tip": "calcul",
-   "dificultate": 2,
-   "format": "laboratorul",
-   "pacient": "Andrei, 24 de ani, instalator",
-   "plangere": "„Țevile de PVC sunt făcute dintr-un polimer cu masa molară medie 62 500 g/mol. Care e gradul de polimerizare?”",
-   "indicii": [
-    {
-     "unealta": "laborator",
-     "text": "Monomerul este clorura de vinil, CH2=CH–Cl; mase atomice C = 12, H = 1, Cl = 35,5."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce grad de polimerizare are PVC-ul din țevile lui Andrei?",
-   "variante": {
-    "A": "625",
-    "B": "62 500",
-    "C": "1 250",
-    "D": "1 000",
-    "E": "2 000"
-   },
-   "corecte": [
-    "D"
-   ],
-   "explicatie_muffy": "M(CH2=CHCl) = 24 + 3 + 35,5 = 62,5 g/mol. Gradul de polimerizare: 62 500 / 62,5 = 1 000.",
-   "pagina": 51,
-   "pachet": 3
-  },
-  {
-   "id": "chim02-034",
-   "subtema": "Polimerizarea și masele plastice",
-   "tip": "grupat",
-   "dificultate": 2,
-   "format": "dosarul_pacientului",
-   "pacient": "Doamna Rodica, 50 de ani, bucătăreasă",
-   "plangere": "„Am o fișă cu polimerii din bucătăria mea.”",
-   "indicii": [],
-   "investigatii": null,
-   "document": {
-    "tip": "fișa",
-    "text": "Tigaie cu strat antiaderent; cutie din polistiren expandat; țeavă de scurgere; folie alimentară."
-   },
-   "enunt": "Ce scrie corect doamna Rodica pe fișa ei?",
+   "enunt": "Ce este adevărat despre buteliile domnului Petre?",
    "afirmatii": {
-    "1": "teflonul este inflamabil",
-    "2": "stratul antiaderent al tigăii – politetrafluoroetena (teflon)",
-    "3": "polistirenul se obține din propenă",
-    "4": "ambalajul ușor, izolator – polistiren expandat"
-   },
-   "afirmatii_corecte": [
-    2,
-    4
-   ],
-   "variante": {
-    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
-    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
-    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
-    "D": "dacă numai soluția 4 este corectă",
-    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
-   },
-   "corecte": [
-    "C"
-   ],
-   "explicatie_muffy": "Teflonul e inert chimic, chiar la cald, și nu e inflamabil. Polistirenul se obține din stiren (CH2=CH–C6H5), iar din propenă se obține polipropena.",
-   "pagina": 51,
-   "pachet": 2
-  },
-  {
-   "id": "chim02-035",
-   "subtema": "Polimerizarea și masele plastice",
-   "tip": "grupat",
-   "dificultate": 2,
-   "format": "muffy_a_gresit",
-   "pacient": "Monica",
-   "plangere": "„Vreau să topesc o cutie de plastic ca să-i dau altă formă. Merge cu orice plastic?”",
-   "indicii": [],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Muffy îi spune: „Plastomerii suferă deformații permanente. Elastomerii se deformează doar temporar. Termoplastele se înmoaie la încălzire și se întăresc la răcire. Termorigidele se topesc ușor la încălzire.” Ce îi spui CORECT Monicăi?",
-   "afirmatii": {
-    "1": "termorigidele se topesc ușor la încălzire",
-    "2": "elastomerii pot fi deformați doar temporar",
-    "3": "elastomerii nu au elasticitate",
-    "4": "termoplastele se înmoaie la încălzire și se întăresc la răcire"
-   },
-   "afirmatii_corecte": [
-    2,
-    4
-   ],
-   "variante": {
-    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
-    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
-    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
-    "D": "dacă numai soluția 4 este corectă",
-    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
-   },
-   "corecte": [
-    "C"
-   ],
-   "explicatie_muffy": "Termorigidele nu se topesc la încălzire, de aceea se prelucrează doar la rece. Elastomerii au o elasticitate mare.",
-   "pagina": 51,
-   "pachet": 4
-  },
-  {
-   "id": "chim02-036",
-   "subtema": "Polimerizarea și masele plastice",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "alege_investigatia",
-   "pacient": "Domnul Paul, 63 de ani, grădinar",
-   "plangere": "„Arunc toate sticlele de plastic la gunoiul menajer. E vreo problemă?”",
-   "indicii": [],
-   "investigatii": [
-    {
-     "unealta": "lupa",
-     "text": "Sticlele sunt curate și goale.",
-     "util": false
-    },
-    {
-     "unealta": "laborator",
-     "text": "Sticlele sunt din polietenă, un plastic obișnuit.",
-     "util": false
-    },
-    {
-     "unealta": "intrebare",
-     "text": "Afli că nu separă deloc deșeurile de plastic.",
-     "util": true
-    }
-   ],
-   "document": null,
-   "enunt": "De ce e o problemă ce face domnul Paul cu sticlele de plastic?",
-   "variante": {
-    "A": "sunt conductori electrici buni",
-    "B": "sunt foarte scumpe",
-    "C": "nu rezistă la apă",
-    "D": "se descompun în câteva zile în sol",
-    "E": "nu sunt biodegradabile, deci trebuie colectate separat și distruse sau reciclate"
-   },
-   "corecte": [
-    "E"
-   ],
-   "explicatie_muffy": "Masele plastice nu se degradează biologic, așa că deșeurile trebuie colectate separat și reciclate industrial. Printre avantaje sunt prețul redus, rezistența și proprietățile izolatoare.",
-   "pagina": 50,
-   "pachet": 5
-  },
-  {
-   "id": "chim02-037",
-   "subtema": "Polimerizarea și masele plastice",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "consultatie_rapida",
-   "pacient": "Corina, 38 de ani, inginer chimist",
-   "plangere": "„Avem flacoane pentru alcool concentrat. Din ce plastic ar trebui să fie?”",
-   "indicii": [
-    {
-     "unealta": "intrebare",
-     "text": "Îi amintești ce polimer recomandă manualul pentru contactul cu alcoolul etilic concentrat."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Din ce polimer ar trebui să fie flacoanele Corinei?",
-   "variante": {
-    "A": "PVC-ul",
-    "B": "polietena de presiune joasă",
-    "C": "polistirenul expandat",
-    "D": "cauciucul natural",
-    "E": "polipropena"
-   },
-   "corecte": [
-    "E"
-   ],
-   "explicatie_muffy": "Polipropena are proprietăți asemănătoare polietenei, se poate trage în fire și este recomandată pentru articole în contact cu alcoolul concentrat: folii, flacoane, seringi.",
-   "pagina": 51,
-   "pachet": 3
-  },
-  {
-   "id": "chim02-038",
-   "subtema": "Polimerizarea și masele plastice",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "intrebarea_pacientului",
-   "pacient": "Mihai, 30 de ani, inginer",
-   "plangere": "„Cum depinde polietena de presiunea la care e făcută?”",
-   "indicii": [],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce îi spui lui Mihai despre polietena făcută la presiune mai mare?",
-   "variante": {
-    "A": "devine conductoare electric",
-    "B": "are densitate și elasticitate mai mici, dar rezistență mai mare la agenți chimici",
-    "C": "se dizolvă în apă",
-    "D": "are densitate și elasticitate mai mari",
-    "E": "nu mai este un polimer"
-   },
-   "corecte": [
-    "B"
-   ],
-   "explicatie_muffy": "Cu cât presiunea de polimerizare e mai mare, cu atât densitatea și elasticitatea polietenei scad, iar rezistența la agenții chimici crește.",
-   "pagina": 51,
-   "pachet": 4
-  },
-  {
-   "id": "chim02-039",
-   "subtema": "Polimerizarea și masele plastice",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "dosarul_pacientului",
-   "pacient": "Domnul Paul, 63 de ani, pescar",
-   "plangere": "„Am citit că pentru petrolul de pe mare se folosește un polimer care îl absoarbe.”",
-   "indicii": [],
-   "investigatii": null,
-   "document": {
-    "tip": "articolul",
-    "text": "„Poli(izobutena) se îmbibă cu fracțiuni petroliere, iar masa vâscoasă plutește și se îndepărtează ușor. Polimerul se poate regenera.”"
-   },
-   "enunt": "Din ce monomer se face polimerul din articolul domnului Paul?",
-   "variante": {
-    "A": "2-metilpropenă, CH2=C(CH3)–CH3",
-    "B": "stiren",
-    "C": "1-butenă, CH2=CH–CH2–CH3",
-    "D": "propenă",
-    "E": "etenă"
-   },
-   "corecte": [
-    "A"
-   ],
-   "explicatie_muffy": "Izobutena este 2-metilpropena. Polimerul ei absoarbe petrolul, plutește și poate fi apoi îndepărtat, iar petrolul se recuperează prin distilare.",
-   "pagina": 52,
-   "pachet": 1
-  },
-  {
-   "id": "chim02-040",
-   "subtema": "Oxidarea alchenelor",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "laboratorul",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am barbotat etenă într-o soluție violetă de KMnO4 cu Na2CO3. S-a decolorat și a apărut un precipitat brun.”",
-   "indicii": [
-    {
-     "unealta": "laborator",
-     "text": "Soluția violetă se decolorează; se depune un precipitat brun de MnO2."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce produs organic s-a format în eprubeta Anei?",
-   "variante": {
-    "A": "etanol",
-    "B": "1,2-dibromoetan",
-    "C": "acid acetic",
-    "D": "1,2-etandiol (glicol), prin oxidare blândă",
-    "E": "CO2 și apă"
-   },
-   "corecte": [
-    "D"
-   ],
-   "explicatie_muffy": "Cu reactiv Bayer (KMnO4 în mediu neutru sau slab bazic) se rupe doar legătura π și se formează un diol vicinal. Din etenă rezultă glicolul, iar MnO2 este precipitatul brun.",
-   "pagina": 45,
-   "pachet": 1
-  },
-  {
-   "id": "chim02-041",
-   "subtema": "Oxidarea alchenelor",
-   "tip": "calcul",
-   "dificultate": 3,
-   "format": "consultatie_rapida",
-   "pacient": "Bianca, 34 de ani, tehnician într-un laborator de sinteză",
-   "plangere": "„Oxidez blând 0,3 mol de propenă cu KMnO4 0,5 M. Ce volum de soluție pregătesc?”",
-   "indicii": [
-    {
-     "unealta": "laborator",
-     "text": "3CH2=CH–CH3 + 2KMnO4 + 4H2O → 3CH2(OH)–CH(OH)–CH3 + 2MnO2 + 2KOH."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce volum de soluție de KMnO4 0,5 M pregătește Bianca?",
-   "variante": {
-    "A": "200 mL",
-    "B": "300 mL",
-    "C": "400 mL",
-    "D": "600 mL",
-    "E": "150 mL"
-   },
-   "corecte": [
-    "C"
-   ],
-   "explicatie_muffy": "Raportul molar propenă : KMnO4 este 3 : 2, deci 0,3 mol de propenă consumă 0,2 mol de KMnO4. V = 0,2 / 0,5 = 0,4 L = 400 mL.",
-   "pagina": 47,
-   "pachet": 5
-  },
-  {
-   "id": "chim02-042",
-   "subtema": "Oxidarea alchenelor",
-   "tip": "calcul",
-   "dificultate": 3,
-   "format": "laboratorul",
-   "pacient": "Bianca, 34 de ani, tehnician într-un laborator de sinteză",
-   "plangere": "„Și câți grame de diol obțin din cele 0,3 mol de propenă?”",
-   "indicii": [
-    {
-     "unealta": "laborator",
-     "text": "Produsul este 1,2-propandiol, C3H8O2; mase atomice C = 12, H = 1, O = 16."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce masă de 1,2-propandiol obține Bianca?",
-   "variante": {
-    "A": "7,6 g",
-    "B": "15,2 g",
-    "C": "12,6 g",
-    "D": "22,8 g",
-    "E": "76 g"
-   },
-   "corecte": [
-    "D"
-   ],
-   "explicatie_muffy": "M(C3H8O2) = 36 + 8 + 32 = 76 g/mol. Din fiecare mol de propenă rezultă un mol de diol: 0,3 × 76 = 22,8 g.",
-   "pagina": 47,
-   "pachet": 6
-  },
-  {
-   "id": "chim02-043",
-   "subtema": "Oxidarea alchenelor",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "laboratorul",
-   "pacient": "Cristina, 45 de ani, profesoară de chimie",
-   "plangere": "„Vreau să arăt cum se calculează N.O. al carbonului din propenă, CH2=CH–CH3.”",
-   "indicii": [
-    {
-     "unealta": "laborator",
-     "text": "Regula: fiecare legătură C–H dă –1, legătura C–C dă 0, legătura C–heteroatom dă +1."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce numere de oxidare scrie Cristina pe tablă, de la CH2= spre CH3?",
-   "variante": {
-    "A": "–2, 0, –3",
-    "B": "–2, –1, –3",
-    "C": "+2, +1, +3",
-    "D": "–1, –2, –3",
-    "E": "–3, –1, –2"
-   },
-   "corecte": [
-    "B"
-   ],
-   "explicatie_muffy": "CH2= are două legături C–H: –2. =CH– are una: –1. –CH3 are trei: –3.",
-   "pagina": 46,
-   "pachet": 4
-  },
-  {
-   "id": "chim02-044",
-   "subtema": "Oxidarea alchenelor",
-   "tip": "grupat",
-   "dificultate": 3,
-   "format": "dosarul_pacientului",
-   "pacient": "Radu, 42 de ani, chimist",
-   "plangere": "„Am o fișă cu produșii oxidării energice a alchenelor (K2Cr2O7 / H2SO4).”",
-   "indicii": [],
-   "investigatii": null,
-   "document": {
-    "tip": "fișa lui Radu",
-    "text": "„Carbon =CH2 → CO2 + H2O. Carbon =CH–R → R–COOH. Carbon =C(R)–R' → cetonă R–CO–R'.”"
-   },
-   "enunt": "Ce poate prezice Radu corect, folosind fișa?",
-   "afirmatii": {
-    "1": "2-butena formează numai acid acetic",
-    "2": "2-metilpropena formează acetonă, CO2 și apă",
-    "3": "propena formează acid acetic, CO2 și apă",
-    "4": "2-metil-2-butena formează doar acid acetic"
+    "1": "izomerul cis are punctul de fierbere mai mare",
+    "2": "izomerul cis are densitatea mai mare",
+    "3": "butelia A conține, cel mai probabil, izomerul cis",
+    "4": "izomerul cis și izomerul trans au aceleași proprietăți fizice"
    },
    "afirmatii_corecte": [
     1,
@@ -1377,38 +528,1128 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "2-Metil-2-butena, (CH3)2C=CH–CH3, are un carbon fără H, care dă acetonă, și unul cu un H, care dă acid acetic. Restul afirmațiilor urmează direct regulile din fișă.",
+   "explicatie_muffy": "La izomerii geometrici ai alchenelor, punctul de fierbere și densitatea sunt mai mari la forma cis. Izomerii trans au, în general, puncte de topire mai mari și solubilitate mai mică.",
+   "pagina": 39,
+   "pachet": 4
+  },
+  {
+   "id": "chim02-015",
+   "subtema": "Proprietăți fizice",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "cantarul",
+   "pacient": "Andrei, 24 de ani, vânzător de fructe",
+   "plangere": "„Vreau să umplu camera de coacere direct din butelie, dar nu știu dacă din ea curge lichid sau iese gaz la temperatura camerei.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "Pe butelie: etenă, C2H4."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Care alchene sunt gaze la temperatura camerei, ca cea din butelia lui Andrei?",
+   "variante": {
+    "A": "doar etena",
+    "B": "cele cu 2–4 atomi de carbon: etena, propena și cele patru butene",
+    "C": "nicio alchenă",
+    "D": "toate alchenele până la C18",
+    "E": "doar alchenele cu peste 18 atomi de carbon"
+   },
+   "corecte": [
+    "B"
+   ],
+   "explicatie_muffy": "Alchenele C2–C4 sunt gaze, cele mijlocii, până la circa C18, sunt lichide, iar cele superioare sunt solide. Etena, gaz, se introduce direct în camera închisă de coacere.",
+   "pagina": 39,
+   "pachet": 2
+  },
+  {
+   "id": "chim02-016",
+   "subtema": "Proprietăți fizice",
+   "tip": "grupat",
+   "dificultate": 2,
+   "format": "experiment_ratat",
+   "pacient": "Monica, 34 de ani, profesoară",
+   "plangere": "„Am încercat să spăl cu apă o pată de 1-pentenă de pe masă și pata nu dispare. Cu puțin hexan a ieșit imediat.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Lichidul formează picături care plutesc pe apă și nu se amestecă cu ea."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce este adevărat despre ce a pățit Monica?",
+   "afirmatii": {
+    "1": "alchenele au puncte de fierbere mai mari decât alcanii cu același număr de atomi de carbon",
+    "2": "alchenele sunt insolubile în apă",
+    "3": "alchenele au densități mai mici decât alcanii corespunzători",
+    "4": "alchenele se dizolvă în solvenți organici, cum sunt alcanii"
+   },
+   "afirmatii_corecte": [
+    2,
+    4
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "C"
+   ],
+   "explicatie_muffy": "Alchenele sunt nepolare, deci nu se amestecă cu apa, dar se dizolvă în solvenți organici: alcani, benzen, cloroform. Punctele lor de fierbere sunt puțin mai mici decât ale alcanilor corespunzători, iar densitățile sunt puțin mai mari.",
+   "pagina": 39,
+   "pachet": 1
+  },
+  {
+   "id": "chim02-017",
+   "subtema": "Reacții de adiție",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "alege_investigatia",
+   "pacient": "Bianca, 34 de ani, tehnician într-un laborator de sinteză",
+   "plangere": "„Trecem propenă și hidrogen printr-un tub cu nichel fin divizat. Gazul care iese nu mai decolorează apa de brom.”",
+   "indicii": [],
+   "investigatii": [
+    {
+     "unealta": "lupa",
+     "text": "Gazul care iese e incolor, la fel ca propena.",
+     "util": false
+    },
+    {
+     "unealta": "cantar",
+     "text": "Masa molară a gazului care iese este 44 g/mol, cu 2 g/mol mai mare decât a propenei.",
+     "util": true
+    },
+    {
+     "unealta": "flacara",
+     "text": "Gazul care iese arde, la fel ca propena.",
+     "util": false
+    }
+   ],
+   "document": null,
+   "enunt": "Ce s-a întâmplat în tubul Biancăi?",
+   "variante": {
+    "A": "substituția hidrogenului cu nichel",
+    "B": "arderea propenei, cu formarea de CO2",
+    "C": "oxidarea propenei la diol",
+    "D": "hidrogenarea propenei pe catalizator, cu formarea propanului",
+    "E": "polimerizarea propenei"
+   },
+   "corecte": [
+    "D"
+   ],
+   "explicatie_muffy": "Hidrogenul se adiționează la dubla legătură în prezența metalelor fin divizate (Ni, Pt, Pd), iar din alchenă rezultă alcanul corespunzător: C3H6 (42 g/mol) + H2 → C3H8 (44 g/mol). Cataliza e eterogenă, pentru că metalul e solid, iar reactanții sunt gaze.",
+   "pagina": 40,
+   "pachet": 2
+  },
+  {
+   "id": "chim02-018",
+   "subtema": "Reacții de adiție",
+   "tip": "calcul",
+   "dificultate": 2,
+   "format": "cantarul",
+   "pacient": "Ana, 27 de ani, laborantă",
+   "plangere": "„Trebuie să hidrogenez 2,8 g de etenă și nu vreau să deschid butelia de hidrogen mai mult decât e nevoie.”",
+   "indicii": [
+    {
+     "unealta": "cantar",
+     "text": "Etena cântărită: 2,8 g; M(C2H4) = 28 g/mol; volumul molar 22,4 L/mol."
+    },
+    {
+     "unealta": "caiet",
+     "text": "CH2=CH2 + H2 → CH3–CH3 (Ni)."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce volum de H2 (c.n.) îi trebuie Anei?",
+   "variante": {
+    "A": "0,224 L",
+    "B": "22,4 L",
+    "C": "2,24 L",
+    "D": "1,12 L",
+    "E": "4,48 L"
+   },
+   "corecte": [
+    "C"
+   ],
+   "explicatie_muffy": "2,8 g de etenă înseamnă 0,1 mol, iar un mol de alchenă adiționează un mol de H2. 0,1 × 22,4 = 2,24 L de H2.",
+   "pagina": 40,
+   "pachet": 2
+  },
+  {
+   "id": "chim02-019",
+   "subtema": "Reacții de adiție",
+   "tip": "calcul",
+   "dificultate": 3,
+   "format": "proba_necunoscuta",
+   "pacient": "Teodora, 26 de ani, chimistă",
+   "plangere": "„Am o alchenă gazoasă într-un flacon fără etichetă. Am hidrogenat o probă ca să aflu ce e.”",
+   "indicii": [
+    {
+     "unealta": "cantar",
+     "text": "Proba de 1,4 g a adiționat complet 0,56 L de H2 (c.n.)."
+    },
+    {
+     "unealta": "caiet",
+     "text": "Un mol de alchenă adiționează un mol de H2; volumul molar 22,4 L/mol."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce alchenă e în flaconul Teodorei?",
+   "variante": {
+    "A": "C5H10",
+    "B": "C3H6",
+    "C": "C6H12",
+    "D": "C2H4",
+    "E": "C4H8"
+   },
+   "corecte": [
+    "E"
+   ],
+   "explicatie_muffy": "0,56 / 22,4 = 0,025 mol de H2, deci 0,025 mol de alchenă. M = 1,4 / 0,025 = 56 g/mol. Din 14n = 56 rezultă n = 4, adică C4H8.",
+   "pagina": 53,
+   "pachet": 5
+  },
+  {
+   "id": "chim02-020",
+   "subtema": "Reacții de adiție",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "proba_necunoscuta",
+   "pacient": "Elisa, 31 de ani, farmacistă",
+   "plangere": "„Am găsit o butelie cu etenă în depozit și am trecut gazul printr-o soluție de brom în CCl4. Pe fundul eprubetei a rămas un lichid nou.”",
+   "indicii": [
+    {
+     "unealta": "apa_de_brom",
+     "text": "Soluția brun-roșcată se decolorează complet."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce substanță s-a format în eprubeta Elisei?",
+   "variante": {
+    "A": "bromoetan",
+    "B": "1,2-dibromoetan",
+    "C": "etan",
+    "D": "bromometan",
+    "E": "1,1-dibromoetan"
+   },
+   "corecte": [
+    "B"
+   ],
+   "explicatie_muffy": "Bromul se adiționează la dubla legătură și formează un derivat dihalogenat vicinal, CH2Br–CH2Br, cu câte un brom la fiecare carbon. Decolorarea soluției de brom e folosită la recunoașterea alchenelor.",
+   "pagina": 41,
+   "pachet": 4
+  },
+  {
+   "id": "chim02-021",
+   "subtema": "Reacții de adiție",
+   "tip": "calcul",
+   "dificultate": 2,
+   "format": "experiment_ratat",
+   "pacient": "Ana, 27 de ani, laborantă",
+   "plangere": "„Am barbotat 5,6 g de etenă prin apă de brom 2%, dar am pus prea puțină soluție și gazul a trecut mai departe nereacționat.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "CH2=CH2 + Br2 → CH2Br–CH2Br; M(C2H4) = 28 g/mol; M(Br2) = 160 g/mol."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce masă de apă de brom 2% trebuia să folosească Ana ca să rețină toată etena?",
+   "variante": {
+    "A": "32 g",
+    "B": "160 g",
+    "C": "3 200 g",
+    "D": "1 600 g",
+    "E": "800 g"
+   },
+   "corecte": [
+    "D"
+   ],
+   "explicatie_muffy": "5,6 g de etenă înseamnă 0,2 mol, deci 0,2 mol de Br2, adică 32 g. Soluția are 2 g de brom la 100 g: 32 / 0,02 = 1 600 g.",
+   "pagina": 53,
+   "pachet": 5
+  },
+  {
+   "id": "chim02-022",
+   "subtema": "Reacții de adiție",
+   "tip": "calcul",
+   "dificultate": 2,
+   "format": "cantarul",
+   "pacient": "Domnul Radu, 42 de ani, chimist la rafinărie",
+   "plangere": "„Un client a trimis un gaz vândut drept etan pur. Bănuiesc că e amestecat cu etenă, așa că l-am trecut prin apă de brom.”",
+   "indicii": [
+    {
+     "unealta": "apa_de_brom",
+     "text": "Apa de brom se decolorează parțial."
+    },
+    {
+     "unealta": "cantar",
+     "text": "Vasul cu apă de brom a crescut în masă cu 2,8 g."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce volum de etenă (c.n.) era în gazul clientului?",
+   "variante": {
+    "A": "4,48 L",
+    "B": "2,24 L",
+    "C": "22,4 L",
+    "D": "1,12 L",
+    "E": "0,56 L"
+   },
+   "corecte": [
+    "B"
+   ],
+   "explicatie_muffy": "Doar etena reacționează și rămâne în vas, iar etanul, fiind alcan, trece mai departe. Creșterea masei este chiar masa etenei: 2,8 g, adică 0,1 mol, deci 2,24 L.",
+   "pagina": 53,
+   "pachet": 1
+  },
+  {
+   "id": "chim02-023",
+   "subtema": "Reacții de adiție",
+   "tip": "grupat",
+   "dificultate": 2,
+   "format": "experiment_ratat",
+   "pacient": "Cristina, 45 de ani, profesoară de chimie",
+   "plangere": "„Am pregătit trei eprubete cu etenă și am adăugat în ele clor, brom și iod, în aceleași condiții. Reacțiile n-au mers deloc la fel de repede.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "În eprubeta cu iod, culoarea a dispărut cel mai încet."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce este adevărat despre experimentul Cristinei?",
+   "afirmatii": {
+    "1": "clorul se adiționează cel mai ușor la alchene",
+    "2": "bromul se adiționează mai ușor decât iodul",
+    "3": "la fiecare halogen se formează un derivat dihalogenat vicinal",
+    "4": "iodul este cel mai reactiv dintre cei trei halogeni"
+   },
+   "afirmatii_corecte": [
+    1,
+    2,
+    3
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "A"
+   ],
+   "explicatie_muffy": "Tendința de adiție a halogenilor la alchene scade de la clor la iod: Cl2 > Br2 > I2. Toți se adiționează la cei doi atomi de carbon ai dublei legături.",
+   "pagina": 41,
+   "pachet": 3
+  },
+  {
+   "id": "chim02-024",
+   "subtema": "Reacții de adiție",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "experiment_ratat",
+   "pacient": "Cristina, 45 de ani, profesoară de chimie",
+   "plangere": "„Am repetat experimentul cu acizi: HCl, HBr și HI, cu propenă. Reacția cea mai rapidă nu a fost cea la care mă așteptam.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "Ordinea vitezelor nu e aceeași ca la halogeni: acolo clorul era cel mai rapid."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "În ce ordine scade reactivitatea hidracizilor din experimentul Cristinei?",
+   "variante": {
+    "A": "HI > HCl > HBr",
+    "B": "HBr > HI > HCl",
+    "C": "HCl > HBr > HI",
+    "D": "HCl > HI > HBr",
+    "E": "HI > HBr > HCl"
+   },
+   "corecte": [
+    "E"
+   ],
+   "explicatie_muffy": "La adiția hidracizilor, reactivitatea crește de la HCl la HI: HI > HBr > HCl, adică ordinea inversă față de halogeni, unde Cl2 > Br2 > I2.",
+   "pagina": 42,
+   "pachet": 4
+  },
+  {
+   "id": "chim02-025",
+   "subtema": "Reacții de adiție",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "proba_necunoscuta",
+   "pacient": "Doamna Elena, 68 de ani, fostă asistentă stomatologică",
+   "plangere": "„Am găsit în cabinet un spray vechi, cu eticheta ștearsă. Îl foloseam pentru anestezie locală, răcea pielea pe loc.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Pe tub se mai citește: „Kelen”."
+    },
+    {
+     "unealta": "caiet",
+     "text": "Fișa produsului: se obține prin adiția HCl la etenă."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce substanță e în spray-ul doamnei Elena?",
+   "variante": {
+    "A": "CH2Cl–CH2Cl, 1,2-dicloroetan",
+    "B": "CH3Cl, clorometan",
+    "C": "CH3–CH2–Cl, cloroetan",
+    "D": "CHCl3, triclorometan",
+    "E": "CH2=CH–Cl, clorură de vinil"
+   },
+   "corecte": [
+    "C"
+   ],
+   "explicatie_muffy": "Prin adiția HCl la etenă se obține cloroetanul (clorura de etil), CH3–CH2–Cl, numit kelen și folosit ca anestezic local. CH2=CH–Cl este clorura de vinil, monomerul PVC-ului.",
+   "pagina": 42,
+   "pachet": 4
+  },
+  {
+   "id": "chim02-026",
+   "subtema": "Reacții de adiție",
+   "tip": "calcul",
+   "dificultate": 2,
+   "format": "comanda",
+   "pacient": "Doamna Elena, 68 de ani, fostă asistentă stomatologică",
+   "plangere": "„Un atelier vrea să umple din nou 12,9 g de kelen pentru cabinetul meu și îmi cere să comand eu etena.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "CH2=CH2 + HCl → CH3–CH2–Cl; M(C2H5Cl) = 64,5 g/mol; randament 100%."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce volum de etenă (c.n.) trebuie să comande doamna Elena?",
+   "variante": {
+    "A": "22,4 L",
+    "B": "6,72 L",
+    "C": "2,24 L",
+    "D": "4,48 L",
+    "E": "12,9 L"
+   },
+   "corecte": [
+    "D"
+   ],
+   "explicatie_muffy": "12,9 / 64,5 = 0,2 mol de cloroetan, deci 0,2 mol de etenă. 0,2 × 22,4 = 4,48 L.",
+   "pagina": 54,
+   "pachet": 5
+  },
+  {
+   "id": "chim02-027",
+   "subtema": "Reacții de adiție",
+   "tip": "grupat",
+   "dificultate": 2,
+   "format": "experiment_ratat",
+   "pacient": "Cosmin, 28 de ani, student",
+   "plangere": "„Am vrut să obțin 1-cloropropan din propenă și HCl, dar aparatul arată că a ieșit mai ales alt compus.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "Produsul majoritar are clorul pe atomul de carbon din mijlocul catenei."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce este adevărat despre reacția lui Cosmin?",
+   "afirmatii": {
+    "1": "s-a format mai ales 2-cloropropan",
+    "2": "HCl nu se adiționează la alchene",
+    "3": "hidrogenul din HCl s-a legat de carbonul dublei legături care avea mai mulți atomi de H",
+    "4": "s-a format clorură de alil, prin substituție"
+   },
+   "afirmatii_corecte": [
+    1,
+    3
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "B"
+   ],
+   "explicatie_muffy": "După regula lui Markovnikov, la adiția HCl la propenă hidrogenul se fixează la CH2=, iar clorul la celălalt carbon al dublei legături. Majoritar se formează CH3–CH(Cl)–CH3, 2-cloropropanul, nu 1-cloropropanul.",
+   "pagina": 42,
+   "pachet": 3
+  },
+  {
+   "id": "chim02-028",
+   "subtema": "Reacții de adiție",
+   "tip": "simplu",
+   "dificultate": 3,
+   "format": "eticheta_gresita",
+   "pacient": "Bianca, 34 de ani, tehnician într-un laborator de sinteză",
+   "plangere": "„Pe vasul în care am adiționat HBr la 1-butenă, pe tura de noapte s-a scris «1-bromobutan».”",
+   "indicii": [
+    {
+     "unealta": "trusa",
+     "text": "1-Butena: CH2=CH–CH2–CH3. C1 are doi atomi de H, C2 are unul."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce trebuie să scrie corect pe vasul Biancăi?",
+   "variante": {
+    "A": "1,2-dibromobutan",
+    "B": "1-bromobutan",
+    "C": "bromură de alil",
+    "D": "2-bromobutan",
+    "E": "2-bromo-1-butenă"
+   },
+   "corecte": [
+    "D"
+   ],
+   "explicatie_muffy": "După regula lui Markovnikov, hidrogenul se leagă de C1, care are mai mulți H, iar bromul de C2: CH3–CH(Br)–CH2–CH3, adică 2-bromobutan.",
+   "pagina": 42,
+   "pachet": 6
+  },
+  {
+   "id": "chim02-029",
+   "subtema": "Reacții de adiție",
+   "tip": "grupat",
+   "dificultate": 2,
+   "format": "proba_necunoscuta",
+   "pacient": "Matei, 19 ani, student",
+   "plangere": "„Am găsit în dulap o sticlă de dezinfectant fără etichetă. Știu doar că lichidul a fost făcut din propenă și apă, cu acid sulfuric.”",
+   "indicii": [
+    {
+     "unealta": "reactiv",
+     "text": "Proba conține C, H și O; are o grupă –OH legată de atomul de carbon din mijloc."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce este adevărat despre lichidul lui Matei?",
+   "afirmatii": {
+    "1": "este 2-propanol (alcool izopropilic)",
+    "2": "este un alcool secundar",
+    "3": "s-a obținut prin adiția apei după regula lui Markovnikov",
+    "4": "este 1-propanol"
+   },
+   "afirmatii_corecte": [
+    1,
+    2,
+    3
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "A"
+   ],
+   "explicatie_muffy": "Apa se adiționează la propenă după regula lui Markovnikov: H la CH2=, iar –OH la carbonul din mijloc. Rezultă un alcool secundar, 2-propanolul, folosit ca dezinfectant.",
+   "pagina": 43,
+   "pachet": 3
+  },
+  {
+   "id": "chim02-030",
+   "subtema": "Polimerizarea și masele plastice",
+   "tip": "grupat",
+   "dificultate": 2,
+   "format": "proba_necunoscuta",
+   "pacient": "Sofia, 8 ani",
+   "plangere": "„Am găsit o pungă de plastic în parc și vreau să aflu dacă e făcută din gazul de coacere al fructelor.”",
+   "indicii": [
+    {
+     "unealta": "flacara",
+     "text": "Bucata de pungă se topește, apoi arde cu flacără, ca o lumânare, și miroase a ceară."
+    },
+    {
+     "unealta": "caiet",
+     "text": "Analiza dă doar C și H, cu unitatea –CH2–CH2– repetată de mii de ori."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce este adevărat despre punga Sofiei?",
+   "afirmatii": {
+    "1": "este din polietenă",
+    "2": "s-a obținut prin unirea multor molecule de etenă",
+    "3": "la formarea ei s-au rupt legăturile π ale monomerului",
+    "4": "s-a obținut prin ruperea unor molecule mari în molecule mici"
+   },
+   "afirmatii_corecte": [
+    1,
+    2,
+    3
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "A"
+   ],
+   "explicatie_muffy": "La polimerizare, legătura π din fiecare moleculă de etenă se rupe, iar moleculele se leagă prin noi legături σ C–C într-o macromoleculă, polietena. Ruperea moleculelor mari în molecule mici este cracarea, nu polimerizarea.",
+   "pagina": 43,
+   "pachet": 3
+  },
+  {
+   "id": "chim02-031",
+   "subtema": "Polimerizarea și masele plastice",
+   "tip": "calcul",
+   "dificultate": 2,
+   "format": "cantarul",
+   "pacient": "Domnul Grigore, 47 de ani, tehnolog la o fabrică de pungi",
+   "plangere": "„Un lot de polietenă se rupe prea ușor și vreau să văd dacă lanțurile sunt destul de lungi.”",
+   "indicii": [
+    {
+     "unealta": "cantar",
+     "text": "Masa molară medie a polimerului: 56 000 g/mol."
+    },
+    {
+     "unealta": "caiet",
+     "text": "M(C2H4) = 28 g/mol."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce grad de polimerizare are lotul domnului Grigore?",
+   "variante": {
+    "A": "56 000",
+    "B": "28",
+    "C": "2 000",
+    "D": "1 500",
+    "E": "200"
+   },
+   "corecte": [
+    "C"
+   ],
+   "explicatie_muffy": "Gradul de polimerizare este numărul de molecule de monomer unite într-o macromoleculă: 56 000 / 28 = 2 000.",
+   "pagina": 44,
+   "pachet": 2
+  },
+  {
+   "id": "chim02-032",
+   "subtema": "Polimerizarea și masele plastice",
+   "tip": "calcul",
+   "dificultate": 2,
+   "format": "cantarul",
+   "pacient": "Domnul Grigore, 47 de ani, tehnolog la o fabrică de pungi",
+   "plangere": "„Am încărcat 5 kg de etenă în reactor, dar la sfârșit am găsit mai puțină polietenă decât credeam.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "Doar 90% din etenă a polimerizat; restul a ieșit nereacționat."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce masă de polietenă a obținut domnul Grigore?",
+   "variante": {
+    "A": "9 kg",
+    "B": "0,5 kg",
+    "C": "5 kg",
+    "D": "4,05 kg",
+    "E": "4,5 kg"
+   },
+   "corecte": [
+    "E"
+   ],
+   "explicatie_muffy": "La polimerizare nu se pierde și nu se adaugă masă: tot monomerul transformat ajunge în polimer. 90% din 5 kg înseamnă 4,5 kg de etenă, deci 4,5 kg de polietenă.",
+   "pagina": 44,
+   "pachet": 3
+  },
+  {
+   "id": "chim02-033",
+   "subtema": "Polimerizarea și masele plastice",
+   "tip": "calcul",
+   "dificultate": 2,
+   "format": "cantarul",
+   "pacient": "Domnul Aurel, 66 de ani, instalator",
+   "plangere": "„Țevile de PVC din ultimul lot crapă la montaj, iar furnizorul zice că polimerul e bun.”",
+   "indicii": [
+    {
+     "unealta": "cantar",
+     "text": "Masa molară medie a PVC-ului: 62 500 g/mol."
+    },
+    {
+     "unealta": "caiet",
+     "text": "Monomer: CH2=CH–Cl; C = 12, H = 1, Cl = 35,5."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce grad de polimerizare are PVC-ul domnului Aurel?",
+   "variante": {
+    "A": "1 250",
+    "B": "2 000",
+    "C": "1 000",
+    "D": "62 500",
+    "E": "625"
+   },
+   "corecte": [
+    "C"
+   ],
+   "explicatie_muffy": "M(CH2=CHCl) = 24 + 3 + 35,5 = 62,5 g/mol. Gradul de polimerizare: 62 500 / 62,5 = 1 000.",
+   "pagina": 51,
+   "pachet": 3
+  },
+  {
+   "id": "chim02-034",
+   "subtema": "Polimerizarea și masele plastice",
+   "tip": "grupat",
+   "dificultate": 2,
+   "format": "proba_necunoscuta",
+   "pacient": "Doamna Rodica, 50 de ani, bucătăreasă",
+   "plangere": "„Am în bucătărie o tigaie cu strat alb-cenușiu, care nu se lipește, și o cutie albă, ușoară, din bile presate. Nu-mi dau seama din ce sunt și dacă le pot folosi fără grijă.”",
+   "indicii": [
+    {
+     "unealta": "flacara",
+     "text": "Stratul tigăii nu se aprinde la flacără. Bucata de cutie arde cu flacără fumeginoasă."
+    },
+    {
+     "unealta": "caiet",
+     "text": "Stratul tigăii conține doar C și F. Cutia: lanț cu grupe C6H5 din loc în loc."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce este adevărat despre obiectele doamnei Rodica?",
+   "afirmatii": {
+    "1": "vasul antiaderent are un înveliș de politetrafluoroetenă (teflon)",
+    "2": "teflonul este inflamabil",
+    "3": "cutia este din polistiren expandat",
+    "4": "polistirenul se obține prin polimerizarea propenei"
+   },
+   "afirmatii_corecte": [
+    1,
+    3
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "B"
+   ],
+   "explicatie_muffy": "Teflonul, (–CF2–CF2–)n, este inert chimic chiar la cald și nu este inflamabil, de aceea se folosește la vase antiaderente. Polistirenul se obține din stiren, CH2=CH–C6H5; din propenă se obține polipropena.",
+   "pagina": 51,
+   "pachet": 2
+  },
+  {
+   "id": "chim02-035",
+   "subtema": "Polimerizarea și masele plastice",
+   "tip": "grupat",
+   "dificultate": 2,
+   "format": "experiment_ratat",
+   "pacient": "Monica, 34 de ani, profesoară",
+   "plangere": "„Am pus în cuptor un capac de bachelită și o cutie de polietenă, ca să le topesc și să le dau altă formă. Doar una s-a înmuiat.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Cutia s-a înmuiat și apoi s-a întărit în forma nouă. Capacul nu s-a înmuiat deloc."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce este adevărat despre experimentul Monicăi?",
+   "afirmatii": {
+    "1": "termorigidele se topesc ușor la încălzire",
+    "2": "polietena este un termoplast",
+    "3": "un obiect din material termorigid poate fi retopit și remodelat de mai multe ori",
+    "4": "termoplastele se înmoaie la încălzire și se întăresc la răcire"
+   },
+   "afirmatii_corecte": [
+    2,
+    4
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "C"
+   ],
+   "explicatie_muffy": "Termoplastele, ca polietena, se înmoaie la cald și se întăresc la răcire, deci pot fi remodelate. Materialele termorigide nu se înmoaie la reîncălzire: odată întărite, nu mai pot fi topite și turnate în altă formă.",
+   "pagina": 51,
+   "pachet": 4
+  },
+  {
+   "id": "chim02-036",
+   "subtema": "Polimerizarea și masele plastice",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "alege_investigatia",
+   "pacient": "Domnul Paul, 63 de ani, grădinar",
+   "plangere": "„În grădină, ambalajele de plastic îngropate acum zece ani au ieșit la săpat aproape neschimbate.”",
+   "indicii": [],
+   "investigatii": [
+    {
+     "unealta": "lupa",
+     "text": "Pungile sunt murdare de pământ, dar întregi.",
+     "util": false
+    },
+    {
+     "unealta": "cantar",
+     "text": "O pungă cântărește aproape cât una nouă.",
+     "util": false
+    },
+    {
+     "unealta": "caiet",
+     "text": "Analiza arată că sunt din polietenă, iar microorganismele din sol nu o descompun.",
+     "util": true
+    }
+   ],
+   "document": null,
+   "enunt": "Ce trebuie să facă domnul Paul cu deșeurile de plastic?",
+   "variante": {
+    "A": "să le arunce în compost",
+    "B": "să le îngroape mai adânc, ca să se descompună mai repede",
+    "C": "să le lase la soare, ca să se descompună în câteva zile",
+    "D": "să le ardă în grădină",
+    "E": "să le colecteze separat, pentru reciclare, pentru că nu sunt biodegradabile"
+   },
+   "corecte": [
+    "E"
+   ],
+   "explicatie_muffy": "Masele plastice nu se degradează biologic, așa că rămân în sol ani la rând. Deșeurile trebuie colectate separat și reciclate sau distruse industrial, nu arse în aer liber.",
+   "pagina": 50,
+   "pachet": 5
+  },
+  {
+   "id": "chim02-037",
+   "subtema": "Polimerizarea și masele plastice",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "eticheta_gresita",
+   "pacient": "Corina, 38 de ani, inginer chimist",
+   "plangere": "„Un furnizor ne-a trimis flacoane pentru alcool concentrat, iar pe cutie scrie «potrivit pentru orice lichid», fără să spună din ce plastic sunt.”",
+   "indicii": [
+    {
+     "unealta": "flacara",
+     "text": "Plasticul arde ca o lumânare, ca polietena."
+    },
+    {
+     "unealta": "caiet",
+     "text": "Analiza: lanț de –CH2–CH(CH3)– repetat."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Din ce plastic sunt flacoanele Corinei?",
+   "variante": {
+    "A": "polistiren expandat",
+    "B": "PVC",
+    "C": "teflon",
+    "D": "polipropenă",
+    "E": "cauciuc natural"
+   },
+   "corecte": [
+    "D"
+   ],
+   "explicatie_muffy": "Unitatea –CH2–CH(CH3)– vine din propenă, deci flaconul e din polipropenă. Polipropena seamănă cu polietena, se poate trage în fire și se folosește la articole în contact cu alcoolul concentrat: folii, flacoane, seringi.",
+   "pagina": 51,
+   "pachet": 2
+  },
+  {
+   "id": "chim02-038",
+   "subtema": "Polimerizarea și masele plastice",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "cantarul",
+   "pacient": "Mihai, 30 de ani, inginer",
+   "plangere": "„Am două role de folie de polietenă, una făcută la presiune înaltă și una la presiune joasă, dar etichetele s-au desprins.”",
+   "indicii": [
+    {
+     "unealta": "cantar",
+     "text": "Densitatea foliei A: 0,92 g/cm³. Densitatea foliei B: 0,96 g/cm³."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Care este folia făcută la presiune înaltă?",
+   "variante": {
+    "A": "nu se poate spune, densitatea nu depinde de presiune",
+    "B": "folia A, pentru că la presiune mai mare se obține o polietenă cu densitate mai mică",
+    "C": "folia B, pentru că polietena de presiune înaltă nu mai e un polimer",
+    "D": "ambele, pentru că densitatea polietenei e mereu aceeași",
+    "E": "folia B, pentru că la presiune mai mare se obține o polietenă cu densitate mai mare"
+   },
+   "corecte": [
+    "B"
+   ],
+   "explicatie_muffy": "Cu cât presiunea de polimerizare e mai mare, cu atât polietena are densitatea mai mică: polietena de presiune înaltă are cam 0,92 g/cm³ și e mai moale și mai flexibilă, iar cea de presiune joasă are cam 0,96 g/cm³.",
+   "pagina": 51,
+   "pachet": 5
+  },
+  {
+   "id": "chim02-039",
+   "subtema": "Polimerizarea și masele plastice",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "comanda",
+   "pacient": "Domnul Paul, 63 de ani, pescar",
+   "plangere": "„Pe lacul unde pescuiesc s-a vărsat motorină. Primăria vrea să comande un polimer care absoarbe petrolul și plutește.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "Polimerul căutat se îmbibă cu fracțiuni petroliere, plutește și poate fi regenerat."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce monomer stă la baza polimerului pe care îl comandă primăria domnului Paul?",
+   "variante": {
+    "A": "stiren",
+    "B": "etenă",
+    "C": "propenă",
+    "D": "2-metilpropenă, CH2=C(CH3)–CH3",
+    "E": "1-butenă, CH2=CH–CH2–CH3"
+   },
+   "corecte": [
+    "D"
+   ],
+   "explicatie_muffy": "Polimerul este poli(izobutena), iar izobutena este 2-metilpropena. Masa vâscoasă îmbibată cu petrol plutește și se strânge ușor; petrolul se recuperează prin distilare, iar polimerul se poate folosi din nou.",
+   "pagina": 52,
+   "pachet": 1
+  },
+  {
+   "id": "chim02-040",
+   "subtema": "Oxidarea alchenelor",
+   "tip": "grupat",
+   "dificultate": 2,
+   "format": "proba_necunoscuta",
+   "pacient": "Iulia, 29 de ani, studentă la chimie",
+   "plangere": "„Am un gaz fără etichetă și l-am barbotat prin soluție violetă de KMnO4 cu Na2CO3. S-a schimbat tot în eprubetă.”",
+   "indicii": [
+    {
+     "unealta": "permanganat",
+     "text": "Soluția violetă se decolorează, iar pe fund se depune un precipitat brun."
+    },
+    {
+     "unealta": "caiet",
+     "text": "Analiza gazului: C2H4."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce este adevărat despre ce s-a întâmplat în eprubeta Iuliei?",
+   "afirmatii": {
+    "1": "s-a format 1,2-etandiol (glicol)",
+    "2": "etena a ars până la CO2 și apă",
+    "3": "depunerea de pe fund este dioxid de mangan, MnO2",
+    "4": "s-a format acid acetic"
+   },
+   "afirmatii_corecte": [
+    1,
+    3
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "B"
+   ],
+   "explicatie_muffy": "Cu reactiv Bayer (KMnO4 în mediu neutru sau slab bazic) are loc o oxidare blândă: se rupe doar legătura π și se formează un diol vicinal. Din etenă rezultă glicolul, iar manganul trece în MnO2, precipitatul brun.",
+   "pagina": 45,
+   "pachet": 2
+  },
+  {
+   "id": "chim02-041",
+   "subtema": "Oxidarea alchenelor",
+   "tip": "calcul",
+   "dificultate": 3,
+   "format": "comanda",
+   "pacient": "Bianca, 34 de ani, tehnician într-un laborator de sinteză",
+   "plangere": "„Mâine oxidez blând 0,3 mol de propenă cu KMnO4 0,5 M și trebuie să comand azi soluția.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "3CH2=CH–CH3 + 2KMnO4 + 4H2O → 3CH2(OH)–CH(OH)–CH3 + 2MnO2 + 2KOH."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce volum de soluție de KMnO4 0,5 M trebuie să comande Bianca?",
+   "variante": {
+    "A": "600 mL",
+    "B": "200 mL",
+    "C": "150 mL",
+    "D": "300 mL",
+    "E": "400 mL"
+   },
+   "corecte": [
+    "E"
+   ],
+   "explicatie_muffy": "Raportul molar propenă : KMnO4 este 3 : 2, deci 0,3 mol de propenă consumă 0,2 mol de KMnO4. V = 0,2 / 0,5 = 0,4 L = 400 mL.",
    "pagina": 47,
    "pachet": 5
+  },
+  {
+   "id": "chim02-042",
+   "subtema": "Oxidarea alchenelor",
+   "tip": "calcul",
+   "dificultate": 3,
+   "format": "cantarul",
+   "pacient": "Bianca, 34 de ani, tehnician într-un laborator de sinteză",
+   "plangere": "„După oxidarea celor 0,3 mol de propenă am cântărit produsul, dar nu știu cât ar fi trebuit să iasă.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "Produsul este 1,2-propandiol, C3H8O2; C = 12, H = 1, O = 16; randament 100%."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce masă de 1,2-propandiol trebuia să obțină Bianca?",
+   "variante": {
+    "A": "22,8 g",
+    "B": "7,6 g",
+    "C": "12,6 g",
+    "D": "76 g",
+    "E": "15,2 g"
+   },
+   "corecte": [
+    "A"
+   ],
+   "explicatie_muffy": "M(C3H8O2) = 36 + 8 + 32 = 76 g/mol. Din fiecare mol de propenă rezultă un mol de diol: 0,3 × 76 = 22,8 g.",
+   "pagina": 47,
+   "pachet": 6
+  },
+  {
+   "id": "chim02-043",
+   "subtema": "Oxidarea alchenelor",
+   "tip": "simplu",
+   "dificultate": 2,
+   "format": "eticheta_gresita",
+   "pacient": "Cristina, 45 de ani, profesoară de chimie",
+   "plangere": "„Pe fișa de laborator, la propenă, cineva a scris numerele de oxidare ale carbonului –1, –2, –3, de la CH2= spre CH3.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "Regula: fiecare legătură C–H dă –1, legătura C–C dă 0, legătura C–heteroatom dă +1."
+    },
+    {
+     "unealta": "trusa",
+     "text": "Modelul: CH2=CH–CH3."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce numere de oxidare sunt corecte, de la CH2= spre CH3?",
+   "variante": {
+    "A": "+2, +1, +3",
+    "B": "–1, –2, –3",
+    "C": "–2, 0, –3",
+    "D": "–2, –1, –3",
+    "E": "–3, –1, –2"
+   },
+   "corecte": [
+    "D"
+   ],
+   "explicatie_muffy": "CH2= are două legături C–H, deci –2. =CH– are o legătură C–H, deci –1. –CH3 are trei legături C–H, deci –3. Legăturile C–C nu schimbă numărul de oxidare.",
+   "pagina": 46,
+   "pachet": 1
+  },
+  {
+   "id": "chim02-044",
+   "subtema": "Oxidarea alchenelor",
+   "tip": "grupat",
+   "dificultate": 3,
+   "format": "proba_necunoscuta",
+   "pacient": "Domnul Radu, 42 de ani, chimist la rafinărie",
+   "plangere": "„Am patru probe de alchene fără etichetă și le identific după ce iese la oxidarea cu K2Cr2O7 și H2SO4.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "La oxidarea energică: carbonul =CH2 dă CO2 și H2O; carbonul =CH–R dă R–COOH; carbonul =C(R)–R' dă cetona R–CO–R'."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce este adevărat despre probele domnului Radu?",
+   "afirmatii": {
+    "1": "proba care dă doar acid acetic poate fi 2-butena",
+    "2": "proba care dă acetonă, CO2 și apă poate fi 2-metilpropena",
+    "3": "proba care dă acid acetic, CO2 și apă poate fi propena",
+    "4": "2-metil-2-butena dă doar acid acetic"
+   },
+   "afirmatii_corecte": [
+    1,
+    2,
+    3
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "A"
+   ],
+   "explicatie_muffy": "2-Butena are la ambii carboni ai dublei legături câte un H și un CH3, deci dă două molecule de acid acetic. 2-Metil-2-butena, (CH3)2C=CH–CH3, are un carbon fără H, care dă acetonă, și unul cu un H, care dă acid acetic.",
+   "pagina": 47,
+   "pachet": 3
   },
   {
    "id": "chim02-045",
    "subtema": "Oxidarea alchenelor",
    "tip": "simplu",
    "dificultate": 3,
-   "format": "laboratorul",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am oxidat energic o alchenă și am obținut acid propanoic și propanonă (acetonă). Ce alchenă era?”",
+   "format": "proba_necunoscuta",
+   "pacient": "Teodora, 26 de ani, chimistă",
+   "plangere": "„Am oxidat energic o alchenă necunoscută cu K2Cr2O7 și H2SO4 și am separat produșii.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Fragmentele: CH3–CH2–CH= și =C(CH3)–CH3."
+     "unealta": "reactiv",
+     "text": "Produșii: acid propanoic, CH3–CH2–COOH, și acetonă, CH3–CO–CH3."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce alchenă a oxidat Ana?",
+   "enunt": "Ce alchenă era în proba Teodorei?",
    "variante": {
     "A": "3-hexenă",
-    "B": "4-metil-2-pentenă",
-    "C": "2-hexenă",
-    "D": "2-metil-1-pentenă",
+    "B": "2-metil-1-pentenă",
+    "C": "4-metil-2-pentenă",
+    "D": "2-hexenă",
     "E": "2-metil-2-pentenă"
    },
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Unim fragmentele prin dubla legătură: CH3–CH2–CH=C(CH3)–CH3. Catena cea mai lungă are 5 atomi, cu dubla legătură la C2 și metil la C2: 2-metil-2-pentenă.",
+   "explicatie_muffy": "Se unesc fragmentele prin dubla legătură, acolo unde au apărut C=O: CH3–CH2–CH=C(CH3)–CH3. Catena cea mai lungă are 5 atomi, numerotată de la capătul apropiat de dubla legătură: dubla legătură la C2 și metil la C2.",
    "pagina": 48,
    "pachet": 6
   },
@@ -1417,55 +1658,60 @@
    "subtema": "Oxidarea alchenelor",
    "tip": "calcul",
    "dificultate": 3,
-   "format": "intrebarea_pacientului",
-   "pacient": "Radu, 42 de ani, chimist",
-   "plangere": "„Oxidez energic 0,1 mol de 2-metil-1-butenă cu KMnO4 0,4 M în H2SO4. Ce volum consum?”",
+   "format": "comanda",
+   "pacient": "Domnul Radu, 42 de ani, chimist la rafinărie",
+   "plangere": "„Oxidez energic 0,1 mol de 2-metil-1-butenă cu KMnO4 0,4 M în H2SO4 și trebuie să comand soluția.”",
    "indicii": [
     {
-     "unealta": "laborator",
+     "unealta": "caiet",
      "text": "5CH2=C(CH3)–CH2–CH3 + 8KMnO4 + 12H2SO4 → 5CO2 + 5CH3–CO–CH2–CH3 + 4K2SO4 + 8MnSO4 + 17H2O."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce volum de soluție de KMnO4 0,4 M consumă Radu?",
+   "enunt": "Ce volum de soluție de KMnO4 0,4 M trebuie să comande domnul Radu?",
    "variante": {
-    "A": "160 mL",
-    "B": "400 mL",
-    "C": "200 mL",
-    "D": "800 mL",
-    "E": "250 mL"
+    "A": "250 mL",
+    "B": "200 mL",
+    "C": "400 mL",
+    "D": "160 mL",
+    "E": "800 mL"
    },
    "corecte": [
-    "B"
+    "C"
    ],
    "explicatie_muffy": "Raportul alchenă : KMnO4 este 5 : 8, deci 0,1 mol de alchenă consumă 0,16 mol de KMnO4. V = 0,16 / 0,4 = 0,4 L = 400 mL.",
    "pagina": 49,
-   "pachet": 5
+   "pachet": 4
   },
   {
    "id": "chim02-047",
    "subtema": "Oxidarea alchenelor",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
+   "format": "comanda",
    "pacient": "Domnul Vasile, 58 de ani, șofer",
-   "plangere": "„Dacă etena arde bine, de ce nu se folosește drept combustibil, ca butanul?”",
-   "indicii": [],
+   "plangere": "„Am vrut să comand etenă pentru arzătorul de acasă, în locul butanului, iar furnizorul mi-a refuzat comanda.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "Nota furnizorului: „Etena arde bine, dar nu o livrăm drept combustibil: în arzător pot avea loc reacții nedorite.”"
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce îi răspunzi domnului Vasile?",
+   "enunt": "De ce a refuzat furnizorul comanda domnului Vasile?",
    "variante": {
-    "A": "la temperatura de ardere pot avea loc reacții de polimerizare",
-    "B": "sunt solide la temperatura camerei",
-    "C": "formează doar negru de fum",
-    "D": "nu degajă căldură la ardere",
-    "E": "nu ard deloc"
+    "A": "etena nu degajă căldură când arde",
+    "B": "la temperatura de ardere, alchenele pot polimeriza",
+    "C": "etena nu arde deloc",
+    "D": "etena este solidă la temperatura camerei",
+    "E": "etena formează la ardere doar apă"
    },
    "corecte": [
-    "A"
+    "B"
    ],
-   "explicatie_muffy": "Alchenele ard, dar la temperatura de ardere pot polimeriza. Din același motiv trebuie evitată prezența alchenelor în benzină.",
+   "explicatie_muffy": "Alchenele ard, dar la temperatura de ardere pot avea loc și reacții de polimerizare. De aceea alchenele nu se folosesc drept combustibili, iar prezența lor în benzină trebuie evitată.",
    "pagina": 49,
    "pachet": 3
   },
@@ -1474,60 +1720,64 @@
    "subtema": "Oxidarea alchenelor",
    "tip": "calcul",
    "dificultate": 2,
-   "format": "laboratorul",
+   "format": "experiment_ratat",
    "pacient": "Elisa, 31 de ani, farmacistă",
-   "plangere": "„Ard 5,6 L de etenă. Cât aer îmi trebuie? Aerul are 20% oxigen.”",
+   "plangere": "„Am ars 5,6 L de etenă într-un vas cu 50 L de aer și flacăra s-a stins înainte să ardă tot gazul.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "C2H4 + 3O2 → 2CO2 + 2H2O; volume în condiții normale."
+     "unealta": "caiet",
+     "text": "C2H4 + 3O2 → 2CO2 + 2H2O; aerul are 20% oxigen în volume; volume în c.n."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce volum de aer îi trebuie Elisei?",
+   "enunt": "Ce volum de aer trebuia să aibă vasul Elisei ca să ardă toată etena?",
    "variante": {
-    "A": "16,8 L",
-    "B": "42 L",
-    "C": "28 L",
-    "D": "168 L",
-    "E": "84 L"
+    "A": "42 L",
+    "B": "28 L",
+    "C": "16,8 L",
+    "D": "84 L",
+    "E": "168 L"
    },
    "corecte": [
-    "E"
+    "D"
    ],
-   "explicatie_muffy": "Fiecare volum de etenă consumă 3 volume de O2, deci 16,8 L O2. Aerul cu 20% O2: 16,8 × 5 = 84 L.",
+   "explicatie_muffy": "Un volum de etenă consumă trei volume de O2, deci 5,6 × 3 = 16,8 L O2. Aerul are o cincime oxigen: 16,8 × 5 = 84 L. 50 L de aer nu ajungeau.",
    "pagina": 49,
-   "pachet": 3
+   "pachet": 2
   },
   {
    "id": "chim02-049",
    "subtema": "Substituția alilică și importanța alchenelor",
    "tip": "simplu",
    "dificultate": 3,
-   "format": "consultatie_rapida",
-   "pacient": "Radu, 42 de ani, chimist la o fabrică de glicerină",
-   "plangere": "„Pornim de la propenă și clor la 500 °C. Ce obținem?”",
+   "format": "experiment_ratat",
+   "pacient": "Domnul Grigore, 47 de ani, inginer la o fabrică de glicerină",
+   "plangere": "„Trebuia să obținem 1,2-dicloropropan din propenă și clor, dar cuptorul a mers la 500 °C și a ieșit altceva, tot cu dublă legătură.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Îi amintești că la temperatură ridicată se substituie H din poziția vecină dublei legături."
+     "unealta": "apa_de_brom",
+     "text": "Produsul decolorează încă apa de brom."
+    },
+    {
+     "unealta": "caiet",
+     "text": "Produsul are formula C3H5Cl, cu clorul pe carbonul cel mai îndepărtat de dubla legătură."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce produs obține fabrica lui Radu?",
+   "enunt": "Ce s-a format în cuptorul domnului Grigore?",
    "variante": {
-    "A": "1-cloropropan",
-    "B": "2-cloropropan",
-    "C": "clorura de alil, CH2=CH–CH2–Cl",
-    "D": "clorura de vinil",
-    "E": "1,2-dicloropropan"
+    "A": "clorura de vinil",
+    "B": "1-cloropropan",
+    "C": "1,2-dicloropropan, prin adiție",
+    "D": "2-cloropropan",
+    "E": "clorura de alil, CH2=CH–CH2–Cl, prin substituție"
    },
    "corecte": [
-    "C"
+    "E"
    ],
-   "explicatie_muffy": "La 500–600 °C nu are loc adiția, ci substituția hidrogenului din poziția alilică. Clorura de alil se folosește la obținerea industrială a glicerinei.",
+   "explicatie_muffy": "La 500–600 °C, clorul nu se mai adiționează la dubla legătură, ci substituie un hidrogen din poziția alilică, vecină dublei legături. Clorura de alil se folosește la obținerea industrială a glicerinei.",
    "pagina": 49,
    "pachet": 6
   },
@@ -1538,38 +1788,38 @@
    "dificultate": 1,
    "format": "alege_investigatia",
    "pacient": "Andrei, 24 de ani, vânzător de fructe",
-   "plangere": "„Bananele verzi se coc mult mai repede în camera unde introduc un anumit gaz.”",
+   "plangere": "„Butelia care îmi umple camera de coacere s-a golit. Bananele au rămas verzi o săptămână, iar furnizorul nu-mi răspunde.”",
    "indicii": [],
    "investigatii": [
     {
      "unealta": "lupa",
-     "text": "Coaja bananelor nu are pete.",
+     "text": "Coaja bananelor e verde și fără pete.",
      "util": false
     },
     {
-     "unealta": "intrebare",
-     "text": "Afli că gazul folosit este o alchenă cu doi atomi de carbon.",
+     "unealta": "caiet",
+     "text": "Pe bonul vechi al buteliei: „gaz de coacere, C2H4”.",
      "util": true
     },
     {
-     "unealta": "laborator",
-     "text": "În cameră e umiditatea obișnuită pentru fructe.",
+     "unealta": "cantar",
+     "text": "Butelia goală cântărește cât una nouă, fără gaz.",
      "util": false
     }
    ],
    "document": null,
-   "enunt": "Ce gaz folosește Andrei în camera de coacere?",
+   "enunt": "Ce gaz trebuie să comande Andrei?",
    "variante": {
-    "A": "acetilena",
-    "B": "metanul",
-    "C": "dioxidul de carbon",
-    "D": "etena",
-    "E": "propanul"
+    "A": "acetilenă",
+    "B": "dioxid de carbon",
+    "C": "etenă",
+    "D": "propan",
+    "E": "metan"
    },
    "corecte": [
-    "D"
+    "C"
    ],
-   "explicatie_muffy": "Etena stimulează procesele vegetative: încolțirea semințelor, înflorirea și coacerea fructelor și legumelor.",
+   "explicatie_muffy": "C2H4 este etena. Ea stimulează procesele vegetative: încolțirea semințelor, înflorirea și coacerea fructelor și legumelor.",
    "pagina": 50,
    "pachet": 1
   },
@@ -1578,16 +1828,18 @@
    "subtema": "Substituția alilică și importanța alchenelor",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "dosarul_pacientului",
+   "format": "eticheta_gresita",
    "pacient": "Andrei, 24 de ani, mecanic auto",
-   "plangere": "„Antigelul din mașină e etilenglicol. Am citit că se face din etenă. Ce altceva se mai face?”",
-   "indicii": [],
+   "plangere": "„Pe un bidon de antigel scrie «produs natural, fără petrochimie». Analiza arată că e etilenglicol.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "Fișa tehnică: etilenglicolul din bidon a fost obținut din etenă, iar etena provine din petrol."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "schema de pe internet",
-    "text": "ETENĂ → etanol, etandiol (antigel), clorură de etil, 1,2-dicloroetan → clorură de vinil → PVC, polietenă."
-   },
-   "enunt": "Ce îi spui corect lui Andrei despre produsele din etenă?",
+   "document": null,
+   "enunt": "Ce se mai obține din etenă, în afară de antigelul din bidon?",
    "afirmatii": {
     "1": "etanolul",
     "2": "etilenglicolul (etandiolul), folosit ca antigel",
@@ -1610,38 +1862,42 @@
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Etena e materie primă pentru etanol, etilenglicol, oxid de etenă, clorură de etil, PVC (prin 1,2-dicloroetan și clorură de vinil) și polietenă.",
+   "explicatie_muffy": "Etena, obținută din petrol, este materie primă pentru etanol, etilenglicol, oxid de etenă, clorură de etil, PVC (prin 1,2-dicloroetan și clorură de vinil) și polietenă. Eticheta bidonului e deci înșelătoare.",
    "pagina": 50,
-   "pachet": 2
+   "pachet": 3
   },
   {
    "id": "chim02-052",
    "subtema": "Substituția alilică și importanța alchenelor",
    "tip": "calcul",
    "dificultate": 2,
-   "format": "laboratorul",
-   "pacient": "Andrei, 24 de ani, vânzător de fructe",
-   "plangere": "„Pe o butelie de la furnizor scrie doar «alchenă, densitate față de aer 1,937». Ce gaz e?”",
+   "format": "proba_necunoscuta",
+   "pacient": "Domnul Petre, 55 de ani, tehnician la o stație de gaze",
+   "plangere": "„Pe o butelie de la furnizor scrie doar «alchenă». Am măsurat cât de greu e gazul față de aer.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Masa molară medie a aerului este 28,9 g/mol; alchenele au formula CnH2n."
+     "unealta": "cantar",
+     "text": "Densitatea față de aer: 1,937. Masa molară medie a aerului: 28,9 g/mol."
+    },
+    {
+     "unealta": "caiet",
+     "text": "Alchenele au formula generală CnH2n; C = 12, H = 1."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce gaz e în butelia lui Andrei?",
+   "enunt": "Ce gaz e în butelia domnului Petre?",
    "variante": {
     "A": "C4H10",
     "B": "C4H8",
-    "C": "C2H4",
+    "C": "C3H6",
     "D": "C5H10",
-    "E": "C3H6"
+    "E": "C2H4"
    },
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "M = 1,937 × 28,9 ≈ 56 g/mol, iar 14n = 56 dă n = 4: C4H8. C4H10 este butanul, un alcan.",
+   "explicatie_muffy": "M = 1,937 × 28,9 ≈ 56 g/mol, iar 14n = 56 dă n = 4: C4H8. C4H10 este butanul, un alcan, care nu e alchenă.",
    "pagina": 53,
    "pachet": 5
   },
@@ -1650,60 +1906,60 @@
    "subtema": "Substituția alilică și importanța alchenelor",
    "tip": "calcul",
    "dificultate": 1,
-   "format": "consultatie_rapida",
+   "format": "experiment_ratat",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Trei probe de alchene diferite au același procent de carbon. E o greșeală?”",
+   "plangere": "„Am analizat trei alchene diferite și toate au dat exact același procent de carbon. Am crezut că s-a stricat aparatul.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Toate alchenele au formula CnH2n, deci raportul C:H este constant."
+     "unealta": "caiet",
+     "text": "Probele: etenă, propenă, 1-butenă. Formula generală CnH2n; C = 12, H = 1."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce procent de carbon a găsit Ana în toate cele trei probe?",
+   "enunt": "Ce procent de carbon a găsit Ana la toate cele trei probe?",
    "variante": {
-    "A": "92,31%",
-    "B": "80,00%",
-    "C": "75,00%",
-    "D": "85,71%",
-    "E": "14,29%"
+    "A": "14,29%",
+    "B": "92,31%",
+    "C": "85,71%",
+    "D": "80,00%",
+    "E": "75,00%"
    },
    "corecte": [
-    "D"
+    "C"
    ],
-   "explicatie_muffy": "În (CH2)n, la fiecare 14 g sunt 12 g de carbon: 12 / 14 × 100 = 85,71%. Nu e o greșeală, toate alchenele au aceeași compoziție procentuală.",
+   "explicatie_muffy": "Formula CnH2n se poate scrie (CH2)n: la fiecare 14 g sunt 12 g de carbon, deci 12 / 14 × 100 = 85,71%. Aparatul nu s-a stricat, toate alchenele au aceeași compoziție procentuală.",
    "pagina": 53,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "chim02-054",
    "subtema": "Substituția alilică și importanța alchenelor",
    "tip": "calcul",
    "dificultate": 1,
-   "format": "laboratorul",
+   "format": "proba_necunoscuta",
    "pacient": "Bianca, 34 de ani, tehnician într-un laborator de sinteză",
-   "plangere": "„Analiza arată că alchena din flaconul meu are 9 atomi în moleculă. Care e?”",
+   "plangere": "„Un flacon cu o alchenă gazoasă și-a pierdut eticheta. Aparatul a numărat doar atomii din moleculă.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Alchena CnH2n are 3n atomi."
+     "unealta": "caiet",
+     "text": "Molecula are 9 atomi în total. Alchenele au formula CnH2n."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce alchenă are Bianca în flacon?",
+   "enunt": "Ce alchenă e în flaconul Biancăi?",
    "variante": {
     "A": "propina, C3H4",
-    "B": "butena, C4H8",
-    "C": "propena, C3H6",
-    "D": "etena, C2H4",
-    "E": "propanul, C3H8"
+    "B": "etena, C2H4",
+    "C": "propanul, C3H8",
+    "D": "propena, C3H6",
+    "E": "butena, C4H8"
    },
    "corecte": [
-    "C"
+    "D"
    ],
-   "explicatie_muffy": "3n = 9 dă n = 3, deci C3H6, propena.",
+   "explicatie_muffy": "O moleculă CnH2n are n + 2n = 3n atomi. 3n = 9 dă n = 3, deci C3H6, propena. Propanul are 11 atomi, iar propina 7.",
    "pagina": 53,
    "pachet": 1
   }
