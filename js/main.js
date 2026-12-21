@@ -176,7 +176,19 @@ function jurnal(doar = null) {
 async function porneste() {
   incarca();
   cerePastrare();
-  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch((e) => console.warn(e));
+  if ("serviceWorker" in navigator) {
+    // When a new version of the game takes over (a new sw.js was published), reload once
+    // so Maria sees it now instead of on the next launch. Not on the very first visit:
+    // then there was no old version controlling the page.
+    const aveaVersiune = !!navigator.serviceWorker.controller;
+    let reincarcat = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (!aveaVersiune || reincarcat) return;
+      reincarcat = true;
+      location.reload();
+    });
+    navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).catch((e) => console.warn(e));
+  }
 
   joc.classList.add("noapte");
   // the room is put straight into the page (not as an <img>), so CSS can animate its lights
