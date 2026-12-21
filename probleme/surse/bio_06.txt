@@ -31,13 +31,13 @@ Ce este adevărat despre locul de unde s-a luat proba lui Tudor?
 ? K 2 p75 L
 @ Monica, 34 de ani, contabilă
 » „Mă doare în partea dreaptă, sub coaste, după mâncăruri grase.”
-! analize | Ecografie: ficat, vezică biliară, pancreas, splină și rinichi cu aspect normal.
-Ce este adevărat despre organele care o ajută pe Monica să digere grăsimile?
-+ ficatul este o glandă anexă a tubului digestiv și produce bila
-+ pancreasul este o glandă anexă a tubului digestiv
+! analize | Ecografie: ficat, vezică biliară și pancreas cu aspect normal; nicio piatră.
+Organele Monicăi arată bine. Ce este adevărat despre organele care o ajută să digere grăsimile?
++ ficatul, o glandă anexă a tubului digestiv, produce bila
 - vezica biliară produce bila
-- splina este o glandă anexă a tubului digestiv
-= Glandele anexe ale tubului digestiv sunt glandele salivare, ficatul și pancreasul. Vezica biliară doar depozitează bila făcută de ficat; splina și rinichii nu sunt glande digestive.
++ pancreasul, tot o glandă anexă, își varsă sucul în duoden
+- splina participă la digestia grăsimilor
+= Glandele anexe ale tubului digestiv sunt glandele salivare, ficatul și pancreasul. Ficatul produce bila, vezica biliară doar o depozitează, iar sucul pancreatic, cu lipaze, ajunge în duoden. Splina nu e glandă digestivă.
 
 ? S 1 p74 R
 @ Fratele
@@ -126,15 +126,15 @@ Amidonul din pâine abia apucă să fie atacat în gură. Ce se întâmplă cu a
 
 ? S 3 p75 L
 @ Ana, 27 de ani, laborantă
-» „Mi se strică dinții unul după altul și mi se inflamează gura des.”
-! analize | Analiza salivei Anei: apă normală, dar una dintre substanțele organice e mult scăzută.
-Ce substanțe organice ar trebui să găsești într-o salivă normală?
-+ amilaza salivară, mucina și lizozimul
-- pepsina și HCl
-- tripsina și lipaza
-- bila și pigmenții biliari
-- gastrina și secretina
-= Saliva are 99,5% apă și 0,5% reziduu uscat, din care substanțele organice principale sunt amilaza salivară, mucina și lizozimul. Pepsina și HCl sunt din sucul gastric, iar tripsina din sucul pancreatic.
+» „Mi se lipește mâncarea de cerul gurii și înghit greu pâinea uscată.”
+! analize | Analiza salivei Anei: apă, amilază și lizozim normale; mucina e mult scăzută.
+Ce rol are mucina, care îi lipsește Anei din salivă?
++ lubrifiază alimentele, ușurând masticația și deglutiția
+- digeră amidonul până la maltoză
+- distruge bacteriile din gură
+- neutralizează HCl din stomac
+- digeră proteinele
+= Saliva are 99,5% apă și 0,5% reziduu uscat; principalele substanțe organice sunt amilaza salivară, mucina și lizozimul. Mucina lubrifiază alimentele și ușurează înghițirea, amilaza începe digestia amidonului, iar lizozimul distruge unele bacterii.
 
 ## Deglutiția
 ? S 2 p76 R
@@ -438,17 +438,17 @@ Ce enzimă trebuie să descompună zahărul din laptele Ioanei și ce rezultă?
 - lipaza, care descompune lactoza
 = Lactoza din lapte e descompusă de lactază, enzimă de pe marginea în perie a enterocitelor, în glucoză și galactoză.
 
-? S 2 p79 D
+? S 2 p79 L
 @ Domnul Vasile, 58 de ani, șofer de autobuz
-» „Am arsuri la stomac de ani de zile, iar la endoscopie duodenul era totuși întreg.”
-! intrebare | Domnul Vasile spune că acidul îi urcă des în gât, dar nu l-a durut niciodată intestinul.
-Ce i-a protejat domnului Vasile duodenul de HCl?
+» „Am arsuri la stomac de ani de zile și mi-e frică să nu mi se fi făcut ulcer și în intestin.”
+! analize | Endoscopie: mucoasa stomacului e iritată, dar cea a duodenului e întreagă, acoperită de un strat lucios.
+Ce a protejat duodenul domnului Vasile de HCl venit din stomac?
 + mucusul secretat de glandele Brunner, care apără mucoasa de HCl
-- pepsina
-- lipaza pancreatică
-- amilaza salivară
 - bila, care conține enzime
-= Glandele Brunner din duoden și criptele Lieberkühn secretă mucus, care protejează mucoasa intestinală de agresiunea HCl.
+- pepsina
+- amilaza salivară
+- lipaza pancreatică
+= Glandele Brunner din duoden și criptele Lieberkühn secretă mucus, care protejează mucoasa intestinală de agresiunea HCl. La aceasta se adaugă bicarbonatul din sucul pancreatic, care neutralizează acidul.
 
 ? S 2 p80 D
 @ Sofia, 8 ani
@@ -489,7 +489,7 @@ De ce contează atât de mult intestinul subțire pentru absorbție?
 @ Mihai, 30 de ani, maratonist
 » „La cursă, băuturile cu glucoză m-au ajutat doar când aveau și puțină sare.”
 !- microscop | Frotiul de sânge al lui Mihai e normal.
-!+ intrebare | Mihai spune că apa doar cu zahăr îi dădea balonare și nu-l învioram, iar cea cu sare și zahăr l-a pus pe picioare.
+!+ intrebare | Mihai spune că apa doar cu zahăr îi dădea balonare și nu-l înviora, iar cea cu sare și zahăr l-a pus pe picioare.
 !- stetoscop | Plămânii lui Mihai se aud curat.
 Cum intră glucoza din băutura lui Mihai în celulele intestinului?
 + printr-un transport activ Na-dependent
@@ -525,14 +525,14 @@ De câte proteine pe zi are nevoie Mihai, ca minim, la 0,5–0,7 g pe kilogram?
 
 ? K 3 p81 L
 @ Andrei, 24 de ani, curier
-» „Am mâncat cartofi prăjiți și după o oră mi-au luat sânge. Era tulbure, ca laptele.”
-! analize | Plasma lui Andrei e lăptoasă după masă; dimineața, pe nemâncate, e limpede.
+» „M-au chemat înapoi la laborator: proba mea de sânge, luată după prânz, era tulbure ca laptele. Am mâncat cartofi prăjiți.”
+! analize | Plasma lui Andrei e lăptoasă în proba luată la o oră după cartofii prăjiți; în proba luată dimineața, pe nemâncate, e limpede.
 Ce este adevărat despre drumul grăsimilor din cartofii lui Andrei?
 + grăsimile se absorb prin difuziune pasivă
 + în enterocit se formează chilomicroni, care trec în chiliferul central
 + grăsimile pleacă pe cale limfatică, nu direct prin vena portă
-- grăsimile se absorb ca glucoză, prin transport activ
-= Lipidele se absorb pasiv, ajutate de sărurile biliare, și pleacă prin limfă, sub formă de chilomicroni, care ajung apoi în sânge și îl fac lăptos. Aminoacizii și monozaharidele merg prin vena portă la ficat.
+- grăsimile se absorb ca glucoza, prin transport activ
+= Lipidele se absorb pasiv, ajutate de sărurile biliare, și pleacă prin limfă, sub formă de chilomicroni, care ajung apoi în sânge și îl fac lăptos câteva ore. De aceea analizele de sânge se fac pe nemâncate. Aminoacizii și monozaharidele merg prin vena portă la ficat.
 
 ? S 3 p81 L
 @ Monica, 34 de ani, contabilă
@@ -559,15 +559,15 @@ Ce este adevărat despre absorbția din intestinul domnului Petre?
 
 ? S 2 p81 R
 @ Fratele
-» „Am mâncat chipsuri foarte sărate și apoi am avut diaree apoasă și o sete îngrozitoare.”
+» „Am mâncat o pungă mare de chipsuri foarte sărate, mi-a fost o sete îngrozitoare și am băut un litru de apă.”
 ! lupa | Fratele are buzele uscate; lângă el e o pungă mare de chipsuri, goală.
-Cum se mișcă apa în intestinul subțire al Fratelui?
+Cum trece apa băută de Fratele prin peretele intestinului subțire?
 + pasiv, izoosmotic, după gradientul osmotic creat de electroliți și nutrimente
 - activ, cu consum de ATP
-- doar spre stomac
 - doar prin pompe de apă
+- doar spre stomac
 - apa nu trece prin peretele intestinal
-= Sodiul se absoarbe activ, clorul îl urmează pasiv, iar apa merge după ele, pasiv. Apa urmează mereu gradientul osmotic.
+= Sodiul se absoarbe activ, clorul îl urmează pasiv, iar apa merge după ele, pasiv. Apa urmează mereu gradientul osmotic, așa că, odată cu sarea din chipsuri, Fratele absoarbe și apa băută.
 
 ## Intestinul gros și defecația
 ? S 2 p81 R
@@ -586,13 +586,13 @@ Ce funcție a colonului domnului Vasile nu se face bine dacă scaunele sunt prea
 @ Doamna Lucia, 71 de ani, pensionară
 » „Am diaree de trei zile și pierd mult lichid prin scaun.”
 ! analize | Scaunul strâns în 24 de ore: aproape un litru, apos.
-Cât lichid se pierde, în mod normal, prin fecale într-o zi?
-+ 80–200 mL
-- 1 500 mL
-- 2–3 L
-- 800–1 500 mL
-- 10 mL
-= Din circa 1 500 mL de chim care intră în colon, doar 80–200 mL se pierd prin fecale. Colonul poate absorbi cel mult 2–3 L de apă pe zi, deci un litru pe zi e mult prea mult.
+Ce arată analiza doamnei Lucia?
++ pierde de câteva ori mai mult lichid decât normal, care e 80–200 mL pe zi
+- pierderea e normală: zilnic se pierd prin fecale 2–3 L
+- pierderea e normală: zilnic se pierd prin fecale 800–1 500 mL
+- pierde mai puțin decât normal
+- colonul ei absoarbe peste 3 L de apă pe zi
+= Din circa 1 500 mL de chim care intră în colon, doar 80–200 mL se pierd prin fecale. Colonul poate absorbi cel mult 2–3 L de apă pe zi, deci un litru pe zi e mult prea mult, iar doamna Lucia trebuie să bea lichide ca să nu se deshidrateze.
 
 ? S 2 p82 D
 @ Mama
@@ -630,35 +630,35 @@ De ce poate Sofia să amâne mersul la toaletă până la pauză?
 - colonul absoarbe fecalele
 = Fecalele ajung în rect, apare dorința, se contractă colonul distal și rectul, apoi se relaxează sfincterele. Sfincterul extern are fibre striate, de aceea Sofia poate aștepta voluntar.
 
-? S 2 p81 L
+? S 2 p82 L
 @ Ana, 27 de ani, laborantă
-» „Am scaune mici, fragmentate, ca niște bile, și balonare.”
-! analize | Radiografie cu substanță de contrast: peretele colonului are o serie de saci care ies în afară.
-Ce sunt sacii de pe peretele colonului Anei?
+» „Mi-au făcut o radiografie de colon pentru o durere de burtă care a trecut între timp, iar pe imagine colonul arată ca un șirag de saci. Mi-e frică să nu fie ceva grav.”
+! analize | Radiografie cu substanță de contrast: colonul are umflături regulate, egale, despărțite de șanțuri; pe contur nu se văd pungi mici ieșite în afară.
+Ce sunt umflăturile regulate de pe colonul Anei?
 + haustre, formate prin contracțiile combinate ale musculaturii circulare și longitudinale
 - pietre în colon
+- diverticuli ai stomacului
 - vilozități
 - glande Brunner
-- diverticuli ai stomacului
-= Haustrațiile sunt mișcări de amestec ale colonului: zonele nestimulate ale peretelui ies în afară ca niște saci (haustre). Sunt normale.
+= Haustrațiile sunt mișcări de amestec ale colonului: zonele nestimulate ale peretelui ies în afară ca niște saci (haustre), care împing încet conținutul spre colonul sigmoid. Sunt normale, deci imaginea Anei e în regulă.
 
 ## Noțiuni de igienă și patologie
 ? K 2 p75 R
 @ Sofia, 8 ani
 » „Mă doare o măsea și nu mai mestec bine pe partea aia. Gura mi-e lipicioasă și mă ustură la mâncare fierbinte.”
 ! lupa | Gingia din jurul măselei e roșie; saliva e groasă și puțină.
-Ce roluri are saliva Sofiei în gură?
+Saliva Sofiei e puțină acum. Ce roluri ale salivei îi lipsesc?
 + protejează mucoasa bucală, răcind alimentele fierbinți și diluând HCl sau bila regurgitate
 + începe digestia amidonului preparat
 + lubrifiază alimentele și ușurează deglutiția
 - digeră proteinele prin lizozim
-= Saliva protejează mucoasa, începe digestia amidonului prin amilază, înlesnește masticația și deglutiția și ajută vorbirea. Lizozimul are rol bactericid, nu digeră proteinele.
+= Saliva protejează mucoasa, începe digestia amidonului prin amilază, înlesnește masticația și deglutiția și ajută vorbirea. De aceea Sofiei îi e greu să mestece și o ustură mâncarea fierbinte. Lizozimul are rol bactericid, nu digeră proteinele.
 
 ? S 2 p76 I
 @ Luca, 12 ani, jucător de fotbal
 » „Mă doare gâtul tare când înghit. Am băut apă cu gheață după meci.”
 !- microscop | Frotiul de sânge al lui Luca arată puține leucocite în plus.
-!+ lupa | Gâtul e roșu; durerea apare exact în momentul în care mâncarea trece automat din gură spre esofag.
+!+ lupa | Gâtul e roșu; durerea apare exact când mâncarea trece din gură în gât, iar Luca nu mai poate opri înghițitura.
 !- stetoscop | Plămânii lui Luca se aud curat.
 Ce se întâmplă în timpul faringian al înghițirii, care îl doare pe Luca?
 + contracții faringiene automate, pornite din trunchiul cerebral, împing bolul spre esofag și îl țin departe de trahee

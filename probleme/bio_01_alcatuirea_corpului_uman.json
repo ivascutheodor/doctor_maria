@@ -77,7 +77,7 @@
    ],
    "explicatie_muffy": "Diafragma e un mușchi în formă de cupolă între torace și abdomen. Când coboară la inspir, împinge viscerele abdominale și burta se umflă. Diafragma perineală închide pe dedesubt cavitatea pelviană.",
    "pagina": 4,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio01-003",
@@ -98,9 +98,9 @@
    "enunt": "Ce este adevărat despre piciorul lovit al lui Luca?",
    "afirmatii": {
     "1": "membrul inferior se prinde de trunchi prin centura scapulară",
-    "2": "coapsa, gamba și piciorul formează porțiunea liberă a membrului lui inferior",
+    "2": "coapsa, gamba și piciorul formează porțiunea liberă a membrului inferior",
     "3": "gamba este segmentul dintre trunchi și coapsă",
-    "4": "membrul lui inferior se prinde de trunchi prin centura pelviană"
+    "4": "membrul inferior se prinde de trunchi prin centura pelviană"
    },
    "afirmatii_corecte": [
     2,
@@ -127,7 +127,7 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Monica, 34 de ani, contabilă",
-   "plangere": "„Mă doare sub coaste, în dreapta, sus, mai ales după masă.”",
+   "plangere": "„Mă doare burta după masă, mai ales când mănânc ceva gras.”",
    "indicii": [],
    "investigatii": [
     {
@@ -137,12 +137,12 @@
     },
     {
      "unealta": "lupa",
-     "text": "Monica arată cu degetul zona: abdomenul de sus, lateral dreapta, chiar sub marginea coastelor.",
+     "text": "Monica arată cu degetul locul: abdomenul de sus, în partea dreaptă, chiar sub marginea coastelor.",
      "util": true
     },
     {
      "unealta": "intrebare",
-     "text": "Monica spune doar că „o doare burta”, fără să arate locul.",
+     "text": "Monica spune că durerea începe la o oră după masă și ține cam o jumătate de oră.",
      "util": false
     }
    ],
@@ -233,7 +233,7 @@
    ],
    "explicatie_muffy": "Capul are o parte craniană (neurocraniul, cutia craniană) și o parte facială (viscerocraniul, fața). Nasul și pomeții sunt pe față. Capul împreună cu gâtul formează extremitatea cefalică.",
    "pagina": 4,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio01-007",
@@ -246,15 +246,15 @@
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Genunchiul e umflat; nu se vede dacă problema e în fața rotulei sau în spatele genunchiului."
+     "text": "Genunchiul e umflat; durerea e mai mare când apeși în scobitura din spatele genunchiului."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ceri un RMN care să arate dacă leziunea Biancăi e în fața sau în spatele genunchiului. În ce plan ceri secțiunile?",
+   "enunt": "Pe buletinul RMN al Biancăi scrie: „leziune în partea posterioară (dorsală) a genunchiului”. Ce plan al corpului desparte partea posterioară de cea anterioară?",
    "variante": {
     "A": "planul metameriei",
-    "B": "planul frontal, care desparte o parte anterioară (ventrală) de una posterioară (dorsală)",
+    "B": "planul frontal, paralel cu fruntea",
     "C": "planul sagital, care desparte stânga de dreapta",
     "D": "planul transversal, care desparte o parte craniană de una caudală",
     "E": "planul medio-sagital, planul simetriei bilaterale"
@@ -262,9 +262,9 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Planul frontal e paralel cu fruntea și trece prin axele longitudinal și transversal, deci desparte fața de spate. Planul sagital conține axele longitudinal și sagital, iar planul transversal conține axele sagital și transversal.",
+   "explicatie_muffy": "Planul frontal e paralel cu fruntea și trece prin axele longitudinal și transversal, deci desparte partea din față (ventrală) de cea din spate (dorsală). Planul sagital conține axele longitudinal și sagital, iar planul transversal conține axele sagital și transversal.",
    "pagina": 5,
-   "pachet": 4
+   "pachet": 6
   },
   {
    "id": "bio01-008",
@@ -613,16 +613,16 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Ioana, 35 de ani, profesoară de sport",
-   "plangere": "„Am crampe la gambe noaptea. Am pus o soluție sărată pe piele, dar nu m-a ajutat deloc.”",
+   "plangere": "„Am crampe la gambe noaptea. Am masat seară de seară o cremă cu magneziu, dar nu m-a ajutat deloc.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Ioana spune că a ținut comprese cu apă sărată pe gambă câte o oră."
+     "text": "Ioana spune că a întins crema pe pielea gambelor două săptămâni la rând."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "De ce nu a trecut sarea prin membranele celulelor pielii Ioanei? Ce este adevărat despre aceste membrane?",
+   "enunt": "De ce nu trec ionii de magneziu din cremă prin membranele celulelor pielii Ioanei? Ce este adevărat despre aceste membrane?",
    "afirmatii": {
     "1": "glucidele de pe fața lor externă sunt încărcate pozitiv",
     "2": "sunt alcătuite în principal din fosfolipide și proteine",
@@ -643,7 +643,7 @@
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Membrana e făcută mai ales din fosfolipide și proteine, iar miezul ei hidrofob oprește ionii, cum sunt cei din sare. Glucidele membranare sunt încărcate negativ, iar proteinele pot fi pe fața externă, pe cea internă sau transmembranar.",
+   "explicatie_muffy": "Membrana e făcută mai ales din fosfolipide și proteine, iar miezul ei hidrofob oprește ionii, cum sunt cei de magneziu din cremă. Glucidele membranare sunt încărcate negativ, iar proteinele pot fi pe fața externă, pe cea internă sau transmembranar.",
    "pagina": 6,
    "pachet": 3
   },
@@ -652,18 +652,18 @@
    "subtema": "Citoplasma și organitele",
    "tip": "simplu",
    "dificultate": 1,
-   "format": "dosarul_pacientului",
-   "pacient": "Mama",
-   "plangere": "„Mă simt fără energie de când am fost răcită. Obosesc la orice efort.”",
+   "format": "laboratorul",
+   "pacient": "Irina, 22 de ani, studentă, alergătoare de cros",
+   "plangere": "„La ultimii kilometri ai cursei picioarele nu mai au putere, deși mănânc bine și mă antrenez zilnic.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Mama doarme bine și mănâncă normal, dar după două etaje de scări trebuie să se oprească."
+     "unealta": "microscop",
+     "text": "Proba luată la laboratorul de medicină sportivă din mușchiul coapsei: fibrele sunt pline de organite cu membrana internă cutată în creste."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "În ce organit al celulelor Mamei se produce energia (ATP) prin fosforilare oxidativă?",
+   "enunt": "În ce organite, multe în fibrele Irinei, se produce prin fosforilare oxidativă energia (ATP) de care are nevoie la efortul lung?",
    "variante": {
     "A": "în aparatul Golgi",
     "B": "în centrozom",
@@ -674,7 +674,7 @@
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Mitocondriile au membrana internă cutată în creste, iar în matricea lor se află enzimele fosforilării oxidative, care sintetizează ATP. Ribozomii sintetizează proteine, iar lizozomii digeră.",
+   "explicatie_muffy": "Mitocondriile au membrana internă cutată în creste, iar în matricea lor se află enzimele fosforilării oxidative, care sintetizează ATP. Mușchii antrenați pentru efort lung au multe mitocondrii. Ribozomii sintetizează proteine, iar lizozomii digeră.",
    "pagina": 7,
    "pachet": 1
   },
@@ -725,18 +725,18 @@
    "subtema": "Citoplasma și organitele",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "consultatie_rapida",
-   "pacient": "Andrei, 24 de ani, curier",
-   "plangere": "„M-am tăiat adânc la deget cu un cutter acum o lună. Rana s-a închis, dar vârful degetului a rămas amorțit.”",
+   "format": "laboratorul",
+   "pacient": "Domnul Petre, 75 de ani, pensionar",
+   "plangere": "„De la accidentul vascular de anul trecut mâna dreaptă a rămas slabă, deși fac zilnic exercițiile de recuperare.”",
    "indicii": [
     {
-     "unealta": "lupa",
-     "text": "Cicatricea e închisă și curată; Andrei nu simte atingerea unui bețișor pe vârful degetului."
+     "unealta": "analize",
+     "text": "RMN-ul creierului arată o zonă mică în care neuronii au murit; după un an, zona nu s-a refăcut."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Pielea lui Andrei s-a refăcut, dar neuronii tăiați nu se înmulțesc ca să fie înlocuiți. Ce organit le lipsește neuronilor?",
+   "enunt": "Neuronii morți ai domnului Petre nu au fost înlocuiți prin diviziunea celor din jur. Ce organit le lipsește neuronilor?",
    "variante": {
     "A": "nucleul, care conține materialul genetic",
     "B": "lizozomul, care digeră particule",
@@ -747,8 +747,8 @@
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "Centrozomul stă lângă nucleu, are doi centrioli perpendiculari și participă la diviziune. Neuronul nu are centrozom, de aceea nu se divide. Pielea se reface, dar neuronii pierduți nu sunt înlocuiți prin diviziune.",
-   "pagina": 7,
+   "explicatie_muffy": "Centrozomul stă lângă nucleu, are doi centrioli perpendiculari și participă la diviziune. Neuronul nu are centrozom, de aceea nu se divide, iar neuronii morți după accident nu sunt înlocuiți de alții noi.",
+   "pagina": 12,
    "pachet": 2
   },
   {
@@ -811,7 +811,7 @@
    ],
    "explicatie_muffy": "RE rugos are ribozomi pe fața externă, deci arată „rugos” și participă la sinteza proteică. RE neted are rol în metabolismul glicogenului. Celulele care secretă multe proteine au foarte multă ergastoplasmă.",
    "pagina": 7,
-   "pachet": 3
+   "pachet": 4
   },
   {
    "id": "bio01-024",
@@ -850,17 +850,17 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "laboratorul",
-   "pacient": "Domnul Ion, 72 de ani, fost miner",
-   "plangere": "„De când m-am lovit la cap, mâna dreaptă mi-e slabă și scap lucrurile.”",
+   "pacient": "Doamna Carmen, 38 de ani, farmacistă",
+   "plangere": "„Mi-au scos luna trecută o tumoră mică din creier și mi-e frică să nu-mi fi tăiat și din creierul sănătos.”",
    "indicii": [
     {
      "unealta": "microscop",
-     "text": "Neuronii din proba de comparație au în corpul celular granule mari, ca niște pete de tigru; în zona lovită sunt mult mai puține."
+     "text": "Pe marginea bucății scoase sunt câțiva neuroni normali, cu granule mari în corpul celular, ca niște pete de tigru."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce sunt granulele care s-au împuținat în neuronii domnului Ion?",
+   "enunt": "Ce sunt granulele din neuronii normali de pe marginea probei doamnei Carmen?",
    "variante": {
     "A": "miofibrile, organite contractile",
     "B": "corpii Nissl (tigroizi), echivalentul ergastoplasmei, legați de sinteza proteinelor",
@@ -871,7 +871,7 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Corpii Nissl, numiți și tigroizi, sunt pentru neuron ce este ergastoplasma pentru alte celule: au legătură cu sinteza proteinelor. Elementele contractile sunt miofibrilele.",
+   "explicatie_muffy": "Corpii Nissl, numiți și tigroizi, sunt pentru neuron ce este ergastoplasma pentru alte celule: au legătură cu sinteza proteinelor. Elementele contractile sunt miofibrilele, care se află în fibrele musculare.",
    "pagina": 7,
    "pachet": 2
   },
@@ -995,17 +995,17 @@
     },
     {
      "unealta": "analize",
-     "text": "Glicemia după alergare: 85 mg/dl, normală.",
-     "util": false
+     "text": "Glicemia la ultimul kilometru: 58 mg/dl, scăzută; la zece minute după băutura dulce: 92 mg/dl.",
+     "util": true
     },
     {
      "unealta": "intrebare",
-     "text": "Mihai spune că s-a simțit mai bine la câteva minute după băutura dulce, fără niciun efort în plus.",
-     "util": true
+     "text": "Mihai spune că a dormit bine în noaptea dinaintea cursei.",
+     "util": false
     }
    ],
    "document": null,
-   "enunt": "Zahărul din băutură (glucoza) e o moleculă mare și polară. Cum intră ea în celulele mușchilor lui Mihai?",
+   "enunt": "Zahărul din băutură (glucoza) e o moleculă mare și polară. Cum a intrat el în celulele mușchilor lui Mihai?",
    "variante": {
     "A": "prin exocitoză",
     "B": "prin difuziune simplă prin bistratul lipidic",
@@ -1016,9 +1016,9 @@
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "Glucoza e polară și mare, deci are nevoie de un transportor proteic. Merge spre locul unde e mai puțină, conform gradientului, așa că nu consumă ATP: este difuziune facilitată.",
+   "explicatie_muffy": "Glucoza e polară și mare, deci are nevoie de un transportor proteic. Merge spre locul unde e mai puțină, conform gradientului, așa că nu consumă ATP: este difuziune facilitată. Mușchii lui Mihai, care o consumau, o primesc repede din sânge.",
    "pagina": 8,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio01-030",
@@ -1036,12 +1036,12 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ureea se adună în sângele domnului Gheorghe pentru că rinichii nu o mai elimină. Care substanțe trec, la fel ca ureea, prin difuziune simplă direct prin membrana celulelor lui?",
+   "enunt": "Ureea se adună în sângele domnului Gheorghe pentru că rinichii nu o mai elimină. Ureea trece prin difuziune simplă, direct prin membrana celulelor lui. Care alte substanțe trec la fel?",
    "afirmatii": {
     "1": "glucoza",
     "2": "hormonii steroizi",
     "3": "ionii, liberi, prin bistratul lipidic",
-    "4": "ureea"
+    "4": "dioxidul de carbon"
    },
    "afirmatii_corecte": [
     2,
@@ -1077,7 +1077,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "De obicei, rinichii recuperează tot zahărul cu ajutorul unor proteine transportoare. Ce explică de ce rinichii domnului Costel nu mai fac față?",
+   "enunt": "De obicei, rinichii recuperează tot zahărul cu ajutorul unor proteine transportoare. Ce este adevărat despre acest transport, care la domnul Costel nu mai face față?",
    "afirmatii": {
     "1": "transportul cu proteine transportoare este saturabil: are un transport maxim",
     "2": "transportul mediat nu are nicio limită de viteză",
@@ -1173,7 +1173,7 @@
    ],
    "explicatie_muffy": "În endocitoză membrana se adâncește în jurul materialului, se închide într-o veziculă, iar vezicula aduce materialul în celulă. Fagocitoza („celula mănâncă”) este o formă de endocitoză; exocitoza e drumul invers.",
    "pagina": 9,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio01-034",
@@ -1213,16 +1213,16 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Doamna Elena, 68 de ani, pensionară",
-   "plangere": "„Simt uneori că inima mi-o ia la goană, mai ales seara.”",
+   "plangere": "„Noaptea mi se amorțesc degetele de la mâna dreaptă și mă trezesc din somn.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Electrocardiograma arată activitatea electrică a inimii: bătăi regulate, în acest moment."
+     "text": "Studiul de conducere nervoasă: fibrele nervoase ale mâinii conduc impulsurile, dar mai încet decât normal."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Între două bătăi, celulele inimii doamnei Elena sunt în repaus. Cum e atunci interiorul lor față de exterior?",
+   "enunt": "Între două impulsuri, fibrele nervoase ale doamnei Elena sunt în repaus. Cum e atunci interiorul lor față de exterior?",
    "variante": {
     "A": "la fel ca exteriorul, 0 mV",
     "B": "pozitiv, în jur de +40 mV",
@@ -1233,9 +1233,9 @@
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "În repaus interiorul celulei e negativ, între –65 și –85 mV, aproape de potențialul de echilibru pentru K+. Valorile pozitive apar doar în vârful potențialului de acțiune.",
+   "explicatie_muffy": "În repaus interiorul fibrei nervoase e negativ, între –65 și –85 mV, aproape de potențialul de echilibru pentru K+. Valorile pozitive, până la +40 mV, apar doar în vârful potențialului de acțiune.",
    "pagina": 9,
-   "pachet": 4
+   "pachet": 3
   },
   {
    "id": "bio01-036",
@@ -1275,27 +1275,27 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Luca, 12 ani, jucător de fotbal",
-   "plangere": "„M-am lovit ușor la cot și m-a «curentat» la fel de tare ca atunci când am căzut pe el.”",
+   "plangere": "„M-am lovit la cot de colțul mesei și m-a «curentat» până în degetul mic.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Luca spune că o atingere foarte ușoară nu l-a curentat deloc."
+     "text": "Luca spune că, atunci când și-a atins cotul ușor, cu un deget, nu a simțit niciun „curent”."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "De ce lovitura ușoară l-a curentat pe Luca la fel de tare ca una puternică?",
+   "enunt": "De ce atingerea ușoară nu a pornit niciun impuls în nervul lui Luca, iar lovitura da?",
    "variante": {
-    "A": "la stimuli mai puternici se deschid mai multe canale de K+",
-    "B": "impulsul crește proporțional cu stimulul",
-    "C": "doar neuronii senzitivi răspund la stimuli",
-    "D": "orice stimul, oricât de slab, dă același impuls",
-    "E": "impulsul nervos e „tot sau nimic”: peste prag are mereu aceeași amplitudine, sub prag nu apare"
+    "A": "atingerea ușoară a închis canalele de Na+",
+    "B": "orice stimul, oricât de slab, produce un impuls mic",
+    "C": "impulsul crește proporțional cu stimulul, deci atingerea ușoară a dat un impuls prea mic ca să se simtă",
+    "D": "nervul răspunde doar la stimuli care durează peste un minut",
+    "E": "un stimul mai slab decât pragul nu declanșează impulsul, iar peste prag impulsul apare întreg („tot sau nimic”)"
    },
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Potențialul de acțiune e de tip „tot sau nimic”: sub prag nu apare, iar peste prag are mereu aceeași amplitudine. De aceea atingerea foarte ușoară nu a produs nimic, iar cele două lovituri au dat același „curent”.",
+   "explicatie_muffy": "Potențialul de acțiune e de tip „tot sau nimic”: stimulii mai slabi decât pragul nu declanșează impulsul, iar cei peste prag nu dau o reacție mai amplă decât stimulul prag. Lovitura a depășit pragul, atingerea ușoară nu.",
    "pagina": 10,
    "pachet": 5
   },
@@ -1304,18 +1304,18 @@
    "subtema": "Potențialul de membrană",
    "tip": "grupat",
    "dificultate": 3,
-   "format": "dosarul_pacientului",
+   "format": "laboratorul",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Am stat turcește o oră și mi-a amorțit piciorul. Mi-a trecut abia după ce m-am ridicat.”",
+   "plangere": "„Mi se amorțesc degetele când țin mult telefonul în mână, iar la neurologie mi-au dat șocuri mici la cot.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Tudor spune că a simțit întâi furnicături, apoi nimic, apoi din nou furnicături."
+     "unealta": "analize",
+     "text": "Când șocurile vin foarte des, unul imediat după altul, cel de-al doilea nu dă niciun răspuns; dacă vine puțin mai târziu și e mai puternic, răspunsul apare, dar e mai mic."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Fibrele nervoase ale lui Tudor nu pot trimite impulsuri oricât de repede, una după alta. Ce este adevărat?",
+   "enunt": "De ce nu răspunde fibra nervoasă a lui Tudor la orice șoc, oricât de des ar veni? Ce este adevărat?",
    "afirmatii": {
     "1": "potențialul obținut în perioada relativă are amplitudine mai mare decât normal",
     "2": "în perioada refractară absolută nu se obține un nou potențial de acțiune, indiferent de stimul",
@@ -1430,7 +1430,7 @@
     },
     {
      "unealta": "analize",
-     "text": "Hormonul produs de glanda de pe gât se găsește în sânge; glanda nu are niciun canal spre exterior.",
+     "text": "Ecografie: glanda de pe gât e mărită; hormonii ei, măsurați într-o probă de sânge, sunt scăzuți.",
      "util": true
     },
     {
@@ -1445,13 +1445,13 @@
     "A": "contractilitate",
     "B": "difuziune facilitată",
     "C": "exocrină, prin canale spre exterior",
-    "D": "endocrină, adică își trimite produsul în mediul intern (sânge)",
+    "D": "endocrină, adică își trimite produsul în mediul intern, fără canale",
     "E": "pinocitoză"
    },
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "Endo înseamnă înăuntru: secreția endocrină trimite produsele în mediul intern (sânge), fără canale. Cea exocrină le trimite în afară, prin canale, cum fac glandele salivare.",
+   "explicatie_muffy": "Endo înseamnă înăuntru: secreția endocrină trimite produsele în mediul intern (sânge), fără canale; de aceea hormonii glandei se măsoară în sânge. Cea exocrină le trimite în afară, prin canale, cum fac glandele salivare.",
    "pagina": 10,
    "pachet": 5
   },
@@ -1598,7 +1598,7 @@
    ],
    "explicatie_muffy": "Cartilajul fibros e foarte rezistent la presiune, de aceea formează meniscurile și discurile intervertebrale. Cartilajul hialin e în cartilajele costale, laringiale și traheale, iar cel elastic în pavilionul urechii și epiglotă.",
    "pagina": 11,
-   "pachet": 4
+   "pachet": 3
   },
   {
    "id": "bio01-046",
@@ -1639,7 +1639,7 @@
    ],
    "explicatie_muffy": "Urechea se îndoaie pentru că are cartilaj elastic, ca și epiglota. Cartilajele costale sunt hialine, mai rigide, ca și cele ale traheii. Cartilajul fibros formează meniscurile și discurile intervertebrale.",
    "pagina": 11,
-   "pachet": 3
+   "pachet": 4
   },
   {
    "id": "bio01-047",
@@ -1683,7 +1683,7 @@
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Sub mandibulă, de ambele părți, se simt câteva noduli moi, mobili, dureroși la apăsare."
+     "text": "Sub mandibulă, de ambele părți, se simt câțiva noduli moi, mobili, dureroși la apăsare."
     }
    ],
    "investigatii": null,
@@ -1755,24 +1755,24 @@
    "indicii": [
     {
      "unealta": "microscop",
-     "text": "În picătura de sânge a Anei, celulele roșii sunt rare și plutesc într-un lichid gălbui."
+     "text": "În picătura de sânge a Anei, celulele roșii sunt rare: mici discuri care plutesc într-un lichid gălbui."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ana are prea puține celule roșii. Din ce este făcut sângele ei?",
+   "enunt": "Ana are prea puține celule roșii. Ce particularitate au celulele roșii adulte din sângele ei?",
    "variante": {
-    "A": "din celule prinse într-o substanță semidură, ca un cartilaj",
-    "B": "din fibre contractile, ca un țesut muscular",
-    "C": "din neuroni și celule gliale",
-    "D": "din straturi de celule lipite, ca un epiteliu de acoperire",
-    "E": "din celule care plutesc într-o substanță intercelulară lichidă, plasma: un țesut conjunctiv fluid"
+    "A": "au prelungiri permanente, ca neuronii",
+    "B": "au mulți nuclei, ca fibra musculară striată",
+    "C": "formează pseudopode, ca leucocitele",
+    "D": "au doi nuclei, ca hepatocitele",
+    "E": "nu au nucleu: sunt celule anucleate"
    },
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Sângele este țesut conjunctiv fluid: celulele lui (hematii, leucocite, trombocite) plutesc în plasmă, substanța intercelulară lichidă. La Ana, plasma e normală, dar celulele roșii sunt prea puține.",
-   "pagina": 11,
+   "explicatie_muffy": "Majoritatea celulelor au un nucleu, dar există excepții: hepatocitele au doi, fibra musculară striată are mulți, iar hematia adultă nu are niciunul. Leucocitele formează pseudopode temporare. Sângele e un țesut conjunctiv fluid, cu celulele plutind în plasmă.",
+   "pagina": 7,
    "pachet": 1
   },
   {
@@ -1813,16 +1813,16 @@
    "dificultate": 3,
    "format": "consultatie_rapida",
    "pacient": "Mama",
-   "plangere": "„Am pielea mâinilor uscată și crăpată de la frig.”",
+   "plangere": "„Am pielea mâinilor crăpată de la frig și mi-e teamă că o să mi se jupoaie.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Pielea e aspră, dar celulele de la suprafață stau strâns lipite între ele și nu se desprind la frecare."
+     "text": "Pielea e aspră și crăpată, dar la frecarea cu un tifon nu se desprinde nimic de pe ea."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce ține lipite celulele epiteliului de pe mâinile Mamei?",
+   "enunt": "Ce ține celulele epiteliului de pe mâinile Mamei lipite unele de altele, chiar și acum?",
    "variante": {
     "A": "o substanță intercelulară abundentă, numită substanță fundamentală",
     "B": "o substanță intercelulară foarte puțină, numită substanță de ciment",
@@ -1833,7 +1833,7 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Celulele unui țesut sunt unite printr-o substanță intercelulară. Când e foarte puțină, cum e în epitelii, se numește „substanță de ciment”; când e multă, „substanță fundamentală”.",
+   "explicatie_muffy": "Celulele unui țesut sunt unite printr-o substanță intercelulară. Când e foarte puțină, cum e în epitelii, se numește „substanță de ciment”; când e multă, „substanță fundamentală”. Crăpăturile Mamei se închid cu o cremă grasă și mănuși pe frig.",
    "pagina": 11,
    "pachet": 6
   },
@@ -1873,31 +1873,31 @@
    "subtema": "Celula: formă, dimensiuni, nucleu",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "laboratorul",
+   "format": "consultatie_rapida",
    "pacient": "Radu, 42 de ani, zidar",
    "plangere": "„Am simțit o pocnitură în coapsă când am ridicat un sac de ciment și acum am o vânătaie mare.”",
    "indicii": [
     {
-     "unealta": "microscop",
-     "text": "În proba din zona lezată se văd celule foarte lungi, cu mulți nuclei."
+     "unealta": "lupa",
+     "text": "Pe fața din față a coapsei e o vânătaie mare; când Radu încordează mușchiul, se simte o adâncitură în el."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce celule s-au rupt în coapsa lui Radu?",
+   "enunt": "S-au rupt celule din mușchiul coapsei lui Radu. Ce au deosebit aceste celule?",
    "variante": {
-    "A": "celule adipoase, globuloase",
-    "B": "hematii, celule anucleate",
-    "C": "fibre musculare striate, celule polinucleate",
-    "D": "hepatocite, celule binucleate",
-    "E": "neuroni, celule stelate"
+    "A": "sunt celule adipoase, globuloase",
+    "B": "sunt hematii, celule fără nucleu",
+    "C": "sunt fibre musculare striate, celule foarte lungi, cu mulți nuclei",
+    "D": "sunt hepatocite, celule cu doi nuclei",
+    "E": "sunt neuroni, celule stelate"
    },
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Fibra musculară striată e o celulă foarte lungă (5–15 cm) și are mulți nuclei. Hepatocitul are doi nuclei, iar hematia adultă niciunul.",
-   "pagina": 5,
-   "pachet": 5
+   "explicatie_muffy": "Fibra musculară striată e o celulă foarte lungă și are mulți nuclei (e polinucleată). Hepatocitul are doi nuclei, iar hematia adultă niciunul.",
+   "pagina": 7,
+   "pachet": 4
   },
   {
    "id": "bio01-055",
@@ -1928,7 +1928,7 @@
    ],
    "explicatie_muffy": "Apa trece prin osmoză spre soluția mai concentrată. Când lichidul din jurul celulelor e mai concentrat, apa iese din celule și ele se zbârcesc. În soluția mai diluată ar fi fost invers.",
    "pagina": 9,
-   "pachet": 5
+   "pachet": 6
   },
   {
    "id": "bio01-056",
@@ -1969,7 +1969,7 @@
    ],
    "explicatie_muffy": "Osmoza merge mereu de la soluția diluată spre cea concentrată, fără consum de energie. În soluția diluată hematiile primesc apă, în cea concentrată pierd apă, iar într-o soluție izotonă schimbul e echilibrat.",
    "pagina": 9,
-   "pachet": 6
+   "pachet": 5
   },
   {
    "id": "bio01-057",
@@ -2031,7 +2031,7 @@
    "document": null,
    "enunt": "Durerea a plecat ca impuls pe nervii Cristinei. Ce se întâmplă cu membrana fibrelor nervoase în timpul impulsului?",
    "variante": {
-    "A": "interiorul devine pentru scurt timp pozitiv față de exterior (aproximativ +35 mV)",
+    "A": "interiorul devine pentru scurt timp pozitiv față de exterior (până la aproximativ +40 mV)",
     "B": "interiorul devine și mai negativ, permanent",
     "C": "pompa de Na+/K+ se oprește definitiv",
     "D": "membrana rămâne la potențialul de repaus",
@@ -2040,7 +2040,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "În timpul potențialului de acțiune Na+ intră, iar interiorul devine pozitiv (inversarea polarității, până la aproximativ +35 mV). Apoi K+ iese, iar membrana revine spre potențialul de repaus.",
+   "explicatie_muffy": "În timpul potențialului de acțiune Na+ intră, iar interiorul devine pozitiv (inversarea polarității, de la –65 mV până la aproximativ +40 mV). Apoi K+ iese, iar membrana revine spre potențialul de repaus.",
    "pagina": 10,
    "pachet": 3
   },
@@ -2125,7 +2125,7 @@
    ],
    "explicatie_muffy": "Cilii sunt prelungiri permanente, mobile, ale celulelor din mucoasa respiratorie. Bătăile lor ritmice împing mucusul cu praf spre faringe. Microvilii sunt în intestin și tubii renali, iar pseudopodele la leucocite.",
    "pagina": 7,
-   "pachet": 6
+   "pachet": 5
   }
  ]
 }

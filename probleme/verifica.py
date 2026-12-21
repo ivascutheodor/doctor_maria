@@ -14,10 +14,16 @@ except Exception:
 
 AICI = os.path.dirname(os.path.abspath(__file__))
 LITERE = list("ABCDE")
-UNELTE = {"stetoscop", "termometru", "intrebare", "lupa", "analize", "microscop", "laborator"}
+UNELTE_LAB = {"apa_de_brom", "permanganat", "flacara", "reactiv", "cantar", "caiet", "trusa", "lupa", "intrebare"}
+UNELTE = {"stetoscop", "termometru", "intrebare", "lupa", "analize", "microscop", "laborator"} | UNELTE_LAB
 FORMATE = {"consultatie_rapida": (1, 1), "alege_investigatia": (0, 0), "dosarul_pacientului": (0, 0),
            "intrebarea_pacientului": (0, 1), "muffy_a_gresit": (0, 1), "pune_in_ordine": (0, 1),
-           "laboratorul": (0, 2)}
+           "laboratorul": (0, 2),
+           # laboratorul de chimie (Theo, 21.12.2026): o situație pe masa de lucru, 1-2 teste
+           "proba_necunoscuta": (1, 2), "experiment_ratat": (1, 2), "eticheta_gresita": (1, 2),
+           "cantarul": (1, 2), "comanda": (1, 2)}
+FORMATE_CHIM = {"proba_necunoscuta", "experiment_ratat", "eticheta_gresita", "cantarul", "comanda",
+                "alege_investigatia"}
 MINIM = {"bio_02_sistemul_nervos": 60, "bio_03_analizatorii": 60}
 MINIM_BIO, MINIM_CHIM = 40, 35
 MARIME_PACHET = 10
@@ -45,6 +51,7 @@ TIPARE_ENUNT_BIO = [
     (r"\bMuffy (îi |le )?(explică|spune|enumeră|completează|încearcă|recită)", "Muffy recită o lecție"),
     (r"\bîi (spui|explici|răspunzi)\b|\bce le poate spune", "cere o explicație, nu o decizie"),
 ]
+TIPARE_ENUNT_CHIM = [r for r in TIPARE_ENUNT_BIO if "nume" not in r[1]]
 TIPARE_PLANGERE_BIO = [
     (r"\b(un|alt|unui|unei) pacient|\bpacientul\b|\bo pacientă|\bcoleg|\bvecin|\bprieten|\bbunic|"
      r"\bmama mea|\btata\b|\bfratele meu|\bsora mea|\bcopilul|\bfiica|\bfiul\b|\bso[tț]ul|"
@@ -177,8 +184,27 @@ def verifica_fisier(cale, ids, erori):
             propozitii = [x for x in re.split(r"(?<=[.!?…])\s+", p["plangere"].strip("„”\" ")) if x]
             if all(x.rstrip("”\" ").endswith("?") for x in propozitii):
                 err(f"{pid}: plângerea e doar o întrebare; pacientul trebuie să spună ce s-a întâmplat")
-        elif (fmt == "dosarul_pacientului") != bool(p.get("document")):
-            err(f"{pid}: document doar (și obligatoriu) la dosarul_pacientului")
+        else:
+            # Chimie (Theo, 21.12.2026): „testează asta și află asta”, despre lucruri cu care
+            # oamenii chiar au de-a face; nimic dat de la început, niciun indiciu cu răspunsul.
+            if p.get("document"):
+                err(f"{pid}: documentul se arată doar printr-o unealtă, nu de la început")
+            if fmt not in FORMATE_CHIM:
+                err(f"{pid}: formatul {fmt} nu se folosește în laborator")
+            for ind in p["indicii"] + (p.get("investigatii") or []):
+                if ind.get("unealta") not in UNELTE_LAB:
+                    err(f"{pid}: unealta {ind.get('unealta')} nu e o unealtă de laborator")
+            for s_ in scurgeri(p):
+                err(f"{pid}: indiciul dă răspunsul: {s_}")
+            for tipar, motiv in TIPARE_ENUNT_CHIM:
+                if re.search(tipar, p["enunt"], re.I):
+                    err(f"{pid}: întrebarea {motiv}: „{p['enunt'][:70]}…”")
+            for tipar, motiv in TIPARE_PLANGERE_BIO[1:]:
+                if re.search(tipar, p["plangere"], re.I):
+                    err(f"{pid}: situația {motiv}: „{p['plangere'][:70]}…”")
+            propozitii = [x for x in re.split(r"(?<=[.!?…])\s+", p["plangere"].strip("„”\" ")) if x]
+            if all(x.rstrip("”\" ").endswith("?") for x in propozitii):
+                err(f"{pid}: situația e doar o întrebare; trebuie spus ce s-a întâmplat pe masa de lucru")
         for L in c:
             litere[L] += 1
         formate[fmt] += 1

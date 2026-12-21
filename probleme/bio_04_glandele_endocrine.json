@@ -100,23 +100,23 @@
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Domnul Ion spune că mănâncă la fel ca înainte."
+     "text": "Domnul Ion spune că mănâncă la fel ca înainte și doarme mult."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Glandele endocrine ale domnului Ion lucrează prea încet. Care este principalul lor rol, care s-a dereglat la el?",
+   "enunt": "O glandă endocrină a domnului Ion lucrează prea încet. De ce i s-a încetinit tot corpul, deși mănâncă la fel?",
    "variante": {
-    "A": "contracția mușchilor scheletici",
-    "B": "reglarea metabolismului celular",
-    "C": "conducerea impulsurilor nervoase",
-    "D": "transportul oxigenului",
-    "E": "digestia alimentelor în stomac"
+    "A": "mușchii lui scheletici și-au pierdut fibrele",
+    "B": "glandele endocrine reglează metabolismul celular, iar hormonul lipsă îl încetinește",
+    "C": "nervii lui nu mai conduc impulsurile",
+    "D": "sângele lui nu mai transportă oxigen",
+    "E": "stomacul lui nu mai digeră alimentele"
    },
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Principalul rol al glandelor endocrine este reglarea metabolismului celular. Sistemul endocrin coordonează pe cale umorală activitatea organelor și este controlat de sistemul nervos.",
+   "explicatie_muffy": "Principalul rol al glandelor endocrine este reglarea metabolismului celular. Sistemul endocrin coordonează pe cale umorală activitatea organelor și este controlat de sistemul nervos. Când un hormon lipsește, celulele lucrează mai încet: domnului Ion îi e frig, se îngrașă și obosește.",
    "pagina": 54,
    "pachet": 1
   },
@@ -173,23 +173,23 @@
    "indicii": [
     {
      "unealta": "analize",
-     "text": "RMN: vasele care leagă hipotalamusul de lobul anterior al hipofizei sunt lezate; hipofiza însăși e intactă."
+     "text": "RMN: fractură la baza craniului, chiar în zona dintre hipotalamus și hipofiză; hipofiza e intactă, iar Monica nu urinează mai mult ca înainte."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce legătură s-a întrerupt la Monica?",
+   "enunt": "Ce legătură dintre hipotalamus și hipofiză s-a întrerupt la Monica?",
    "variante": {
     "A": "legătura dintre tiroidă și paratiroide",
     "B": "calea piramidală",
     "C": "tractul nervos hipotalamo-hipofizar spre neurohipofiză",
     "D": "calea optică",
-    "E": "sistemul port-hipotalamo-hipofizar, descris de Grigore T. Popa și Unna Fielding"
+    "E": "sistemul port-hipotalamo-hipofizar, prin care hipotalamusul controlează pe cale vasculară lobul anterior al hipofizei"
    },
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Grigore T. Popa și Unna Fielding au descris sistemul port-hipotalamo-hipofizar, prin care hipotalamusul controlează adenohipofiza pe cale vasculară. Cu neurohipofiza, hipotalamusul e legat prin tractul nervos hipotalamo-hipofizar.",
+   "explicatie_muffy": "Hipotalamusul controlează adenohipofiza pe cale vasculară, prin sistemul port-hipotalamo-hipofizar descris de Grigore T. Popa și Unna Fielding. Fără el scad hormonii care stimulează tiroida, suprarenalele și ovarele. Cu neurohipofiza, hipotalamusul e legat prin tractul nervos hipotalamo-hipofizar; urina normală arată că acesta merge.",
    "pagina": 54,
    "pachet": 3
   },
@@ -295,7 +295,7 @@
    ],
    "explicatie_muffy": "La adult excesul de STH nu mai poate lungi oasele, așa că apare acromegalia: cresc oasele feței, mandibula, oasele late, buzele, viscerele, mâinile și picioarele.",
    "pagina": 55,
-   "pachet": 3
+   "pachet": 2
   },
   {
    "id": "bio04-009",
@@ -441,7 +441,7 @@
    ],
    "explicatie_muffy": "ACTH, TSH, FSH și LH acționează asupra altor glande endocrine (sunt glandulotropi), de aceea lipsa lor scade hormonii mai multor glande deodată. STH și prolactina sunt non-glandulotropi.",
    "pagina": 55,
-   "pachet": 5
+   "pachet": 4
   },
   {
    "id": "bio04-013",
@@ -546,7 +546,7 @@
    ],
    "explicatie_muffy": "Lobul intermediar (2% din hipofiză) aparține adenohipofizei și secretă MSH, care are același precursor ca ACTH. Hipotalamusul secretă un hormon care inhibă secreția de MSH.",
    "pagina": 55,
-   "pachet": 4
+   "pachet": 5
   },
   {
    "id": "bio04-016",
@@ -660,7 +660,7 @@
    ],
    "explicatie_muffy": "ADH e secretat în hipotalamusul anterior și eliberat prin neurohipofiză. El acționează pe tubii distali și colectori, unde crește absorbția facultativă a apei. În doze mari produce vasoconstricție.",
    "pagina": 55,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio04-019",
@@ -701,38 +701,38 @@
    ],
    "explicatie_muffy": "Oxitocina contractă uterul și celulele mioepiteliale din jurul alveolelor mamare, deci laptele este expulzat. Producerea laptelui ține de prolactina din adenohipofiză.",
    "pagina": 56,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio04-020",
    "subtema": "Glandele suprarenale",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "dosarul_pacientului",
+   "format": "laboratorul",
    "pacient": "Radu, 42 de ani, zidar",
-   "plangere": "„De când țin o dietă fără nicio grăsime sunt sleit și nu mai fac față la stres.”",
+   "plangere": "„De câteva luni sunt sleit, am slăbit și nu mai fac față la nimic stresant.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Radu spune că nu mai mănâncă nici ouă, nici unt, nici carne de luni de zile."
+     "unealta": "analize",
+     "text": "Cortizolul din sânge e mult scăzut; corticosuprarenalele secretă puțin."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Din ce își fac suprarenalele lui Radu hormonii corticali?",
+   "enunt": "Ce fel de hormoni îi lipsesc lui Radu și din ce se sintetizează ei?",
    "variante": {
-    "A": "din iod",
-    "B": "din aminoacizi: sunt proteine",
-    "C": "din calciu",
-    "D": "din colesterol: sunt de natură lipidică (steroizi)",
-    "E": "din glucoză: sunt glucide"
+    "A": "hormoni sintetizați din iod",
+    "B": "proteine, sintetizate din aminoacizi",
+    "C": "hormoni sintetizați din calciu",
+    "D": "hormoni de natură lipidică (steroizi), sintetizați din colesterol",
+    "E": "glucide, sintetizate din glucoză"
    },
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "Hormonii corticosuprarenalei se sintetizează din colesterol, deci sunt de natură lipidică (steroizi). Rolul lor este vital.",
+   "explicatie_muffy": "Hormonii corticosuprarenalei se sintetizează din colesterol, deci sunt de natură lipidică (steroizi). Rolul lor este vital, de aceea lipsa lor îl lasă pe Radu fără putere și fără răspuns la stres.",
    "pagina": 56,
-   "pachet": 2
+   "pachet": 3
   },
   {
    "id": "bio04-021",
@@ -950,7 +950,7 @@
    ],
    "explicatie_muffy": "Sexosteroizii suprarenalieni completează acțiunea hormonilor gonadelor în apariția caracterelor sexuale secundare: barba, mustața, vocea groasă și musculatura la băieți.",
    "pagina": 57,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio04-027",
@@ -993,7 +993,7 @@
    ],
    "explicatie_muffy": "Adrenalina și noradrenalina au efecte identice cu stimularea simpaticului: tahicardie, vasoconstricție în piele (de aici paloarea), bronhodilatație, hiperglicemie și midriază.",
    "pagina": 57,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio04-028",
@@ -1201,7 +1201,7 @@
    ],
    "explicatie_muffy": "Hormonii tiroidieni cresc metabolismul bazal și consumul de energie. În hiperfuncția tiroidiană metabolismul bazal crește cu până la 100%, iar în unele forme apare și exoftalmia.",
    "pagina": 58,
-   "pachet": 5
+   "pachet": 4
   },
   {
    "id": "bio04-034",
@@ -1232,7 +1232,7 @@
    ],
    "explicatie_muffy": "Mixedemul e hipotiroidismul adultului: metabolism scăzut, senzație de frig, piele uscată, căderea părului, letargie și creștere în greutate. Se tratează cu hormoni de substituție.",
    "pagina": 58,
-   "pachet": 4
+   "pachet": 5
   },
   {
    "id": "bio04-035",
@@ -1409,7 +1409,7 @@
    ],
    "explicatie_muffy": "Calcitonina e secretată de celulele „C” din tiroidă și paratiroide. Este hipocalcemiantă, ajută la fixarea calciului în oase, iar stimulul secreției ei este hipercalcemia.",
    "pagina": 58,
-   "pachet": 2
+   "pachet": 3
   },
   {
    "id": "bio04-040",
@@ -1471,7 +1471,7 @@
    ],
    "explicatie_muffy": "Insulina, descoperită prima dată de Nicolae C. Paulescu în 1921, este singurul hormon hipoglicemiant și singurul hormon anabolizant pentru toate metabolismele intermediare. Fără ea, corpul nu depozitează glucoza, grăsimile și proteinele, ci le consumă.",
    "pagina": 59,
-   "pachet": 3
+   "pachet": 2
   },
   {
    "id": "bio04-042",
@@ -1479,17 +1479,17 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "dosarul_pacientului",
-   "pacient": "Mihai, 30 de ani, maratonist",
-   "plangere": "„După o masă mare cu paste, glicemia mi-a crescut, dar după două ore era iar normală.”",
+   "pacient": "Doamna Viorica, 59 de ani, vânzătoare",
+   "plangere": "„Mi-e sete des și m-au trimis la un test în care am băut un pahar cu glucoză. Mi-e frică să nu am diabet.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Mihai și-a măsurat singur glicemia: 150 mg/dl la 30 de minute după masă și 95 mg/dl la două ore."
+     "text": "Doamna Viorica îți arată rezultatul: glicemia a fost 150 mg/dl la 30 de minute și 95 mg/dl la două ore."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce hormon i-a readus lui Mihai glicemia la normal?",
+   "enunt": "Rezultatul doamnei Viorica e normal. Ce hormon i-a readus glicemia la valoarea de dinainte?",
    "variante": {
     "A": "glucagonul",
     "B": "tiroxina",
@@ -1500,7 +1500,7 @@
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "Insulina este singurul hormon hipoglicemiant. Glucagonul, adrenalina, cortizolul și hormonii tiroidieni cresc glicemia.",
+   "explicatie_muffy": "Insulina este singurul hormon hipoglicemiant. Glucagonul, adrenalina, cortizolul și hormonii tiroidieni cresc glicemia. Fiindcă glicemia a revenit repede, insulina doamnei Viorica își face treaba.",
    "pagina": 59,
    "pachet": 4
   },
@@ -1533,7 +1533,7 @@
    ],
    "explicatie_muffy": "În insulele Langerhans celulele beta (60–70%) secretă insulină, iar celulele alfa (circa 20%) secretă glucagon. La domnul Costel glucagonul e normal, dar insulina lipsește.",
    "pagina": 59,
-   "pachet": 3
+   "pachet": 1
   },
   {
    "id": "bio04-044",
@@ -1585,16 +1585,16 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Ioana, 35 de ani, profesoară de sport",
-   "plangere": "„Am alergat două ore pe nemâncate și totuși nu am leșinat. Cum de am avut energie?”",
+   "plangere": "„Am alergat două ore pe nemâncate și la final îmi tremurau mâinile. Pot să mai alerg așa?”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Ioana spune că la final era doar flămândă, fără amețeli."
+     "text": "Ioana spune că la final era foarte flămândă și tremurată, dar nu a amețit și nu a leșinat."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Glucagonul Ioanei a ținut glicemia sus. Ce este adevărat despre el?",
+   "enunt": "Glucagonul Ioanei i-a ținut glicemia cât de cât sus. Ce este adevărat despre el?",
    "afirmatii": {
     "1": "stimulează glicogenoliza și gluconeogeneza",
     "2": "stimulează lipoliza",
@@ -1616,7 +1616,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Glucagonul crește glicemia: stimulează glicogenoliza, gluconeogeneza și lipoliza. Stimulează secreția biliară, dar scade secreția gastrică.",
+   "explicatie_muffy": "Glucagonul crește glicemia: stimulează glicogenoliza, gluconeogeneza și lipoliza. Stimulează secreția biliară, dar scade secreția gastrică. Rezervele de glicogen se golesc însă, de aceea e mai bine ca Ioana să mănânce ceva înainte de o alergare lungă.",
    "pagina": 60,
    "pachet": 4
   },
@@ -1699,17 +1699,17 @@
    "tip": "grupat",
    "dificultate": 3,
    "format": "dosarul_pacientului",
-   "pacient": "Cristina, 45 de ani, asistentă medicală",
-   "plangere": "„Iau cortizon de câteva luni pentru alergie și răcesc din orice.”",
+   "pacient": "Luca, 12 ani, jucător de fotbal",
+   "plangere": "„Iau de câteva luni pastile cu cortizon pentru o boală de rinichi și răcesc din orice.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Cristina spune că a avut patru răceli de la începutul tratamentului."
+     "text": "Luca spune că a avut patru răceli de la începutul tratamentului."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Cortizonul i-a redus Cristinei timusul. Ce este adevărat despre timus?",
+   "enunt": "Cortizonul i-a redus lui Luca timusul. Ce este adevărat despre timus?",
    "afirmatii": {
     "1": "funcțiile timusului sunt stimulate puternic de hormonii steroizi",
     "2": "extractele de timus stimulează mineralizarea osoasă",
@@ -1730,7 +1730,7 @@
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Hormonii steroizi blochează puternic funcțiile timusului și îi produc involuția, de aceea Cristina are mai puțină apărare. Extractele de timus stimulează mineralizarea osoasă și opresc mitozele. După pubertate timusul involuează, dar nu dispare complet.",
+   "explicatie_muffy": "Hormonii steroizi blochează puternic funcțiile timusului și îi produc involuția, de aceea Luca are mai puțină apărare. Extractele de timus stimulează mineralizarea osoasă și opresc mitozele. După pubertate timusul involuează, dar nu dispare complet.",
    "pagina": 60,
    "pachet": 6
   },
@@ -1960,7 +1960,7 @@
    ],
    "explicatie_muffy": "După masă glicemia crește, celulele beta secretă insulină, iar insulina crește intrarea glucozei în mușchi și în țesutul adipos și stimulează glicogenogeneza. Astfel glicemia coboară la normal.",
    "pagina": 59,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio04-056",
@@ -1968,7 +1968,7 @@
    "tip": "grupat",
    "dificultate": 3,
    "format": "laboratorul",
-   "pacient": "Domnul Dorin, 45 de ani, avocat",
+   "pacient": "Domnul Marin, 62 de ani, brutar",
    "plangere": "„Am glicemia mare de ani de zile, iar ecografia arată ficatul mărit.”",
    "indicii": [
     {
@@ -2159,7 +2159,7 @@
    ],
    "explicatie_muffy": "La adult, hipofuncția tiroidiană scade doar atenția, memoria și capacitatea de învățare. La copilul mic poate duce la cretinism, iar hipertiroidismul crește metabolismul bazal.",
    "pagina": 58,
-   "pachet": 2
+   "pachet": 3
   }
  ]
 }

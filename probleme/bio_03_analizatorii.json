@@ -124,7 +124,7 @@
    ],
    "explicatie_muffy": "Epidermul e un epiteliu pluristratificat keratinizat, fără vase. El conține totuși terminații nervoase libere, de aceea zgârietura ustură. Vasele se află în derm.",
    "pagina": 38,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio03-004",
@@ -165,7 +165,7 @@
    ],
    "explicatie_muffy": "Dermul are două straturi: papilar (cu papilele dermice) și reticular (cu fibre groase), și conține vase de sânge. Bulbii firelor de păr și glomerulii glandelor sudoripare se află în hipoderm, iar epiteliul keratinizat este epidermul.",
    "pagina": 38,
-   "pachet": 2
+   "pachet": 3
   },
   {
    "id": "bio03-005",
@@ -196,7 +196,7 @@
    ],
    "explicatie_muffy": "În stratul papilar al dermului sunt papilele dermice. Pe degete ele formează crestele papilare, a căror întipărire dă amprentele. Dacă dermul nu e distrus, crestele se refac.",
    "pagina": 38,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio03-006",
@@ -238,7 +238,7 @@
    ],
    "explicatie_muffy": "Corpusculii Vater–Pacini sunt cei mai mari corpusculi, se află în hipoderm, se adaptează foarte rapid și recepționează vibrațiile. Meissner și Merkel, mai superficiali, recepționează atingerea.",
    "pagina": 38,
-   "pachet": 4
+   "pachet": 5
   },
   {
    "id": "bio03-007",
@@ -372,7 +372,7 @@
    ],
    "explicatie_muffy": "În derm se află corpusculii Meissner, Krause și Ruffini. Corpusculii Ruffini sunt considerați receptori pentru cald, iar corpusculii Krause pentru rece. Meissner și Merkel sunt receptori tactili.",
    "pagina": 39,
-   "pachet": 1
+   "pachet": 3
   },
   {
    "id": "bio03-011",
@@ -683,7 +683,7 @@
    ],
    "explicatie_muffy": "Receptorii olfactivi ocupă partea de sus și din spate a foselor nazale. Substanța mirositoare trebuie să ajungă acolo și să se dizolve în mucus, iar când mucoasa e umflată de la răceală, mirosul se pierde.",
    "pagina": 42,
-   "pachet": 3
+   "pachet": 4
   },
   {
    "id": "bio03-020",
@@ -745,7 +745,7 @@
    ],
    "explicatie_muffy": "Axonii celulelor bipolare străbat lama ciuruită a etmoidului și fac sinapsă cu celulele mitrale din bulbul olfactiv. Axonii acestora formează tractul olfactiv, care se proiectează pe fața medială a lobului temporal.",
    "pagina": 42,
-   "pachet": 4
+   "pachet": 3
   },
   {
    "id": "bio03-022",
@@ -800,12 +800,12 @@
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Doamna Rodica a oprit robinetul buteliei și a deschis geamul; acum se simte mai bine."
+     "text": "Doamna Rodica a închis robinetul de gaz al aragazului și a deschis geamul; acum se simte mai bine."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Cum și-a dat seama doamna Rodica de scurgere, deși gazul din butelie nu are miros?",
+   "enunt": "Cum și-a dat seama doamna Rodica de scurgere, deși metanul din rețeaua de gaz nu are miros?",
    "variante": {
     "A": "metanul are un miros foarte puternic",
     "B": "durerea de cap a fost semnalul, nu mirosul",
@@ -891,7 +891,7 @@
    ],
    "explicatie_muffy": "Mugurii gustativi se află în papilele caliciforme, fungiforme și foliate. Papilele filiforme, care dau limbii aspectul aspru, nu au muguri gustativi.",
    "pagina": 43,
-   "pachet": 6
+   "pachet": 8
   },
   {
    "id": "bio03-026",
@@ -962,16 +962,16 @@
    "dificultate": 3,
    "format": "laboratorul",
    "pacient": "Monica, 34 de ani, contabilă",
-   "plangere": "„De la răceală mâncarea mi se pare fadă, chiar și cea sărată.”",
+   "plangere": "„M-am fript la limbă cu o ciorbă fierbinte și de două zile nu simt bine nici sarea.”",
    "indicii": [
     {
      "unealta": "microscop",
-     "text": "Raclajul de pe limbă: celule descuamate și mucus, care acoperă papilele."
+     "text": "Raclajul de pe vârful limbii: celule de la suprafață desprinse de arsură; mugurii gustativi de dedesubt sunt întregi."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre ce se petrece în celulele gustative ale Monicăi când gustul funcționează?",
+   "enunt": "Gustul Monicăi va reveni. Ce este adevărat despre ce se petrece în celulele ei gustative, când gustul funcționează?",
    "afirmatii": {
     "1": "substanțele se leagă de proteine receptoare din membrana microvililor",
     "2": "se deschid canale ionice",
@@ -1099,7 +1099,7 @@
    ],
    "explicatie_muffy": "Cristalinul e o lentilă biconvexă, transparentă, între iris și corpul vitros, ținută de ligamentul suspensor. Nu are vase: se hrănește prin difuziune de la vasele proceselor ciliare. Opacifierea lui încețoșează vederea.",
    "pagina": 45,
-   "pachet": 5
+   "pachet": 6
   },
   {
    "id": "bio03-032",
@@ -1318,7 +1318,7 @@
    ],
    "explicatie_muffy": "Sunt circa 125 de milioane de bastonașe, pentru lumină slabă, și 6–7 milioane de conuri, pentru vederea diurnă, colorată, mai numeroase în pata galbenă. La domnul Costel lucrează bine conurile, dar nu bastonașele.",
    "pagina": 45,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio03-038",
@@ -1380,7 +1380,7 @@
    ],
    "explicatie_muffy": "Fotoreceptorii transformă lumina în impuls, celulele bipolare sunt primul neuron al căii optice, iar celulele multipolare sunt al doilea neuron. Axonii lor formează nervul optic.",
    "pagina": 45,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio03-040",
@@ -1420,16 +1420,16 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Ioana, 35 de ani, profesoară de sport",
-   "plangere": "„Am nevoie de ochelari de +2 dioptrii pentru citit. Cât adaugă ei față de ochiul meu?”",
+   "plangere": "„Când citesc fără ochelarii mei de +2 dioptrii, după o jumătate de oră mă doare capul.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Ioana vrea să știe cât de mult schimbă ochelarii puterea ochiului."
+     "text": "Ioana spune că, cu ochelarii, citește liniștită și o oră întreagă."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ca să judeci cât contează ochelarii Ioanei, pornești de la ochiul normal. Ce putere are aparatul lui dioptric, considerat o singură lentilă?",
+   "enunt": "Ochelarii de +2 dioptrii adaugă puțin la puterea ochiului Ioanei, dar o scapă de efort. Ce putere are aparatul dioptric al ochiului normal, considerat o singură lentilă?",
    "variante": {
     "A": "20 de dioptrii, cu centrul optic pe retină",
     "B": "2 dioptrii",
@@ -1440,7 +1440,7 @@
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Corneea și cristalinul dau împreună circa 60 de dioptrii (40 + 20), cu centrul optic la 17 mm în fața retinei. Ochelarii de +2 adaugă foarte puțin la această putere.",
+   "explicatie_muffy": "Corneea și cristalinul dau împreună circa 60 de dioptrii (40 + 20), cu centrul optic la 17 mm în fața retinei. Ochelarii de +2 adaugă foarte puțin la această putere, dar destul cât ochiul să nu mai forțeze la citit.",
    "pagina": 45,
    "pachet": 5
   },
@@ -1627,17 +1627,17 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "consultatie_rapida",
-   "pacient": "Doamna Rodica, 50 de ani, croitoreasă",
-   "plangere": "„Ca să bag ața în ac, trebuie să țin acul cât mai departe de ochi.”",
+   "pacient": "Sofia, 8 ani",
+   "plangere": "„Când citesc, literele mi se încețoșează și mă dor ochii, așa că țin cartea cât mai departe.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Doamna Rodica depărtează obiectele ca să le vadă clar."
+     "text": "Sofia citește fără greș literele de pe tabla din fundul cabinetului, dar ține cartea la distanța brațului."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce problemă de vedere are doamna Rodica și cum se corectează?",
+   "enunt": "Ce problemă de vedere are Sofia și cum se corectează?",
    "variante": {
     "A": "hipermetropie, corectată cu lentile divergente",
     "B": "astigmatism, corectat cu lentile cilindrice",
@@ -1648,9 +1648,9 @@
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "La ochiul hipermetrop retina e la mai puțin de 17 mm de centrul optic, iar persoana depărtează obiectele ca să le vadă clar. Se corectează cu lentile convergente.",
+   "explicatie_muffy": "La ochiul hipermetrop retina e la mai puțin de 17 mm de centrul optic: imaginile de aproape nu se formează clar, iar persoana depărtează obiectele ca să le vadă. Se corectează cu lentile convergente. Miopul, invers, vede clar aproape și încețoșat departe.",
    "pagina": 46,
-   "pachet": 5
+   "pachet": 2
   },
   {
    "id": "bio03-048",
@@ -1681,7 +1681,7 @@
    ],
    "explicatie_muffy": "Astigmatismul apare când corneea are mai multe raze de curbură, deci imaginile punctelor dintr-un meridian sunt neclare. Se corectează cu lentile cilindrice.",
    "pagina": 46,
-   "pachet": 3
+   "pachet": 1
   },
   {
    "id": "bio03-049",
@@ -1723,7 +1723,7 @@
    ],
    "explicatie_muffy": "În întuneric retinenul și opsinele se recombină în pigmenți vizuali, iar vitamina A trece în retinen, deci sensibilitatea crește. Vederea nocturnă e asigurată de bastonașe, iar pupila se lărgește.",
    "pagina": 46,
-   "pachet": 1
+   "pachet": 4
   },
   {
    "id": "bio03-050",
@@ -1796,7 +1796,7 @@
    ],
    "explicatie_muffy": "Retinenul se formează din vitamina A. Fără ea, pigmentul vizual nu se reface și adaptarea la întuneric e compromisă.",
    "pagina": 47,
-   "pachet": 2
+   "pachet": 3
   },
   {
    "id": "bio03-052",
@@ -1825,7 +1825,7 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Reducerea vederii diurne se numește hemeralopie, iar a celei nocturne nictalopie. Vederea diurnă și a culorilor e asigurată de conuri, cea nocturnă de bastonașe.",
+   "explicatie_muffy": "Reducerea vederii diurne se numește hemeralopie, iar a celei nocturne nictalopie. Vederea diurnă și a culorilor e asigurată de conuri, cea nocturnă de bastonașe. Atenție: așa le definește manualul; în multe cărți de medicină termenii apar invers.",
    "pagina": 47,
    "pachet": 7
   },
@@ -1907,7 +1907,7 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "laboratorul",
-   "pacient": "Domnul Nicu, 47 de ani, electrician",
+   "pacient": "Domnul Liviu, 60 de ani, profesor",
    "plangere": "„Mă lovesc de tocurile ușilor, pe ambele părți. Nu văd ce e lângă mine, doar ce e în față.”",
    "indicii": [
     {
@@ -2034,7 +2034,7 @@
    ],
    "explicatie_muffy": "Obiectele din câmpul binocular dau câte o imagine pe fiecare retină, iar imaginile fuzionează pe scoarță într-una singură. Aceasta permite aprecierea distanței, deci vederea în profunzime.",
    "pagina": 48,
-   "pachet": 4
+   "pachet": 5
   },
   {
    "id": "bio03-059",
@@ -2065,7 +2065,7 @@
    ],
    "explicatie_muffy": "Partea comună a celor două câmpuri vizuale este câmpul binocular. Imaginile celor doi ochi fuzionează într-una singură dacă se formează în puncte corespondente. Fuziunea începe în corpii geniculați laterali și se încheie pe scoarță.",
    "pagina": 48,
-   "pachet": 3
+   "pachet": 1
   },
   {
    "id": "bio03-060",
@@ -2107,7 +2107,7 @@
    ],
    "explicatie_muffy": "La lumină puternică se contractă mușchii circulari ai irisului, iar pupila se micșorează (mioză). La întuneric se contractă mușchii radiari și apare midriaza. Centrii acestui reflex sunt în mezencefal.",
    "pagina": 46,
-   "pachet": 6
+   "pachet": 4
   },
   {
    "id": "bio03-061",
@@ -2260,9 +2260,9 @@
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "Mușchiul ciocanului diminuează vibrațiile puternice, iar mușchiul scăriței le amplifică pe cele slabe. Așa se reglează intensitatea undei sonore.",
+   "explicatie_muffy": "Mușchiul ciocanului diminuează vibrațiile puternice, iar mușchiul scăriței le amplifică pe cele slabe. Așa se reglează intensitatea undei sonore. (Așa spune manualul; în fiziologia actuală se consideră că ambii mușchi atenuează sunetele puternice.)",
    "pagina": 49,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio03-066",
@@ -2481,7 +2481,7 @@
    ],
    "explicatie_muffy": "Calea acustică are protoneuronul în ganglionul Corti, al doilea neuron în nucleii cohleari din punte, al treilea în coliculul inferior și al patrulea în corpul geniculat medial. Se proiectează în girul temporal superior.",
    "pagina": 50,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio03-072",
@@ -2490,7 +2490,7 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Mama",
-   "plangere": "„De când am urechea dreaptă înfundată de la răceală, nu mai știu de unde sună telefonul în casă.”",
+   "plangere": "„De câteva zile am urechea dreaptă înfundată și nu mai știu de unde sună telefonul în casă.”",
    "indicii": [
     {
      "unealta": "lupa",
@@ -2510,7 +2510,7 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Sunetul ajunge puțin mai devreme și puțin mai tare la urechea mai apropiată de sursă. Creierul compară cele două semnale și apreciază direcția; cu o ureche înfundată, comparația nu mai iese.",
+   "explicatie_muffy": "Sunetul ajunge puțin mai devreme și puțin mai tare la urechea mai apropiată de sursă. Creierul compară cele două semnale și apreciază direcția; cu o ureche înfundată, comparația nu mai iese. După scoaterea dopului de ceară, Mama va auzi din nou direcția.",
    "pagina": 51,
    "pachet": 5
   },
@@ -2628,7 +2628,7 @@
    ],
    "explicatie_muffy": "Otolitele se află în membrana otolitică a maculelor din utriculă și saculă. Fiind mai dense decât endolimfa, ele apasă pe cili când capul stă nemișcat și sunt împinse în sens opus la accelerațiile liniare.",
    "pagina": 52,
-   "pachet": 3
+   "pachet": 2
   },
   {
    "id": "bio03-076",
@@ -2670,7 +2670,7 @@
    ],
    "explicatie_muffy": "Fiecare fascicul vestibular are rolul lui: spre măduvă pentru tonus, spre cerebel pentru echilibru, spre nucleii nervilor III, IV și VI pentru mișcările ochilor, iar spre talamus pentru proiecția pe scoarță.",
    "pagina": 51,
-   "pachet": 8
+   "pachet": 7
   },
   {
    "id": "bio03-077",
@@ -2847,7 +2847,7 @@
    ],
    "explicatie_muffy": "În epiderm nu pătrund vase, el e hrănit prin osmoză; dacă bășica sângerează, rana a ajuns în derm, unde sunt vasele. Bulbii firelor de păr și glomerulii glandelor sudoripare sunt în hipoderm.",
    "pagina": 38,
-   "pachet": 7
+   "pachet": 6
   },
   {
    "id": "bio03-082",
@@ -2887,27 +2887,27 @@
    "dificultate": 1,
    "format": "consultatie_rapida",
    "pacient": "Doamna Rodica, 50 de ani, croitoreasă",
-   "plangere": "„De la gripă nu mai simt mirosul parfumului și nici al mâncării.”",
+   "plangere": "„Ca să-mi dau seama dacă s-a ars mâncarea, trebuie să trag aer adânc pe nas de câteva ori.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Mucoasa din nas e umflată și roșie."
+     "text": "Mucoasa din partea de jos a nasului e normală; doamna Rodica respiră liniștit pe nas."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Unde se află mucoasa olfactivă la care nu mai ajung mirosurile doamnei Rodica?",
+   "enunt": "De ce o ajută pe doamna Rodica să tragă aer adânc pe nas ca să simtă mirosul?",
    "variante": {
-    "A": "în urechea medie",
-    "B": "pe vârful limbii",
-    "C": "în partea postero-superioară a foselor nazale",
-    "D": "în laringe",
-    "E": "la intrarea în nări"
+    "A": "aerul ajunge în urechea medie",
+    "B": "aerul ajunge mai repede pe vârful limbii",
+    "C": "aerul ajunge astfel în partea postero-superioară a foselor nazale, unde se află mucoasa olfactivă",
+    "D": "aerul ajunge în laringe",
+    "E": "aerul ajunge la receptorii de la intrarea în nări"
    },
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Mucoasa olfactivă se află în partea postero-superioară a foselor nazale. Când mucoasa e umflată, substanțele odorante nu mai ajung ușor până acolo, așa că doamna Rodica nu mai simte mirosurile.",
+   "explicatie_muffy": "Mucoasa olfactivă se află în partea postero-superioară a foselor nazale, deasupra drumului obișnuit al aerului. Când tragem adânc aer pe nas, mai multe substanțe mirositoare ajung până acolo și se dizolvă în mucus.",
    "pagina": 42,
    "pachet": 1
   }

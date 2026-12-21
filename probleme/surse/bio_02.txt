@@ -78,17 +78,17 @@ Ce neuroni, caracteristici zonei lezate, comandă mișcările brațului domnului
 - neuronii bipolari
 = Neuronii stelați sunt în coarnele anterioare, cei sferici sau ovalari în ganglionii spinali, cei piramidali în zonele motorii ale scoarței, iar cei fusiformi în stratul profund al scoarței.
 
-? S 2 p14 D
+? S 2 p20 D
 @ Mama
 » „Dacă stau mult picior peste picior, îmi amorțesc degetele de la picior.”
-! intrebare | Mama spune că amorțeala trece în câteva minute după ce se ridică.
-Comanda pentru degetele de la picior pleacă din măduvă. Ce prelungire a neuronului ajunge atât de departe, până la un metru?
-+ axonul
-- dendrita
+! intrebare | Mama spune că amorțeala începe din vârful degetelor și trece în câteva minute după ce se ridică.
+Mama nu mai simte vârful degetelor. Ce prelungire a neuronului senzitiv din ganglionul spinal ajunge până acolo, la receptorii din piele?
++ dendrita, care la acest neuron e lungă
+- axonul, care pătrunde în măduvă
 - corpul neuronului
 - butonul terminal
 - teaca de mielină
-= Axonul este o prelungire unică și poate ajunge la un metru, de exemplu de la măduvă până la degetele piciorului. Dendritele sunt de obicei scurte și ramificate. Apăsarea pe un nerv îi blochează temporar conducerea, de aici amorțeala.
+= Neuronul senzitiv din ganglionul spinal are o prelungire care se divide în „T”: dendrita, lungă, ajunge la receptorii din piele, iar axonul intră în măduvă. Apăsarea pe nerv îi blochează temporar conducerea, de aici amorțeala.
 
 ? K 2 p14 R
 @ Sofia, 8 ani
@@ -149,12 +149,12 @@ Pe fibrele nervoase ale Alexandrei, mielina e întreruptă din loc în loc, iar 
 = Teaca de mielină din SNP nu e continuă: între două celule Schwann rămâne o strangulare, nodul Ranvier. Acolo apare potențialul de acțiune, iar impulsul „sare” de la un nod la altul (conducere saltatorie).
 
 ? K 2 p15 I
-@ Domnul Nicu, 47 de ani, electrician
+@ Domnul Sorin, 51 de ani, inginer
 » „Mă doare capul tot mai tare de două luni și văd uneori dublu.”
-!+ analize | RMN: o masă în creier, formată din celulele care stau printre neuroni, nu din neuroni.
-!- microscop | Frotiul de sânge al domnului Nicu arată celule normale.
-!- stetoscop | Inima domnului Nicu bate regulat, iar plămânii se aud curat.
-Ce este adevărat despre celulele din care s-a format masa din creierul domnului Nicu?
+!+ microscop | Biopsia din masa din creier: celulele nu sunt neuroni; nu au prelungiri lungi și nici corpi Nissl.
+!- analize | Analizele de sânge ale domnului Sorin sunt normale.
+!- stetoscop | Inima domnului Sorin bate regulat, iar plămânii se aud curat.
+Ce este adevărat despre celulele din care s-a format masa din creierul domnului Sorin?
 + sunt de aproximativ 10 ori mai numeroase decât neuronii
 + se divid, de aceea din ele pot apărea tumorile din sistemul nervos central
 + unele dintre ele (microglia) au rol fagocitar
@@ -162,17 +162,17 @@ Ce este adevărat despre celulele din care s-a format masa din creierul domnului
 = Nevrogliile susțin, hrănesc și protejează neuronii, unele formează mielina, iar microglia fagocitează. Pentru că se divid, din ele pot apărea tumorile SNC. Nu au neurofibrile și nici corpi Nissl.
 
 ## Conducerea impulsului nervos
-? S 2 p15 R
-@ Fratele
-» „Am pus mâna pe calorifer și am tras-o înapoi într-o clipă.”
-! lupa | Palma e ușor roșie; Fratele mișcă normal degetele.
-De ce a ajuns impulsul atât de repede din mâna Fratelui la măduvă?
+? S 2 p15 L
+@ Diana, 31 de ani, designer
+» „De câteva luni văd încețoșat cu un ochi și am furnicături în mâini care vin și pleacă.”
+! analize | RMN: în creier și în măduvă sunt câteva zone mici în care fibrele nervoase și-au pierdut învelișul alb.
+Boala Dianei distruge învelișul de mielină al fibrelor nervoase. De ce, în mod normal, impulsul merge atât de repede pe aceste fibre?
 + pe fibrele cu mielină conducerea e saltatorie, de la un nod Ranvier la altul, cu până la 100 m/s
 - pe fibrele fără mielină impulsul merge mai repede, cu circa 100 m/s
 - impulsul se transmite prin sânge
 - impulsul trece doar prin dendrite, care sunt scurte
-- impulsul e mai rapid cu cât arsura e mai mare
-= Mielina izolează axonul, deci potențialul apare doar la nodurile Ranvier și „sare” de la unul la altul. Astfel impulsul atinge circa 100 m/s, față de circa 10 m/s în fibrele fără mielină.
+- mielina produce ea însăși impulsul
+= Mielina izolează axonul, deci potențialul apare doar la nodurile Ranvier și „sare” de la unul la altul. Astfel impulsul atinge circa 100 m/s, față de circa 10 m/s în fibrele fără mielină. Unde mielina lipsește, conducerea se tulbură.
 
 ? S 3 p15 R
 @ Tudor, 16 ani, elev
@@ -213,7 +213,7 @@ Ce mediator duce comanda de la nerv la mușchi, la plăcile motorii ale domnului
 ? K 3 p16 L
 @ Doamna Elena, 68 de ani, pensionară
 » „Simt cum inima îmi zvâcnește din când în când, ca un ciocănel.”
-! analize | Electrocardiograma arată că impulsul trece foarte repede de la o celulă a inimii la alta, direct, fără mediator.
+! analize | Electrocardiograma arată bătăi regulate, cu câteva bătăi în plus, izolate.
 Celulele inimii doamnei Elena își transmit impulsul prin sinapse electrice. Ce este adevărat despre aceste sinapse?
 + se găsesc în miocard
 + se găsesc și în mușchiul neted
@@ -233,17 +233,17 @@ Ce fenomen explică faptul că stimularea mai multor terminații vecine deodată
 - perioada refractară absolută
 = Sumația spațială adună potențialele venite deodată din locuri diferite, de la terminații vecine. Sumația temporală adună potențialele venite din aceeași fibră, la intervale scurte.
 
-? S 2 p17 R
+? S 2 p17 D
 @ Monica, 34 de ani, contabilă
-» „Am fost la dentist acum o oră și încă nu-mi simt buza de jos.”
-! lupa | Buza de jos e ușor umflată; Monica nu simte atingerea pe ea.
-De ce nu își simte Monica buza?
-+ anestezicul a scăzut excitabilitatea sinapselor din zonă
-- anestezicul a crescut excitabilitatea sinapselor
-- cofeina din cafeaua de dimineață a blocat sinapsele
-- nervul buzei a fost tăiat
-- buza nu are receptori pentru durere
-= Unele substanțe influențează sinapsele: cofeina le crește excitabilitatea, iar unele anestezice o scad. De aceea, cât acționează anestezicul, impulsurile din buză nu mai trec mai departe.
+» „Am fost operată ieri cu anestezie generală. Nu-mi amintesc nimic și încă sunt amețită.”
+! intrebare | Monica spune că, după injecția din sala de operație, a adormit în câteva secunde.
+Cum a acționat anestezicul asupra sistemului nervos al Monicăi?
++ a scăzut excitabilitatea sinapselor, așa că impulsurile nu mai treceau de la un neuron la altul
+- a crescut excitabilitatea sinapselor
+- a tăiat pentru câteva ore nervii
+- a distrus receptorii pielii
+- a transformat sinapsele chimice în sinapse electrice
+= Unele substanțe influențează sinapsele: cofeina le crește excitabilitatea, iar unele anestezice o scad. Cât acționează anestezicul, impulsurile nu mai trec bine prin sinapse; când efectul trece, Monica se trezește complet.
 
 ? S 3 p16 I
 @ Luca, 12 ani, jucător de fotbal
@@ -262,9 +262,9 @@ Ce se petrece în sinapsele lui Luca după atâtea repetări rapide?
 ## Reflexul și arcul reflex
 ? S 1 p17 R
 @ Fratele
-» „Am atins fierul de călcat și am tras mâna înainte să mă gândesc.”
-! lupa | O pată roșie mică pe deget.
-Impulsul a pornit din receptorul din pielea Fratelui. Pe ce drum a mers apoi, până când a tras mâna?
+» „Am călcat desculț pe un cui în curte și am ridicat piciorul înainte să mă gândesc.”
+! lupa | Un punct roșu în talpă; cuiul nu a intrat adânc.
+Impulsul a pornit din receptorul din talpa Fratelui. Pe ce drum a mers apoi, până când a ridicat piciorul?
 + calea aferentă → centrul nervos → calea eferentă → mușchiul (efectorul)
 - calea eferentă → centrul nervos → calea aferentă → mușchiul
 - centrul nervos → calea aferentă → mușchiul → calea eferentă
@@ -297,7 +297,7 @@ De ce îl doare rana pe Andrei chiar și fără atingere?
 
 ? S 2 p18 D
 @ Mama
-» „Am lăsat aragazul pornit și nu am mai simțit mirosul după câteva minute, deși bucătăria mirosea.”
+» „Am lăsat gazul deschis la aragaz, fără flacără, și după câteva minute nu am mai simțit mirosul, deși bucătăria mirosea.”
 ! intrebare | Mama spune că, intrând din nou în bucătărie de afară, a simțit imediat mirosul.
 De ce nu a mai simțit Mama mirosul după câteva minute?
 + receptorii olfactivi sunt fazici: își scad activitatea deși stimulul continuă
@@ -305,7 +305,7 @@ De ce nu a mai simțit Mama mirosul după câteva minute?
 - mirosul a dispărut din cameră
 - receptorii olfactivi sunt mecanoreceptori
 - nervul olfactiv nu ajunge la creier
-= Receptorii fazici se adaptează repede, așa că după câteva minute nu mai simți mirosul, deși el e tot acolo. Receptorii tonici, ca cei vizuali, au o activitate relativ constantă cât timp durează stimulul.
+= Receptorii fazici se adaptează repede, așa că după câteva minute nu mai simți mirosul, deși el e tot acolo. De aceea, la miros de gaz, aerisești și închizi robinetul chiar dacă nu-l mai simți. Receptorii tonici, ca cei vizuali, au o activitate relativ constantă.
 
 ? K 2 p18 I
 @ Domnul Costel, 55 de ani, tâmplar
@@ -347,26 +347,26 @@ Faci o puncție lombară sub vertebra L2, fără să atingi măduva Irinei. Ce s
 
 ? S 2 p19 D
 @ Alexandra, 29 de ani, pianistă
-» „Sunt însărcinată în nouă luni și am contracții tot mai dese. Vreau să mă doară mai puțin la naștere.”
-! intrebare | Alexandra cere o anestezie în care acul se oprește lângă os, fără să străpungă învelișurile măduvei.
+» „Sunt însărcinată în nouă luni și contracțiile mă dor tot mai tare. Vreau să mă doară mai puțin la naștere.”
+! intrebare | Anestezistul îi spune Alexandrei că acul va trece printre vertebre și se va opri înainte de prima membrană care învelește măduva.
 În ce spațiu ajunge anestezicul Alexandrei?
 + în spațiul epidural, dintre os și dura mater
 - între arahnoidă și pia mater
 - sub pia mater, în măduvă
 - între dura mater și arahnoidă
 - în canalul ependimar
-= Lângă os e spațiul epidural, apoi dura mater (fibroasă), arahnoida și, lipită de măduvă, pia mater. Lichidul cefalorahidian se află între arahnoidă și pia mater, deci mai adânc decât spațiul epidural.
+= Lângă os e spațiul epidural, apoi dura mater (fibroasă), arahnoida și, lipită de măduvă, pia mater. Prima membrană e dura mater, deci acul se oprește în spațiul epidural. Lichidul cefalorahidian se află mai adânc, între arahnoidă și pia mater.
 
-? K 2 p19 R
+? K 2 p19 D
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „Am febră, mă doare capul și mă doare ceafa când îmi plec capul.”
-! lupa | Ceafa e rigidă, iar lumina o deranjează.
-Ai nevoie de o probă de lichid cefalorahidian de la doamna Rodica. Ce este adevărat despre învelișurile prin care treci?
+» „Mâine mă operează la genunchi cu anestezie în coloană și mi-e frică de ac.”
+! intrebare | Doamna Rodica spune că anestezistul vrea să ajungă cu acul, sub vertebra L2, până în lichidul din jurul nervilor.
+Ce este adevărat despre învelișurile prin care trece acul anestezistului?
 + lichidul cefalorahidian se află între arahnoidă și pia mater
 + dura mater este fibroasă
 + pia mater este conjunctivo-vasculară, cu rol nutritiv
 - arahnoida aderă la măduvă și pătrunde în șanțuri
-= Măduva are trei meninge: dura mater (fibroasă), arahnoida și pia mater (conjunctivo-vasculară, lipită de măduvă și pătrunsă în șanțuri). Lichidul cefalorahidian circulă între arahnoidă și pia mater.
+= Măduva are trei meninge: dura mater (fibroasă), arahnoida și pia mater (conjunctivo-vasculară, lipită de măduvă și pătrunsă în șanțuri). Lichidul cefalorahidian circulă între arahnoidă și pia mater. Sub L2 nu mai e măduvă, ci coada de cal, deci acul nu o atinge.
 
 ? K 3 p19 R
 @ Domnul Mircea, 66 de ani, pescar
@@ -379,17 +379,17 @@ Problema domnului Mircea este în substanța cenușie a măduvei. Ce este adevă
 - protoneuronul căilor senzitive se află în cornul posterior
 = Coarnele anterioare sunt motorii, iar cele posterioare senzitive, cu deutoneuronul. Protoneuronul e în ganglionul spinal, în afara măduvei. Canalul ependimar din comisura cenușie conține LCR.
 
-? S 2 p19 R
+? S 2 p33 R
 @ Mihai, 30 de ani, maratonist
 » „La start inima îmi bate să-mi sară din piept, chiar înainte să alerg.”
 ! stetoscop | Puls rapid și puternic, regulat.
-Din ce regiuni ale măduvei lui Mihai pleacă comenzile simpatice care îi accelerează inima?
-+ cervicală inferioară, toracală și lombară superioară
-- doar sacrală, S2–S4
-- doar cervicală superioară
+Din ce parte a măduvei lui Mihai pleacă comenzile simpatice care îi accelerează inima?
++ din coarnele laterale ale măduvei toracale și lombare superioare
+- doar din măduva sacrală, S2–S4
+- doar din măduva cervicală superioară
 - din toată măduva, în mod egal
 - doar din bulb
-= Coarnele laterale conțin neuronii simpatici preganglionari, deci apar acolo unde sunt centrii simpatici: în regiunea cervicală inferioară, toracală și lombară superioară. Parasimpaticul are centrii în trunchiul cerebral și în măduva sacrală.
+= Centrii sistemului simpatic se află în coarnele laterale ale măduvei toracale și lombare superioare. Parasimpaticul are centrii în trunchiul cerebral și în măduva sacrală S2–S4. Emoția de la start pornește simpaticul, care accelerează inima.
 
 ## Căile ascendente
 ? S 2 p20 I
@@ -467,10 +467,10 @@ De ce nu poate arăta doamna Elena exact unde o doare?
 
 ## Căile descendente
 ? K 2 p22 L
-@ Domnul Nicu, 47 de ani, electrician
+@ Domnul Aurel, 66 de ani, pensionar
 » „Mâna și piciorul drept mi-au slăbit brusc aseară.”
 ! analize | CT: leziune în emisfera stângă, pe drumul comenzilor pentru mișcări.
-Ce este adevărat despre calea lezată la domnul Nicu?
+Ce este adevărat despre calea lezată la domnul Aurel?
 + circa 75% din fibre se încrucișează în bulb, formând fasciculul corticospinal lateral
 + controlează motilitatea voluntară
 + pornește din ariile motorii ale scoarței cerebrale
@@ -510,7 +510,7 @@ Un singur nerv spinal e prins de disc, dar Radu are și durere, și slăbiciune.
 - nervii spinali sunt doar senzitivi
 - nervii spinali sunt doar motori
 - durerea vine din cerebel
-- fiecare nerv spinal are doi trunchiuri separate
+- fiecare nerv spinal are două trunchiuri separate
 = Fibrele motorii ies din măduvă prin rădăcina anterioară, iar cele senzitive intră prin rădăcina posterioară. După ce se unesc, trunchiul nervului spinal e mixt, deci prinderea lui dă și durere, și slăbiciune.
 
 ? K 2 p23 R
@@ -553,15 +553,15 @@ Ce nervi ai lui Radu urmează traseul durerii?
 ## Funcțiile măduvei spinării
 ? S 2 p24 R
 @ Luca, 12 ani, jucător de fotbal
-» „Am primit o lovitură cu crampoanele sub genunchi și de atunci piciorul tresare mai tare.”
+» „Am primit o lovitură cu crampoanele sub genunchi și mi-e frică să nu mi se fi stricat ceva la picior.”
 ! lupa | Lovești ușor tendonul de sub rotulă: gamba se întinde imediat.
-Ce fel de reflex i-ai verificat lui Luca?
+Reflexul lui Luca e în regulă. Ce fel de reflex i-ai verificat?
 + miotatic, monosinaptic, cu receptorii în fusurile neuromusculare
 - nociceptiv, polisinaptic, cu receptori în piele
 - vegetativ, cu centrul în bulb
 - condiționat, cu centrul în scoarță
 - de apărare, cu efectorul un mușchi flexor
-= Lovirea tendonului întinde mușchiul, iar fusurile neuromusculare trimit impulsul la măduvă. Există o singură sinapsă, între neuronul senzitiv și cel motor. Aceste reflexe mențin tonusul și poziția corpului.
+= Lovirea tendonului întinde mușchiul, iar fusurile neuromusculare trimit impulsul la măduvă. Există o singură sinapsă, între neuronul senzitiv și cel motor. Reflexul păstrat arată că arcul reflex al genunchiului lui Luca e întreg.
 
 ? K 2 p25 R
 @ Sofia, 8 ani
@@ -575,52 +575,52 @@ Ce este adevărat despre reflexul care i-a retras mâna Sofiei?
 = Retragerea mâinii de la durere e un reflex nociceptiv, de apărare. Receptorii sunt mai ales terminații libere din piele, centrul are mai mulți neuroni, iar efectorul e un mușchi flexor.
 
 ? S 3 p25 R
-@ Domnul Nicu, 47 de ani, electrician
+@ Cosmin, 28 de ani, motociclist
 » „După accidentul de la coloană nu-mi simt picioarele, dar ele se trag singure când mă înțep.”
-! lupa | Înțepi talpa domnului Nicu: el spune că nu simte nimic, dar piciorul se retrage.
-De ce se retrage piciorul domnului Nicu, deși el nu simte înțepătura?
+! lupa | Înțepi talpa lui Cosmin: el spune că nu simte nimic, dar piciorul se retrage.
+De ce se retrage piciorul lui Cosmin, deși el nu simte înțepătura?
 + e un reflex nociceptiv de flexie, cu centrii polisinaptici în măduva spinării, sub leziune
 - e o mișcare voluntară comandată de scoarță
 - e un reflex miotatic monosinaptic, cu receptori în tendon
 - e un reflex condiționat, învățat
 - e un reflex cu centrul în cerebel
-= Retragerea membrului la durere este un reflex de apărare cu centrii în măduvă. Arcul reflex e întreg sub leziune, deci reflexul apare, dar informația nu mai urcă la creier și domnul Nicu nu simte nimic.
+= Retragerea membrului la durere este un reflex de apărare cu centrii în măduvă. Arcul reflex e întreg sub leziune, deci reflexul apare, dar informația nu mai urcă la creier și Cosmin nu simte nimic.
 
 ? S 3 p25 R
 @ Domnul Paul, 63 de ani, grădinar
-» „Nu mai simt bine picioarele, iar când îmi lovești călcâiul cu ciocănelul, piciorul nu face nimic.”
-! lupa | Domnul Paul nu simte atingerea pe gambă și pe laba piciorului; mușchii gambei au forță bună când îi ceri să stea pe vârfuri.
+» „Nu mai simt bine picioarele și mă împiedic când merg pe întuneric.”
+! lupa | Lovești cu ciocănelul tendonul de deasupra călcâiului: laba piciorului nu se mișcă. Domnul Paul nu simte atingerea pe gambă, dar stă bine pe vârfuri când îi ceri.
 Mușchii lui funcționează, dar reflexul lipsește și sensibilitatea e scăzută. Ce element al arcului reflex e cel mai probabil afectat?
 + calea aferentă, formată de fibrele senzitive
 - calea eferentă, formată de axonii motori
 - efectorul, mușchiul gambei
 - centrul din scoarța cerebrală
 - receptorii din retină
-= Arcul reflex are receptor, cale aferentă, centru, cale eferentă și efector. Dacă mușchiul răspunde la comanda voluntară, dar domnul Paul nu simte și reflexul lipsește, impulsul nu ajunge la centru: e afectată calea aferentă (senzitivă).
+= Arcul reflex are receptor, cale aferentă, centru, cale eferentă și efector. Dacă mușchiul răspunde la comanda voluntară, dar domnul Paul nu simte și reflexul ahilian lipsește, impulsul nu ajunge la centru: e afectată calea aferentă (senzitivă).
 
 ? K 2 p25 L
 @ Domnul Costel, 55 de ani, tâmplar
 » „Am căzut de pe scară pe spate și de atunci am probleme cu vezica și cu tranzitul.”
 ! analize | RMN: leziune în măduva spinării, în partea ei de jos.
-Ce reflexe ale domnului Costel au centrul în măduva spinării, deci pot fi afectate de leziune?
+Ce reflexe ale domnului Costel au centrul în partea de jos a măduvei, deci pot fi afectate de leziune?
 + reflexul de micțiune
 + reflexul de defecație
-+ reflexele cardioacceleratoare
-+ reflexele vasomotorii și sudorale
-= Măduva are centrii unor reflexe vegetative: vasomotorii, sudorale, pupilodilatatoare, cardioacceleratoare, de micțiune, de defecație și sexuale. Deglutiția și voma au centrii în trunchiul cerebral.
+- reflexul de deglutiție
+- reflexul de vomă
+= Măduva are centrii unor reflexe vegetative: vasomotorii, sudorale, pupilodilatatoare, cardioacceleratoare, de micțiune, de defecație și sexuale. Micțiunea și defecația au centrii în măduva de jos, de aceea domnul Costel are probleme cu vezica și tranzitul. Deglutiția și voma au centrii în trunchiul cerebral.
 
 ## Trunchiul cerebral și nervii cranieni
 ? S 1 p26 L
 @ Domnul Mircea, 66 de ani, pescar
 » „Am alunecat pe mal și m-am lovit cu ceafa de o piatră. De atunci înghit greu.”
-! analize | CT: o mică leziune chiar deasupra măduvei, în etajul cel mai de jos al trunchiului cerebral.
+! analize | CT: o mică leziune în partea trunchiului cerebral care continuă direct măduva spinării.
 Ce etaj al trunchiului cerebral e afectat la domnul Mircea?
 + bulbul (măduva prelungită)
 - puntea lui Varolio
 - mezencefalul
 - cerebelul
 - diencefalul
-= Trunchiul cerebral continuă măduva: jos e bulbul (măduva prelungită), deasupra puntea lui Varolio, iar sus mezencefalul. Cerebelul e legat de trunchi prin pedunculi, dar nu face parte din el.
+= Trunchiul cerebral continuă măduva: jos e bulbul (măduva prelungită), deasupra puntea lui Varolio, iar sus mezencefalul. În trunchi se închide și reflexul de deglutiție, de aceea domnul Mircea înghite greu. Cerebelul e legat de trunchi prin pedunculi, dar nu face parte din el.
 
 ? K 2 p26 R
 @ Doamna Elena, 68 de ani, pensionară
@@ -755,21 +755,21 @@ Ce este adevărat despre organul lezat la domnul Mircea, cerebelul?
 = Cerebelul are vermis și două emisfere, e separat de emisferele cerebrale prin cortul cerebelului (o prelungire a durei mater) și are scoarță cenușie la exterior și substanță albă în interior, numită arborele vieții.
 
 ? S 2 p29 R
-@ Domnul Nicu, 47 de ani, electrician
-» „De când am avut problema la cap, nu mai pot sta drept în picioare și am slăbit de tot.”
-! lupa | Mușchii domnului Nicu sunt moi la palpare; se clatină când stă în picioare.
-Leziunea lui e în cerebel. Ce tulburări sunt de așteptat când funcția cerebelului lipsește?
+@ Domnul Grigore, 58 de ani, șofer
+» „De când mi-au operat o tumoră din cerebel nu mai pot sta drept în picioare și nu mai am putere în mușchi.”
+! lupa | Mușchii domnului Grigore sunt moi la palpare; se clatină când stă în picioare.
+Ce tulburări sunt de așteptat când funcția cerebelului lipsește, ca la domnul Grigore?
 + astenie, astazie și atonie
 - doar pierderea vederii
 - pierderea mirosului
 - paralizie completă a ambelor brațe
 - pierderea memoriei
-= Fără cerebel scade forța (astenie), apar tulburări ale stării în picioare (astazie) și scade tonusul (atonie). După câteva luni, scoarța cerebrală compensează parțial.
+= Fără cerebel scade forța (astenie), apar tulburări ale stării în picioare (astazie) și scade tonusul (atonie). După câteva luni, scoarța cerebrală compensează parțial, deci recuperarea îl va ajuta.
 
 ? S 2 p29 L
 @ Domnul Ion, 72 de ani, fost miner
 » „Mă clatin și mă țin de pereți, chiar și când stau pe loc.”
-! analize | RMN: leziune în partea cerebelului care se ocupă de echilibru, cea mai veche ca evoluție (arhicerebelul).
+! analize | RMN: o leziune mică în partea cerebelului care controlează echilibrul.
 În ce lob al cerebelului este leziunea domnului Ion?
 + în lobul floculonodular
 - în lobul anterior
@@ -913,7 +913,7 @@ Zgomotul din afară îi blochează Monicăi activitatea învățată. Ce tip de 
 
 ## Sistemul nervos vegetativ
 ? K 2 p33 L
-@ Domnul Nicu, 47 de ani, electrician
+@ Cosmin, 28 de ani, motociclist
 » „De la accidentul de coloană nu-mi mai pot goli singur vezica.”
 ! analize | RMN: leziune în partea cea mai de jos a măduvei.
 Golirea vezicii e comandată de parasimpatic. Ce este adevărat despre centrii parasimpatici?
@@ -1020,13 +1020,11 @@ De ce e paralizată tocmai partea dreaptă a domnului Paul, deși leziunea e în
 - leziunea a coborât în măduva din dreapta
 = Calea piramidală controlează motilitatea voluntară și pornește din ariile motorii ale scoarței. Circa 75% din fibre se încrucișează în bulb, iar restul segmentar, în măduvă, deci emisfera stângă comandă partea dreaptă a corpului.
 
-? S 2 p19 I
+? S 2 p19 L
 @ Ștefan, 17 ani, handbalist
-» „Am febră mare de ieri, vărs și mă doare ceafa când îmi aplec capul.”
-!- stetoscop | Inimă rapidă din cauza febrei; plămâni curați.
-!+ lupa | Ceafa e rigidă, iar lumina îl deranjează; faci o puncție lombară și lichidul iese tulbure.
-!- microscop | Frotiul de sânge arată multe leucocite, dar nu spune de unde vine infecția.
-Lichidul cefalorahidian tulbure al lui Ștefan vine dintre două meninge. Care sunt ele?
+» „De când mi-au făcut ieri o puncție lombară, mă doare capul când stau în picioare și îmi trece când mă culc.”
+! analize | Rezultatul puncției: lichidul cefalorahidian e limpede, normal.
+Lichidul luat de la Ștefan circulă între două meninge. Care sunt ele?
 + arahnoida și pia mater
 - osul și dura mater
 - dura mater și arahnoida

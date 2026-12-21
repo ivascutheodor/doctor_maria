@@ -22,84 +22,106 @@
    "subtema": "Scurt istoric",
    "tip": "simplu",
    "dificultate": 1,
-   "format": "intrebarea_pacientului",
-   "pacient": "Fratele",
-   "plangere": "„Am auzit că pe vremuri se credea că substanțele organice pot fi făcute doar de ființele vii. Cine a arătat că nu e așa?”",
-   "indicii": [],
+   "format": "eticheta_gresita",
+   "pacient": "Domnul Paul, 63 de ani, grădinar",
+   "plangere": "„Pe sacul meu de îngrășământ scrie «uree sintetică». Vânzătorul zice că e mai slabă decât ureea «naturală», din urină, pentru că n-a făcut-o o ființă vie.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "În caietul laboratorului: „1828 – F. Wöhler obține ureea în laborator, prin încălzirea cianatului de amoniu.”"
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce experiment îi numești Fratelui?",
+   "enunt": "Are dreptate vânzătorul domnului Paul?",
    "variante": {
-    "A": "sinteza metanului de către Berzelius, în 1808",
-    "B": "descoperirea tetravalenței carbonului de către Kekulé, în 1858",
-    "C": "sinteza ureei în laborator de către F. Wöhler, în 1828",
-    "D": "arderea substanțelor organice de către Lavoisier, în 1784",
-    "E": "analiza cantitativă a lui Liebig, în 1830"
+    "A": "da: compușii organici se pot forma doar în organisme vii",
+    "B": "da: Wöhler a arătat că ureea din laborator e otrăvitoare",
+    "C": "nu: ureea obținută în laborator e aceeași substanță, iar Wöhler a arătat că un compus organic se poate face fără o ființă vie",
+    "D": "da: ureea din laborator are altă formulă moleculară",
+    "E": "nu, dar doar pentru că sacul conține și metan"
    },
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Berzelius credea că substanțele organice se formează doar în organisme vii, printr-o „forță vitală”. Wöhler a obținut în 1828 ureea în laborator, din cianat de amoniu, și a arătat că teoria era greșită.",
+   "explicatie_muffy": "Berzelius credea că substanțele organice se formează doar în organisme vii, printr-o „forță vitală”. Wöhler a obținut în 1828 ureea din cianat de amoniu și a arătat că teoria era greșită. Ureea e aceeași, oricum ar fi făcută.",
    "pagina": 5,
    "pachet": 2
   },
   {
    "id": "chim00-002",
    "subtema": "Scurt istoric",
-   "tip": "simplu",
+   "tip": "calcul",
    "dificultate": 2,
-   "format": "laboratorul",
-   "pacient": "Domnul Paul, 63 de ani, grădinar",
-   "plangere": "„Pun uree ca îngrășământ. Am citit că s-a obținut prima oară dintr-un cianat. Câtă sare de argint ar trebui pentru 6 g de uree?”",
+   "format": "cantarul",
+   "pacient": "Doamna Corina, 38 de ani, inginer chimist",
+   "plangere": "„Vrem să refacem pentru elevi experimentul lui Wöhler și să obținem 6 g de uree. Câtă sare de argint trebuie să cumpărăm?”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Reacțiile lui Wöhler: AgNCO + NH4Cl → NH4NCO + AgCl, apoi NH4NCO → (NH2)2CO, prin încălzire. Mase atomice: Ag 108, N 14, C 12, O 16, H 1."
+     "unealta": "caiet",
+     "text": "Reacțiile: AgNCO + NH4Cl → NH4NCO + AgCl, apoi NH4NCO → (NH2)2CO, prin încălzire."
+    },
+    {
+     "unealta": "cantar",
+     "text": "Mase atomice: Ag 108, N 14, C 12, O 16, H 1."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce masă de AgNCO i-ar trebui domnului Paul pentru 6 g de uree?",
+   "enunt": "Ce masă de AgNCO trebuie comandată?",
    "variante": {
     "A": "6 g",
-    "B": "7,5 g",
+    "B": "10 g",
     "C": "30 g",
-    "D": "10 g",
+    "D": "7,5 g",
     "E": "15 g"
    },
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Ureea are M = 60 g/mol, deci 6 g înseamnă 0,1 mol. După ecuații, 1 mol AgNCO dă 1 mol uree, iar M(AgNCO) = 150 g/mol, deci 0,1 × 150 = 15 g.",
+   "explicatie_muffy": "Ureea are M = 60 g/mol, deci 6 g înseamnă 0,1 mol. După ecuații, 1 mol AgNCO dă 1 mol uree, iar M(AgNCO) = 108 + 14 + 12 + 16 = 150 g/mol: 0,1 × 150 = 15 g.",
    "pagina": 5,
    "pachet": 4
   },
   {
    "id": "chim00-003",
    "subtema": "Scurt istoric",
-   "tip": "simplu",
+   "tip": "grupat",
    "dificultate": 2,
-   "format": "dosarul_pacientului",
+   "format": "proba_necunoscuta",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am o fișă despre cianatul de amoniu și uree. Seamănă foarte mult!”",
-   "indicii": [],
+   "plangere": "„Am două borcane cu pulbere albă, ambele cu M = 60 g/mol, dar una se transformă în cealaltă când o încălzesc.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "Borcanul 1: NH4NCO (cianat de amoniu). Borcanul 2: (NH2)2CO (uree)."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "fișa Anei",
-    "text": "Cianat de amoniu: NH4NCO, M = 60 g/mol. Uree: (NH2)2CO, M = 60 g/mol. Ureea se obține din cianat prin încălzire."
+   "document": null,
+   "enunt": "Ce este adevărat despre cele două pulberi ale Anei?",
+   "afirmatii": {
+    "1": "au aceeași formulă moleculară, CH4N2O",
+    "2": "atomii lor sunt legați diferit",
+    "3": "sunt izomeri, deci substanțe diferite",
+    "4": "sunt aceeași substanță, scrisă în două feluri"
    },
-   "enunt": "Ce relație există între cele două substanțe de pe fișa Anei?",
+   "afirmatii_corecte": [
+    1,
+    2,
+    3
+   ],
    "variante": {
-    "A": "au mase molare diferite",
-    "B": "au aceeași formulă moleculară (CH4N2O), dar atomii sunt legați diferit, deci sunt izomeri",
-    "C": "cianatul de amoniu nu conține azot",
-    "D": "ureea are mai mulți atomi de carbon",
-    "E": "sunt aceeași substanță, scrisă diferit"
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "B"
+    "A"
    ],
-   "explicatie_muffy": "Ambele au un C, patru H, doi N și un O, deci aceeași formulă moleculară și M = 60 g/mol. Atomii sunt însă legați altfel, așa că sunt substanțe diferite: izomeri.",
+   "explicatie_muffy": "Ambele au un C, patru H, doi N și un O, deci aceeași formulă moleculară și aceeași masă molară. Atomii sunt însă legați altfel, așa că sunt substanțe diferite: izomeri. Wöhler a obținut ureea chiar din cianatul de amoniu.",
    "pagina": 5,
    "pachet": 3
   },
@@ -107,14 +129,19 @@
    "id": "chim00-004",
    "subtema": "Scurt istoric",
    "tip": "grupat",
-   "dificultate": 2,
-   "format": "muffy_a_gresit",
+   "dificultate": 1,
+   "format": "eticheta_gresita",
    "pacient": "Doamna Elena, 68 de ani, ghid la muzeu",
-   "plangere": "„Pregătesc o sală despre chimiștii români. Ce scriu pe panouri?”",
-   "indicii": [],
+   "plangere": "„Tipograful mi-a trimis panourile pentru sala chimiștilor români și cred că a încurcat ceva.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Pe panouri scrie: „Petru Poni a studiat petrolul românesc. Costin D. Nenițescu a întemeiat Școala românească de chimie organică. Berzelius, chimist român, a introdus termenul de «chimie organică».”"
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy îi dictează: „Petru Poni a studiat petrolul românesc. L. Edeleanu a studiat compușii aromatici. Costin D. Nenițescu a întemeiat Școala românească de chimie organică. Berzelius a fost chimist român.” Ce poate scrie CORECT doamna Elena pe panouri?",
+   "enunt": "Ce este adevărat despre panourile doamnei Elena?",
    "afirmatii": {
     "1": "Petru Poni a studiat petrolul românesc",
     "2": "Berzelius a fost chimist român",
@@ -135,38 +162,38 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Berzelius a introdus termenul „chimie organică” în 1808, dar nu era român. Chimiștii români din manual sunt Petru Poni, Constantin Istrati, L. Edeleanu și Costin D. Nenițescu.",
+   "explicatie_muffy": "Berzelius a introdus termenul „chimie organică” în 1808, dar era suedez, nu român. Panoul despre el trebuie refăcut. Printre chimiștii români sunt Petru Poni, Constantin Istrati, L. Edeleanu și Costin D. Nenițescu.",
    "pagina": 5,
-   "pachet": 3
+   "pachet": 2
   },
   {
    "id": "chim00-005",
    "subtema": "Scurt istoric",
    "tip": "simplu",
    "dificultate": 1,
-   "format": "consultatie_rapida",
-   "pacient": "Doamna Elena, 68 de ani, ghid la muzeu",
-   "plangere": "„Turiștii mă întreabă ce e chimia organică. Ce le spun?”",
+   "format": "comanda",
+   "pacient": "Domnul Radu, 42 de ani, chimist la rafinărie",
+   "plangere": "„Laboratorul de chimie organică primește tot ce vine de la rafinărie. Am pe masă cinci probe și trebuie să le trimit doar pe cele potrivite.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Ea vrea o definiție scurtă, din manual."
+     "unealta": "caiet",
+     "text": "Probele: benzină (hidrocarburi), sare de bucătărie (NaCl), apă distilată, oxid de fier, acid sulfuric."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce le spune doamna Elena turiștilor că studiază chimia organică?",
+   "enunt": "Ce probă trebuie trimisă la laboratorul de chimie organică?",
    "variante": {
-    "A": "chimia hidrocarburilor (compuși doar din carbon și hidrogen) și a derivaților acestora",
-    "B": "chimia substanțelor care nu conțin carbon",
-    "C": "chimia metalelor",
-    "D": "chimia substanțelor care conțin doar oxigen",
-    "E": "chimia tuturor substanțelor din natură"
+    "A": "oxidul de fier",
+    "B": "apa distilată",
+    "C": "sarea de bucătărie",
+    "D": "benzina, pentru că chimia organică studiază hidrocarburile și derivații lor",
+    "E": "acidul sulfuric"
    },
    "corecte": [
-    "A"
+    "D"
    ],
-   "explicatie_muffy": "Chimia organică studiază hidrocarburile, care conțin doar C și H, și derivații lor. Primele substanțe organice cunoscute veneau din plante și animale, de aici numele.",
+   "explicatie_muffy": "Chimia organică studiază hidrocarburile, care conțin doar C și H, și derivații lor. Sarea, apa, oxidul de fier și acidul sulfuric nu conțin catene de carbon: sunt substanțe anorganice.",
    "pagina": 5,
    "pachet": 1
   },
@@ -175,21 +202,23 @@
    "subtema": "Elementele organogene",
    "tip": "grupat",
    "dificultate": 1,
-   "format": "dosarul_pacientului",
+   "format": "proba_necunoscuta",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Am eticheta unui medicament și vreau să știu care elemente sunt organogene.”",
-   "indicii": [],
+   "plangere": "„Am găsit în dulapul cu medicamente o pastilă fără cutie și am dus-o la laborator, să aflu dacă e un compus organic.”",
+   "indicii": [
+    {
+     "unealta": "reactiv",
+     "text": "Analiza elementală găsește: C, H, O, N și Cl."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "eticheta",
-    "text": "„Compoziție: carbon, hidrogen, oxigen, azot, clor. Excipient: sodiu.”"
-   },
-   "enunt": "Care dintre elementele de pe eticheta medicamentului lui Tudor sunt elementele organogene principale?",
+   "document": null,
+   "enunt": "Ce este adevărat despre pastila găsită de Tudor?",
    "afirmatii": {
-    "1": "doar sodiul",
-    "2": "heliul și neonul",
-    "3": "doar metalele",
-    "4": "carbonul și hidrogenul"
+    "1": "conține doar elemente anorganice",
+    "2": "carbonul nu apare niciodată în compușii organici",
+    "3": "clorul face ca substanța să nu mai fie organică",
+    "4": "carbonul și hidrogenul sunt elementele organogene principale din ea"
    },
    "afirmatii_corecte": [
     4
@@ -204,165 +233,63 @@
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "Carbonul și hidrogenul sunt elementele principale. Pe lângă ele, compușii organici pot conține O, N, halogeni, S, P și uneori ioni metalici, toate numite elemente organogene.",
+   "explicatie_muffy": "Carbonul și hidrogenul sunt elementele principale. Pe lângă ele, compușii organici pot conține O, N, halogeni, S, P și uneori ioni metalici, toate numite elemente organogene. Pastila e deci un compus organic.",
    "pagina": 6,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "chim00-007",
    "subtema": "Elementele organogene",
    "tip": "simplu",
-   "dificultate": 2,
-   "format": "intrebarea_pacientului",
+   "dificultate": 1,
+   "format": "proba_necunoscuta",
    "pacient": "Sofia, 8 ani",
-   "plangere": "„Toate lucrurile vii au carbon?”",
-   "indicii": [],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce element au toate substanțele organice din corpul Sofiei?",
-   "variante": {
-    "A": "clorul",
-    "B": "sulful",
-    "C": "carbonul",
-    "D": "oxigenul",
-    "E": "azotul"
-   },
-   "corecte": [
-    "C"
-   ],
-   "explicatie_muffy": "Orice compus organic conține cel puțin un atom de carbon. Oxigenul, azotul sau clorul apar doar în unii compuși organici.",
-   "pagina": 6,
-   "pachet": 2
-  },
-  {
-   "id": "chim00-008",
-   "subtema": "Legături chimice",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "consultatie_rapida",
-   "pacient": "Monica",
-   "plangere": "„De ce carbonul face mereu patru legături?”",
+   "plangere": "„Am adus trei lucruri de acasă: o bucată de zahăr, o pietricică de sare și o frunză și le-am pus pe masa laboratorului.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Îi amintești configurația electronică a carbonului: 1s2 2s2 2p2."
+     "unealta": "flacara",
+     "text": "Zahărul și frunza se înnegresc și lasă cărbune când sunt încălzite; sarea rămâne albă."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce îi explici Monicăi despre valența carbonului, după Kekulé?",
+   "enunt": "Ce element au zahărul și frunza Sofiei, care lipsește din sare?",
    "variante": {
-    "A": "carbonul formează doar legături ionice",
-    "B": "carbonul este divalent în toți compușii organici",
-    "C": "carbonul nu se poate lega de alți atomi de carbon",
-    "D": "carbonul este tetravalent în toți compușii săi (excepție CO) și formează legături covalente",
-    "E": "carbonul este monovalent"
-   },
-   "corecte": [
-    "D"
-   ],
-   "explicatie_muffy": "Carbonul are 4 electroni de valență și și-i pune în comun cu alți atomi ca să-și completeze octetul. De aceea este tetravalent, cu excepția monoxidului de carbon.",
-   "pagina": 6,
-   "pachet": 2
-  },
-  {
-   "id": "chim00-009",
-   "subtema": "Legături chimice",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "pune_in_ordine",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Le explic stagiarilor cum se formează metanul din atomi, pe pași.”",
-   "indicii": [],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Pași: 1 – se formează 4 perechi de electroni puse în comun, adică 4 legături covalente; 2 – carbonul are 4 electroni de valență, iar fiecare hidrogen câte unul; 3 – carbonul își completează octetul, iar fiecare hidrogen dubletul. În ce ordine le prezintă Ana stagiarilor?",
-   "variante": {
-    "A": "2 – 1 – 3",
-    "B": "3 – 2 – 1",
-    "C": "1 – 2 – 3",
-    "D": "1 – 3 – 2",
-    "E": "2 – 3 – 1"
-   },
-   "corecte": [
-    "A"
-   ],
-   "explicatie_muffy": "Pornim de la electronii de valență: 4 la carbon, câte unul la hidrogen. Ei se pun în comun în 4 perechi, adică 4 legături covalente C–H. Astfel carbonul are octet, iar hidrogenii au dublet.",
-   "pagina": 6,
-   "pachet": 1
-  },
-  {
-   "id": "chim00-010",
-   "subtema": "Legături chimice",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "dosarul_pacientului",
-   "pacient": "Sofia, 8 ani",
-   "plangere": "„Am construit o moleculă de metan din bile și bețișoare. Cum trebuie să pun bețișoarele?”",
-   "indicii": [],
-   "investigatii": null,
-   "document": {
-    "tip": "fișa modelului",
-    "text": "„Cele patru legături C–H sunt identice și orientate spre vârfurile unui tetraedru regulat.”"
-   },
-   "enunt": "Ce unghi trebuie să facă două bețișoare C–H în modelul Sofiei?",
-   "variante": {
-    "A": "60°",
-    "B": "90°",
-    "C": "180°",
-    "D": "120°",
-    "E": "109°28'"
+    "A": "azotul",
+    "B": "clorul",
+    "C": "sulful",
+    "D": "sodiul",
+    "E": "carbonul"
    },
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Legăturile C–H sunt orientate spre vârfurile unui tetraedru regulat, iar unghiul dintre ele este de 109°28', aproximativ 109°. Același unghi există între valențele a doi atomi de carbon legați prin legătură simplă.",
-   "pagina": 7,
-   "pachet": 3
+   "explicatie_muffy": "Orice compus organic conține cel puțin un atom de carbon. La încălzire puternică, compușii organici se carbonizează și lasă cărbune. Sarea de bucătărie, NaCl, nu are carbon.",
+   "pagina": 6,
+   "pachet": 1
   },
   {
-   "id": "chim00-011",
-   "subtema": "Legături chimice",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "intrebarea_pacientului",
-   "pacient": "Andrei, 24 de ani, vânzător de fructe",
-   "plangere": "„Gazul care coace bananele are o legătură dublă, CH2=CH2. Din ce e făcută legătura asta?”",
-   "indicii": [],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Din ce este alcătuită legătura dublă din gazul lui Andrei?",
-   "variante": {
-    "A": "o legătură σ și două legături π",
-    "B": "o legătură σ și o legătură π",
-    "C": "două legături σ",
-    "D": "două legături π",
-    "E": "trei legături σ"
-   },
-   "corecte": [
-    "B"
-   ],
-   "explicatie_muffy": "Legătura dublă are o legătură σ (orbitali coaxiali) și una π (orbitali p paraleli). Legătura triplă are o legătură σ și două π.",
-   "pagina": 8,
-   "pachet": 2
-  },
-  {
-   "id": "chim00-012",
-   "subtema": "Legături chimice",
+   "id": "chim00-008",
+   "subtema": "Elementele organogene",
    "tip": "grupat",
-   "dificultate": 3,
-   "format": "muffy_a_gresit",
-   "pacient": "Cristina, 45 de ani, profesoară de chimie",
-   "plangere": "„Le-am pregătit elevilor un rezumat despre legăturile σ și π. Muffy, verifici?”",
-   "indicii": [],
+   "dificultate": 2,
+   "format": "experiment_ratat",
+   "pacient": "Monica, 34 de ani, profesoară",
+   "plangere": "„Elevii mei au construit o moleculă de metan în care carbonul are trei bețișoare, iar modelul nu se închide.”",
+   "indicii": [
+    {
+     "unealta": "trusa",
+     "text": "Atomul de carbon din trusă are patru găuri; elevii au folosit doar trei."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy spune: „Legătura σ se formează prin întrepătrunderea totală a doi orbitali coaxiali. Legătura π se formează prin întrepătrunderea parțială a doi orbitali p paraleli. Legătura π poate exista singură, fără σ. Legătura triplă are două legături σ.” Ce poate păstra CORECT Cristina în rezumat?",
+   "enunt": "Ce este adevărat despre carbonul din modelul elevilor Monicăi?",
    "afirmatii": {
-    "1": "legătura π poate exista singură, fără σ",
-    "2": "legătura σ se formează prin întrepătrunderea totală a doi orbitali coaxiali",
-    "3": "legătura triplă are două legături σ",
-    "4": "legătura π se formează prin întrepătrunderea parțială a doi orbitali p paraleli"
+    "1": "carbonul formează doar legături ionice",
+    "2": "carbonul este tetravalent în compușii organici",
+    "3": "carbonul este divalent în metan",
+    "4": "formează legături covalente, punând în comun electroni"
    },
    "afirmatii_corecte": [
     2,
@@ -378,251 +305,414 @@
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Legătura π nu poate exista decât alături de o legătură σ, într-un plan perpendicular pe ea. Legătura triplă are o legătură σ și două π.",
+   "explicatie_muffy": "Carbonul are 4 electroni de valență și și-i pune în comun cu alți atomi ca să-și completeze octetul. De aceea este tetravalent în toți compușii săi, cu excepția CO, iar metanul are 4 legături C–H.",
+   "pagina": 6,
+   "pachet": 3
+  },
+  {
+   "id": "chim00-009",
+   "subtema": "Legături chimice",
+   "tip": "grupat",
+   "dificultate": 2,
+   "format": "experiment_ratat",
+   "pacient": "Ana, 27 de ani, laborantă",
+   "plangere": "„Am desenat formula Lewis a metanului pentru stagiari, dar unul zice că hidrogenii mei au opt electroni fiecare.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "În desenul Anei: carbonul are 4 electroni proprii, fiecare hidrogen unul; între C și fiecare H e câte o pereche de puncte."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce este adevărat despre metanul desenat de Ana?",
+   "afirmatii": {
+    "1": "se formează 4 perechi de electroni puse în comun, adică 4 legături covalente",
+    "2": "fiecare hidrogen își completează octetul",
+    "3": "carbonul își completează octetul",
+    "4": "carbonul are 6 electroni de valență"
+   },
+   "afirmatii_corecte": [
+    1,
+    3
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "B"
+   ],
+   "explicatie_muffy": "Carbonul are 4 electroni de valență, iar fiecare hidrogen câte unul. Ei se pun în comun în 4 perechi, adică 4 legături covalente C–H. Carbonul ajunge la octet, iar hidrogenii la dublet, nu la octet: stagiarul a greșit.",
+   "pagina": 6,
+   "pachet": 4
+  },
+  {
+   "id": "chim00-010",
+   "subtema": "Legături chimice",
+   "tip": "simplu",
+   "dificultate": 1,
+   "format": "experiment_ratat",
+   "pacient": "Sofia, 8 ani",
+   "plangere": "„Am construit o moleculă de metan din bile și bețișoare, dar arată turtită, ca o cruce.”",
+   "indicii": [
+    {
+     "unealta": "trusa",
+     "text": "În modelul Sofiei, bețișoarele C–H stau toate în același plan, la 90° unul de altul."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce unghi trebuie să facă două bețișoare C–H, ca modelul Sofiei să fie corect?",
+   "variante": {
+    "A": "109°28'",
+    "B": "60°",
+    "C": "120°",
+    "D": "90°",
+    "E": "180°"
+   },
+   "corecte": [
+    "A"
+   ],
+   "explicatie_muffy": "Legăturile C–H sunt orientate spre vârfurile unui tetraedru regulat, iar unghiul dintre ele este de 109°28', aproximativ 109°. Crucea plană, cu 90°, nu e forma reală a metanului.",
+   "pagina": 7,
+   "pachet": 2
+  },
+  {
+   "id": "chim00-011",
+   "subtema": "Legături chimice",
+   "tip": "simplu",
+   "dificultate": 1,
+   "format": "proba_necunoscuta",
+   "pacient": "Andrei, 24 de ani, vânzător de fructe",
+   "plangere": "„Bananele din depozit se coc cu un gaz din butelie, dar pe butelie nu mai scrie nimic.”",
+   "indicii": [
+    {
+     "unealta": "trusa",
+     "text": "Muffy construiește modelul gazului după furnizor: CH2=CH2, cu două bețișoare între atomii de carbon."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Din ce e făcută legătura dintre cei doi atomi de carbon din gazul lui Andrei?",
+   "variante": {
+    "A": "trei legături σ",
+    "B": "două legături π",
+    "C": "o legătură σ și o legătură π",
+    "D": "două legături σ",
+    "E": "o legătură σ și două legături π"
+   },
+   "corecte": [
+    "C"
+   ],
+   "explicatie_muffy": "Legătura dublă are o legătură σ (orbitali coaxiali) și una π (orbitali p paraleli). Gazul e etena, care grăbește coacerea fructelor.",
    "pagina": 8,
-   "pachet": 5
+   "pachet": 2
+  },
+  {
+   "id": "chim00-012",
+   "subtema": "Legături chimice",
+   "tip": "grupat",
+   "dificultate": 2,
+   "format": "experiment_ratat",
+   "pacient": "Cristina, 45 de ani, profesoară de chimie",
+   "plangere": "„Modelul meu cu legătura π «plutind» singură între doi atomi s-a desfăcut în fața elevilor.”",
+   "indicii": [
+    {
+     "unealta": "trusa",
+     "text": "În trusă, legătura π se poate pune doar pe doi orbitali p paraleli, deasupra unei legături σ deja făcute."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce este adevărat despre legăturile din modelul Cristinei?",
+   "afirmatii": {
+    "1": "legătura σ se formează prin întrepătrunderea totală a doi orbitali coaxiali",
+    "2": "legătura π poate exista singură, fără σ",
+    "3": "legătura π se formează prin întrepătrunderea parțială a doi orbitali p paraleli",
+    "4": "legătura triplă are două legături σ"
+   },
+   "afirmatii_corecte": [
+    1,
+    3
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "B"
+   ],
+   "explicatie_muffy": "Legătura π nu poate exista decât alături de o legătură σ, într-un plan perpendicular pe ea. De aceea modelul s-a desfăcut. Legătura triplă are o legătură σ și două π.",
+   "pagina": 8,
+   "pachet": 3
   },
   {
    "id": "chim00-013",
    "subtema": "Legături chimice",
    "tip": "calcul",
    "dificultate": 2,
-   "format": "laboratorul",
-   "pacient": "Radu, 42 de ani, sudor",
-   "plangere": "„Lucrez cu un gaz care are o legătură triplă. Pe fișa de siguranță e un desen: HC≡C–CH=CH2. Câte legături are molecula?”",
+   "format": "eticheta_gresita",
+   "pacient": "Domnul Radu, 42 de ani, sudor",
+   "plangere": "„Pe fișa de siguranță a unui gaz de la atelier scrie «10 legături σ». Mi se pare prea mult.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Formula de structură: HC≡C–CH=CH2."
+     "unealta": "lupa",
+     "text": "Pe fișă e desenată formula: HC≡C–CH=CH2."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Câte legături σ și câte legături π are molecula din gazul lui Radu?",
+   "enunt": "Câte legături σ și π are, de fapt, molecula de pe fișa domnului Radu?",
    "variante": {
-    "A": "10 legături σ și 0 legături π",
-    "B": "4 legături σ și 3 legături π",
-    "C": "6 legături σ și 4 legături π",
-    "D": "7 legături σ și 3 legături π",
-    "E": "7 legături σ și 2 legături π"
+    "A": "7 legături σ și 3 legături π",
+    "B": "6 legături σ și 4 legături π",
+    "C": "7 legături σ și 2 legături π",
+    "D": "4 legături σ și 3 legături π",
+    "E": "10 legături σ și 0 legături π"
    },
    "corecte": [
-    "D"
+    "A"
    ],
-   "explicatie_muffy": "Numărăm: C≡C are 1σ și 2π, C–C are 1σ, C=C are 1σ și 1π, iar cele 4 legături C–H sunt σ. Total: 1 + 1 + 1 + 4 = 7σ și 2 + 1 = 3π.",
+   "explicatie_muffy": "C≡C are 1σ și 2π, C–C are 1σ, C=C are 1σ și 1π, iar cele 4 legături C–H sunt σ. Total: 7σ și 3π. Fișa a numărat greșit fiecare liniuță ca σ.",
    "pagina": 8,
-   "pachet": 3
+   "pachet": 5
   },
   {
    "id": "chim00-014",
    "subtema": "Legături chimice",
    "tip": "calcul",
    "dificultate": 2,
-   "format": "consultatie_rapida",
+   "format": "cantarul",
    "pacient": "Elisa, 31 de ani, farmacistă",
-   "plangere": "„Fac o fișă pentru propenă, CH2=CH–CH3. Câte legături σ și π are?”",
+   "plangere": "„Fac o fișă pentru gazul propenă și am nevoie de numărul de legături, pentru un model din trusă.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Formula restrânsă: CH2=CH–CH3; are 6 atomi de hidrogen."
+     "unealta": "trusa",
+     "text": "Modelul are 3 atomi de C și 6 de H: CH2=CH–CH3."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Câte legături σ și câte π are propena?",
+   "enunt": "Câte bețișoare σ și câte π folosește Elisa?",
    "variante": {
-    "A": "8 legături σ și 1 legătură π",
-    "B": "9 legături σ și 0 legături π",
-    "C": "6 legături σ și 1 legătură π",
-    "D": "8 legături σ și 2 legături π",
-    "E": "7 legături σ și 1 legătură π"
+    "A": "9 legături σ și 0 legături π",
+    "B": "7 legături σ și 1 legătură π",
+    "C": "8 legături σ și 2 legături π",
+    "D": "8 legături σ și 1 legătură π",
+    "E": "6 legături σ și 1 legătură π"
    },
    "corecte": [
-    "A"
+    "D"
    ],
    "explicatie_muffy": "Legătura C=C are 1σ și 1π, legătura C–C are 1σ, iar cele 6 legături C–H sunt σ. Total 8σ și 1π.",
    "pagina": 8,
-   "pachet": 4
+   "pachet": 5
   },
   {
    "id": "chim00-015",
    "subtema": "Legături chimice",
    "tip": "calcul",
    "dificultate": 3,
-   "format": "laboratorul",
+   "format": "proba_necunoscuta",
    "pacient": "Ioana, 35 de ani, profesoară de sport",
-   "plangere": "„Pe o sticlă găsită în magazia școlii scrie CH2=CH–C≡N. Câte legături are molecula asta?”",
+   "plangere": "„În magazia școlii am găsit o sticlă veche, cu o etichetă pe jumătate ștearsă.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Molecula conține o legătură dublă C=C și o legătură triplă C≡N."
+     "unealta": "lupa",
+     "text": "Pe etichetă se mai citește formula: CH2=CH–C≡N."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Câte legături σ și câte legături π are molecula de pe eticheta Ioanei?",
+   "enunt": "Câte legături σ și π are molecula din sticla găsită de Ioana?",
    "variante": {
-    "A": "5 legături σ și 3 legături π",
-    "B": "7 legături σ și 3 legături π",
-    "C": "4 legături σ și 4 legături π",
-    "D": "6 legături σ și 2 legături π",
+    "A": "7 legături σ și 3 legături π",
+    "B": "6 legături σ și 2 legături π",
+    "C": "5 legături σ și 3 legături π",
+    "D": "4 legături σ și 4 legături π",
     "E": "6 legături σ și 3 legături π"
    },
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "C=C dă 1σ și 1π, C–C dă 1σ, C≡N dă 1σ și 2π, iar cele 3 legături C–H sunt σ. Total: 1 + 1 + 1 + 3 = 6σ și 1 + 2 = 3π.",
+   "explicatie_muffy": "C=C dă 1σ și 1π, C–C dă 1σ, C≡N dă 1σ și 2π, iar cele 3 legături C–H sunt σ. Total: 6σ și 3π. Este acrilonitrilul, din care se fac fibre sintetice.",
    "pagina": 8,
-   "pachet": 3
+   "pachet": 5
   },
   {
    "id": "chim00-016",
    "subtema": "Legături chimice",
    "tip": "simplu",
-   "dificultate": 2,
-   "format": "intrebarea_pacientului",
+   "dificultate": 1,
+   "format": "eticheta_gresita",
    "pacient": "Doamna Rodica, 50 de ani, cofetăreasă",
-   "plangere": "„Pe un flacon de la atelier scrie CH3–Cl. Clorul de acolo e legat de carbon cu o legătură dublă?”",
-   "indicii": [],
+   "plangere": "„Pe un flacon vechi din atelier scrie «CH2=Cl». Fiul unei vecine zice că e o greșeală.”",
+   "indicii": [
+    {
+     "unealta": "trusa",
+     "text": "Atomul de clor din trusă are o singură gaură pentru bețișoare."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Cum e legat clorul de carbon în flaconul doamnei Rodica?",
+   "enunt": "Ce e greșit pe flaconul doamnei Rodica?",
    "variante": {
-    "A": "clorul formează mereu legături triple cu carbonul",
-    "B": "clorul formează legături duble C=Cl",
-    "C": "clorul este tetravalent, ca și carbonul",
+    "A": "clorul formează cu carbonul doar o legătură simplă σ, deci nu poate exista C=Cl",
+    "B": "clorul formează mereu legături triple cu carbonul",
+    "C": "clorul e tetravalent, deci formula e corectă",
     "D": "clorul nu se poate lega de carbon",
-    "E": "clorul nu poate participa la o legătură π; formează cu carbonul doar legături simple σ"
+    "E": "flaconul e corect: clorul formează legături duble ca oxigenul"
    },
    "corecte": [
-    "E"
+    "A"
    ],
    "explicatie_muffy": "Clorul are un singur electron neîmperecheat, deci formează o singură legătură covalentă σ, ca în CH3–Cl. Oxigenul poate forma C=O, iar azotul chiar C≡N.",
    "pagina": 16,
-   "pachet": 4
+   "pachet": 1
   },
   {
    "id": "chim00-017",
    "subtema": "Legături chimice",
    "tip": "simplu",
-   "dificultate": 3,
-   "format": "dosarul_pacientului",
+   "dificultate": 1,
+   "format": "experiment_ratat",
    "pacient": "Cristina, 45 de ani, profesoară de chimie",
-   "plangere": "„Am un desen cu distanțele dintre atomii de carbon. Care legătură e cea mai scurtă?”",
-   "indicii": [],
+   "plangere": "„Am făcut modele cu bețișoare de aceeași lungime pentru legăturile simple, duble și triple, iar elevii zic că nu e corect.”",
+   "indicii": [
+    {
+     "unealta": "trusa",
+     "text": "În trusa adevărată, legăturile au lungimi diferite; Muffy le așază una lângă alta."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "desenul Cristinei",
-    "text": "Trei perechi de atomi de carbon: –C–C–, >C=C<, –C≡C–, cu săgeata „crește distanța”."
-   },
-   "enunt": "Cum trebuie să arate Cristina, pe desen, lungimile legăturilor?",
+   "document": null,
+   "enunt": "Cum trebuie să fie lungimile legăturilor carbon–carbon în modelele Cristinei?",
    "variante": {
-    "A": "legătură dublă < legătură triplă < legătură simplă",
-    "B": "legătură triplă < legătură dublă < legătură simplă",
+    "A": "legătură simplă < legătură dublă < legătură triplă",
+    "B": "toate au aceeași lungime",
     "C": "legătură simplă < legătură triplă < legătură dublă",
-    "D": "legătură simplă < legătură dublă < legătură triplă",
-    "E": "toate legăturile au aceeași lungime"
+    "D": "legătură dublă < legătură triplă < legătură simplă",
+    "E": "legătură triplă < legătură dublă < legătură simplă"
    },
    "corecte": [
-    "B"
+    "E"
    ],
    "explicatie_muffy": "Cu cât atomii sunt legați prin mai multe perechi de electroni, cu atât forța de atracție e mai mare și distanța mai mică. Legătura triplă e cea mai scurtă, cea simplă cea mai lungă.",
    "pagina": 14,
-   "pachet": 5
+   "pachet": 2
   },
   {
    "id": "chim00-018",
    "subtema": "Legături chimice",
-   "tip": "simplu",
-   "dificultate": 3,
-   "format": "consultatie_rapida",
-   "pacient": "Mihai, 30 de ani, inginer",
-   "plangere": "„Știu de la fizică că legătura chimică e o forță. Când e polară și când nepolară?”",
-   "indicii": [
-    {
-     "unealta": "intrebare",
-     "text": "Îi amintești că legătura covalentă se formează când atomii atrag electronii cu forțe comparabile."
-    }
-   ],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Când e nepolară o legătură covalentă, ca să-i răspunzi lui Mihai?",
-   "variante": {
-    "A": "când cei doi atomi atrag electronii comuni cu forțe egale, de obicei în legăturile omogene",
-    "B": "doar în legăturile C–Cl",
-    "C": "când un atom cedează complet un electron celuilalt",
-    "D": "doar în legăturile ionice",
-    "E": "când atomii sunt diferiți și atrag diferit electronii"
-   },
-   "corecte": [
-    "A"
-   ],
-   "explicatie_muffy": "Dacă cele două forțe de atracție sunt egale, legătura covalentă e nepolară, ca între doi atomi identici. Dacă sunt diferite, legătura e polară și molecula se poate comporta ca un dipol. Când un atom ia complet electronul, legătura e electrovalentă (ionică).",
-   "pagina": 14,
-   "pachet": 5
-  },
-  {
-   "id": "chim00-019",
-   "subtema": "Tipuri de catene",
-   "tip": "simplu",
+   "tip": "grupat",
    "dificultate": 2,
    "format": "alege_investigatia",
-   "pacient": "Domnul Vasile, 58 de ani, șofer",
-   "plangere": "„Pe o canistră de combustibil scrie «hidrocarburi saturate». Ce înseamnă?”",
+   "pacient": "Mihai, 30 de ani, inginer",
+   "plangere": "„Am două gaze în baloane, clor (Cl2) și acid clorhidric (HCl), și trebuie să trec pe fișa lor dacă legătura e polară.”",
    "indicii": [],
    "investigatii": [
     {
-     "unealta": "lupa",
-     "text": "Combustibilul e un lichid incolor, cu miros de benzină.",
+     "unealta": "flacara",
+     "text": "Niciunul dintre gaze nu arde în aer.",
      "util": false
     },
     {
-     "unealta": "laborator",
-     "text": "Formula unui component: CH3–CH2–CH2–CH3, doar cu legături simple.",
+     "unealta": "caiet",
+     "text": "În Cl2 cei doi atomi sunt identici; în HCl clorul atrage electronii mai tare decât hidrogenul.",
      "util": true
     },
     {
-     "unealta": "intrebare",
-     "text": "Domnul Vasile spune că a cumpărat canistra de la benzinărie.",
+     "unealta": "cantar",
+     "text": "Balonul cu Cl2 e mai greu decât cel cu HCl.",
      "util": false
     }
    ],
    "document": null,
-   "enunt": "Ce înseamnă „saturat” pentru combustibilul domnului Vasile?",
+   "enunt": "Ce este adevărat despre legăturile din baloanele lui Mihai?",
+   "afirmatii": {
+    "1": "în HCl legătura e nepolară",
+    "2": "în Cl2 legătura covalentă e nepolară, pentru că atomii atrag electronii cu forțe egale",
+    "3": "în Cl2 un atom cedează complet un electron celuilalt",
+    "4": "în HCl legătura covalentă e polară, iar molecula se poate comporta ca un dipol"
+   },
+   "afirmatii_corecte": [
+    2,
+    4
+   ],
    "variante": {
-    "A": "nu conține hidrogen",
-    "B": "conține obligatoriu un ciclu de 6 atomi",
-    "C": "între atomii de carbon există numai legături covalente simple σ",
-    "D": "conține doar legături triple",
-    "E": "există cel puțin o legătură π între doi atomi de carbon"
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
     "C"
    ],
+   "explicatie_muffy": "Dacă cele două forțe de atracție sunt egale, legătura covalentă e nepolară, ca între doi atomi identici. Dacă sunt diferite, legătura e polară. Când un atom ia complet electronul, legătura e ionică.",
+   "pagina": 14,
+   "pachet": 4
+  },
+  {
+   "id": "chim00-019",
+   "subtema": "Legături chimice",
+   "tip": "simplu",
+   "dificultate": 1,
+   "format": "eticheta_gresita",
+   "pacient": "Domnul Vasile, 58 de ani, șofer",
+   "plangere": "„Pe o canistră de la service scrie «hidrocarburi saturate», dar colegul zice că e plină de legături duble.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "Formula unui component, din fișa canistrei: CH3–CH2–CH2–CH3."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Are dreptate colegul domnului Vasile?",
+   "variante": {
+    "A": "da: hidrocarburile saturate au doar legături triple",
+    "B": "nu: „saturat” înseamnă că între atomii de C sunt numai legături simple σ, ca în formula din fișă",
+    "C": "da: hidrocarburile saturate au cel puțin o legătură π",
+    "D": "nu, pentru că hidrocarburile saturate nu conțin hidrogen",
+    "E": "da: „saturat” înseamnă că există un ciclu de 6 atomi"
+   },
+   "corecte": [
+    "B"
+   ],
    "explicatie_muffy": "În catenele saturate atomii de C sunt legați doar prin legături simple σ. Catenele nesaturate au cel puțin o legătură π, iar cele aromatice au cicluri, de obicei de 6 atomi, cu electroni π.",
    "pagina": 8,
-   "pachet": 1
+   "pachet": 3
   },
   {
    "id": "chim00-020",
    "subtema": "Tipuri de catene",
    "tip": "grupat",
-   "dificultate": 2,
-   "format": "dosarul_pacientului",
+   "dificultate": 1,
+   "format": "comanda",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Am o fișă cu trei catene desenate. Le clasific?”",
-   "indicii": [],
+   "plangere": "„Profesorul de chimie mi-a cerut din magazie trei modele: unul cu catenă liniară, unul ramificat și unul ciclic.”",
+   "indicii": [
+    {
+     "unealta": "trusa",
+     "text": "Pe raft sunt: I – CH3–CH2–CH3; II – CH3–CH(CH3)–CH3; III – un pentagon din grupe CH2."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "fișa lui Tudor",
-    "text": "Catena I: CH3–CH2–CH3. Catena II: CH3–CH(CH3)–CH3. Catena III: un pentagon din grupe CH2."
-   },
-   "enunt": "Cum clasifică Tudor corect catenele de pe fișă?",
+   "document": null,
+   "enunt": "Ce este adevărat despre modelele pe care i le duce Tudor profesorului?",
    "afirmatii": {
-    "1": "catena I este liniară",
-    "2": "catena II este ramificată",
-    "3": "catena III este ciclică",
-    "4": "catena III este aromatică"
+    "1": "modelul I are catenă liniară",
+    "2": "modelul II are catenă ramificată",
+    "3": "modelul III are catenă ciclică",
+    "4": "modelul III are catenă aromatică"
    },
    "afirmatii_corecte": [
     1,
@@ -639,26 +729,31 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Catena I e un lanț simplu (liniară, în realitate zig-zag), catena II are o ramificație, iar catena III e închisă, ciclică. Un ciclu din grupe CH2, doar cu legături simple, nu este aromatic.",
+   "explicatie_muffy": "Modelul I e un lanț simplu (liniar, în realitate zig-zag), modelul II are o ramificație, iar modelul III e închis, ciclic. Un ciclu din grupe CH2, doar cu legături simple, nu este aromatic.",
    "pagina": 9,
-   "pachet": 5
+   "pachet": 1
   },
   {
    "id": "chim00-021",
    "subtema": "Tipuri de catene",
    "tip": "simplu",
-   "dificultate": 2,
-   "format": "intrebarea_pacientului",
+   "dificultate": 1,
+   "format": "experiment_ratat",
    "pacient": "Fratele",
-   "plangere": "„Dacă desenez catena în linie dreaptă, așa arată și în realitate?”",
-   "indicii": [],
+   "plangere": "„Am făcut o catenă lungă din trusă, dreaptă ca o riglă, dar bețișoarele nu intră drept în bile.”",
+   "indicii": [
+    {
+     "unealta": "trusa",
+     "text": "Găurile din bilele de carbon sunt la circa 109° una de alta."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Cum arată, de fapt, catena desenată de Fratele?",
+   "enunt": "Ce formă are, de fapt, catena Fratelui?",
    "variante": {
-    "A": "întotdeauna închisă într-un ciclu",
-    "B": "plană, cu unghiuri de 90°",
-    "C": "perfect dreaptă, cu unghiuri de 180°",
+    "A": "plană, cu unghiuri de 90°",
+    "B": "perfect dreaptă, cu unghiuri de 180°",
+    "C": "întotdeauna închisă într-un ciclu",
     "D": "o linie în zig-zag; e dreaptă doar pe hârtie, pentru simplitate",
     "E": "întotdeauna ramificată"
    },
@@ -667,91 +762,66 @@
    ],
    "explicatie_muffy": "Unghiul dintre valențele carbonului este de circa 109°, deci catena liniară are în realitate forma unui zig-zag. Pe hârtie o desenăm dreaptă doar ca să fie mai simplu.",
    "pagina": 9,
-   "pachet": 4
+   "pachet": 2
   },
   {
    "id": "chim00-022",
    "subtema": "Tipuri de atomi de carbon",
    "tip": "calcul",
    "dificultate": 2,
-   "format": "laboratorul",
+   "format": "proba_necunoscuta",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am un compus din benzină: CH3–CH(CH3)–C(CH3)2–CH2–CH3. Câți atomi de carbon primari are?”",
+   "plangere": "„Am separat din benzină un compus și trebuie să trec pe fișă câți atomi de carbon primari are.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Catena principală are 5 atomi de C; pe al doilea atom e o grupă CH3, iar pe al treilea două grupe CH3."
+     "unealta": "caiet",
+     "text": "Formula găsită: CH3–CH(CH3)–C(CH3)2–CH2–CH3."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Câți atomi de carbon primari are compusul din benzina Anei?",
+   "enunt": "Câți atomi de carbon primari are compusul Anei?",
    "variante": {
-    "A": "6",
-    "B": "5",
-    "C": "4",
+    "A": "4",
+    "B": "6",
+    "C": "5",
     "D": "8",
     "E": "3"
    },
    "corecte": [
-    "B"
+    "C"
    ],
    "explicatie_muffy": "Atomii primari sunt legați de un singur atom de C: cele două capete ale catenei și cele trei grupe CH3 laterale, deci 5. Molecula mai are un C secundar, unul terțiar și unul cuaternar.",
    "pagina": 9,
-   "pachet": 1
+   "pachet": 3
   },
   {
    "id": "chim00-023",
    "subtema": "Tipuri de atomi de carbon",
-   "tip": "simplu",
+   "tip": "grupat",
    "dificultate": 2,
-   "format": "laboratorul",
+   "format": "eticheta_gresita",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„În același compus, CH3–CH(CH3)–C(CH3)2–CH2–CH3, care atom e cuaternar?”",
+   "plangere": "„Colegul a completat fișa aceluiași compus, CH3–CH(CH3)–C(CH3)2–CH2–CH3, și nu sunt sigură de ea.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Numerotăm catena principală de la stânga: C1 până la C5."
+     "unealta": "caiet",
+     "text": "Pe fișă scrie: „C1 – primar; C2 – terțiar; C3 – cuaternar; C4 – terțiar.” (catena numerotată de la stânga)"
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce atom de carbon din compusul Anei este cuaternar?",
-   "variante": {
-    "A": "C1, de la capătul catenei",
-    "B": "C2, legat de trei atomi de carbon",
-    "C": "C3, legat de patru atomi de carbon",
-    "D": "C4, din grupa CH2",
-    "E": "molecula nu are atom de carbon cuaternar"
-   },
-   "corecte": [
-    "C"
-   ],
-   "explicatie_muffy": "C3 este legat de C2, de C4 și de două grupe CH3, deci de patru atomi de carbon: este cuaternar. C2 e terțiar, C4 secundar, iar capetele și grupele CH3 sunt primare.",
-   "pagina": 9,
-   "pachet": 4
-  },
-  {
-   "id": "chim00-024",
-   "subtema": "Tipuri de atomi de carbon",
-   "tip": "grupat",
-   "dificultate": 3,
-   "format": "muffy_a_gresit",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am o butelie de propenă, CH2=CH–CH3, și trebuie să scriu pe fișă ce tip are fiecare atom de C.”",
-   "indicii": [],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Muffy o ajută: „Tipul atomului de C depinde de numărul de covalențe cu alți atomi de C. Grupa CH2= este primară, pentru că are un singur vecin. Grupa =CH– este terțiară. Grupa –CH3 este primară.” Ce poate scrie Ana CORECT pe fișă?",
+   "enunt": "Ce este adevărat despre fișa colegului Anei?",
    "afirmatii": {
-    "1": "grupa CH2= este primară",
-    "2": "grupa =CH– este terțiară (o legătură dublă și una simplă cu atomi de C)",
-    "3": "legătura dublă contează ca o singură covalență",
-    "4": "grupa –CH3 este primară"
+    "1": "C1 este primar",
+    "2": "C2 este terțiar",
+    "3": "C3 este cuaternar",
+    "4": "C4 este terțiar"
    },
    "afirmatii_corecte": [
+    1,
     2,
-    4
+    3
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -761,107 +831,34 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "C"
+    "A"
    ],
-   "explicatie_muffy": "În manual, legătura dublă contează două covalențe. Grupa CH2= are două covalențe cu un atom de C, deci este secundară, nu primară.",
+   "explicatie_muffy": "C3 este legat de patru atomi de carbon, deci e cuaternar; C2 e legat de trei, deci terțiar. C4 e grupa CH2, legată de doi atomi de C: e secundar, nu terțiar.",
    "pagina": 9,
    "pachet": 5
   },
   {
-   "id": "chim00-025",
+   "id": "chim00-024",
    "subtema": "Tipuri de atomi de carbon",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "pune_in_ordine",
-   "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Am patru atomi de C și vreau să-i ordonez după câți atomi de C vecini au, de la cei mai puțini.”",
-   "indicii": [],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Atomi: 1 – cuaternar; 2 – primar; 3 – terțiar; 4 – secundar. În ce ordine îi aranjează Tudor, crescător după numărul de covalențe cu alți atomi de C?",
-   "variante": {
-    "A": "2 – 3 – 4 – 1",
-    "B": "2 – 4 – 1 – 3",
-    "C": "1 – 3 – 4 – 2",
-    "D": "4 – 2 – 3 – 1",
-    "E": "2 – 4 – 3 – 1"
-   },
-   "corecte": [
-    "E"
-   ],
-   "explicatie_muffy": "Primarul are o covalență cu alți atomi de C, secundarul două, terțiarul trei, iar cuaternarul patru.",
-   "pagina": 9,
-   "pachet": 3
-  },
-  {
-   "id": "chim00-026",
-   "subtema": "Structura compușilor organici",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "intrebarea_pacientului",
-   "pacient": "Monica",
-   "plangere": "„Ce înseamnă «structura» unei molecule?”",
-   "indicii": [],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Ce îi explici Monicăi că înseamnă structura chimică (după Butlerov)?",
-   "variante": {
-    "A": "doar culoarea substanței",
-    "B": "doar starea de agregare",
-    "C": "doar numărul de atomi din moleculă",
-    "D": "natura, numărul și felul în care sunt legați atomii dintr-o moleculă",
-    "E": "doar masa molară"
-   },
-   "corecte": [
-    "D"
-   ],
-   "explicatie_muffy": "Structura chimică înseamnă ce atomi sunt, câți sunt și cum sunt legați. Proprietățile fizice și chimice ale unui compus depind de structura lui.",
-   "pagina": 9,
-   "pachet": 1
-  },
-  {
-   "id": "chim00-027",
-   "subtema": "Structura compușilor organici",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "pune_in_ordine",
-   "pacient": "Corina, 38 de ani, inginer chimist",
-   "plangere": "„Am primit o substanță necunoscută. În ce ordine aflu ce este?”",
-   "indicii": [],
-   "investigatii": null,
-   "document": null,
-   "enunt": "Etape: 1 – se stabilește formula moleculară; 2 – analiza elementală calitativă și cantitativă; 3 – se stabilesc formulele de structură; 4 – se calculează compoziția procentuală și formula brută. În ce ordine lucrează Corina cu substanța necunoscută?",
-   "variante": {
-    "A": "4 – 2 – 1 – 3",
-    "B": "2 – 1 – 4 – 3",
-    "C": "1 – 2 – 4 – 3",
-    "D": "2 – 4 – 3 – 1",
-    "E": "2 – 4 – 1 – 3"
-   },
-   "corecte": [
-    "E"
-   ],
-   "explicatie_muffy": "Întâi aflăm ce atomi sunt și în ce cantitate (analiza elementală), apoi compoziția și formula brută, apoi formula moleculară și, la final, modul de legare a atomilor (formula de structură).",
-   "pagina": 9,
-   "pachet": 4
-  },
-  {
-   "id": "chim00-028",
-   "subtema": "Analiza elementală",
    "tip": "grupat",
-   "dificultate": 2,
-   "format": "muffy_a_gresit",
-   "pacient": "Cristina, 45 de ani, profesoară de chimie",
-   "plangere": "„Elevii mă întreabă cine a inventat analiza elementală.”",
-   "indicii": [],
+   "dificultate": 3,
+   "format": "eticheta_gresita",
+   "pacient": "Bianca, 34 de ani, tehnician de laborator",
+   "plangere": "„Pe butelia de propenă, CH2=CH–CH3, colegul a scris că toți atomii de carbon sunt primari sau secundari.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "Regula din caietul laboratorului: tipul atomului de C depinde de numărul de covalențe cu alți atomi de C; legătura dublă contează ca două covalențe."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy spune: „Lavoisier a descoperit în 1784 metoda arderii, prin care se face analiza calitativă. Liebig a pus la punct în 1830 analiza elementală cantitativă. Oxigenul se determină direct, prin ardere.” Ce le poate spune Cristina CORECT elevilor?",
+   "enunt": "Ce este adevărat despre atomii de carbon din propena Biancăi?",
    "afirmatii": {
-    "1": "Liebig a pus la punct în 1830 metoda analizei elementale cantitative",
-    "2": "oxigenul se determină direct, prin ardere",
-    "3": "prin analiza calitativă se stabilește natura atomilor din moleculă",
-    "4": "Liebig a sintetizat ureea"
+    "1": "grupa =CH– este terțiară",
+    "2": "grupa CH2= este primară",
+    "3": "grupa –CH3 este primară",
+    "4": "legătura dublă contează ca o singură covalență"
    },
    "afirmatii_corecte": [
     1,
@@ -877,7 +874,162 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Oxigenul nu se determină direct: procentul lui se calculează ca diferență până la 100. Ureea a fost sintetizată de Wöhler.",
+   "explicatie_muffy": "Grupa CH2= are două covalențe cu un atom de C, deci e secundară. Grupa =CH– are trei covalențe (două spre CH2 și una spre CH3), deci e terțiară. Grupa –CH3 are una: e primară.",
+   "pagina": 9,
+   "pachet": 5
+  },
+  {
+   "id": "chim00-025",
+   "subtema": "Tipuri de atomi de carbon",
+   "tip": "grupat",
+   "dificultate": 2,
+   "format": "experiment_ratat",
+   "pacient": "Tudor, 16 ani, elev",
+   "plangere": "„Am pus etichete pe patru atomi de carbon din modelul meu, dar profesorul zice că am inversat două.”",
+   "indicii": [
+    {
+     "unealta": "trusa",
+     "text": "Atomul etichetat „terțiar” are două bețișoare spre alți atomi de C; cel etichetat „secundar” are trei."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce este adevărat despre tipurile de atomi de carbon din modelul lui Tudor?",
+   "afirmatii": {
+    "1": "un atom de C primar are o covalență cu alți atomi de C",
+    "2": "atomul cu trei bețișoare spre alți atomi de C este secundar",
+    "3": "atomul cu două bețișoare spre alți atomi de C este secundar",
+    "4": "un atom cuaternar are două covalențe cu alți atomi de C"
+   },
+   "afirmatii_corecte": [
+    1,
+    3
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "B"
+   ],
+   "explicatie_muffy": "Primarul are o covalență cu alți atomi de C, secundarul două, terțiarul trei, iar cuaternarul patru. Tudor a inversat etichetele „secundar” și „terțiar”.",
+   "pagina": 9,
+   "pachet": 4
+  },
+  {
+   "id": "chim00-026",
+   "subtema": "Structura compușilor organici",
+   "tip": "simplu",
+   "dificultate": 1,
+   "format": "proba_necunoscuta",
+   "pacient": "Monica, 34 de ani, profesoară",
+   "plangere": "„Am două sticle cu C2H6O, una miroase a alcool, alta a eter. Cum pot fi diferite, dacă au aceeași formulă?”",
+   "indicii": [
+    {
+     "unealta": "trusa",
+     "text": "Muffy construiește ambele molecule: în una oxigenul e la capăt (C–C–O–H), în cealaltă e la mijloc (C–O–C)."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce face ca cele două substanțe ale Monicăi să fie diferite?",
+   "variante": {
+    "A": "masa molară",
+    "B": "starea de agregare",
+    "C": "numărul de atomi din moleculă",
+    "D": "structura chimică: felul în care sunt legați atomii, nu doar natura și numărul lor",
+    "E": "culoarea substanței"
+   },
+   "corecte": [
+    "D"
+   ],
+   "explicatie_muffy": "Structura chimică înseamnă ce atomi sunt, câți sunt și cum sunt legați (Butlerov). Proprietățile fizice și chimice depind de structură, deci două substanțe cu aceeași formulă pot fi diferite.",
+   "pagina": 9,
+   "pachet": 1
+  },
+  {
+   "id": "chim00-027",
+   "subtema": "Structura compușilor organici",
+   "tip": "grupat",
+   "dificultate": 2,
+   "format": "experiment_ratat",
+   "pacient": "Doamna Corina, 38 de ani, inginer chimist",
+   "plangere": "„Stagiarul a încercat să scrie direct formula de structură a unei substanțe necunoscute și a greșit de trei ori.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "Notițele stagiarului încep cu „formula de structură”, fără nicio analiză înainte."
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce este adevărat despre ordinea în care trebuia să lucreze stagiarul doamnei Corina?",
+   "afirmatii": {
+    "1": "întâi se face analiza elementală calitativă și cantitativă",
+    "2": "din rezultate se calculează compoziția procentuală și formula brută",
+    "3": "formula moleculară se stabilește înaintea formulei de structură",
+    "4": "formula de structură se scrie înainte de formula moleculară"
+   },
+   "afirmatii_corecte": [
+    1,
+    2,
+    3
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "A"
+   ],
+   "explicatie_muffy": "Întâi aflăm ce atomi sunt și în ce cantitate, apoi compoziția și formula brută, apoi formula moleculară și, la final, modul de legare a atomilor (formula de structură).",
+   "pagina": 9,
+   "pachet": 5
+  },
+  {
+   "id": "chim00-028",
+   "subtema": "Analiza elementală",
+   "tip": "grupat",
+   "dificultate": 2,
+   "format": "eticheta_gresita",
+   "pacient": "Cristina, 45 de ani, profesoară de chimie",
+   "plangere": "„Am primit un buletin de analiză în care oxigenul apare «măsurat direct prin ardere». Mi se pare ciudat.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "Pe buletin: „C – 40,00% (ardere); H – 6,67% (ardere); O – 53,33% (măsurat direct prin ardere).”"
+    }
+   ],
+   "investigatii": null,
+   "document": null,
+   "enunt": "Ce este adevărat despre buletinul Cristinei?",
+   "afirmatii": {
+    "1": "oxigenul se determină direct, prin ardere",
+    "2": "analiza elementală cantitativă a fost pusă la punct de Liebig, în 1830",
+    "3": "carbonul și hidrogenul nu se pot determina prin ardere",
+    "4": "procentul de oxigen se calculează ca diferență până la 100%"
+   },
+   "afirmatii_corecte": [
+    2,
+    4
+   ],
+   "variante": {
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
+   },
+   "corecte": [
+    "C"
+   ],
+   "explicatie_muffy": "Carbonul și hidrogenul se transformă la ardere în CO2 și H2O, care se cântăresc. Oxigenul nu se determină direct: procentul lui se calculează ca diferență până la 100. Mențiunea de pe buletin e greșită.",
    "pagina": 10,
    "pachet": 4
   },
@@ -886,89 +1038,89 @@
    "subtema": "Analiza elementală",
    "tip": "calcul",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
+   "format": "proba_necunoscuta",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am ars 0,90 g de substanță organică și am obținut 1,32 g CO2 și 0,54 g H2O. Ce procent de carbon are?”",
+   "plangere": "„Am o pulbere albă fără etichetă și am ars 0,90 g din ea.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Mase molare: CO2 = 44 g/mol, H2O = 18 g/mol. Substanța conține C, H și, eventual, O."
+     "unealta": "cantar",
+     "text": "S-au obținut 1,32 g CO2 și 0,54 g H2O. Mase molare: CO2 = 44 g/mol, H2O = 18 g/mol."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce procent de carbon are proba Anei?",
+   "enunt": "Ce procent de carbon are pulberea Anei?",
    "variante": {
-    "A": "40,00%",
+    "A": "44,00%",
     "B": "53,33%",
     "C": "36,00%",
-    "D": "44,00%",
-    "E": "6,67%"
+    "D": "6,67%",
+    "E": "40,00%"
    },
    "corecte": [
-    "A"
+    "E"
    ],
    "explicatie_muffy": "În 44 g CO2 sunt 12 g C, deci în 1,32 g CO2 sunt 0,36 g C. Raportat la 0,90 g de substanță: 0,36 / 0,90 × 100 = 40,00% C.",
    "pagina": 10,
-   "pachet": 3
+   "pachet": 2
   },
   {
    "id": "chim00-030",
    "subtema": "Analiza elementală",
    "tip": "calcul",
-   "dificultate": 3,
-   "format": "laboratorul",
+   "dificultate": 2,
+   "format": "cantarul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Pentru aceeași probă de 0,90 g (1,32 g CO2 și 0,54 g H2O), cât oxigen conține?”",
+   "plangere": "„Pentru aceeași pulbere de 0,90 g, aparatul de ardere nu a putut măsura oxigenul.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Oxigenul nu apare direct în analiză; se calculează prin diferență."
+     "unealta": "cantar",
+     "text": "Din ardere: 0,36 g C și 0,54 g H2O; masa probei 0,90 g."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce procent de oxigen are proba Anei?",
+   "enunt": "Ce procent de oxigen are pulberea Anei?",
    "variante": {
-    "A": "6,67%",
+    "A": "40,00%",
     "B": "60,00%",
-    "C": "40,00%",
-    "D": "53,33%",
-    "E": "46,67%"
+    "C": "46,67%",
+    "D": "6,67%",
+    "E": "53,33%"
    },
    "corecte": [
-    "D"
+    "E"
    ],
-   "explicatie_muffy": "Carbonul este 0,36 g, iar hidrogenul 0,54 × 2 / 18 = 0,06 g. Oxigenul: 0,90 – 0,36 – 0,06 = 0,48 g, adică 0,48 / 0,90 × 100 = 53,33%.",
+   "explicatie_muffy": "Hidrogenul: 0,54 × 2 / 18 = 0,06 g. Oxigenul se calculează prin diferență: 0,90 – 0,36 – 0,06 = 0,48 g, adică 0,48 / 0,90 × 100 = 53,33%.",
    "pagina": 10,
-   "pachet": 5
+   "pachet": 2
   },
   {
    "id": "chim00-031",
    "subtema": "Analiza elementală",
    "tip": "calcul",
-   "dificultate": 2,
-   "format": "laboratorul",
+   "dificultate": 1,
+   "format": "cantarul",
    "pacient": "Mihai, 30 de ani, inginer",
-   "plangere": "„Am ars un combustibil și am prins 8,8 g de CO2. Câți grame de carbon erau în el?”",
+   "plangere": "„Am ars o probă dintr-un combustibil nou și am prins tot dioxidul de carbon într-un absorbant.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "M(CO2) = 44 g/mol; în fiecare moleculă de CO2 este un atom de carbon."
+     "unealta": "cantar",
+     "text": "Absorbantul s-a îngreunat cu 8,8 g (CO2, M = 44 g/mol)."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce masă de carbon era în combustibilul lui Mihai?",
+   "enunt": "Ce masă de carbon era în proba lui Mihai?",
    "variante": {
-    "A": "2,4 g",
+    "A": "8,8 g",
     "B": "3,2 g",
     "C": "1,2 g",
-    "D": "8,8 g",
+    "D": "2,4 g",
     "E": "4,4 g"
    },
    "corecte": [
-    "A"
+    "D"
    ],
    "explicatie_muffy": "În 44 g CO2 sunt 12 g C. Prin regula de trei simplă: 8,8 × 12 / 44 = 2,4 g C.",
    "pagina": 10,
@@ -979,91 +1131,103 @@
    "subtema": "Formula brută și formula moleculară",
    "tip": "calcul",
    "dificultate": 2,
-   "format": "laboratorul",
-   "pacient": "Radu, 42 de ani, sudor",
-   "plangere": "„Gazul din butelia mea are 92,31% C și 7,69% H și masa molară 26 g/mol. Ce formulă are?”",
+   "format": "eticheta_gresita",
+   "pacient": "Domnul Radu, 42 de ani, sudor",
+   "plangere": "„Furnizorul mi-a adus o butelie pe care scrie «etan», dar gazul arde cu o flacără orbitoare.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Mase atomice: C = 12, H = 1."
+     "unealta": "reactiv",
+     "text": "Analiza gazului: 92,31% C și 7,69% H."
+    },
+    {
+     "unealta": "cantar",
+     "text": "Masa molară a gazului: 26 g/mol."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce gaz are Radu în butelie (formula moleculară)?",
+   "enunt": "Ce gaz e, de fapt, în butelia domnului Radu?",
    "variante": {
-    "A": "C2H6",
-    "B": "C2H2",
-    "C": "C2H4",
-    "D": "CH",
-    "E": "C4H4"
+    "A": "C2H4",
+    "B": "C2H6",
+    "C": "CH",
+    "D": "C4H4",
+    "E": "C2H2"
    },
    "corecte": [
-    "B"
+    "E"
    ],
-   "explicatie_muffy": "Împărțim: 92,31 / 12 = 7,69 și 7,69 / 1 = 7,69, deci C:H = 1:1 și formula brută e CH. (CH)n are M = 13n = 26, deci n = 2 și formula e C2H2, acetilena folosită la sudură.",
+   "explicatie_muffy": "92,31 / 12 = 7,69 și 7,69 / 1 = 7,69, deci C:H = 1:1 și formula brută e CH. (CH)n are M = 13n = 26, deci n = 2: C2H2, acetilena folosită la sudură, nu etanul (C2H6).",
    "pagina": 11,
-   "pachet": 2
+   "pachet": 3
   },
   {
    "id": "chim00-033",
    "subtema": "Formula brută și formula moleculară",
    "tip": "calcul",
    "dificultate": 2,
-   "format": "laboratorul",
+   "format": "proba_necunoscuta",
    "pacient": "Doamna Rodica, 50 de ani, cofetăreasă",
-   "plangere": "„Zahărul din fructe are raportul de masă C:H:O = 6:1:8 și masa molară 180 g/mol. Ce formulă are?”",
+   "plangere": "„Un furnizor mi-a vândut un zahăr «din fructe», fără nicio formulă pe pungă.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Mase atomice: C = 12, H = 1, O = 16."
+     "unealta": "reactiv",
+     "text": "Raportul de masă C:H:O = 6:1:8."
+    },
+    {
+     "unealta": "cantar",
+     "text": "Masa molară: 180 g/mol."
     }
    ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce formulă moleculară are zahărul doamnei Rodica?",
    "variante": {
-    "A": "C3H6O3",
-    "B": "C2H4O2",
-    "C": "C6H12O6",
-    "D": "CH2O",
-    "E": "C6H6O6"
+    "A": "C6H6O6",
+    "B": "C6H12O6",
+    "C": "CH2O",
+    "D": "C3H6O3",
+    "E": "C2H4O2"
    },
    "corecte": [
-    "C"
+    "B"
    ],
-   "explicatie_muffy": "Împărțim la masele atomice: 6/12 = 0,5; 1/1 = 1; 8/16 = 0,5. Raportul C:H:O e 1:2:1, deci formula brută e CH2O, cu M = 30. 180 / 30 = 6, deci formula e C6H12O6.",
+   "explicatie_muffy": "6/12 = 0,5; 1/1 = 1; 8/16 = 0,5. Raportul atomic C:H:O e 1:2:1, deci formula brută e CH2O, cu M = 30. 180 / 30 = 6, deci C6H12O6.",
    "pagina": 11,
-   "pachet": 3
+   "pachet": 4
   },
   {
    "id": "chim00-034",
    "subtema": "Formula brută și formula moleculară",
    "tip": "calcul",
    "dificultate": 2,
-   "format": "consultatie_rapida",
+   "format": "eticheta_gresita",
    "pacient": "Andrei, 24 de ani, vânzător de fructe",
-   "plangere": "„Un gaz folosit la depozitul de banane: 1 L din el, în condiții normale, cântărește 1,25 g. Formula brută e CH2. Ce formulă moleculară are?”",
+   "plangere": "„Pe butelia nouă pentru camera de coacere scrie «propenă», dar bananele se coc exact ca înainte.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Volumul molar în condiții normale: 22,4 L/mol."
+     "unealta": "cantar",
+     "text": "1 L din gaz, în condiții normale, cântărește 1,25 g (volum molar 22,4 L/mol)."
+    },
+    {
+     "unealta": "reactiv",
+     "text": "Formula brută a gazului: CH2."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce gaz folosește Andrei la depozit (formula moleculară)?",
+   "enunt": "Ce gaz e, de fapt, în butelia lui Andrei?",
    "variante": {
-    "A": "C2H6",
-    "B": "CH2",
-    "C": "C3H6",
-    "D": "C2H4",
-    "E": "C4H8"
+    "A": "C4H8",
+    "B": "C3H6",
+    "C": "C2H4",
+    "D": "CH2",
+    "E": "C2H6"
    },
    "corecte": [
-    "D"
+    "C"
    ],
-   "explicatie_muffy": "Masa molară este 1,25 × 22,4 = 28 g/mol. (CH2)n are M = 14n, deci n = 2 și formula moleculară este C2H4.",
+   "explicatie_muffy": "Masa molară este 1,25 × 22,4 = 28 g/mol. (CH2)n are M = 14n, deci n = 2: C2H4, etena. Propena (C3H6) ar avea M = 42 g/mol.",
    "pagina": 11,
    "pachet": 4
   },
@@ -1072,55 +1236,60 @@
    "subtema": "Formula brută și formula moleculară",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
-   "pacient": "Monica",
-   "plangere": "„De ce nu e suficientă formula brută ca să știu ce substanță am?”",
-   "indicii": [],
+   "format": "experiment_ratat",
+   "pacient": "Monica, 34 de ani, profesoară",
+   "plangere": "„Elevii au găsit formula brută CH2 a unui gaz și au scris direct «etenă» pe borcan, dar au greșit.”",
+   "indicii": [
+    {
+     "unealta": "cantar",
+     "text": "Masa molară a gazului din borcan: 42 g/mol."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "De ce nu-i ajunge Monicăi formula brută ca să știe ce substanță are?",
+   "enunt": "Ce n-au luat în calcul elevii Monicăi?",
    "variante": {
-    "A": "formula moleculară se află fără masa molară",
-    "B": "formula brută conține și modul de legare a atomilor",
-    "C": "formula moleculară este întotdeauna identică cu cea brută",
-    "D": "formula brută arată numărul exact de atomi din moleculă",
-    "E": "formula moleculară este un multiplu întreg al formulei brute; unei formule brute îi pot corespunde mai multe formule moleculare"
+    "A": "că formula brută conține și modul de legare a atomilor",
+    "B": "că masa molară nu se poate măsura",
+    "C": "că formula brută arată numărul exact de atomi din moleculă",
+    "D": "că formula moleculară e un multiplu întreg al formulei brute, aflat abia din masa molară",
+    "E": "că formula moleculară e întotdeauna identică cu cea brută"
    },
    "corecte": [
-    "E"
+    "D"
    ],
-   "explicatie_muffy": "Formula brută arată doar raportul atomilor. Formula CH2 poate fi C2H4, C3H6 sau C4H8; abia masa molară ne spune care este.",
+   "explicatie_muffy": "Formula brută arată doar raportul atomilor. CH2 poate fi C2H4, C3H6 sau C4H8; masa molară 42 arată că (CH2)n are n = 3, deci în borcan e C3H6, nu etenă.",
    "pagina": 11,
-   "pachet": 4
+   "pachet": 3
   },
   {
    "id": "chim00-036",
    "subtema": "Formula brută și formula moleculară",
    "tip": "calcul",
    "dificultate": 3,
-   "format": "laboratorul",
+   "format": "proba_necunoscuta",
    "pacient": "Domnul Vasile, 58 de ani, șofer",
-   "plangere": "„Butelia de camping are un gaz care, ars în probă de 2,9 g, a dat 8,8 g CO2 și 4,5 g H2O. Masa molară e 58 g/mol. Ce formulă are?”",
+   "plangere": "„Am găsit în garaj o butelie de camping fără etichetă. Am lăsat laboratorul să ardă o probă de 2,9 g.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Mase molare: CO2 = 44, H2O = 18. Suma maselor de C și H trebuie comparată cu masa probei."
+     "unealta": "cantar",
+     "text": "S-au obținut 8,8 g CO2 și 4,5 g H2O; masa molară a gazului e 58 g/mol."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce gaz are domnul Vasile în butelia de camping?",
+   "enunt": "Ce gaz e în butelia domnului Vasile?",
    "variante": {
     "A": "C4H8",
-    "B": "C5H12",
-    "C": "C4H10",
-    "D": "C2H5",
-    "E": "C3H8"
+    "B": "C4H10",
+    "C": "C5H12",
+    "D": "C3H8",
+    "E": "C2H5"
    },
    "corecte": [
-    "C"
+    "B"
    ],
-   "explicatie_muffy": "C: 8,8 × 12 / 44 = 2,4 g; H: 4,5 × 2 / 18 = 0,5 g. Suma, 2,9 g, e chiar masa probei, deci nu există oxigen. 2,9 g înseamnă 0,05 mol, cu 0,2 mol C și 0,5 mol H, adică 4 atomi de C și 10 de H: C4H10.",
+   "explicatie_muffy": "C: 8,8 × 12 / 44 = 2,4 g; H: 4,5 × 2 / 18 = 0,5 g. Suma, 2,9 g, e chiar masa probei, deci nu există oxigen. 0,05 mol de gaz au 0,2 mol C și 0,5 mol H, adică 4 atomi de C și 10 de H: C4H10, butanul.",
    "pagina": 11,
    "pachet": 5
   },
@@ -1129,153 +1298,161 @@
    "subtema": "Formula brută și formula moleculară",
    "tip": "calcul",
    "dificultate": 2,
-   "format": "laboratorul",
+   "format": "proba_necunoscuta",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„O substanță conține C, H și N în raport de masă 24:7:14 și are M = 45 g/mol. Ce formulă are?”",
+   "plangere": "„Un lichid cu miros de pește stricat s-a vărsat din o sticlă fără etichetă.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Mase atomice: C = 12, H = 1, N = 14."
+     "unealta": "reactiv",
+     "text": "Analiza: C, H și N în raport de masă 24:7:14."
+    },
+    {
+     "unealta": "cantar",
+     "text": "Masa molară: 45 g/mol."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce formulă moleculară are substanța Anei?",
+   "enunt": "Ce formulă moleculară are lichidul din sticla Anei?",
    "variante": {
-    "A": "C3H9N",
+    "A": "C2H7N2",
     "B": "CH3N",
-    "C": "C2H5N",
-    "D": "C2H7N2",
-    "E": "C2H7N"
+    "C": "C2H7N",
+    "D": "C3H9N",
+    "E": "C2H5N"
    },
    "corecte": [
-    "E"
+    "C"
    ],
-   "explicatie_muffy": "Într-un mol (45 g) sunt 24 g C, 7 g H și 14 g N, adică 2 atomi de C, 7 de H și 1 de N. Formula este C2H7N.",
+   "explicatie_muffy": "Într-un mol (45 g) sunt 24 g C, 7 g H și 14 g N, adică 2 atomi de C, 7 de H și 1 de N: C2H7N, o amină. Aminele simple au miros de pește.",
    "pagina": 11,
-   "pachet": 2
+   "pachet": 4
   },
   {
    "id": "chim00-038",
    "subtema": "Formula brută și formula moleculară",
    "tip": "calcul",
-   "dificultate": 2,
-   "format": "laboratorul",
+   "dificultate": 1,
+   "format": "eticheta_gresita",
    "pacient": "Domnul Paul, 63 de ani, grădinar",
-   "plangere": "„Pe sacul de uree scrie azot 46%. E adevărat?”",
+   "plangere": "„Pe sacul de uree scrie «azot 46%». Vecinul zice că e o minciună, că ar fi doar 23%.”",
    "indicii": [
     {
-     "unealta": "laborator",
+     "unealta": "caiet",
      "text": "Ureea: (NH2)2CO; mase atomice C = 12, H = 1, N = 14, O = 16."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce procent de azot are, de fapt, ureea domnului Paul?",
+   "enunt": "Ce procent de azot are ureea domnului Paul?",
    "variante": {
-    "A": "46,67%",
-    "B": "23,33%",
-    "C": "14,00%",
-    "D": "28,00%",
+    "A": "28,00%",
+    "B": "14,00%",
+    "C": "23,33%",
+    "D": "46,67%",
     "E": "60,00%"
    },
    "corecte": [
-    "A"
+    "D"
    ],
-   "explicatie_muffy": "M(uree) = 12 + 16 + 2 × 14 + 4 × 1 = 60 g/mol, din care 28 g sunt azot. 28 / 60 × 100 = 46,67%, deci eticheta are dreptate.",
+   "explicatie_muffy": "M(uree) = 12 + 16 + 2 × 14 + 4 × 1 = 60 g/mol, din care 28 g sunt azot. 28 / 60 × 100 = 46,67%, deci eticheta e corectă.",
    "pagina": 6,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "chim00-039",
    "subtema": "Formula brută și formula moleculară",
    "tip": "calcul",
    "dificultate": 1,
-   "format": "intrebarea_pacientului",
+   "format": "cantarul",
    "pacient": "Mama",
-   "plangere": "„Gazul de la aragaz e metan, CH4. Cât la sută din el e carbon?”",
+   "plangere": "„Am o butelie de metan pentru aragazul de la țară și am adus-o să-i facem fișa de compoziție.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "M(CH4) = 16 g/mol; masa atomică a carbonului = 12."
+     "unealta": "caiet",
+     "text": "Metanul: CH4; M = 16 g/mol; masa atomică a carbonului = 12."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce procent de carbon are gazul de la aragazul Mamei?",
+   "enunt": "Ce procent din masa metanului din butelia Mamei este carbon?",
    "variante": {
-    "A": "80%",
-    "B": "12%",
-    "C": "25%",
-    "D": "75%",
+    "A": "75%",
+    "B": "80%",
+    "C": "12%",
+    "D": "25%",
     "E": "50%"
    },
    "corecte": [
-    "D"
+    "A"
    ],
    "explicatie_muffy": "Din 16 g de metan, 12 g sunt carbon: 12 / 16 × 100 = 75% C, restul de 25% fiind hidrogen.",
    "pagina": 6,
-   "pachet": 1
+   "pachet": 3
   },
   {
    "id": "chim00-040",
    "subtema": "Formula brută și formula moleculară",
    "tip": "calcul",
    "dificultate": 2,
-   "format": "laboratorul",
+   "format": "cantarul",
    "pacient": "Mama",
-   "plangere": "„Dacă ard 8 g de metan la aragaz, câți litri de CO2 se formează?”",
+   "plangere": "„Bucătăria de la țară e mică și nu are hotă. Mi-e teamă de cât CO2 face aragazul.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "CH4 + 2O2 → CO2 + 2H2O; volumul molar în condiții normale este 22,4 L/mol."
+     "unealta": "cantar",
+     "text": "Aragazul arde 8 g de metan într-o seară. CH4 + 2O2 → CO2 + 2H2O; volum molar 22,4 L/mol."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce volum de CO2 (c.n.) se formează în bucătăria Mamei?",
+   "enunt": "Ce volum de CO2 (c.n.) produce aragazul Mamei într-o seară?",
    "variante": {
-    "A": "5,6 L",
-    "B": "11,2 L",
-    "C": "8 L",
-    "D": "44,8 L",
-    "E": "22,4 L"
+    "A": "8 L",
+    "B": "22,4 L",
+    "C": "44,8 L",
+    "D": "5,6 L",
+    "E": "11,2 L"
    },
    "corecte": [
-    "B"
+    "E"
    ],
-   "explicatie_muffy": "8 g de metan înseamnă 0,5 mol, iar fiecare mol de metan dă un mol de CO2. 0,5 × 22,4 = 11,2 L de CO2.",
+   "explicatie_muffy": "8 g de metan înseamnă 0,5 mol, iar fiecare mol de metan dă un mol de CO2: 0,5 × 22,4 = 11,2 L de CO2. De aceea bucătăria trebuie aerisită.",
    "pagina": 16,
-   "pachet": 4
+   "pachet": 5
   },
   {
    "id": "chim00-041",
    "subtema": "Formula brută și formula moleculară",
    "tip": "calcul",
    "dificultate": 3,
-   "format": "laboratorul",
+   "format": "proba_necunoscuta",
    "pacient": "Domnul Vasile, 58 de ani, șofer",
-   "plangere": "„Gazul din butelia de camping are densitatea față de aer 1,52. Dacă ard 4,4 g, câți litri de CO2 rezultă? Formula brută e C3H8.”",
+   "plangere": "„Am o butelie mică de camping fără etichetă și o folosesc într-un cort mic.”",
    "indicii": [
     {
-     "unealta": "laborator",
-     "text": "Masa molară medie a aerului este 28,9 g/mol; volumul molar 22,4 L/mol."
+     "unealta": "cantar",
+     "text": "Densitatea gazului față de aer: 1,52 (aer: 28,9 g/mol). Se ard 4,4 g."
+    },
+    {
+     "unealta": "reactiv",
+     "text": "Gazul e un alcan."
     }
    ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce volum de CO2 (c.n.) rezultă din gazul domnului Vasile?",
    "variante": {
-    "A": "13,44 L",
-    "B": "22,4 L",
-    "C": "4,48 L",
+    "A": "22,4 L",
+    "B": "4,48 L",
+    "C": "2,24 L",
     "D": "6,72 L",
-    "E": "2,24 L"
+    "E": "13,44 L"
    },
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "M = 1,52 × 28,9 ≈ 44 g/mol, deci gazul e C3H8. 4,4 g sunt 0,1 mol; fiecare mol are 3 atomi de C și dă 3 mol de CO2. 0,3 × 22,4 = 6,72 L.",
+   "explicatie_muffy": "M = 1,52 × 28,9 ≈ 44 g/mol; alcanul cu 14n + 2 = 44 are n = 3: propanul, C3H8. 4,4 g sunt 0,1 mol, iar fiecare mol dă 3 mol de CO2: 0,3 × 22,4 = 6,72 L.",
    "pagina": 16,
    "pachet": 5
   },
@@ -1283,28 +1460,30 @@
    "id": "chim00-042",
    "subtema": "Izomeri",
    "tip": "simplu",
-   "dificultate": 2,
-   "format": "dosarul_pacientului",
+   "dificultate": 1,
+   "format": "eticheta_gresita",
    "pacient": "Cristina, 45 de ani, profesoară de chimie",
-   "plangere": "„Am două sticle cu aceeași formulă pe etichetă, C2H6O, dar mirosul e diferit.”",
-   "indicii": [],
+   "plangere": "„Am două sticle pe care scrie aceeași formulă, C2H6O, dar mirosul e diferit. Laborantul zice că una a fost etichetată greșit.”",
+   "indicii": [
+    {
+     "unealta": "reactiv",
+     "text": "Sticla 1 conține grupa –OH (alcool, CH3–CH2–OH); sticla 2 conține o punte –O– între doi atomi de C (eter, CH3–O–CH3)."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "etichetele",
-    "text": "Sticla 1: C2H6O, alcool (CH3–CH2–OH). Sticla 2: C2H6O, eter (CH3–O–CH3)."
-   },
-   "enunt": "Ce fel de izomeri sunt substanțele din sticlele Cristinei?",
+   "document": null,
+   "enunt": "Ce relație e între substanțele din sticlele Cristinei?",
    "variante": {
-    "A": "izomeri de catenă",
-    "B": "izomeri de funcțiune",
-    "C": "aceeași substanță",
-    "D": "izomeri spațiali",
-    "E": "izomeri de poziție"
+    "A": "sunt izomeri spațiali",
+    "B": "sunt izomeri de poziție",
+    "C": "sunt izomeri de funcțiune, deci formula de pe ambele etichete e corectă",
+    "D": "sunt izomeri de catenă",
+    "E": "sunt aceeași substanță, deci o etichetă e greșită"
    },
    "corecte": [
-    "B"
+    "C"
    ],
-   "explicatie_muffy": "Au aceeași formulă moleculară, dar grupe funcționale diferite: alcool (–OH) și eter (–O–). Sunt izomeri de funcțiune, un tip de izomeri de constituție.",
+   "explicatie_muffy": "Au aceeași formulă moleculară, dar grupe funcționale diferite: alcool (–OH) și eter (–O–). Sunt izomeri de funcțiune, un tip de izomeri de constituție, deci nicio etichetă nu e greșită.",
    "pagina": 13,
    "pachet": 1
   },
@@ -1313,18 +1492,23 @@
    "subtema": "Izomeri",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
+   "format": "experiment_ratat",
    "pacient": "Fratele",
-   "plangere": "„Cum pot două substanțe să aibă exact aceiași atomi și să fie diferite?”",
-   "indicii": [],
+   "plangere": "„Am construit din trusă două molecule cu exact aceleași bile, dar au ieșit diferite și nu știu care e cea corectă.”",
+   "indicii": [
+    {
+     "unealta": "trusa",
+     "text": "Ambele modele au 4 bile de C și 10 de H; în unul catena e dreaptă, în celălalt are o ramificație."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce îi explici corect Fratelui?",
+   "enunt": "Ce este adevărat despre cele două modele ale Fratelui?",
    "afirmatii": {
     "1": "au același tip și același număr de atomi, dar legați diferit",
-    "2": "izomerii de constituție pot fi de catenă, de poziție sau de funcțiune",
-    "3": "există și izomeri spațiali",
-    "4": "au proprietăți diferite, pentru că au structuri diferite"
+    "2": "sunt izomeri de constituție, mai exact de catenă",
+    "3": "au proprietăți diferite, pentru că au structuri diferite",
+    "4": "ambele molecule există în realitate"
    },
    "afirmatii_corecte": [
     1,
@@ -1342,34 +1526,36 @@
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Izomerii au aceeași formulă moleculară, dar structuri diferite, deci și proprietăți diferite. Numele vine din greacă: izo înseamnă „același”, iar mer înseamnă „parte”.",
+   "explicatie_muffy": "Izomerii au aceeași formulă moleculară, dar structuri diferite, deci și proprietăți diferite. Aici, n-butanul și izobutanul diferă prin catenă. Izomerii de constituție pot fi de catenă, de poziție sau de funcțiune.",
    "pagina": 13,
-   "pachet": 3
+   "pachet": 4
   },
   {
    "id": "chim00-044",
    "subtema": "Clasificarea compușilor organici",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "dosarul_pacientului",
+   "format": "comanda",
    "pacient": "Elisa, 31 de ani, farmacistă",
-   "plangere": "„Am cinci flacoane etichetate doar cu grupa funcțională. Pe ce raft pun fiecare flacon?”",
-   "indicii": [],
+   "plangere": "„Mi-au venit cinci flacoane pe care scrie doar grupa funcțională și trebuie să le pun pe rafturile corecte.”",
+   "indicii": [
+    {
+     "unealta": "lupa",
+     "text": "Pe flacoane: R–OH; R–O–R; R–NH2; R–COOH; R–X."
+    }
+   ],
    "investigatii": null,
-   "document": {
-    "tip": "etichetele flacoanelor",
-    "text": "R–OH; R–O–R; R–NH2; R–COOH; R–X."
-   },
+   "document": null,
    "enunt": "Ce flacoane pune Elisa pe raftul corect?",
    "afirmatii": {
-    "1": "R–O–R – aldehide",
-    "2": "R–NH2 – amine",
-    "3": "R–X – acizi sulfonici",
-    "4": "R–COOH – acizi carboxilici"
+    "1": "R–NH2 pe raftul aminelor",
+    "2": "R–O–R pe raftul aldehidelor",
+    "3": "R–COOH pe raftul acizilor carboxilici",
+    "4": "R–X pe raftul acizilor sulfonici"
    },
    "afirmatii_corecte": [
-    2,
-    4
+    1,
+    3
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -1379,101 +1565,100 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "C"
+    "B"
    ],
    "explicatie_muffy": "R–O–R sunt eterii, iar R–X (X = F, Cl, Br, I) sunt compușii halogenați. Acizii sulfonici au grupa –SO3H, iar aldehidele grupa –CH=O.",
    "pagina": 13,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "chim00-045",
    "subtema": "Clasificarea compușilor organici",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "alege_investigatia",
+   "format": "proba_necunoscuta",
    "pacient": "Doamna Elena, 68 de ani, ghid la muzeu",
-   "plangere": "„Am găsit un flacon vechi cu eticheta «R2C=O». Ce clasă de compuși e?”",
-   "indicii": [],
-   "investigatii": [
-    {
-     "unealta": "intrebare",
-     "text": "Doamna Elena spune că flaconul a fost găsit în fostul laborator al muzeului.",
-     "util": false
-    },
+   "plangere": "„În fostul laborator al muzeului am găsit un flacon cu un lichid limpede, cu miros de dizolvant de oje.”",
+   "indicii": [
     {
      "unealta": "lupa",
-     "text": "Pe etichetă se vede grupa C=O, legată de doi radicali de hidrocarbură.",
-     "util": true
-    },
-    {
-     "unealta": "microscop",
-     "text": "Lichid limpede, nimic de văzut.",
-     "util": false
+     "text": "Pe etichetă se vede grupa C=O, legată de doi radicali de hidrocarbură: R2C=O."
     }
    ],
+   "investigatii": null,
    "document": null,
    "enunt": "Ce clasă de compuși e în flaconul doamnei Elena?",
    "variante": {
     "A": "cetone (compuși carbonilici)",
     "B": "eteri",
     "C": "amine",
-    "D": "aldehide",
-    "E": "alcooli"
+    "D": "alcooli",
+    "E": "aldehide"
    },
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Cetonele au grupa C=O legată de doi radicali. Aldehidele au grupa C=O legată de un radical și un hidrogen (R–CH=O). Ambele sunt compuși carbonilici.",
+   "explicatie_muffy": "Cetonele au grupa C=O legată de doi radicali; acetona, din dizolvantul de oje, e cea mai cunoscută. Aldehidele au grupa C=O legată de un radical și un hidrogen (R–CH=O).",
    "pagina": 13,
-   "pachet": 2
+   "pachet": 3
   },
   {
    "id": "chim00-046",
    "subtema": "Clasificarea compușilor organici",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "intrebarea_pacientului",
+   "format": "eticheta_gresita",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Legătura dublă C=C e o grupă funcțională? Nu are niciun atom în plus.”",
-   "indicii": [],
+   "plangere": "„Am pus o sticlă de etenă pe raftul «compuși fără grupă funcțională», iar profesorul a mutat-o.”",
+   "indicii": [
+    {
+     "unealta": "trusa",
+     "text": "Modelul etenei: CH2=CH2, cu o legătură dublă între atomii de carbon."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce îi răspunzi lui Tudor: cum se numesc grupele funcționale de tipul C=C și C≡C?",
+   "enunt": "De ce a mutat profesorul sticla de etenă a lui Tudor?",
    "variante": {
-    "A": "grupe funcționale eterogene",
-    "B": "grupe funcționale omogene",
-    "C": "ioni organici",
-    "D": "radicali",
-    "E": "grupe carbonil"
+    "A": "etena e un ion organic",
+    "B": "etena nu are atomi de carbon",
+    "C": "etena conține o grupă carbonil",
+    "D": "legătura dublă C=C este o grupă funcțională omogenă",
+    "E": "etena are o grupă funcțională eterogenă, –OH"
    },
    "corecte": [
-    "B"
+    "D"
    ],
    "explicatie_muffy": "Grupele funcționale pot fi omogene (legăturile duble C=C și triple C≡C) sau eterogene (atomi ca –Cl, –Br, –I sau grupe de atomi ca –OH, –COOH).",
    "pagina": 13,
-   "pachet": 3
+   "pachet": 4
   },
   {
    "id": "chim00-047",
    "subtema": "Clasificarea compușilor organici",
    "tip": "grupat",
    "dificultate": 2,
-   "format": "muffy_a_gresit",
-   "pacient": "Monica",
-   "plangere": "„Fac curat în dulapul cu substanțe de la laborator. Cum le împart pe rafturi?”",
-   "indicii": [],
+   "format": "eticheta_gresita",
+   "pacient": "Monica, 34 de ani, profesoară",
+   "plangere": "„Fac ordine în dulapul cu substanțe și vechiul inventar pune alcoolii la hidrocarburi.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "În inventar: „Raftul 1 – hidrocarburi: metan, etenă, etanol, metanol.”"
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Muffy îi spune: „Compușii organici se împart în hidrocarburi și derivați funcționali. Hidrocarburile pot fi saturate, nesaturate și aromatice. Alcoolii sunt hidrocarburi. Grupa funcțională dă moleculei proprietăți specifice.” După ce criterii poate sorta Monica CORECT?",
+   "enunt": "Ce este adevărat despre inventarul Monicăi?",
    "afirmatii": {
-    "1": "alcoolii sunt hidrocarburi",
-    "2": "compușii organici se împart în hidrocarburi și derivați funcționali",
-    "3": "hidrocarburile conțin obligatoriu oxigen",
-    "4": "grupa funcțională conferă moleculei proprietăți fizice și chimice specifice"
+    "1": "compușii organici se împart în hidrocarburi și derivați funcționali",
+    "2": "alcoolii sunt hidrocarburi",
+    "3": "grupa funcțională dă moleculei proprietăți fizice și chimice specifice",
+    "4": "hidrocarburile conțin obligatoriu oxigen"
    },
    "afirmatii_corecte": [
-    2,
-    4
+    1,
+    3
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -1483,68 +1668,84 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "C"
+    "B"
    ],
-   "explicatie_muffy": "Alcoolii conțin oxigen în grupa –OH, deci sunt derivați funcționali, nu hidrocarburi. Hidrocarburile conțin doar C și H.",
+   "explicatie_muffy": "Alcoolii conțin oxigen în grupa –OH, deci sunt derivați funcționali, nu hidrocarburi. Etanolul și metanolul trebuie mutate de pe raftul 1. Hidrocarburile conțin doar C și H.",
    "pagina": 13,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "chim00-048",
    "subtema": "Formule chimice",
-   "tip": "simplu",
-   "dificultate": 2,
-   "format": "pune_in_ordine",
+   "tip": "grupat",
+   "dificultate": 1,
+   "format": "experiment_ratat",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Pentru etan vreau să scriu formulele de la cea mai detaliată la cea mai scurtă.”",
-   "indicii": [],
+   "plangere": "„Am scris formulele etanului pe tablă pentru stagiari, iar unul zice că formula Lewis e cea mai scurtă.”",
+   "indicii": [
+    {
+     "unealta": "caiet",
+     "text": "Pe tablă: formula Lewis cu toate punctele, formula cu liniuțe pentru fiecare legătură și CH3–CH3."
+    }
+   ],
    "investigatii": null,
    "document": null,
-   "enunt": "Formule: 1 – CH3–CH3; 2 – formula Lewis, cu toți electronii de valență ca puncte; 3 – formula cu liniuțe de valență pentru fiecare legătură. În ce ordine le scrie Ana, de la cea mai detaliată la cea mai scurtă?",
+   "enunt": "Ce este adevărat despre formulele etanului de pe tablă?",
+   "afirmatii": {
+    "1": "formula Lewis arată toți electronii de valență",
+    "2": "formula de proiecție înlocuiește fiecare pereche de electroni cu o liniuță",
+    "3": "CH3–CH3 este formula de proiecție restrânsă, cea mai scurtă",
+    "4": "formula Lewis e cea mai scurtă formulă"
+   },
+   "afirmatii_corecte": [
+    1,
+    2,
+    3
+   ],
    "variante": {
-    "A": "2 – 3 – 1",
-    "B": "3 – 2 – 1",
-    "C": "1 – 3 – 2",
-    "D": "2 – 1 – 3",
-    "E": "3 – 1 – 2"
+    "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
+    "B": "dacă numai soluțiile 1 și 3 sunt corecte",
+    "C": "dacă numai soluțiile 2 și 4 sunt corecte",
+    "D": "dacă numai soluția 4 este corectă",
+    "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
     "A"
    ],
    "explicatie_muffy": "Formula Lewis arată toți electronii, formula de proiecție înlocuiește fiecare pereche cu o liniuță, iar formula de proiecție restrânsă grupează atomii: CH3–CH3.",
    "pagina": 8,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "chim00-049",
    "subtema": "Formule chimice",
    "tip": "simplu",
-   "dificultate": 3,
-   "format": "consultatie_rapida",
-   "pacient": "Radu, 42 de ani, sudor",
-   "plangere": "„Pe un bidon de metanol e desenată formula Lewis, iar oxigenul are două perechi de puncte în plus. Ce sunt?”",
+   "dificultate": 2,
+   "format": "eticheta_gresita",
+   "pacient": "Domnul Radu, 42 de ani, sudor",
+   "plangere": "„Pe un bidon de metanol oxigenul are două perechi de puncte în plus, iar colegul zice că sunt două legături lipsă.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Îi amintești ce scrie manualul despre perechile de electroni rămase după formarea octetului."
+     "unealta": "lupa",
+     "text": "În formula Lewis de pe bidon, oxigenul e legat de C și de H și mai are două perechi de puncte."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce sunt perechile de pe bidonul lui Radu și cum se scriu în formula compusului?",
+   "enunt": "Ce sunt perechile în plus de pe bidonul domnului Radu?",
    "variante": {
-    "A": "electroni neîmperecheați, care se notează cu liniuțe",
-    "B": "perechi de legătură σ, care se notează cu două liniuțe",
-    "C": "perechi de electroni π, care se notează cu o săgeată",
-    "D": "perechi de electroni neparticipanți și nu se mai notează în formula compusului",
-    "E": "valențe libere, care se notează cu puncte"
+    "A": "perechi de legătură σ, care se notează cu două liniuțe",
+    "B": "electroni neîmperecheați, care se notează cu liniuțe",
+    "C": "perechi de electroni neparticipanți, care nu se mai notează în formula compusului",
+    "D": "valențe libere",
+    "E": "perechi de electroni π"
    },
    "corecte": [
-    "D"
+    "C"
    ],
-   "explicatie_muffy": "După ce atomul își completează octetul, perechile rămase se numesc perechi de electroni neparticipanți. În formula compusului ele nu se mai notează. Liniuța marchează doar o valență, adică un electron neîmperecheat sau o legătură.",
+   "explicatie_muffy": "După ce oxigenul își completează octetul cu două legături, îi rămân două perechi de electroni neparticipanți. Ele nu formează legături, deci colegul greșește; în formula compusului nu se mai notează.",
    "pagina": 7,
-   "pachet": 5
+   "pachet": 3
   }
  ]
 }

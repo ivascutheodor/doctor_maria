@@ -100,17 +100,17 @@
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Ecografie: ficat, vezică biliară, pancreas, splină și rinichi cu aspect normal."
+     "text": "Ecografie: ficat, vezică biliară și pancreas cu aspect normal; nicio piatră."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre organele care o ajută pe Monica să digere grăsimile?",
+   "enunt": "Organele Monicăi arată bine. Ce este adevărat despre organele care o ajută să digere grăsimile?",
    "afirmatii": {
-    "1": "ficatul este o glandă anexă a tubului digestiv și produce bila",
+    "1": "ficatul, o glandă anexă a tubului digestiv, produce bila",
     "2": "vezica biliară produce bila",
-    "3": "pancreasul este o glandă anexă a tubului digestiv",
-    "4": "splina este o glandă anexă a tubului digestiv"
+    "3": "pancreasul, tot o glandă anexă, își varsă sucul în duoden",
+    "4": "splina participă la digestia grăsimilor"
    },
    "afirmatii_corecte": [
     1,
@@ -126,7 +126,7 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Glandele anexe ale tubului digestiv sunt glandele salivare, ficatul și pancreasul. Vezica biliară doar depozitează bila făcută de ficat; splina și rinichii nu sunt glande digestive.",
+   "explicatie_muffy": "Glandele anexe ale tubului digestiv sunt glandele salivare, ficatul și pancreasul. Ficatul produce bila, vezica biliară doar o depozitează, iar sucul pancreatic, cu lipaze, ajunge în duoden. Splina nu e glandă digestivă.",
    "pagina": 75,
    "pachet": 3
   },
@@ -346,7 +346,7 @@
    ],
    "explicatie_muffy": "Amilaza salivară scindează amidonul fiert în dextrine și apoi în maltoză, care are gust dulce. Enzima se inactivează în stomac, din cauza pH-ului acid.",
    "pagina": 75,
-   "pachet": 3
+   "pachet": 2
   },
   {
    "id": "bio06-010",
@@ -386,27 +386,27 @@
    "dificultate": 3,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Mi se strică dinții unul după altul și mi se inflamează gura des.”",
+   "plangere": "„Mi se lipește mâncarea de cerul gurii și înghit greu pâinea uscată.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Analiza salivei Anei: apă normală, dar una dintre substanțele organice e mult scăzută."
+     "text": "Analiza salivei Anei: apă, amilază și lizozim normale; mucina e mult scăzută."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce substanțe organice ar trebui să găsești într-o salivă normală?",
+   "enunt": "Ce rol are mucina, care îi lipsește Anei din salivă?",
    "variante": {
-    "A": "pepsina și HCl",
-    "B": "amilaza salivară, mucina și lizozimul",
-    "C": "bila și pigmenții biliari",
-    "D": "gastrina și secretina",
-    "E": "tripsina și lipaza"
+    "A": "digeră amidonul până la maltoză",
+    "B": "lubrifiază alimentele, ușurând masticația și deglutiția",
+    "C": "neutralizează HCl din stomac",
+    "D": "digeră proteinele",
+    "E": "distruge bacteriile din gură"
    },
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Saliva are 99,5% apă și 0,5% reziduu uscat, din care substanțele organice principale sunt amilaza salivară, mucina și lizozimul. Pepsina și HCl sunt din sucul gastric, iar tripsina din sucul pancreatic.",
+   "explicatie_muffy": "Saliva are 99,5% apă și 0,5% reziduu uscat; principalele substanțe organice sunt amilaza salivară, mucina și lizozimul. Mucina lubrifiază alimentele și ușurează înghițirea, amilaza începe digestia amidonului, iar lizozimul distruge unele bacterii.",
    "pagina": 75,
    "pachet": 5
   },
@@ -1321,29 +1321,29 @@
    "subtema": "Secreția intestinală și acțiunea enzimelor",
    "tip": "simplu",
    "dificultate": 2,
-   "format": "dosarul_pacientului",
+   "format": "laboratorul",
    "pacient": "Domnul Vasile, 58 de ani, șofer de autobuz",
-   "plangere": "„Am arsuri la stomac de ani de zile, iar la endoscopie duodenul era totuși întreg.”",
+   "plangere": "„Am arsuri la stomac de ani de zile și mi-e frică să nu mi se fi făcut ulcer și în intestin.”",
    "indicii": [
     {
-     "unealta": "intrebare",
-     "text": "Domnul Vasile spune că acidul îi urcă des în gât, dar nu l-a durut niciodată intestinul."
+     "unealta": "analize",
+     "text": "Endoscopie: mucoasa stomacului e iritată, dar cea a duodenului e întreagă, acoperită de un strat lucios."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce i-a protejat domnului Vasile duodenul de HCl?",
+   "enunt": "Ce a protejat duodenul domnului Vasile de HCl venit din stomac?",
    "variante": {
-    "A": "bila, care conține enzime",
-    "B": "pepsina",
+    "A": "lipaza pancreatică",
+    "B": "bila, care conține enzime",
     "C": "mucusul secretat de glandele Brunner, care apără mucoasa de HCl",
     "D": "amilaza salivară",
-    "E": "lipaza pancreatică"
+    "E": "pepsina"
    },
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Glandele Brunner din duoden și criptele Lieberkühn secretă mucus, care protejează mucoasa intestinală de agresiunea HCl.",
+   "explicatie_muffy": "Glandele Brunner din duoden și criptele Lieberkühn secretă mucus, care protejează mucoasa intestinală de agresiunea HCl. La aceasta se adaugă bicarbonatul din sucul pancreatic, care neutralizează acidul.",
    "pagina": 79,
    "pachet": 1
   },
@@ -1480,7 +1480,7 @@
     },
     {
      "unealta": "intrebare",
-     "text": "Mihai spune că apa doar cu zahăr îi dădea balonare și nu-l învioram, iar cea cu sare și zahăr l-a pus pe picioare.",
+     "text": "Mihai spune că apa doar cu zahăr îi dădea balonare și nu-l înviora, iar cea cu sare și zahăr l-a pus pe picioare.",
      "util": true
     },
     {
@@ -1574,11 +1574,11 @@
    "dificultate": 3,
    "format": "laboratorul",
    "pacient": "Andrei, 24 de ani, curier",
-   "plangere": "„Am mâncat cartofi prăjiți și după o oră mi-au luat sânge. Era tulbure, ca laptele.”",
+   "plangere": "„M-au chemat înapoi la laborator: proba mea de sânge, luată după prânz, era tulbure ca laptele. Am mâncat cartofi prăjiți.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Plasma lui Andrei e lăptoasă după masă; dimineața, pe nemâncate, e limpede."
+     "text": "Plasma lui Andrei e lăptoasă în proba luată la o oră după cartofii prăjiți; în proba luată dimineața, pe nemâncate, e limpede."
     }
    ],
    "investigatii": null,
@@ -1588,7 +1588,7 @@
     "1": "grăsimile se absorb prin difuziune pasivă",
     "2": "în enterocit se formează chilomicroni, care trec în chiliferul central",
     "3": "grăsimile pleacă pe cale limfatică, nu direct prin vena portă",
-    "4": "grăsimile se absorb ca glucoză, prin transport activ"
+    "4": "grăsimile se absorb ca glucoza, prin transport activ"
    },
    "afirmatii_corecte": [
     1,
@@ -1605,7 +1605,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Lipidele se absorb pasiv, ajutate de sărurile biliare, și pleacă prin limfă, sub formă de chilomicroni, care ajung apoi în sânge și îl fac lăptos. Aminoacizii și monozaharidele merg prin vena portă la ficat.",
+   "explicatie_muffy": "Lipidele se absorb pasiv, ajutate de sărurile biliare, și pleacă prin limfă, sub formă de chilomicroni, care ajung apoi în sânge și îl fac lăptos câteva ore. De aceea analizele de sânge se fac pe nemâncate. Aminoacizii și monozaharidele merg prin vena portă la ficat.",
    "pagina": 81,
    "pachet": 6
   },
@@ -1688,7 +1688,7 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Fratele",
-   "plangere": "„Am mâncat chipsuri foarte sărate și apoi am avut diaree apoasă și o sete îngrozitoare.”",
+   "plangere": "„Am mâncat o pungă mare de chipsuri foarte sărate, mi-a fost o sete îngrozitoare și am băut un litru de apă.”",
    "indicii": [
     {
      "unealta": "lupa",
@@ -1697,20 +1697,20 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Cum se mișcă apa în intestinul subțire al Fratelui?",
+   "enunt": "Cum trece apa băută de Fratele prin peretele intestinului subțire?",
    "variante": {
     "A": "activ, cu consum de ATP",
-    "B": "doar prin pompe de apă",
-    "C": "doar spre stomac",
+    "B": "doar spre stomac",
+    "C": "doar prin pompe de apă",
     "D": "pasiv, izoosmotic, după gradientul osmotic creat de electroliți și nutrimente",
     "E": "apa nu trece prin peretele intestinal"
    },
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "Sodiul se absoarbe activ, clorul îl urmează pasiv, iar apa merge după ele, pasiv. Apa urmează mereu gradientul osmotic.",
+   "explicatie_muffy": "Sodiul se absoarbe activ, clorul îl urmează pasiv, iar apa merge după ele, pasiv. Apa urmează mereu gradientul osmotic, așa că, odată cu sarea din chipsuri, Fratele absoarbe și apa băută.",
    "pagina": 81,
-   "pachet": 4
+   "pachet": 3
   },
   {
    "id": "bio06-048",
@@ -1759,20 +1759,20 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Cât lichid se pierde, în mod normal, prin fecale într-o zi?",
+   "enunt": "Ce arată analiza doamnei Lucia?",
    "variante": {
-    "A": "800–1 500 mL",
-    "B": "80–200 mL",
-    "C": "2–3 L",
-    "D": "10 mL",
-    "E": "1 500 mL"
+    "A": "pierde mai puțin decât normal",
+    "B": "pierde de câteva ori mai mult lichid decât normal, care e 80–200 mL pe zi",
+    "C": "pierderea e normală: zilnic se pierd prin fecale 800–1 500 mL",
+    "D": "colonul ei absoarbe peste 3 L de apă pe zi",
+    "E": "pierderea e normală: zilnic se pierd prin fecale 2–3 L"
    },
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Din circa 1 500 mL de chim care intră în colon, doar 80–200 mL se pierd prin fecale. Colonul poate absorbi cel mult 2–3 L de apă pe zi, deci un litru pe zi e mult prea mult.",
+   "explicatie_muffy": "Din circa 1 500 mL de chim care intră în colon, doar 80–200 mL se pierd prin fecale. Colonul poate absorbi cel mult 2–3 L de apă pe zi, deci un litru pe zi e mult prea mult, iar doamna Lucia trebuie să bea lichide ca să nu se deshidrateze.",
    "pagina": 81,
-   "pachet": 2
+   "pachet": 3
   },
   {
    "id": "bio06-050",
@@ -1803,7 +1803,7 @@
    ],
    "explicatie_muffy": "Mișcările în masă apar de câteva ori pe zi, mai ales în prima oră după micul dejun, durează cam 15 minute și împing fecalele spre rect.",
    "pagina": 82,
-   "pachet": 3
+   "pachet": 4
   },
   {
    "id": "bio06-051",
@@ -1874,28 +1874,28 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am scaune mici, fragmentate, ca niște bile, și balonare.”",
+   "plangere": "„Mi-au făcut o radiografie de colon pentru o durere de burtă care a trecut între timp, iar pe imagine colonul arată ca un șirag de saci. Mi-e frică să nu fie ceva grav.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Radiografie cu substanță de contrast: peretele colonului are o serie de saci care ies în afară."
+     "text": "Radiografie cu substanță de contrast: colonul are umflături regulate, egale, despărțite de șanțuri; pe contur nu se văd pungi mici ieșite în afară."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce sunt sacii de pe peretele colonului Anei?",
+   "enunt": "Ce sunt umflăturile regulate de pe colonul Anei?",
    "variante": {
     "A": "pietre în colon",
-    "B": "diverticuli ai stomacului",
+    "B": "glande Brunner",
     "C": "haustre, formate prin contracțiile combinate ale musculaturii circulare și longitudinale",
-    "D": "vilozități",
-    "E": "glande Brunner"
+    "D": "diverticuli ai stomacului",
+    "E": "vilozități"
    },
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Haustrațiile sunt mișcări de amestec ale colonului: zonele nestimulate ale peretelui ies în afară ca niște saci (haustre). Sunt normale.",
-   "pagina": 81,
+   "explicatie_muffy": "Haustrațiile sunt mișcări de amestec ale colonului: zonele nestimulate ale peretelui ies în afară ca niște saci (haustre), care împing încet conținutul spre colonul sigmoid. Sunt normale, deci imaginea Anei e în regulă.",
+   "pagina": 82,
    "pachet": 4
   },
   {
@@ -1914,7 +1914,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce roluri are saliva Sofiei în gură?",
+   "enunt": "Saliva Sofiei e puțină acum. Ce roluri ale salivei îi lipsesc?",
    "afirmatii": {
     "1": "protejează mucoasa bucală, răcind alimentele fierbinți și diluând HCl sau bila regurgitate",
     "2": "începe digestia amidonului preparat",
@@ -1936,7 +1936,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Saliva protejează mucoasa, începe digestia amidonului prin amilază, înlesnește masticația și deglutiția și ajută vorbirea. Lizozimul are rol bactericid, nu digeră proteinele.",
+   "explicatie_muffy": "Saliva protejează mucoasa, începe digestia amidonului prin amilază, înlesnește masticația și deglutiția și ajută vorbirea. De aceea Sofiei îi e greu să mestece și o ustură mâncarea fierbinte. Lizozimul are rol bactericid, nu digeră proteinele.",
    "pagina": 75,
    "pachet": 4
   },
@@ -1957,7 +1957,7 @@
     },
     {
      "unealta": "lupa",
-     "text": "Gâtul e roșu; durerea apare exact în momentul în care mâncarea trece automat din gură spre esofag.",
+     "text": "Gâtul e roșu; durerea apare exact când mâncarea trece din gură în gât, iar Luca nu mai poate opri înghițitura.",
      "util": true
     },
     {
@@ -1980,7 +1980,7 @@
    ],
    "explicatie_muffy": "Bolul stimulează ariile receptoare de la intrarea în faringe, iar trunchiul cerebral declanșează contracții automate: alimentele merg spre esofag, nu în trahee. Procesul durează 1–2 secunde, iar centrul deglutiției oprește respirația.",
    "pagina": 76,
-   "pachet": 3
+   "pachet": 4
   },
   {
    "id": "bio06-056",
@@ -2011,7 +2011,7 @@
    ],
    "explicatie_muffy": "Intestinul gros absoarbe sodiul și clorul rămase și, odată cu ele, apa, și secretă potasiu, sub controlul aldosteronului. Când e inflamat, apa nu mai e absorbită și apare diareea.",
    "pagina": 82,
-   "pachet": 4
+   "pachet": 3
   },
   {
    "id": "bio06-057",
@@ -2157,7 +2157,7 @@
    ],
    "explicatie_muffy": "Unele mișcări în masă împing fecalele în rect și pornesc dorința de defecație. Apoi se contractă colonul distal și rectul, iar sfincterele anale se relaxează; cel extern, striat, este sub control voluntar.",
    "pagina": 82,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio06-061",
@@ -2188,7 +2188,7 @@
    ],
    "explicatie_muffy": "Saliva conține amilază, mucină și lizozim. Lizozimul distruge unele bacterii, mucina lubrifiază, iar amilaza începe digestia amidonului. Pepsina și HCl aparțin sucului gastric.",
    "pagina": 75,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio06-062",
