@@ -34,18 +34,18 @@ Ce mușchi, care coboară la fiecare inspir, îi umflă Fratelui burta și îl �
 » „M-a lovit mingea în coapsă și acum mă doare tot piciorul, până la gleznă.”
 ! lupa | Vânătaie mare pe fața din față a coapsei; genunchiul și glezna se mișcă normal.
 Ce este adevărat despre piciorul lovit al lui Luca?
-+ coapsa, gamba și piciorul formează porțiunea liberă a membrului lui inferior
-+ membrul lui inferior se prinde de trunchi prin centura pelviană
++ coapsa, gamba și piciorul formează porțiunea liberă a membrului inferior
++ membrul inferior se prinde de trunchi prin centura pelviană
 - membrul inferior se prinde de trunchi prin centura scapulară
 - gamba este segmentul dintre trunchi și coapsă
 = Membrul inferior se prinde de trunchi prin centura pelviană; centura scapulară este a membrului superior. Porțiunea liberă are trei segmente: coapsa, gamba și piciorul. Gamba e între coapsă și picior.
 
 ? S 2 p4 I
 @ Monica, 34 de ani, contabilă
-» „Mă doare sub coaste, în dreapta, sus, mai ales după masă.”
+» „Mă doare burta după masă, mai ales când mănânc ceva gras.”
 !- analize | Hemoleucogramă normală; analizele nu arată unde o doare.
-!+ lupa | Monica arată cu degetul zona: abdomenul de sus, lateral dreapta, chiar sub marginea coastelor.
-!- intrebare | Monica spune doar că „o doare burta”, fără să arate locul.
+!+ lupa | Monica arată cu degetul locul: abdomenul de sus, în partea dreaptă, chiar sub marginea coastelor.
+!- intrebare | Monica spune că durerea începe la o oră după masă și ține cam o jumătate de oră.
 În ce regiune a abdomenului o doare pe Monica?
 + hipocondrul drept
 - epigastrul
@@ -81,14 +81,14 @@ Ce parte a capului și-a lovit Sofia?
 ? S 2 p5 R
 @ Bianca, 19 ani, balerină
 » „Mă doare genunchiul după o săritură, iar acum nu-l mai pot întinde de tot.”
-! lupa | Genunchiul e umflat; nu se vede dacă problema e în fața rotulei sau în spatele genunchiului.
-Ceri un RMN care să arate dacă leziunea Biancăi e în fața sau în spatele genunchiului. În ce plan ceri secțiunile?
-+ planul frontal, care desparte o parte anterioară (ventrală) de una posterioară (dorsală)
+! lupa | Genunchiul e umflat; durerea e mai mare când apeși în scobitura din spatele genunchiului.
+Pe buletinul RMN al Biancăi scrie: „leziune în partea posterioară (dorsală) a genunchiului”. Ce plan al corpului desparte partea posterioară de cea anterioară?
++ planul frontal, paralel cu fruntea
 - planul sagital, care desparte stânga de dreapta
 - planul transversal, care desparte o parte craniană de una caudală
 - planul medio-sagital, planul simetriei bilaterale
 - planul metameriei
-= Planul frontal e paralel cu fruntea și trece prin axele longitudinal și transversal, deci desparte fața de spate. Planul sagital conține axele longitudinal și sagital, iar planul transversal conține axele sagital și transversal.
+= Planul frontal e paralel cu fruntea și trece prin axele longitudinal și transversal, deci desparte partea din față (ventrală) de cea din spate (dorsală). Planul sagital conține axele longitudinal și sagital, iar planul transversal conține axele sagital și transversal.
 
 ? S 2 p5 D
 @ Domnul Ion, 72 de ani, fost miner
@@ -215,27 +215,27 @@ De ce trece crema grasă prin membranele celulelor pielii lui Radu, iar gelul pe
 
 ? K 2 p6 D
 @ Ioana, 35 de ani, profesoară de sport
-» „Am crampe la gambe noaptea. Am pus o soluție sărată pe piele, dar nu m-a ajutat deloc.”
-! intrebare | Ioana spune că a ținut comprese cu apă sărată pe gambă câte o oră.
-De ce nu a trecut sarea prin membranele celulelor pielii Ioanei? Ce este adevărat despre aceste membrane?
+» „Am crampe la gambe noaptea. Am masat seară de seară o cremă cu magneziu, dar nu m-a ajutat deloc.”
+! intrebare | Ioana spune că a întins crema pe pielea gambelor două săptămâni la rând.
+De ce nu trec ionii de magneziu din cremă prin membranele celulelor pielii Ioanei? Ce este adevărat despre aceste membrane?
 + sunt alcătuite în principal din fosfolipide și proteine
 + miezul lor hidrofob restricționează trecerea ionilor și a moleculelor hidrosolubile
 - glucidele de pe fața lor externă sunt încărcate pozitiv
 - proteinele lor se află doar pe fața internă
-= Membrana e făcută mai ales din fosfolipide și proteine, iar miezul ei hidrofob oprește ionii, cum sunt cei din sare. Glucidele membranare sunt încărcate negativ, iar proteinele pot fi pe fața externă, pe cea internă sau transmembranar.
+= Membrana e făcută mai ales din fosfolipide și proteine, iar miezul ei hidrofob oprește ionii, cum sunt cei de magneziu din cremă. Glucidele membranare sunt încărcate negativ, iar proteinele pot fi pe fața externă, pe cea internă sau transmembranar.
 
 ## Citoplasma și organitele
-? S 1 p7 D
-@ Mama
-» „Mă simt fără energie de când am fost răcită. Obosesc la orice efort.”
-! intrebare | Mama doarme bine și mănâncă normal, dar după două etaje de scări trebuie să se oprească.
-În ce organit al celulelor Mamei se produce energia (ATP) prin fosforilare oxidativă?
+? S 1 p7 L
+@ Irina, 22 de ani, studentă, alergătoare de cros
+» „La ultimii kilometri ai cursei picioarele nu mai au putere, deși mănânc bine și mă antrenez zilnic.”
+! microscop | Proba luată la laboratorul de medicină sportivă din mușchiul coapsei: fibrele sunt pline de organite cu membrana internă cutată în creste.
+În ce organite, multe în fibrele Irinei, se produce prin fosforilare oxidativă energia (ATP) de care are nevoie la efortul lung?
 + în mitocondrii
 - în ribozomi
 - în lizozomi
 - în aparatul Golgi
 - în centrozom
-= Mitocondriile au membrana internă cutată în creste, iar în matricea lor se află enzimele fosforilării oxidative, care sintetizează ATP. Ribozomii sintetizează proteine, iar lizozomii digeră.
+= Mitocondriile au membrana internă cutată în creste, iar în matricea lor se află enzimele fosforilării oxidative, care sintetizează ATP. Mușchii antrenați pentru efort lung au multe mitocondrii. Ribozomii sintetizează proteine, iar lizozomii digeră.
 
 ? S 2 p7 I
 @ Radu, 42 de ani, zidar
@@ -251,17 +251,17 @@ Ce organite cu enzime hidrolitice permit leucocitelor lui Radu să digere bacter
 - centriolii
 = Lizozomii sunt corpusculi sferici cu enzime hidrolitice care digeră particulele intrate în celulă. Sunt foarte importanți în celulele fagocitare (leucocite, macrofage). Prelungirile temporare văzute sunt pseudopodele.
 
-? S 2 p7 R
-@ Andrei, 24 de ani, curier
-» „M-am tăiat adânc la deget cu un cutter acum o lună. Rana s-a închis, dar vârful degetului a rămas amorțit.”
-! lupa | Cicatricea e închisă și curată; Andrei nu simte atingerea unui bețișor pe vârful degetului.
-Pielea lui Andrei s-a refăcut, dar neuronii tăiați nu se înmulțesc ca să fie înlocuiți. Ce organit le lipsește neuronilor?
+? S 2 p12 L
+@ Domnul Petre, 75 de ani, pensionar
+» „De la accidentul vascular de anul trecut mâna dreaptă a rămas slabă, deși fac zilnic exercițiile de recuperare.”
+! analize | RMN-ul creierului arată o zonă mică în care neuronii au murit; după un an, zona nu s-a refăcut.
+Neuronii morți ai domnului Petre nu au fost înlocuiți prin diviziunea celor din jur. Ce organit le lipsește neuronilor?
 + centrozomul, care participă la diviziunea celulară
 - mitocondria, care produce ATP
 - ribozomul, care sintetizează proteine
 - lizozomul, care digeră particule
 - nucleul, care conține materialul genetic
-= Centrozomul stă lângă nucleu, are doi centrioli perpendiculari și participă la diviziune. Neuronul nu are centrozom, de aceea nu se divide. Pielea se reface, dar neuronii pierduți nu sunt înlocuiți prin diviziune.
+= Centrozomul stă lângă nucleu, are doi centrioli perpendiculari și participă la diviziune. Neuronul nu are centrozom, de aceea nu se divide, iar neuronii morți după accident nu sunt înlocuiți de alții noi.
 
 ? S 3 p7 D
 @ Ioana, 35 de ani, profesoară de sport
@@ -300,16 +300,16 @@ Ce structuri din fibrele musculare ale Ioanei s-au contractat și au produs cram
 = Miofibrilele sunt organite specifice, contractile, ale fibrelor musculare. Neurofibrilele și corpii Nissl sunt organite specifice ale neuronului. Mitocondriile și lizozomii se găsesc aproape în toate celulele.
 
 ? S 2 p7 L
-@ Domnul Ion, 72 de ani, fost miner
-» „De când m-am lovit la cap, mâna dreaptă mi-e slabă și scap lucrurile.”
-! microscop | Neuronii din proba de comparație au în corpul celular granule mari, ca niște pete de tigru; în zona lovită sunt mult mai puține.
-Ce sunt granulele care s-au împuținat în neuronii domnului Ion?
+@ Doamna Carmen, 38 de ani, farmacistă
+» „Mi-au scos luna trecută o tumoră mică din creier și mi-e frică să nu-mi fi tăiat și din creierul sănătos.”
+! microscop | Pe marginea bucății scoase sunt câțiva neuroni normali, cu granule mari în corpul celular, ca niște pete de tigru.
+Ce sunt granulele din neuronii normali de pe marginea probei doamnei Carmen?
 + corpii Nissl (tigroizi), echivalentul ergastoplasmei, legați de sinteza proteinelor
 - miofibrile, organite contractile
 - incluziuni temporare cu pigmenți
 - lizozomi ai neuronului
 - centrioli modificați
-= Corpii Nissl, numiți și tigroizi, sunt pentru neuron ce este ergastoplasma pentru alte celule: au legătură cu sinteza proteinelor. Elementele contractile sunt miofibrilele.
+= Corpii Nissl, numiți și tigroizi, sunt pentru neuron ce este ergastoplasma pentru alte celule: au legătură cu sinteza proteinelor. Elementele contractile sunt miofibrilele, care se află în fibrele musculare.
 
 ? K 2 p7 L
 @ Domnul Ion, 72 de ani, fost miner
@@ -352,23 +352,23 @@ Celulele lui Luca pierduseră apă. Cum intră înapoi apa băută în ele, prin
 @ Mihai, 30 de ani, maratonist
 » „La ultimul kilometru mi s-au tăiat picioarele. Mi-a trecut după ce am băut o băutură cu zahăr.”
 !- stetoscop | Puls de sportiv, rar și regulat.
-!- analize | Glicemia după alergare: 85 mg/dl, normală.
-!+ intrebare | Mihai spune că s-a simțit mai bine la câteva minute după băutura dulce, fără niciun efort în plus.
-Zahărul din băutură (glucoza) e o moleculă mare și polară. Cum intră ea în celulele mușchilor lui Mihai?
+!+ analize | Glicemia la ultimul kilometru: 58 mg/dl, scăzută; la zece minute după băutura dulce: 92 mg/dl.
+!- intrebare | Mihai spune că a dormit bine în noaptea dinaintea cursei.
+Zahărul din băutură (glucoza) e o moleculă mare și polară. Cum a intrat el în celulele mușchilor lui Mihai?
 + prin difuziune facilitată, cu proteină transportoare și fără consum de energie
 - prin difuziune simplă prin bistratul lipidic
 - prin osmoză
 - prin transport activ primar
 - prin exocitoză
-= Glucoza e polară și mare, deci are nevoie de un transportor proteic. Merge spre locul unde e mai puțină, conform gradientului, așa că nu consumă ATP: este difuziune facilitată.
+= Glucoza e polară și mare, deci are nevoie de un transportor proteic. Merge spre locul unde e mai puțină, conform gradientului, așa că nu consumă ATP: este difuziune facilitată. Mușchii lui Mihai, care o consumau, o primesc repede din sânge.
 
 ? K 3 p8 L
 @ Domnul Gheorghe, 61 de ani, bucătar
 » „Mi s-au umflat gleznele și am o mâncărime pe tot corpul. Urinez mult mai puțin ca înainte.”
 ! analize | Uree mult crescută în sânge.
-Ureea se adună în sângele domnului Gheorghe pentru că rinichii nu o mai elimină. Care substanțe trec, la fel ca ureea, prin difuziune simplă direct prin membrana celulelor lui?
+Ureea se adună în sângele domnului Gheorghe pentru că rinichii nu o mai elimină. Ureea trece prin difuziune simplă, direct prin membrana celulelor lui. Care alte substanțe trec la fel?
 + hormonii steroizi
-+ ureea
++ dioxidul de carbon
 - glucoza
 - ionii, liberi, prin bistratul lipidic
 = Moleculele nepolare (O2, steroizi) și cele polare mici, neîncărcate electric (CO2, etanol, uree) difuzează prin membrană. Glucoza are nevoie de transportor, iar ionii trec numai prin canale ionice proteice.
@@ -377,7 +377,7 @@ Ureea se adună în sângele domnului Gheorghe pentru că rinichii nu o mai elim
 @ Domnul Costel, 55 de ani, tâmplar
 » „Îmi e sete tot timpul, urinez des și am slăbit fără să țin regim.”
 ! analize | Glicemie foarte mare; în urină apare glucoză.
-De obicei, rinichii recuperează tot zahărul cu ajutorul unor proteine transportoare. Ce explică de ce rinichii domnului Costel nu mai fac față?
+De obicei, rinichii recuperează tot zahărul cu ajutorul unor proteine transportoare. Ce este adevărat despre acest transport, care la domnul Costel nu mai face față?
 + transportul cu proteine transportoare este saturabil: are un transport maxim
 + moleculele asemănătoare pot intra în competiție pentru același transportor
 - transportul mediat nu are nicio limită de viteză
@@ -422,15 +422,15 @@ Mihai pierde săruri prin transpirație. Cum lucrează pompa care ține sodiul �
 
 ? S 2 p9 L
 @ Doamna Elena, 68 de ani, pensionară
-» „Simt uneori că inima mi-o ia la goană, mai ales seara.”
-! analize | Electrocardiograma arată activitatea electrică a inimii: bătăi regulate, în acest moment.
-Între două bătăi, celulele inimii doamnei Elena sunt în repaus. Cum e atunci interiorul lor față de exterior?
+» „Noaptea mi se amorțesc degetele de la mâna dreaptă și mă trezesc din somn.”
+! analize | Studiul de conducere nervoasă: fibrele nervoase ale mâinii conduc impulsurile, dar mai încet decât normal.
+Între două impulsuri, fibrele nervoase ale doamnei Elena sunt în repaus. Cum e atunci interiorul lor față de exterior?
 + negativ, între –65 mV și –85 mV
 - pozitiv, în jur de +40 mV
 - la fel ca exteriorul, 0 mV
 - negativ, între –10 și –20 mV
 - pozitiv, între +65 și +85 mV
-= În repaus interiorul celulei e negativ, între –65 și –85 mV, aproape de potențialul de echilibru pentru K+. Valorile pozitive apar doar în vârful potențialului de acțiune.
+= În repaus interiorul fibrei nervoase e negativ, între –65 și –85 mV, aproape de potențialul de echilibru pentru K+. Valorile pozitive, până la +40 mV, apar doar în vârful potențialului de acțiune.
 
 ? S 2 p10 R
 @ Monica, 34 de ani, contabilă
@@ -446,21 +446,21 @@ Lovitura a pornit un impuls în nervul Monicăi. Ce ioni au intrat primii în fi
 
 ? S 2 p10 D
 @ Luca, 12 ani, jucător de fotbal
-» „M-am lovit ușor la cot și m-a «curentat» la fel de tare ca atunci când am căzut pe el.”
-! intrebare | Luca spune că o atingere foarte ușoară nu l-a curentat deloc.
-De ce lovitura ușoară l-a curentat pe Luca la fel de tare ca una puternică?
-+ impulsul nervos e „tot sau nimic”: peste prag are mereu aceeași amplitudine, sub prag nu apare
-- impulsul crește proporțional cu stimulul
-- doar neuronii senzitivi răspund la stimuli
-- orice stimul, oricât de slab, dă același impuls
-- la stimuli mai puternici se deschid mai multe canale de K+
-= Potențialul de acțiune e de tip „tot sau nimic”: sub prag nu apare, iar peste prag are mereu aceeași amplitudine. De aceea atingerea foarte ușoară nu a produs nimic, iar cele două lovituri au dat același „curent”.
+» „M-am lovit la cot de colțul mesei și m-a «curentat» până în degetul mic.”
+! intrebare | Luca spune că, atunci când și-a atins cotul ușor, cu un deget, nu a simțit niciun „curent”.
+De ce atingerea ușoară nu a pornit niciun impuls în nervul lui Luca, iar lovitura da?
++ un stimul mai slab decât pragul nu declanșează impulsul, iar peste prag impulsul apare întreg („tot sau nimic”)
+- orice stimul, oricât de slab, produce un impuls mic
+- impulsul crește proporțional cu stimulul, deci atingerea ușoară a dat un impuls prea mic ca să se simtă
+- nervul răspunde doar la stimuli care durează peste un minut
+- atingerea ușoară a închis canalele de Na+
+= Potențialul de acțiune e de tip „tot sau nimic”: stimulii mai slabi decât pragul nu declanșează impulsul, iar cei peste prag nu dau o reacție mai amplă decât stimulul prag. Lovitura a depășit pragul, atingerea ușoară nu.
 
-? K 3 p10 D
+? K 3 p10 L
 @ Tudor, 16 ani, elev
-» „Am stat turcește o oră și mi-a amorțit piciorul. Mi-a trecut abia după ce m-am ridicat.”
-! intrebare | Tudor spune că a simțit întâi furnicături, apoi nimic, apoi din nou furnicături.
-Fibrele nervoase ale lui Tudor nu pot trimite impulsuri oricât de repede, una după alta. Ce este adevărat?
+» „Mi se amorțesc degetele când țin mult telefonul în mână, iar la neurologie mi-au dat șocuri mici la cot.”
+! analize | Când șocurile vin foarte des, unul imediat după altul, cel de-al doilea nu dă niciun răspuns; dacă vine puțin mai târziu și e mai puternic, răspunsul apare, dar e mai mic.
+De ce nu răspunde fibra nervoasă a lui Tudor la orice șoc, oricât de des ar veni? Ce este adevărat?
 + în perioada refractară absolută nu se obține un nou potențial de acțiune, indiferent de stimul
 + în perioada refractară relativă un stimul suficient de puternic poate porni un nou potențial
 - potențialul obținut în perioada relativă are amplitudine mai mare decât normal
@@ -495,15 +495,15 @@ Fibrele musculare ale lui Mihai transformă energia chimică în energie mecanic
 @ Doamna Rodica, 50 de ani, croitoreasă
 » „Am o umflătură în față, la gât, și obosesc foarte ușor.”
 !- intrebare | Doamna Rodica nu știe când a apărut umflătura; a observat-o în oglindă.
-!+ analize | Hormonul produs de glanda de pe gât se găsește în sânge; glanda nu are niciun canal spre exterior.
+!+ analize | Ecografie: glanda de pe gât e mărită; hormonii ei, măsurați într-o probă de sânge, sunt scăzuți.
 !- microscop | Pe un frotiu de sânge se văd hematii și leucocite normale.
 Ce fel de secreție are glanda de pe gâtul doamnei Rodica?
-+ endocrină, adică își trimite produsul în mediul intern (sânge)
++ endocrină, adică își trimite produsul în mediul intern, fără canale
 - exocrină, prin canale spre exterior
 - pinocitoză
 - difuziune facilitată
 - contractilitate
-= Endo înseamnă înăuntru: secreția endocrină trimite produsele în mediul intern (sânge), fără canale. Cea exocrină le trimite în afară, prin canale, cum fac glandele salivare.
+= Endo înseamnă înăuntru: secreția endocrină trimite produsele în mediul intern (sânge), fără canale; de aceea hormonii glandei se măsoară în sânge. Cea exocrină le trimite în afară, prin canale, cum fac glandele salivare.
 
 ## Țesuturile
 ? S 2 p11 I
@@ -581,7 +581,7 @@ Ce fel de os s-a fisurat la capătul femurului domnului Petre?
 ? S 2 p11 R
 @ Andrei, 24 de ani, curier
 » „Mă doare gâtul de trei zile și am niște umflături dureroase sub falcă.”
-! lupa | Sub mandibulă, de ambele părți, se simt câteva noduli moi, mobili, dureroși la apăsare.
+! lupa | Sub mandibulă, de ambele părți, se simt câțiva noduli moi, mobili, dureroși la apăsare.
 Ganglionii limfatici ai lui Andrei s-au umflat din cauza infecției. Ce țesut le formează scheletul, ca și splinei?
 + țesutul conjunctiv reticulat
 - țesutul fibros
@@ -601,17 +601,17 @@ Ce este adevărat despre mușchii obosiți ai Biancăi?
 - miocardul ei este țesut muscular neted visceral
 = Mușchii picioarelor sunt striați scheletici, iar inima e țesut striat de tip cardiac. Țesutul neted există ca visceral (în pereții organelor) și multiunitar (de exemplu în iris).
 
-? S 1 p11 L
+? S 1 p7 L
 @ Ana, 27 de ani, laborantă
 » „Sunt palidă și obosită de o lună, iar seara mi se taie respirația pe scări.”
-! microscop | În picătura de sânge a Anei, celulele roșii sunt rare și plutesc într-un lichid gălbui.
-Ana are prea puține celule roșii. Din ce este făcut sângele ei?
-+ din celule care plutesc într-o substanță intercelulară lichidă, plasma: un țesut conjunctiv fluid
-- din straturi de celule lipite, ca un epiteliu de acoperire
-- din fibre contractile, ca un țesut muscular
-- din celule prinse într-o substanță semidură, ca un cartilaj
-- din neuroni și celule gliale
-= Sângele este țesut conjunctiv fluid: celulele lui (hematii, leucocite, trombocite) plutesc în plasmă, substanța intercelulară lichidă. La Ana, plasma e normală, dar celulele roșii sunt prea puține.
+! microscop | În picătura de sânge a Anei, celulele roșii sunt rare: mici discuri care plutesc într-un lichid gălbui.
+Ana are prea puține celule roșii. Ce particularitate au celulele roșii adulte din sângele ei?
++ nu au nucleu: sunt celule anucleate
+- au doi nuclei, ca hepatocitele
+- au mulți nuclei, ca fibra musculară striată
+- au prelungiri permanente, ca neuronii
+- formează pseudopode, ca leucocitele
+= Majoritatea celulelor au un nucleu, dar există excepții: hepatocitele au doi, fibra musculară striată are mulți, iar hematia adultă nu are niciunul. Leucocitele formează pseudopode temporare. Sângele e un țesut conjunctiv fluid, cu celulele plutind în plasmă.
 
 ? S 2 p11 R
 @ Tudor, 16 ani, elev
@@ -627,15 +627,15 @@ Ce strat căptușește locul rănit din obrazul lui Tudor?
 
 ? S 3 p11 R
 @ Mama
-» „Am pielea mâinilor uscată și crăpată de la frig.”
-! lupa | Pielea e aspră, dar celulele de la suprafață stau strâns lipite între ele și nu se desprind la frecare.
-Ce ține lipite celulele epiteliului de pe mâinile Mamei?
+» „Am pielea mâinilor crăpată de la frig și mi-e teamă că o să mi se jupoaie.”
+! lupa | Pielea e aspră și crăpată, dar la frecarea cu un tifon nu se desprinde nimic de pe ea.
+Ce ține celulele epiteliului de pe mâinile Mamei lipite unele de altele, chiar și acum?
 + o substanță intercelulară foarte puțină, numită substanță de ciment
 - o substanță intercelulară abundentă, numită substanță fundamentală
 - plasma
 - sarcoplasma
 - nucleoplasma
-= Celulele unui țesut sunt unite printr-o substanță intercelulară. Când e foarte puțină, cum e în epitelii, se numește „substanță de ciment”; când e multă, „substanță fundamentală”.
+= Celulele unui țesut sunt unite printr-o substanță intercelulară. Când e foarte puțină, cum e în epitelii, se numește „substanță de ciment”; când e multă, „substanță fundamentală”. Crăpăturile Mamei se închid cu o cremă grasă și mănuși pe frig.
 
 ? S 2 p11 L
 @ Domnul Gheorghe, 61 de ani, bucătar
@@ -650,17 +650,17 @@ Ce celule, care fac parte din țesutul nervos, s-au înmulțit la domnul Gheorgh
 = Țesutul nervos are neuroni, care transmit impulsuri, și celule gliale (nevroglia), care îi susțin, îi hrănesc și îi protejează. Neuronii nu se divid, dar celulele gliale da.
 
 ## Celula: formă, dimensiuni, nucleu
-? S 2 p5 L
+? S 2 p7 R
 @ Radu, 42 de ani, zidar
 » „Am simțit o pocnitură în coapsă când am ridicat un sac de ciment și acum am o vânătaie mare.”
-! microscop | În proba din zona lezată se văd celule foarte lungi, cu mulți nuclei.
-Ce celule s-au rupt în coapsa lui Radu?
-+ fibre musculare striate, celule polinucleate
-- hepatocite, celule binucleate
-- hematii, celule anucleate
-- celule adipoase, globuloase
-- neuroni, celule stelate
-= Fibra musculară striată e o celulă foarte lungă (5–15 cm) și are mulți nuclei. Hepatocitul are doi nuclei, iar hematia adultă niciunul.
+! lupa | Pe fața din față a coapsei e o vânătaie mare; când Radu încordează mușchiul, se simte o adâncitură în el.
+S-au rupt celule din mușchiul coapsei lui Radu. Ce au deosebit aceste celule?
++ sunt fibre musculare striate, celule foarte lungi, cu mulți nuclei
+- sunt hepatocite, celule cu doi nuclei
+- sunt hematii, celule fără nucleu
+- sunt celule adipoase, globuloase
+- sunt neuroni, celule stelate
+= Fibra musculară striată e o celulă foarte lungă și are mulți nuclei (e polinucleată). Hepatocitul are doi nuclei, iar hematia adultă niciunul.
 
 ## Transportul transmembranar
 ? S 3 p9 R
@@ -706,12 +706,12 @@ Mihai are nevoie de perfuzie. Ce este adevărat despre ce s-ar întâmpla cu hem
 » „Am pus mâna pe o oală fierbinte și am tras-o înapoi înainte să-mi dau seama.”
 ! lupa | Pe palmă e o înroșire mică; Cristina simte bine atingerea.
 Durerea a plecat ca impuls pe nervii Cristinei. Ce se întâmplă cu membrana fibrelor nervoase în timpul impulsului?
-+ interiorul devine pentru scurt timp pozitiv față de exterior (aproximativ +35 mV)
++ interiorul devine pentru scurt timp pozitiv față de exterior (până la aproximativ +40 mV)
 - interiorul devine și mai negativ, permanent
 - membrana rămâne la potențialul de repaus
 - ionii de K+ intră masiv în celulă
 - pompa de Na+/K+ se oprește definitiv
-= În timpul potențialului de acțiune Na+ intră, iar interiorul devine pozitiv (inversarea polarității, până la aproximativ +35 mV). Apoi K+ iese, iar membrana revine spre potențialul de repaus.
+= În timpul potențialului de acțiune Na+ intră, iar interiorul devine pozitiv (inversarea polarității, de la –65 mV până la aproximativ +40 mV). Apoi K+ iese, iar membrana revine spre potențialul de repaus.
 
 ? K 2 p9 L
 @ Ioana, 35 de ani, profesoară de sport

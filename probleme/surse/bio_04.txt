@@ -31,14 +31,14 @@ Rinichii doamnei Elena au celule endocrine. Ce este adevărat despre organele ca
 ? S 1 p54 D
 @ Domnul Ion, 72 de ani, fost miner
 » „De o vreme mi-e frig tot timpul, m-am îngrășat și abia mă mișc.”
-! intrebare | Domnul Ion spune că mănâncă la fel ca înainte.
-Glandele endocrine ale domnului Ion lucrează prea încet. Care este principalul lor rol, care s-a dereglat la el?
-+ reglarea metabolismului celular
-- digestia alimentelor în stomac
-- conducerea impulsurilor nervoase
-- transportul oxigenului
-- contracția mușchilor scheletici
-= Principalul rol al glandelor endocrine este reglarea metabolismului celular. Sistemul endocrin coordonează pe cale umorală activitatea organelor și este controlat de sistemul nervos.
+! intrebare | Domnul Ion spune că mănâncă la fel ca înainte și doarme mult.
+O glandă endocrină a domnului Ion lucrează prea încet. De ce i s-a încetinit tot corpul, deși mănâncă la fel?
++ glandele endocrine reglează metabolismul celular, iar hormonul lipsă îl încetinește
+- stomacul lui nu mai digeră alimentele
+- nervii lui nu mai conduc impulsurile
+- sângele lui nu mai transportă oxigen
+- mușchii lui scheletici și-au pierdut fibrele
+= Principalul rol al glandelor endocrine este reglarea metabolismului celular. Sistemul endocrin coordonează pe cale umorală activitatea organelor și este controlat de sistemul nervos. Când un hormon lipsește, celulele lucrează mai încet: domnului Ion îi e frig, se îngrașă și obosește.
 
 ## Hipofiza și legăturile cu hipotalamusul
 ? K 2 p54 L
@@ -55,14 +55,14 @@ Formațiunea domnului Paul e pe hipofiză. Ce este adevărat despre această gla
 ? S 2 p54 L
 @ Monica, 34 de ani, contabilă
 » „După accidentul de mașină sunt mereu obosită, mi-e frig și nu mai am ciclu.”
-! analize | RMN: vasele care leagă hipotalamusul de lobul anterior al hipofizei sunt lezate; hipofiza însăși e intactă.
-Ce legătură s-a întrerupt la Monica?
-+ sistemul port-hipotalamo-hipofizar, descris de Grigore T. Popa și Unna Fielding
+! analize | RMN: fractură la baza craniului, chiar în zona dintre hipotalamus și hipofiză; hipofiza e intactă, iar Monica nu urinează mai mult ca înainte.
+Ce legătură dintre hipotalamus și hipofiză s-a întrerupt la Monica?
++ sistemul port-hipotalamo-hipofizar, prin care hipotalamusul controlează pe cale vasculară lobul anterior al hipofizei
 - tractul nervos hipotalamo-hipofizar spre neurohipofiză
 - calea optică
 - calea piramidală
 - legătura dintre tiroidă și paratiroide
-= Grigore T. Popa și Unna Fielding au descris sistemul port-hipotalamo-hipofizar, prin care hipotalamusul controlează adenohipofiza pe cale vasculară. Cu neurohipofiza, hipotalamusul e legat prin tractul nervos hipotalamo-hipofizar.
+= Hipotalamusul controlează adenohipofiza pe cale vasculară, prin sistemul port-hipotalamo-hipofizar descris de Grigore T. Popa și Unna Fielding. Fără el scad hormonii care stimulează tiroida, suprarenalele și ovarele. Cu neurohipofiza, hipotalamusul e legat prin tractul nervos hipotalamo-hipofizar; urina normală arată că acesta merge.
 
 ? S 2 p54 L
 @ Doamna Viorica, 59 de ani, vânzătoare
@@ -234,17 +234,17 @@ Ambele senzații sunt produse de același hormon, eliberat din neurohipofiză. C
 = Oxitocina contractă uterul și celulele mioepiteliale din jurul alveolelor mamare, deci laptele este expulzat. Producerea laptelui ține de prolactina din adenohipofiză.
 
 ## Glandele suprarenale
-? S 2 p56 D
+? S 2 p56 L
 @ Radu, 42 de ani, zidar
-» „De când țin o dietă fără nicio grăsime sunt sleit și nu mai fac față la stres.”
-! intrebare | Radu spune că nu mai mănâncă nici ouă, nici unt, nici carne de luni de zile.
-Din ce își fac suprarenalele lui Radu hormonii corticali?
-+ din colesterol: sunt de natură lipidică (steroizi)
-- din aminoacizi: sunt proteine
-- din glucoză: sunt glucide
-- din iod
-- din calciu
-= Hormonii corticosuprarenalei se sintetizează din colesterol, deci sunt de natură lipidică (steroizi). Rolul lor este vital.
+» „De câteva luni sunt sleit, am slăbit și nu mai fac față la nimic stresant.”
+! analize | Cortizolul din sânge e mult scăzut; corticosuprarenalele secretă puțin.
+Ce fel de hormoni îi lipsesc lui Radu și din ce se sintetizează ei?
++ hormoni de natură lipidică (steroizi), sintetizați din colesterol
+- proteine, sintetizate din aminoacizi
+- glucide, sintetizate din glucoză
+- hormoni sintetizați din iod
+- hormoni sintetizați din calciu
+= Hormonii corticosuprarenalei se sintetizează din colesterol, deci sunt de natură lipidică (steroizi). Rolul lor este vital, de aceea lipsa lor îl lasă pe Radu fără putere și fără răspuns la stres.
 
 ? K 3 p56 L
 @ Ana, 27 de ani, laborantă
@@ -500,16 +500,16 @@ Pancreasul domnului Ion nu mai secretă insulină. De ce slăbește, deși măn�
 = Insulina, descoperită prima dată de Nicolae C. Paulescu în 1921, este singurul hormon hipoglicemiant și singurul hormon anabolizant pentru toate metabolismele intermediare. Fără ea, corpul nu depozitează glucoza, grăsimile și proteinele, ci le consumă.
 
 ? S 2 p59 D
-@ Mihai, 30 de ani, maratonist
-» „După o masă mare cu paste, glicemia mi-a crescut, dar după două ore era iar normală.”
-! intrebare | Mihai și-a măsurat singur glicemia: 150 mg/dl la 30 de minute după masă și 95 mg/dl la două ore.
-Ce hormon i-a readus lui Mihai glicemia la normal?
+@ Doamna Viorica, 59 de ani, vânzătoare
+» „Mi-e sete des și m-au trimis la un test în care am băut un pahar cu glucoză. Mi-e frică să nu am diabet.”
+! intrebare | Doamna Viorica îți arată rezultatul: glicemia a fost 150 mg/dl la 30 de minute și 95 mg/dl la două ore.
+Rezultatul doamnei Viorica e normal. Ce hormon i-a readus glicemia la valoarea de dinainte?
 + insulina, singurul hormon hipoglicemiant
 - glucagonul
 - adrenalina
 - cortizolul
 - tiroxina
-= Insulina este singurul hormon hipoglicemiant. Glucagonul, adrenalina, cortizolul și hormonii tiroidieni cresc glicemia.
+= Insulina este singurul hormon hipoglicemiant. Glucagonul, adrenalina, cortizolul și hormonii tiroidieni cresc glicemia. Fiindcă glicemia a revenit repede, insulina doamnei Viorica își face treaba.
 
 ? S 2 p59 L
 @ Domnul Costel, 55 de ani, tâmplar
@@ -536,14 +536,14 @@ Ce semne de diabet zaharat are domnul Petre?
 
 ? K 2 p60 D
 @ Ioana, 35 de ani, profesoară de sport
-» „Am alergat două ore pe nemâncate și totuși nu am leșinat. Cum de am avut energie?”
-! intrebare | Ioana spune că la final era doar flămândă, fără amețeli.
-Glucagonul Ioanei a ținut glicemia sus. Ce este adevărat despre el?
+» „Am alergat două ore pe nemâncate și la final îmi tremurau mâinile. Pot să mai alerg așa?”
+! intrebare | Ioana spune că la final era foarte flămândă și tremurată, dar nu a amețit și nu a leșinat.
+Glucagonul Ioanei i-a ținut glicemia cât de cât sus. Ce este adevărat despre el?
 + stimulează glicogenoliza și gluconeogeneza
 + stimulează lipoliza
 + stimulează secreția biliară
 - stimulează secreția gastrică
-= Glucagonul crește glicemia: stimulează glicogenoliza, gluconeogeneza și lipoliza. Stimulează secreția biliară, dar scade secreția gastrică.
+= Glucagonul crește glicemia: stimulează glicogenoliza, gluconeogeneza și lipoliza. Stimulează secreția biliară, dar scade secreția gastrică. Rezervele de glicogen se golesc însă, de aceea e mai bine ca Ioana să mănânce ceva înainte de o alergare lungă.
 
 ? S 2 p60 I
 @ Domnul Ion, 72 de ani, fost miner
@@ -573,15 +573,15 @@ Ce este umbra de pe radiografia Sofiei?
 = Timusul e retrosternal, are rol endocrin până la pubertate și apoi involuează, fără să dispară complet. La un copil e mare și normal. În el, celulele stem venite din măduva hematogenă devin limfocite T.
 
 ? K 3 p60 D
-@ Cristina, 45 de ani, asistentă medicală
-» „Iau cortizon de câteva luni pentru alergie și răcesc din orice.”
-! intrebare | Cristina spune că a avut patru răceli de la începutul tratamentului.
-Cortizonul i-a redus Cristinei timusul. Ce este adevărat despre timus?
+@ Luca, 12 ani, jucător de fotbal
+» „Iau de câteva luni pastile cu cortizon pentru o boală de rinichi și răcesc din orice.”
+! intrebare | Luca spune că a avut patru răceli de la începutul tratamentului.
+Cortizonul i-a redus lui Luca timusul. Ce este adevărat despre timus?
 + extractele de timus stimulează mineralizarea osoasă
 + extractele de timus au efecte de oprire a mitozelor
 - funcțiile timusului sunt stimulate puternic de hormonii steroizi
 - timusul dispare complet după pubertate
-= Hormonii steroizi blochează puternic funcțiile timusului și îi produc involuția, de aceea Cristina are mai puțină apărare. Extractele de timus stimulează mineralizarea osoasă și opresc mitozele. După pubertate timusul involuează, dar nu dispare complet.
+= Hormonii steroizi blochează puternic funcțiile timusului și îi produc involuția, de aceea Luca are mai puțină apărare. Extractele de timus stimulează mineralizarea osoasă și opresc mitozele. După pubertate timusul involuează, dar nu dispare complet.
 
 ? S 2 p60 I
 @ Domnul Vasile, 58 de ani, șofer de autobuz
@@ -673,7 +673,7 @@ Ce face insulina, în mod normal, ca să coboare glicemia după masă?
 = După masă glicemia crește, celulele beta secretă insulină, iar insulina crește intrarea glucozei în mușchi și în țesutul adipos și stimulează glicogenogeneza. Astfel glicemia coboară la normal.
 
 ? K 3 p59 L
-@ Domnul Dorin, 45 de ani, avocat
+@ Domnul Marin, 62 de ani, brutar
 » „Am glicemia mare de ani de zile, iar ecografia arată ficatul mărit.”
 ! analize | Insulina e scăzută; ficatul e mărit.
 Ce efecte are insulina, în mod normal, la nivelul ficatului domnului Dorin?

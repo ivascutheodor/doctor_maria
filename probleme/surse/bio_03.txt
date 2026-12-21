@@ -275,8 +275,8 @@ Ce este adevărat despre mirosul lui Radu?
 ? S 2 p43 D
 @ Doamna Rodica, 50 de ani, croitoreasă
 » „Am simțit miros de gaz în bucătărie și m-a apucat o durere de cap.”
-! intrebare | Doamna Rodica a oprit robinetul buteliei și a deschis geamul; acum se simte mai bine.
-Cum și-a dat seama doamna Rodica de scurgere, deși gazul din butelie nu are miros?
+! intrebare | Doamna Rodica a închis robinetul de gaz al aragazului și a deschis geamul; acum se simte mai bine.
+Cum și-a dat seama doamna Rodica de scurgere, deși metanul din rețeaua de gaz nu are miros?
 + gazului i se adaugă mercaptan, la care avem o sensibilitate olfactivă foarte mare
 - metanul are un miros foarte puternic
 - receptorii olfactivi simt orice gaz, chiar fără miros
@@ -337,9 +337,9 @@ Ce neuron al căii gustului se află în bulb, unde e leziunea domnului Petre?
 
 ? K 3 p43 L
 @ Monica, 34 de ani, contabilă
-» „De la răceală mâncarea mi se pare fadă, chiar și cea sărată.”
-! microscop | Raclajul de pe limbă: celule descuamate și mucus, care acoperă papilele.
-Ce este adevărat despre ce se petrece în celulele gustative ale Monicăi când gustul funcționează?
+» „M-am fript la limbă cu o ciorbă fierbinte și de două zile nu simt bine nici sarea.”
+! microscop | Raclajul de pe vârful limbii: celule de la suprafață desprinse de arsură; mugurii gustativi de dedesubt sunt întregi.
+Gustul Monicăi va reveni. Ce este adevărat despre ce se petrece în celulele ei gustative, când gustul funcționează?
 + substanțele se leagă de proteine receptoare din membrana microvililor
 + se deschid canale ionice
 + apare potențialul de receptor
@@ -494,15 +494,15 @@ Lumina trece prin corneea zgâriată a lui Tudor. Prin ce trece apoi, în ordine
 
 ? S 2 p45 D
 @ Ioana, 35 de ani, profesoară de sport
-» „Am nevoie de ochelari de +2 dioptrii pentru citit. Cât adaugă ei față de ochiul meu?”
-! intrebare | Ioana vrea să știe cât de mult schimbă ochelarii puterea ochiului.
-Ca să judeci cât contează ochelarii Ioanei, pornești de la ochiul normal. Ce putere are aparatul lui dioptric, considerat o singură lentilă?
+» „Când citesc fără ochelarii mei de +2 dioptrii, după o jumătate de oră mă doare capul.”
+! intrebare | Ioana spune că, cu ochelarii, citește liniștită și o oră întreagă.
+Ochelarii de +2 dioptrii adaugă puțin la puterea ochiului Ioanei, dar o scapă de efort. Ce putere are aparatul dioptric al ochiului normal, considerat o singură lentilă?
 + aproximativ 60 de dioptrii, cu centrul optic la 17 mm în fața retinei
 - 2 dioptrii
 - 20 de dioptrii, cu centrul optic pe retină
 - 100 de dioptrii
 - 6 dioptrii, cu centrul optic în cristalin
-= Corneea și cristalinul dau împreună circa 60 de dioptrii (40 + 20), cu centrul optic la 17 mm în fața retinei. Ochelarii de +2 adaugă foarte puțin la această putere.
+= Corneea și cristalinul dau împreună circa 60 de dioptrii (40 + 20), cu centrul optic la 17 mm în fața retinei. Ochelarii de +2 adaugă foarte puțin la această putere, dar destul cât ochiul să nu mai forțeze la citit.
 
 ? K 3 p45 D
 @ Monica, 34 de ani, contabilă
@@ -567,16 +567,16 @@ Ce problemă de vedere are Fratele și cu ce se corectează?
 = Ochiul miop are retina la peste 17 mm de centrul optic, deci imaginea obiectelor îndepărtate se formează înaintea retinei. Persoana apropie obiectele, iar corecția se face cu lentile divergente.
 
 ? S 2 p46 R
-@ Doamna Rodica, 50 de ani, croitoreasă
-» „Ca să bag ața în ac, trebuie să țin acul cât mai departe de ochi.”
-! lupa | Doamna Rodica depărtează obiectele ca să le vadă clar.
-Ce problemă de vedere are doamna Rodica și cum se corectează?
+@ Sofia, 8 ani
+» „Când citesc, literele mi se încețoșează și mă dor ochii, așa că țin cartea cât mai departe.”
+! lupa | Sofia citește fără greș literele de pe tabla din fundul cabinetului, dar ține cartea la distanța brațului.
+Ce problemă de vedere are Sofia și cum se corectează?
 + hipermetropie, corectată cu lentile convergente
 - miopie, corectată cu lentile divergente
 - astigmatism, corectat cu lentile cilindrice
 - hipermetropie, corectată cu lentile divergente
 - daltonism, corectat cu lentile colorate
-= La ochiul hipermetrop retina e la mai puțin de 17 mm de centrul optic, iar persoana depărtează obiectele ca să le vadă clar. Se corectează cu lentile convergente.
+= La ochiul hipermetrop retina e la mai puțin de 17 mm de centrul optic: imaginile de aproape nu se formează clar, iar persoana depărtează obiectele ca să le vadă. Se corectează cu lentile convergente. Miopul, invers, vede clar aproape și încețoșat departe.
 
 ? S 2 p46 L
 @ Monica, 34 de ani, contabilă
@@ -638,7 +638,7 @@ Ce funcție a ochilor domnului Ion e redusă?
 - acomodarea pentru aproape
 - vederea în profunzime
 - mișcările ochilor
-= Reducerea vederii diurne se numește hemeralopie, iar a celei nocturne nictalopie. Vederea diurnă și a culorilor e asigurată de conuri, cea nocturnă de bastonașe.
+= Reducerea vederii diurne se numește hemeralopie, iar a celei nocturne nictalopie. Vederea diurnă și a culorilor e asigurată de conuri, cea nocturnă de bastonașe. Atenție: așa le definește manualul; în multe cărți de medicină termenii apar invers.
 
 ? K 2 p47 L
 @ Fratele
@@ -665,7 +665,7 @@ Ce ar trebui să vadă Irina pe ecran, dacă toate conurile ei lucrează normal?
 
 ## Calea optică și aria vizuală
 ? S 2 p47 L
-@ Domnul Nicu, 47 de ani, electrician
+@ Domnul Liviu, 60 de ani, profesor
 » „Mă lovesc de tocurile ușilor, pe ambele părți. Nu văd ce e lângă mine, doar ce e în față.”
 ! analize | RMN: o formațiune care apasă pe chiasma optică, sub creier.
 De ce o leziune în chiasma optică îi strică domnului Nicu vederea laterală la ambii ochi?
@@ -797,7 +797,7 @@ Ce mușchi a protejat-o pe Ioana de vibrațiile puternice?
 - mușchiul ciliar
 - mușchiul sternocleidomastoidian
 - diafragma
-= Mușchiul ciocanului diminuează vibrațiile puternice, iar mușchiul scăriței le amplifică pe cele slabe. Așa se reglează intensitatea undei sonore.
+= Mușchiul ciocanului diminuează vibrațiile puternice, iar mușchiul scăriței le amplifică pe cele slabe. Așa se reglează intensitatea undei sonore. (Așa spune manualul; în fiziologia actuală se consideră că ambii mușchi atenuează sunetele puternice.)
 
 ? K 3 p49 D
 @ Domnul Gheorghe, 61 de ani, bucătar
@@ -873,7 +873,7 @@ Ce neuron al căii auzului se află în coliculul inferior?
 
 ? S 2 p51 R
 @ Mama
-» „De când am urechea dreaptă înfundată de la răceală, nu mai știu de unde sună telefonul în casă.”
+» „De câteva zile am urechea dreaptă înfundată și nu mai știu de unde sună telefonul în casă.”
 ! lupa | Urechea dreaptă e înfundată cu ceară; cea stângă e curată.
 Cum își dă seama Mama, în mod normal, de unde vine sunetul?
 + din decalajul în timp și din diferența de intensitate cu care sunetul ajunge la cele două urechi
@@ -881,7 +881,7 @@ Cum își dă seama Mama, în mod normal, de unde vine sunetul?
 - doar cu urechea stângă
 - din vibrațiile simțite în piele
 - cu ajutorul canalelor semicirculare
-= Sunetul ajunge puțin mai devreme și puțin mai tare la urechea mai apropiată de sursă. Creierul compară cele două semnale și apreciază direcția; cu o ureche înfundată, comparația nu mai iese.
+= Sunetul ajunge puțin mai devreme și puțin mai tare la urechea mai apropiată de sursă. Creierul compară cele două semnale și apreciază direcția; cu o ureche înfundată, comparația nu mai iese. După scoaterea dopului de ceară, Mama va auzi din nou direcția.
 
 ## Analizatorul vestibular
 ? S 2 p52 D
@@ -1008,12 +1008,12 @@ Picăturile au blocat diafragma care reglează lumina ce intră în ochi. În ce
 
 ? S 1 p42 R
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „De la gripă nu mai simt mirosul parfumului și nici al mâncării.”
-! lupa | Mucoasa din nas e umflată și roșie.
-Unde se află mucoasa olfactivă la care nu mai ajung mirosurile doamnei Rodica?
-+ în partea postero-superioară a foselor nazale
-- la intrarea în nări
-- pe vârful limbii
-- în urechea medie
-- în laringe
-= Mucoasa olfactivă se află în partea postero-superioară a foselor nazale. Când mucoasa e umflată, substanțele odorante nu mai ajung ușor până acolo, așa că doamna Rodica nu mai simte mirosurile.
+» „Ca să-mi dau seama dacă s-a ars mâncarea, trebuie să trag aer adânc pe nas de câteva ori.”
+! lupa | Mucoasa din partea de jos a nasului e normală; doamna Rodica respiră liniștit pe nas.
+De ce o ajută pe doamna Rodica să tragă aer adânc pe nas ca să simtă mirosul?
++ aerul ajunge astfel în partea postero-superioară a foselor nazale, unde se află mucoasa olfactivă
+- aerul ajunge la receptorii de la intrarea în nări
+- aerul ajunge mai repede pe vârful limbii
+- aerul ajunge în urechea medie
+- aerul ajunge în laringe
+= Mucoasa olfactivă se află în partea postero-superioară a foselor nazale, deasupra drumului obișnuit al aerului. Când tragem adânc aer pe nas, mai multe substanțe mirositoare ajung până acolo și se dizolvă în mucus.

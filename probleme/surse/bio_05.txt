@@ -56,15 +56,15 @@ Ce se va întâmpla, pe la 20–25 de ani, cu banda clară de lângă capătul o
 @ Domnul Petre, 75 de ani, pensionar
 » „Mă scârțâie genunchii și mă dor când urc scările.”
 !- stetoscop | Inima domnului Petre bate regulat.
-!+ analize | Radiografie: stratul neted care acoperă capetele oaselor genunchiului e subțiat.
+!+ analize | Radiografie: spațiul dintre oasele genunchiului e îngustat, iar capetele oaselor aproape se ating.
 !- microscop | Frotiul de sânge al domnului Petre e normal.
-Ce s-a subțiat pe capetele oaselor genunchiului domnului Petre?
+Ce s-a tocit pe capetele oaselor genunchiului domnului Petre?
 + un strat subțire de cartilaj hialin, numit cartilaj articular
 - periostul
 - cartilajul de creștere
 - măduva roșie
 - un strat de os spongios
-= După ce creșterea s-a oprit, epifizele rămân acoperite de un strat subțire de cartilaj hialin, cartilajul articular, care face mișcarea în articulație netedă. Când se tocește, apar durerea și scârțâitul.
+= După ce creșterea s-a oprit, epifizele rămân acoperite de un strat subțire de cartilaj hialin, cartilajul articular, care face mișcarea în articulație netedă. Cartilajul nu se vede pe radiografie, dar când se tocește, spațiul dintre oase se îngustează și apar durerea și scârțâitul.
 
 ## Clasificarea oaselor
 ? K 2 p63 L
@@ -139,16 +139,17 @@ Ce os și-a lovit Mama?
 = Occipitalul formează ceafa craniului și este unul dintre cele patru oase nepereche ale neurocraniului.
 
 ## Coloana vertebrală
-? K 2 p64 R
+? S 2 p64 R
 @ Domnul Vasile, 58 de ani, șofer de autobuz
 » „Mă doare spatele și abia îmi întorc capul și trunchiul când dau cu spatele cu autobuzul.”
-! lupa | Mușchii din lungul spatelui sunt contractați; domnul Vasile abia se răsucește spre spate.
-Ce roluri are coloana domnului Vasile?
-+ ax de susținere a corpului
-+ protejarea măduvei spinării
+! lupa | Mușchii din lungul spatelui sunt contractați; domnul Vasile abia se răsucește spre spate, dar merge drept și simte bine picioarele.
+Ce rol al coloanei vertebrale e stânjenit acum la domnul Vasile?
 + executarea mișcărilor trunchiului și capului
-- producerea celulelor sangvine doar în canalul vertebral
-= Coloana are un triplu rol: susține corpul, protejează măduva spinării și permite mișcările trunchiului și capului. Celulele sangvine se formează în măduva roșie a oaselor, nu în canalul vertebral.
+- protejarea măduvei spinării
+- producerea celulelor sangvine în canalul vertebral
+- protejarea inimii și a plămânilor
+- protejarea encefalului
+= Coloana are un triplu rol: susține corpul, protejează măduva spinării și permite mișcările trunchiului și capului. Domnul Vasile merge drept și simte bine picioarele, deci măduva e protejată, dar mușchii contractați îi blochează răsucirea. Celulele sangvine se formează în măduva roșie a oaselor.
 
 ? S 2 p64 D
 @ Radu, 42 de ani, zidar
@@ -288,7 +289,7 @@ Ce os l-a lovit pe Luca?
 ? S 1 p65 L
 @ Tudor, 16 ani, elev
 » „Am căzut cu skateboardul și mă doare coapsa, nu pot călca.”
-! analize | Radiografie: fractură în osul coapsei, cel mai lung os din corp.
+! analize | Radiografie: fractură la jumătatea osului din coapsă.
 Ce os și-a rupt Tudor?
 + femurul
 - tibia
@@ -350,13 +351,13 @@ Ce este adevărat despre compoziția oaselor doamnei Lucia?
 !- stetoscop | Inima doamnei Elena bate regulat.
 !+ analize | CT: o fisură mică în osul craniului; creierul de dedesubt e neatins.
 !- microscop | Frotiul de sânge al doamnei Elena e normal.
-Ce rol al oaselor a protejat-o pe doamna Elena?
-+ rolul de protecție: cutia craniană protejează encefalul
-- rolul antitoxic
-- rolul hematopoietic
-- rolul de pârghie
-- rolul de depozit de grăsime
-= Oasele protejează organele vitale: cutia craniană encefalul, canalul rahidian măduva, cutia toracică inima și plămânii, iar bazinul organele pelvine.
+De ce creierul doamnei Elena a rămas neatins, deși osul s-a fisurat?
++ cutia craniană protejează encefalul: e rolul de protecție al oaselor
+- oasele au rol antitoxic
+- oasele au rol hematopoietic
+- oasele au rol de pârghie
+- oasele depozitează grăsime
+= Oasele protejează organele vitale: cutia craniană encefalul, canalul rahidian măduva, cutia toracică inima și plămânii, iar bazinul organele pelvine. Osul a preluat lovitura, iar fisura se va vindeca.
 
 ## Articulațiile
 ? S 2 p67 L
@@ -472,8 +473,8 @@ Ce elemente are articulația mobilă de la degetele doamnei Rodica?
 ? S 2 p68 L
 @ Ștefan, 17 ani, handbalist
 » „Am simțit o smucitură în spatele coapsei la sprint și acum mă doare la fiecare pas.”
-! analize | Ecografie: câteva fibre musculare rupte; învelișul subțire din jurul fiecărei fibre e rupt și el.
-Ce înveliș, din jurul fiecărei fibre musculare, s-a rupt la Ștefan?
+! analize | RMN: câteva fibre rupte în mușchiul din spatele coapsei; restul mușchiului e întreg.
+La Ștefan s-au rupt fibre musculare. Ce înveliș înconjoară fiecare fibră în parte?
 + endomisiumul
 - fascia mușchiului
 - epimisiumul
@@ -544,7 +545,7 @@ Ce este adevărat despre mușchii gambei lui Mihai?
 ? S 1 p69 R
 @ Tudor, 16 ani, elev
 » „Mă doare o fâșie lungă pe coapsă, care merge în diagonală de la șold spre interiorul genunchiului.”
-! lupa | Durerea urmează cel mai lung mușchi al corpului, din loja anterioară a coapsei.
+! lupa | Apăsând, găsești durerea pe un mușchi îngust, pe fața din față a coapsei, care trece peste cvadriceps.
 Ce mușchi îl doare pe Tudor?
 + croitorul
 - cvadricepsul
@@ -591,15 +592,15 @@ Ce este adevărat despre mușchii domnului Ion?
 
 ? S 2 p70 D
 @ Bianca, 19 ani, balerină
-» „La stretching mușchii mi se lungesc, iar după ce mă ridic revin la loc. E normal?”
-! intrebare | Bianca spune că nu o doare și că se lungește tot mai bine de la o zi la alta.
-Ce proprietăți ale mușchiului arată Bianca?
+» „Am forțat la stretching și acum mă doare spatele coapsei; mi se pare că mușchiul nu-și mai revine bine la loc.”
+! intrebare | Bianca spune că a fost împinsă de o colegă mai departe decât putea ea să se întindă singură.
+Ce proprietăți ale mușchiului a forțat Bianca?
 + extensibilitatea și elasticitatea
 - contractilitatea și tonusul
 - excitabilitatea și conductibilitatea
 - doar tonusul
 - secusa și tetanosul
-= Alungirea pasivă sub o forță exterioară arată extensibilitatea, iar revenirea la lungimea inițială arată elasticitatea. Ambele sunt normale.
+= Alungirea pasivă sub o forță exterioară arată extensibilitatea, iar revenirea la lungimea inițială arată elasticitatea. Forțate peste limită, fibrele se pot întinde prea mult, de aceea stretchingul se face treptat.
 
 ? S 2 p70 I
 @ Alexandra, 29 de ani, pianistă
@@ -626,17 +627,17 @@ Ce este adevărat despre contracțiile mușchilor lui Mihai?
 - în contracția izotonică variază tensiunea, iar lungimea rămâne constantă
 = În contracția izotonică lungimea variază, iar tensiunea rămâne constantă; în cea auxotonică variază amândouă. În activitatea obișnuită fiecare mușchi trece prin faze izometrice, izotonice și auxotonice.
 
-? S 2 p71 D
+? S 2 p71 L
 @ Tudor, 16 ani, elev
 » „La start, la atletism, simt că plec mereu cu o clipă după semnal.”
-! intrebare | Tudor spune că reacționează imediat ce aude, dar picioarele pornesc cu o mică întârziere.
-Ce se petrece în mușchii lui Tudor în primele sutimi de secundă după comandă, înainte să se scurteze?
-+ faza de latență, de circa 0,01 s, în care apare manifestarea electrică
+! analize | La laborator, mușchiul gambei e stimulat electric și i se înregistrează contracția: înainte ca mușchiul să înceapă să se scurteze, pe grafic e o pauză foarte scurtă, de circa o sutime de secundă.
+Ce este pauza scurtă de pe înregistrarea mușchiului lui Tudor?
++ faza de latență, în care apare manifestarea electrică
 - faza de relaxare
 - faza de contracție
 - tetanosul complet
 - oboseala musculară
-= O secusă începe cu faza de latență (circa 0,01 s), în care apare manifestarea electrică, urmează faza de contracție (0,04 s) și apoi relaxarea (0,05 s). Întârzierea mică e normală la orice mușchi.
+= O secusă începe cu faza de latență (circa 0,01 s), în care apare manifestarea electrică, urmează faza de contracție (0,04 s) și apoi relaxarea (0,05 s). O sutime de secundă nu se simte: întârzierea de la start ține de timpul în care Tudor aude semnalul și creierul trimite comanda, care se scurtează prin antrenament.
 
 ? S 3 p71 R
 @ Ioana, 35 de ani, profesoară de sport
@@ -663,16 +664,16 @@ Prin ce se deosebește tremurul Monicăi de o mișcare voluntară?
 = Comanda voluntară vine la mușchi prin impulsuri de frecvență mare, deci contracțiile voluntare sunt tetanosuri. Frisonul, sistola cardiacă și contracția din reflexul miotatic sunt secuse.
 
 ? S 2 p71 D
-@ Ioana, 35 de ani, profesoară de sport
-» „La ora de sport mi se face cald chiar și iarna, în sala neîncălzită.”
-! intrebare | Ioana spune că transpiră după zece minute de exerciții.
-Cât din energia folosită de mușchii Ioanei devine căldură?
+@ Radu, 42 de ani, zidar
+» „Vara, când car saci de ciment, mă încălzesc atât de tare încât amețesc.”
+! intrebare | Radu spune că transpiră mult după zece minute de lucru, chiar dacă bea puțină apă.
+Cât din energia folosită de mușchii lui Radu devine căldură?
 + 70%, pentru că randamentul contracției este de 30%
 - 30%, pentru că randamentul este de 70%
 - 100%
 - 10%
 - nimic, toată energia devine mișcare
-= Randamentul contracției musculare e de 30%, deci 70% din energia chimică devine căldură. De aceea efortul ne încălzește.
+= Randamentul contracției musculare e de 30%, deci 70% din energia chimică devine căldură. De aceea efortul ne încălzește, iar la căldură Radu are nevoie de pauze și de apă.
 
 ? S 3 p71 D
 @ Mihai, 30 de ani, maratonist
