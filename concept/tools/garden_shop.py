@@ -755,10 +755,12 @@ def scene_shop():
     rwall_rect(8.6, 9.4, 1.9, 3.1, "url(#window)", y=0.05)
     wx, wy = P(9.0, 0.06, 2.5)
     out.append(f'<ellipse cx="{wx:.0f}" cy="{wy:.0f}" rx="20" ry="22" fill="none" stroke="#3f8a5c" stroke-width="8"/><circle cx="{wx:.0f}" cy="{wy + 20:.0f}" r="4" fill="#d9535f"/>')
-    out.append(on_rwall(7.95, 0.05, 4.95,
-        '<rect x="0" y="0" width="120" height="42" rx="13" fill="#f7f5f0" stroke="#8fc7b8" stroke-width="3"/>'
-        '<path d="M15,30 C-1,18 7,5 15,12 C23,5 31,18 15,30Z" fill="#d9535f"/>'
-        '<text x="72" y="29" text-anchor="middle" font-size="21" font-weight="800" fill="#4a7f74">Clinica</text>'))
+    # sign right above the door (centred on it, well inside the wall's end), so it reads
+    # as "this door goes to the clinic"
+    out.append(on_rwall(8.05, 0.05, 4.35,
+        '<rect x="0" y="0" width="92" height="34" rx="11" fill="#f7f5f0" stroke="#8fc7b8" stroke-width="3"/>'
+        '<path d="M14,25 C1,15 7,4 14,10 C21,4 27,15 14,25Z" fill="#d9535f"/>'
+        '<text x="55" y="24" text-anchor="middle" font-size="17" font-weight="800" fill="#4a7f74">Clinica</text>'))
     garland(lambda s, sag: (s, 0.06, FH - 0.55 - sag), 6, 10)
 
     # --- the greenhouse peeking in on the back left (x = 0), glowing ---
@@ -775,9 +777,7 @@ def scene_shop():
         out.append(f'<polyline points="{pts((0.03, y, 0.7), (0.03, y, GZ(y)))}" stroke="#f7f5f0" stroke-width="6"/>')
     out.append(f'<polyline points="{pts(*[(0.03, y / 2, GZ(y / 2)) for y in range(21)])}" stroke="#ffffff" stroke-width="12" fill="none"/>')
     out.append(f'<polyline points="{pts((0.03, 0, 3.2), (0.03, 10, 3.2))}" stroke="#f7f5f0" stroke-width="4"/>')
-    out.append(on_lwall(0.05, 3.6, 4.45,
-        '<rect x="0" y="0" width="110" height="36" rx="12" fill="#f7f5f0" stroke="#8fc7b8" stroke-width="3"/>'
-        '<text x="55" y="25" text-anchor="middle" font-size="18" font-weight="800" fill="#4a7f74">Grădina</text>'))
+    # (no name sign here: a "Grădina" sign inside the shop read as if this room were the garden)
     # pine trees and a snowman on the left
     def pine(x, y, h):
         bx, by = P(x, y, 0)

@@ -7,7 +7,7 @@
 // time ("stale-while-revalidate"). So updates arrive by themselves on the next launch.
 
 // Bump this name whenever files change, so the iPad downloads the new version.
-const CACHE = "clinica-v6";
+const CACHE = "clinica-v7";
 const FISIERE = [
   "./", "index.html", "manifest.webmanifest", "css/joc.css", "css/laborator.css", "css/gradina.css",
   "js/main.js", "js/stare.js", "js/aleator.js", "js/cazuri.js", "js/vizita.js", "js/pacienti.js", "js/ui.js", "js/laborator.js", "js/miscare.js",
