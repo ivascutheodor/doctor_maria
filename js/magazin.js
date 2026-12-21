@@ -10,7 +10,8 @@ import { el, $, asteapta, ICOANE, actualizeazaContoare } from "./ui.js";
 import { alege } from "./aleator.js";
 import { ascunde, anim, USOR, IESIRE_BULA } from "./miscare.js";
 import { incarcaDate, alegeFloare, catalog } from "./gradina.js";
-import { aplicaDecor } from "./decor.js";
+import { aplicaDecor, puneLucru, scoateLucru, esteAfara } from "./decor.js";
+const pusDeoparte = (cheie) => !!date.obiecte[cheie]?.slot && !esteAfara(cheie);   // owned but not out = in the cupboard (the letter has no place)
 
 let ajutor = null;
 let svgIncarcat = false;
@@ -19,12 +20,36 @@ let bulaTimer = null;
 
 // where things stand on the front view, in px of its 1200 × 945 picture
 const XS = [672, 810, 948, 1062];
-const RAFTURI = [
-  { y: 500, lucruri: ["fundita", "perna", "jucarie", "pelerina"] },                       // Muffy
-  { y: 650, lucruri: ["lampa", "covor", "tablou", "fotoliu"] },                           // Camera
-  { y: 800, lucruri: ["flori:lalea", "flori:narcisa", "flori:gerbera", "flori:camelie"] },// Flori
-];
-const VITRINA = { y: 344, xs: [700, 860, 1020], lucruri: ["scrisoare", "glob", "coronita"] };
+const RAFTURI = [{ y: 500, raft: "Muffy" }, { y: 650, raft: "Camera" }, { y: 800, raft: "Flori" }];
+const VITRINA = { y: 344, xs: [700, 860, 1020] };
+
+// What is on the shelves during this visit. It is chosen when Maria walks in and stays the
+// same until she leaves: a thing she buys shows "✓" now, and next time its place is taken
+// by the next thing in line (date.ordine_rafturi), so the shelves never empty out.
+let afisate = null;
+function alegeAfisate() {
+  const cump = s().cumparate || {};
+  const gr = s().gradina;
+  const folosite = new Set([...(gr?.ghivece || []).filter(Boolean).map((g) => g.id), ...Object.keys(gr?.ierbar || {})]);
+  const luat = (c) => (c.startsWith("flori:") ? folosite.has(c.slice(6)) : !!cump[c]);
+  const vechi = s().rafturi || {};
+  // Each place on a shelf keeps its thing until it is bought; then the NEXT thing in line
+  // takes exactly that place (the others don't shift), the next time she walks in.
+  const umple = (cheie, lista, n) => {
+    const rand = (vechi[cheie] || []).slice(0, n);
+    const coada = lista.filter((c) => !luat(c) && !rand.includes(c));
+    for (let i = 0; i < n; i++) if (!rand[i] || luat(rand[i])) rand[i] = coada.shift() || null;
+    return rand;
+  };
+  afisate = {
+    Muffy: umple("Muffy", date.ordine_rafturi.Muffy, 4),
+    Camera: umple("Camera", date.ordine_rafturi.Camera, 4),
+    Flori: umple("Flori", date.ordine.map((id) => `flori:${id}`), 4),
+    Vitrina: umple("Vitrina", date.ordine_rafturi.Vitrina, 3),
+  };
+  s().rafturi = afisate;
+  salveaza();
+}
 
 export function initMagazin(helpers) {
   ajutor = helpers;
@@ -33,11 +58,13 @@ export function initMagazin(helpers) {
 const BUTOANE = [
   { id: "clinica", text: "Clinica", parte: "stanga", actiune: () => iesi() },
   { id: "rafturi", text: "Rafturi", parte: "dreapta", actiune: () => deschideRafturi() },
+  { id: "dulap", text: "Dulapul meu", parte: "dreapta", actiune: () => dulap() },
   { id: "flori", text: "Toate florile", parte: "dreapta", actiune: () => catalog() },
 ];
 
 export async function deschideMagazin() {
   date = await incarcaDate();
+  alegeAfisate();
   const sec = $("#magazin");
   if (!svgIncarcat) {
     $("#camera-magazin").innerHTML = await fetch("assets/magazin.svg").then((r) => r.text());
@@ -66,6 +93,7 @@ async function iesi() {
   await asteapta(450);
   sec.hidden = true;
   sec.classList.remove("pleaca");
+  afisate = null;   // next visit: bought things make room for new ones
   ajutor.laIesire?.();
 }
 
@@ -86,9 +114,7 @@ const pretul = (cheie) => (cheie.startsWith("flori:") ? date.plante[cheie.slice(
 const numele = (cheie) => (cheie.startsWith("flori:") ? date.plante[cheie.slice(6)].nume : date.obiecte[cheie].nume);
 const alTau = (cheie) => !cheie.startsWith("flori:") && s().cumparate[cheie];
 // Bought things can be taken off / put away and put back, for free, as often as she likes.
-const PE_MUFFY = ["fundita", "pelerina", "coronita"];
-const peMuffy = (cheie) => PE_MUFFY.includes(cheie);
-const pusDeoparte = (cheie) => !!s().scoase?.[cheie];
+const peMuffy = (cheie) => !!date.obiecte[cheie]?.pe_muffy;
 function textEticheta(cheie) {
   if (cheie === "scrisoare") return "✓ a ta";
   if (pusDeoparte(cheie)) return "în dulap";
@@ -124,8 +150,10 @@ function deseneazaRafturi() {
     t.addEventListener("click", () => cumpara(cheie));
     strat.append(b, t);
   };
-  RAFTURI.forEach((r) => r.lucruri.forEach((c, i) => pune(c, XS[i], r.y, c.startsWith("flori:") ? 1.9 : 2.1, r.y + 11)));
-  VITRINA.lucruri.forEach((c, i) => pune(c, VITRINA.xs[i], VITRINA.y, 2.5, 220));
+  if (!afisate) alegeAfisate();
+  // an empty place (everything in that row is bought) just stays empty
+  RAFTURI.forEach((r) => afisate[r.raft].forEach((c, i) => c && pune(c, XS[i], r.y, c.startsWith("flori:") ? 1.9 : 2.1, r.y + 11)));
+  afisate.Vitrina.forEach((c, i) => c && pune(c, VITRINA.xs[i], VITRINA.y, 2.5, 220));
 }
 
 export async function deschideRafturi() {
@@ -140,7 +168,9 @@ export async function deschideRafturi() {
         el("button", { class: "toate-florile", onclick: () => catalog() }, "Toate cele 25 de flori  →"),
         el("div", { id: "bula-rafturi", class: "bula", hidden: true }, el("p"))),
       el("nav", { class: "butoane", id: "rafturi-stanga" },
-        el("button", { class: "buton-rotund", onclick: inchideRafturi }, el("span", { class: "cerc", html: ICOANE.inapoi }), "Afară")));
+        el("button", { class: "buton-rotund", onclick: inchideRafturi }, el("span", { class: "cerc", html: ICOANE.inapoi }), "Afară")),
+      el("nav", { class: "butoane", id: "rafturi-dreapta" },
+        el("button", { class: "buton-rotund", onclick: dulap }, el("span", { class: "cerc", html: ICOANE.dulap }), "Dulapul meu")));
   }
   deseneazaRafturi();
   r.hidden = false;
@@ -167,6 +197,18 @@ const UNDE = {
   scrisoare: "O scrisoare sigilată, doar pentru tine. ✉️", glob: "Îl pui pe pervazul clinicii.",
   coronita: "Muffy o poartă: regina clinicii.",
 };
+const LA_SLOT = {
+  cap: "Se poartă pe cap.", ochi: "Pentru ochii lui Muffy.", gat: "Se poartă la gât.", ureche: "Se prinde de urechea lui Muffy.",
+  spate: "Se poartă pe spate.", covor: "Stă pe podea, lângă patul de consultații.", fotoliu: "Stă în colțul clinicii.",
+  birou: "Stă pe biroul tău.", tablou: "Se agață pe peretele clinicii.", pervaz: "Stă pe pervazul ferestrei.",
+  perna: "Stă lângă culcușul lui Muffy.", jucarie: "Pentru joaca lui Muffy.", colt: "Stă în colțul din dreapta al clinicii.",
+};
+// "the lamp goes to the cupboard" note, when the new thing takes an occupied place
+function ocupat(cheie) {
+  const o = date.obiecte[cheie];
+  const acolo = Object.keys(s().cumparate || {}).filter((c) => c !== cheie && date.obiecte[c]?.slot === o.slot && !pusDeoparte(c));
+  return acolo.length ? ` Acum e acolo: ${acolo.map((c) => date.obiecte[c].nume).join(", ")}. Trece în dulap, le schimbi oricând.` : "";
+}
 function cumpara(cheie) {
   if (cheie === "scrisoare" && alTau(cheie)) return scrisoare();
   if (alTau(cheie)) return pusSauScos(cheie);
@@ -183,7 +225,7 @@ function cumpara(cheie) {
     el("div", { class: "alege-floare" },
       el("div", { class: "stanga" }, el("span", { class: "desen mare", html: desenLucru(cheie) }), el("b", {}, o.nume)),
       el("div", { class: "dreapta" },
-        el("p", { class: "rezumat" }, UNDE[cheie]),
+        el("p", { class: "rezumat" }, (UNDE[cheie] || LA_SLOT[o.slot] || "") + (o.slot ? ocupat(cheie) : "")),
         el("div", { class: "rand" },
           el("button", { class: "buton", onclick: () => confirma(cheie) }, `Cumpără · ${text}`),
           el("button", { class: "buton secundar", onclick: ajutor.inchidePanou }, "Nu acum")))));
@@ -194,6 +236,7 @@ async function confirma(cheie) {
   if (!arePret(o.pret)) return ajutor.inchidePanou();
   if (o.pret.banuti) s().banuti -= o.pret.banuti; else s().inimioare -= o.pret.inimioare;
   s().cumparate[cheie] = Date.now();
+  if (o.slot) puneLucru(cheie);   // out right away; what was in its place goes to the cupboard
   salveaza();
   actualizeazaContoare(true);
   ajutor.inchidePanou();
@@ -207,9 +250,9 @@ async function confirma(cheie) {
 function pusSauScos(cheie) {
   const o = date.obiecte[cheie];
   const deoparte = pusDeoparte(cheie);
-  const stare = deoparte ? "Acum stă în dulapul magazinului. Revine oricând vrei, gratis."
-    : peMuffy(cheie) ? "Muffy o poartă acum." : "Acum e în clinică.";
-  const actiune = peMuffy(cheie) ? (deoparte ? "Pune-o pe Muffy" : "Scoate-o de pe Muffy")
+  const stare = deoparte ? `Acum stă în dulap. Revine oricând vrei, gratis.${ocupat(cheie)}`
+    : peMuffy(cheie) ? "Acum e pe Muffy." : "Acum e în clinică.";
+  const actiune = peMuffy(cheie) ? (deoparte ? "Pune pe Muffy" : "Scoate de pe Muffy")
     : (deoparte ? "Pune în clinică" : "Scoate din clinică");
   ajutor.panou(o.nume, "Cumpărat deja. Poți să scoți și să pui la loc oricând, fără bănuți.",
     el("div", { class: "alege-floare" },
@@ -222,16 +265,39 @@ function pusSauScos(cheie) {
 }
 
 function comuta(cheie) {
-  const scoase = (s().scoase ||= {});
-  const acumScos = !scoase[cheie];
-  if (acumScos) scoase[cheie] = true; else delete scoase[cheie];
-  salveaza();
+  const acumScos = !pusDeoparte(cheie);
+  let mutate = [];
+  if (acumScos) scoateLucru(cheie); else mutate = puneLucru(cheie);
   ajutor.inchidePanou();
   aplicaDecor();
-  deseneazaRafturi();
-  spune(acumScos
-    ? (peMuffy(cheie) ? "Gata, Muffy a pus-o deoparte. O găsești aici pe raft când o vrei înapoi." : `${numele(cheie)}: acum stă în dulap. De aici revine în clinică oricând.`)
-    : date.obiecte[cheie].mesaj, 4500);
+  if ($("#raft-lucruri")) deseneazaRafturi();
+  const text = acumScos ? `Am pus în dulap: ${numele(cheie)}. Revine oricând din „Dulapul meu”.`
+    : date.obiecte[cheie].mesaj + (mutate.length ? ` (În dulap: ${mutate.join(", ")}.)` : "");
+  if ($("#rafturi") && !$("#rafturi").hidden) spune(text, 5000); else ajutor.toast(text);
+}
+
+// "Dulapul meu": everything she owns (not flowers), to put on / take off. Grouped like the shelves.
+function dulap() {
+  const cump = s().cumparate || {};
+  const ale = Object.keys(cump).filter((c) => date.obiecte[c]);
+  if (!ale.length) {
+    ajutor.panou("Dulapul meu", null, el("p", { class: "rezumat" }, "E gol deocamdată. Tot ce cumperi din magazin ajunge aici: de aici le pui și le scoți oricând, gratis."));
+    return;
+  }
+  const grupa = (titlu, filtru) => {
+    const lista = ale.filter(filtru);
+    if (!lista.length) return null;
+    return el("div", { class: "dulap-grupa" }, el("h3", {}, titlu),
+      el("div", { class: "dulap-lista" }, ...lista.map((c) => {
+        const tag = c === "scrisoare" ? "citește" : pusDeoparte(c) ? "în dulap" : peMuffy(c) ? "✓ pe Muffy" : "✓ în clinică";
+        return el("button", { class: `dulap-lucru${pusDeoparte(c) ? " deoparte" : ""}`, onclick: () => (c === "scrisoare" ? scrisoare() : pusSauScos(c)) },
+          el("span", { class: "desen", html: desenLucru(c) }), el("b", {}, numele(c)), el("small", {}, tag));
+      })));
+  };
+  ajutor.panou("Dulapul meu", "Atinge un lucru ca să-l pui sau să-l scoți. Totul e gratis, de câte ori vrei.",
+    grupa("Pentru Muffy", (c) => peMuffy(c)),
+    grupa("Pentru clinică", (c) => !peMuffy(c) && c !== "scrisoare"),
+    grupa("Doar pentru tine", (c) => c === "scrisoare"));
 }
 
 // Theo's letter. The text is Theo's to write: edit SCRISOARE below.

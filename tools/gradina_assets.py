@@ -112,7 +112,7 @@ for fl in FLOWERS + [TREE]:
         "boboc": plant(fl["id"], "bud"), "floare": plant(fl["id"], "bloom"),
     }
 
-# ---------- shop items ----------
+# ---------- shop items (the first 11; the rest are recipes in tools/decor_noi.py) ----------
 OBIECTE = {
     # id: (name, shelf, price, what happens when bought)
     "lampa": ("Lampă", "Camera", {"banuti": 40}, "Lampa e pe biroul din clinică!"),
@@ -127,8 +127,19 @@ OBIECTE = {
     "glob": ("Glob de zăpadă", "Vitrina", {"inimioare": 4}, "Globul de zăpadă e pe pervazul clinicii!"),
     "coronita": ("Coroniță", "Vitrina", {"inimioare": 6}, "Muffy poartă coronița! Regina clinicii."),
 }
-obiecte = {k: {"nume": n, "raft": r, "pret": p, "mesaj": msg, "svg": gs.item_pic(k, 0, 0, 1.0)}
+from decor_noi import CAMERA, MUFFY, MUFFY_CAMERA, ORDINE, SLOT_VECHI, icon_din   # noqa: E402
+
+RAFT = {cheie: raft for raft, lista in ORDINE.items() for cheie in lista}
+obiecte = {k: {"nume": n, "raft": RAFT[k], "slot": SLOT_VECHI[k], "pret": p, "mesaj": msg, "svg": gs.item_pic(k, 0, 0, 1.0)}
            for k, (n, r, p, msg) in OBIECTE.items()}
+for o in CAMERA + MUFFY_CAMERA:
+    obiecte[o["id"]] = {"nume": o["nume"], "raft": RAFT[o["id"]], "slot": o["slot"], "pret": o["pret"],
+                        "mesaj": o["mesaj"], "svg": o["pic"], **({"k": o["k"]} if "k" in o else {})}
+for m in MUFFY:
+    obiecte[m["id"]] = {"nume": m["nume"], "raft": RAFT[m["id"]], "slot": m["slot"], "pret": m["pret"],
+                        "mesaj": m["mesaj"], "svg": icon_din(m), "pe_muffy": True}
+for k in ("fundita", "coronita", "pelerina"):
+    obiecte[k]["pe_muffy"] = True
 
 # ---------- Muffy's accessories, in the coordinates of assets/muffy.svg ----------
 ACCESORII = {
@@ -140,10 +151,17 @@ ACCESORII = {
                 '<rect x="-66" y="-8" width="132" height="16" rx="6" fill="#e9b53f" stroke="#c99526" stroke-width="5"/>'
                 '<circle cx="0" cy="-30" r="10" fill="#e0485a"/><circle cx="-38" cy="-16" r="7" fill="#7ec8f0"/><circle cx="38" cy="-16" r="7" fill="#7ec8f0"/>'
                 '<circle cx="-72" cy="-70" r="7" fill="#fff3c4"/><circle cx="72" cy="-70" r="7" fill="#fff3c4"/><circle cx="0" cy="-84" r="7" fill="#fff3c4"/></g>',
-    "pelerina_fata": '<circle cx="390" cy="590" r="16" fill="#f6c859" stroke="#c99526" stroke-width="4"/>',
+    "PF": '<circle cx="390" cy="590" r="16" fill="#f6c859" stroke="#c99526" stroke-width="4"/>',
     # drawn behind the body
-    "pelerina_spate": '<path d="M286,560 C226,690 214,820 236,890 L548,890 C570,820 556,690 494,560 Z" fill="#7d5cc8" stroke="#5b3f9a" stroke-width="6" stroke-linejoin="round"/>'
+    "PS": '<path d="M286,560 C226,690 214,820 236,890 L548,890 C570,820 556,690 494,560 Z" fill="#7d5cc8" stroke="#5b3f9a" stroke-width="6" stroke-linejoin="round"/>'
                       '<path d="M250,870 l20,-24 20,24 20,-24 20,24 20,-24 20,24 20,-24 20,24 20,-24 20,24 20,-24 20,24 20,-24 20,24" stroke="#f6c859" stroke-width="6" fill="none"/>',
+}
+
+ACCESORII = {
+    "fundita": {"fata": ACCESORII["fundita"]},
+    "coronita": {"fata": ACCESORII["coronita"]},
+    "pelerina": {"fata": ACCESORII["PF"], "spate": ACCESORII["PS"]},
+    **{m["id"]: {k: m[k] for k in ("fata", "spate") if k in m} for m in MUFFY},
 }
 
 date = {
@@ -155,6 +173,7 @@ date = {
     "ordine": [fl["id"] for fl in FLOWERS] + ["brad"],
     "obiecte": obiecte,
     "accesorii": ACCESORII,
+    "ordine_rafturi": ORDINE,
 }
 p = ROOT / "assets" / "gradina.json"
 p.write_text(json.dumps(date, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
