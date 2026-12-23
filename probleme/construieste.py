@@ -29,10 +29,17 @@ grupat se judecă patru afirmații numerotate 1–4, iar răspunsul e codul din 
 (A = 1,2,3; B = 1,3; C = 2,4; D = doar 4; E = toate patru corecte sau toate false).
 
 Ordinea variantelor din sursă nu contează: scriptul le așază în A–E (la grupat: afirmațiile
-în 1–4) astfel încât literele corecte să fie distribuite uniform în fiecare capitol
-(determinist, seed fix). De aceea explicațiile nu pomenesc niciodată litere sau numere de afirmații.
+în 1–4), determinist (seed fix). De aceea explicațiile nu pomenesc niciodată litere sau numere
+de afirmații.
+- La întrebările cu o singură variantă corectă (simplu și calcul), fiecare capitol primește
+  un „sac” cu toate cele cinci litere în număr egal (diferență de cel mult 1), amestecat la
+  întâmplare. Amestecul e refăcut până când nu există nicio literă de 3 ori la rând și nicio
+  scară de tipul A, B, C, D (nici invers, nici din 2 în 2), ca să nu se vadă un tipar. Varianta
+  corectă se pune pe litera din sac, iar cele greșite se amestecă pe locurile rămase.
+- La complement grupat litera vine din câte afirmații sunt adevărate (CHEIE_GRUPAT), deci se
+  poate alege doar între B și C (două adevărate); de aceea se numără separat.
 """
-import collections, itertools, json, os, random, sys
+import collections, json, os, random, sys
 
 try:
     sys.stdout.reconfigure(encoding="utf-8")
@@ -153,10 +160,38 @@ def parseaza(cale):
     return meta, subteme, probleme
 
 
+MAX_LA_RAND = 2  # aceeași literă corectă de cel mult 2 ori la rând
+
+
+def are_tipar(litere):
+    """Adevărat dacă șirul are un tipar vizibil: aceeași literă de 3 ori la rând sau o
+    „scară” de 4 litere cu același pas (A B C D, E D C B, A C E B...)."""
+    idx = [LITERE.index(L) for L in litere]
+    for i in range(len(idx) - MAX_LA_RAND):
+        if len(set(idx[i:i + MAX_LA_RAND + 1])) == 1:
+            return True
+    for i in range(len(idx) - 3):
+        pasi = {(idx[i + k + 1] - idx[i + k]) % 5 for k in range(3)}
+        if len(pasi) == 1 and pasi != {0}:
+            return True
+    return False
+
+
+def sac_de_litere(n, rnd):
+    """n litere, fiecare din A–E de n//5 sau n//5 + 1 ori, într-o ordine fără tipar."""
+    rest = rnd.sample(LITERE, n % 5)  # care litere primesc câte una în plus
+    sac = [L for L in LITERE for _ in range(n // 5)] + rest
+    for _ in range(100000):
+        rnd.shuffle(sac)
+        if not are_tipar(sac):
+            return sac
+    sys.exit(f"nu am găsit o ordine fără tipar pentru {n} litere")
+
+
 def aseaza(meta, probleme):
     rnd = random.Random("muffy-" + meta["chapter"])
-    numar = {L: 0 for L in LITERE}
-    perms = list(itertools.permutations(range(5)))
+    numar = {L: 0 for L in LITERE}  # doar complement grupat
+    tinte = iter(sac_de_litere(sum(p["tip"] != "grupat" for p in probleme), rnd))
     rezultat = []
     for i, p in enumerate(probleme, 1):
         loc = f'{meta.get("chapter")} (rândul {p["linie"]})'
@@ -211,17 +246,13 @@ def aseaza(meta, probleme):
                 "variante": dict(CHEIE_GRUPAT), "corecte": [litera],
                 "explicatie_muffy": p["explicatie"], "pagina": p["pagina"]})
             continue
-        rnd.shuffle(perms)
-        best, scor_best = None, None
-        for perm in perms:  # perm[k] = indexul variantei din sursă pus pe litera k
-            corecte = [LITERE[k] for k in range(5) if p["opt"][perm[k]][0]]
-            scor = sum((numar[L] + (L in corecte)) ** 2 for L in LITERE)
-            if scor_best is None or scor < scor_best:
-                best, scor_best = perm, scor
-        variante = {LITERE[k]: p["opt"][best[k]][1] for k in range(5)}
-        corecte = [LITERE[k] for k in range(5) if p["opt"][best[k]][0]]
-        for L in corecte:
-            numar[L] += 1
+        tinta = next(tinte)
+        gresite = [text for ok, text in p["opt"] if not ok]
+        rnd.shuffle(gresite)
+        variante = {}
+        for L in LITERE:
+            variante[L] = next(text for ok, text in p["opt"] if ok) if L == tinta else gresite.pop()
+        corecte = [tinta]
         rezultat.append({
             "id": f'{meta["prefix"]}-{i:03d}', "subtema": p["subtema"], "tip": p["tip"],
             "dificultate": p["dificultate"], "format": fnume, "pacient": p["pacient"],
@@ -249,7 +280,8 @@ def penalizare_pachet(cazuri, nr_pachet, subteme, max_format=MAX_FORMAT_PACHET):
         pen += sum(max(0, v - lim) for v in c.values()) * 100
     inv = sum(x["format"] == "alege_investigatia" for x in cazuri)
     pen += max(0, inv - MAX_INVESTIGATIE_PACHET) * 100
-    litere = collections.Counter(L for x in cazuri for L in x["corecte"])
+    # literele se echilibrează doar la întrebările cu o variantă (grupatul are litera fixă)
+    litere = collections.Counter(L for x in cazuri if x["tip"] != "grupat" for L in x["corecte"])
     total = sum(litere.values())
     pen += max(0, max(litere.values(), default=0) - (total // 5 + 2)) * 100
     if nr_pachet == 1:

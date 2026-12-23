@@ -34,18 +34,18 @@
    "document": null,
    "enunt": "De ce au ținut efectele sperieturii atât de mult la Fratele?",
    "variante": {
-    "A": "hormonii acționează doar pe organul care i-a produs",
-    "B": "impulsurile nervoase durează mai mult decât hormonii",
-    "C": "hormonii sunt eliberați direct în sânge și acționează la distanță, mai lent și mai lung decât impulsurile nervoase",
-    "D": "hormonii trec prin canale direct la mușchi, într-o fracțiune de secundă",
-    "E": "hormonii sunt eliberați în tubul digestiv"
+    "A": "hormonii trec prin canale direct la mușchi, într-o fracțiune de secundă",
+    "B": "hormonii acționează doar pe organul care i-a produs",
+    "C": "hormonii sunt eliberați în tubul digestiv",
+    "D": "impulsurile nervoase durează mai mult decât hormonii",
+    "E": "hormonii sunt eliberați direct în sânge și acționează la distanță, mai lent și mai lung decât impulsurile nervoase"
    },
    "corecte": [
-    "C"
+    "E"
    ],
    "explicatie_muffy": "Glandele endocrine își eliberează hormonii direct în sânge, iar sângele îi duce la toate celulele. Hormonii acționează la distanță de locul sintezei și mai lent decât impulsurile nervoase, dar efectele lor țin mai mult.",
    "pagina": 54,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio04-002",
@@ -107,14 +107,14 @@
    "document": null,
    "enunt": "O glandă endocrină a domnului Ion lucrează prea încet. De ce i s-a încetinit tot corpul, deși mănâncă la fel?",
    "variante": {
-    "A": "mușchii lui scheletici și-au pierdut fibrele",
-    "B": "glandele endocrine reglează metabolismul celular, iar hormonul lipsă îl încetinește",
-    "C": "nervii lui nu mai conduc impulsurile",
+    "A": "nervii lui nu mai conduc impulsurile",
+    "B": "mușchii lui scheletici și-au pierdut fibrele",
+    "C": "stomacul lui nu mai digeră alimentele",
     "D": "sângele lui nu mai transportă oxigen",
-    "E": "stomacul lui nu mai digeră alimentele"
+    "E": "glandele endocrine reglează metabolismul celular, iar hormonul lipsă îl încetinește"
    },
    "corecte": [
-    "B"
+    "E"
    ],
    "explicatie_muffy": "Principalul rol al glandelor endocrine este reglarea metabolismului celular. Sistemul endocrin coordonează pe cale umorală activitatea organelor și este controlat de sistemul nervos. Când un hormon lipsește, celulele lucrează mai încet: domnului Ion îi e frig, se îngrașă și obosește.",
    "pagina": 54,
@@ -180,14 +180,14 @@
    "document": null,
    "enunt": "Ce legătură dintre hipotalamus și hipofiză s-a întrerupt la Monica?",
    "variante": {
-    "A": "legătura dintre tiroidă și paratiroide",
-    "B": "calea piramidală",
-    "C": "tractul nervos hipotalamo-hipofizar spre neurohipofiză",
-    "D": "calea optică",
-    "E": "sistemul port-hipotalamo-hipofizar, prin care hipotalamusul controlează pe cale vasculară lobul anterior al hipofizei"
+    "A": "calea optică",
+    "B": "legătura dintre tiroidă și paratiroide",
+    "C": "calea piramidală",
+    "D": "sistemul port-hipotalamo-hipofizar, prin care hipotalamusul controlează pe cale vasculară lobul anterior al hipofizei",
+    "E": "tractul nervos hipotalamo-hipofizar spre neurohipofiză"
    },
    "corecte": [
-    "E"
+    "D"
    ],
    "explicatie_muffy": "Hipotalamusul controlează adenohipofiza pe cale vasculară, prin sistemul port-hipotalamo-hipofizar descris de Grigore T. Popa și Unna Fielding. Fără el scad hormonii care stimulează tiroida, suprarenalele și ovarele. Cu neurohipofiza, hipotalamusul e legat prin tractul nervos hipotalamo-hipofizar; urina normală arată că acesta merge.",
    "pagina": 54,
@@ -211,14 +211,14 @@
    "document": null,
    "enunt": "Tiroida doamnei Viorica e sănătoasă, dar primește comenzi slabe. De unde pleacă, în mod normal, comanda spre tiroidă?",
    "variante": {
-    "A": "din tiroidă, care stimulează hipotalamusul",
-    "B": "din neurohipofiză, care secretă tiroxină",
+    "A": "direct din măduva spinării",
+    "B": "din hipotalamus, care stimulează adenohipofiza să secrete TSH, iar TSH stimulează tiroida",
     "C": "din pancreas, prin insulină",
-    "D": "din hipotalamus, care stimulează adenohipofiza să secrete TSH, iar TSH stimulează tiroida",
-    "E": "direct din măduva spinării"
+    "D": "din neurohipofiză, care secretă tiroxină",
+    "E": "din tiroidă, care stimulează hipotalamusul"
    },
    "corecte": [
-    "D"
+    "B"
    ],
    "explicatie_muffy": "Hipotalamusul controlează hipofiza, iar hipofiza controlează celelalte glande. Factorul hipotalamic stimulează adenohipofiza să secrete TSH, iar TSH stimulează tiroida. Hormonii tiroidieni frânează apoi lanțul, prin feedback.",
    "pagina": 54,
@@ -242,14 +242,14 @@
    "document": null,
    "enunt": "Ce problemă are Matei?",
    "variante": {
-    "A": "cretinismul",
-    "B": "mixedemul",
+    "A": "mixedemul",
+    "B": "gigantismul, prin excesul de STH înainte de pubertate",
     "C": "acromegalia",
-    "D": "nanismul hipofizar",
-    "E": "gigantismul, prin excesul de STH înainte de pubertate"
+    "D": "cretinismul",
+    "E": "nanismul hipofizar"
    },
    "corecte": [
-    "E"
+    "B"
    ],
    "explicatie_muffy": "Înainte de pubertate, excesul de STH duce la gigantism: talie de peste 2 metri, prin creșterea exagerată în lungime a extremităților, cu intelect normal. După pubertate apare acromegalia.",
    "pagina": 55,
@@ -285,13 +285,13 @@
    "enunt": "Ce problemă sugerează semnele domnului Vasile?",
    "variante": {
     "A": "nanismul hipofizar",
-    "B": "acromegalia, produsă de hipersecreția de STH după pubertate",
-    "C": "gigantismul",
-    "D": "diabetul insipid",
-    "E": "mixedemul"
+    "B": "diabetul insipid",
+    "C": "acromegalia, produsă de hipersecreția de STH după pubertate",
+    "D": "mixedemul",
+    "E": "gigantismul"
    },
    "corecte": [
-    "B"
+    "C"
    ],
    "explicatie_muffy": "La adult excesul de STH nu mai poate lungi oasele, așa că apare acromegalia: cresc oasele feței, mandibula, oasele late, buzele, viscerele, mâinile și picioarele.",
    "pagina": 55,
@@ -315,14 +315,14 @@
    "document": null,
    "enunt": "Ce problemă are Ilie?",
    "variante": {
-    "A": "diabet insipid",
-    "B": "acromegalie",
-    "C": "nanism hipofizar, prin lipsa de STH la copil",
-    "D": "cretinism, prin lipsa hormonilor tiroidieni",
-    "E": "gigantism"
+    "A": "nanism hipofizar, prin lipsa de STH la copil",
+    "B": "cretinism, prin lipsa hormonilor tiroidieni",
+    "C": "gigantism",
+    "D": "acromegalie",
+    "E": "diabet insipid"
    },
    "corecte": [
-    "C"
+    "A"
    ],
    "explicatie_muffy": "Hiposecreția de STH la copil oprește creșterea somatică, dar nu și pe cea neuropsihică. Persoanele ajung la 1,20–1,30 m, sunt proporționate și au intelect normal. Cretinismul, în schimb, afectează și dezvoltarea psihică.",
    "pagina": 55,
@@ -387,14 +387,14 @@
    "document": null,
    "enunt": "Ce hormon îi stimulează Ioanei producerea laptelui?",
    "variante": {
-    "A": "oxitocina",
+    "A": "aldosteronul",
     "B": "ADH",
-    "C": "aldosteronul",
-    "D": "prolactina",
+    "C": "prolactina",
+    "D": "oxitocina",
     "E": "STH"
    },
    "corecte": [
-    "D"
+    "C"
    ],
    "explicatie_muffy": "Prolactina stimulează secreția de lapte, iar suptul îi crește temporar secreția. Oxitocina nu produce laptele, ci îl expulzează din glandă.",
    "pagina": 55,
@@ -441,7 +441,7 @@
    ],
    "explicatie_muffy": "ACTH, TSH, FSH și LH acționează asupra altor glande endocrine (sunt glandulotropi), de aceea lipsa lor scade hormonii mai multor glande deodată. STH și prolactina sunt non-glandulotropi.",
    "pagina": 55,
-   "pachet": 4
+   "pachet": 5
   },
   {
    "id": "bio04-013",
@@ -461,9 +461,9 @@
    "document": null,
    "enunt": "Cum explică ACTH-ul crescut culoarea pielii domnului Dorin?",
    "variante": {
-    "A": "blochează secreția de MSH",
-    "B": "stimulează direct tiroida",
-    "C": "scade secreția de cortizol",
+    "A": "scade secreția de cortizol",
+    "B": "blochează secreția de MSH",
+    "C": "stimulează direct tiroida",
     "D": "stimulează direct melanogeneza în melanocite",
     "E": "distruge melanocitele"
    },
@@ -535,18 +535,18 @@
    "document": null,
    "enunt": "Ce porțiune a hipofizei lui Andrei secretă MSH?",
    "variante": {
-    "A": "lobul intermediar, care face parte din neurohipofiză",
-    "B": "epifiza",
-    "C": "lobul intermediar, care face parte din adenohipofiză",
-    "D": "lobul posterior",
+    "A": "lobul intermediar, care face parte din adenohipofiză",
+    "B": "lobul intermediar, care face parte din neurohipofiză",
+    "C": "lobul posterior",
+    "D": "epifiza",
     "E": "hipotalamusul"
    },
    "corecte": [
-    "C"
+    "A"
    ],
    "explicatie_muffy": "Lobul intermediar (2% din hipofiză) aparține adenohipofizei și secretă MSH, care are același precursor ca ACTH. Hipotalamusul secretă un hormon care inhibă secreția de MSH.",
    "pagina": 55,
-   "pachet": 5
+   "pachet": 4
   },
   {
    "id": "bio04-016",
@@ -578,10 +578,10 @@
    "enunt": "De ce i s-a dereglat Biancăi ciclul?",
    "variante": {
     "A": "prolactina, crescută la efort și stres, inhibă activitatea gonadotropă și poate preveni ovulația",
-    "B": "tiroida nu mai funcționează",
-    "C": "lipsa de STH oprește ciclul",
-    "D": "prolactina stimulează ovulația",
-    "E": "oxitocina blochează ovarul"
+    "B": "prolactina stimulează ovulația",
+    "C": "oxitocina blochează ovarul",
+    "D": "tiroida nu mai funcționează",
+    "E": "lipsa de STH oprește ciclul"
    },
    "corecte": [
     "A"
@@ -608,14 +608,14 @@
    "document": null,
    "enunt": "Ce problemă are domnul Paul?",
    "variante": {
-    "A": "diabet insipid, prin lipsa de ADH",
-    "B": "boala Conn",
-    "C": "mixedem",
-    "D": "diabet zaharat, prin lipsa de insulină",
-    "E": "acromegalie"
+    "A": "diabet zaharat, prin lipsa de insulină",
+    "B": "diabet insipid, prin lipsa de ADH",
+    "C": "acromegalie",
+    "D": "mixedem",
+    "E": "boala Conn"
    },
    "corecte": [
-    "A"
+    "B"
    ],
    "explicatie_muffy": "Fără ADH, apa nu se mai reabsoarbe în tubii distali și colectori, deci se pot pierde până la 20 l de urină pe zi. Diabetul insipid apare în leziuni ale hipotalamusului sau neurohipofizei.",
    "pagina": 55,
@@ -680,14 +680,14 @@
    "document": null,
    "enunt": "Ambele senzații sunt produse de același hormon, eliberat din neurohipofiză. Ce este adevărat despre el?",
    "afirmatii": {
-    "1": "stimulează contracția musculaturii netede a uterului",
-    "2": "produce laptele în glanda mamară",
-    "3": "produce expulzia laptelui prin contracția celulelor mioepiteliale din jurul alveolelor",
-    "4": "este secretat de adenohipofiză"
+    "1": "produce laptele în glanda mamară",
+    "2": "stimulează contracția musculaturii netede a uterului",
+    "3": "este secretat de adenohipofiză",
+    "4": "produce expulzia laptelui prin contracția celulelor mioepiteliale din jurul alveolelor"
    },
    "afirmatii_corecte": [
-    1,
-    3
+    2,
+    4
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -697,7 +697,7 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "B"
+    "C"
    ],
    "explicatie_muffy": "Oxitocina contractă uterul și celulele mioepiteliale din jurul alveolelor mamare, deci laptele este expulzat. Producerea laptelui ține de prolactina din adenohipofiză.",
    "pagina": 56,
@@ -721,14 +721,14 @@
    "document": null,
    "enunt": "Ce fel de hormoni îi lipsesc lui Radu și din ce se sintetizează ei?",
    "variante": {
-    "A": "hormoni sintetizați din iod",
-    "B": "proteine, sintetizate din aminoacizi",
-    "C": "hormoni sintetizați din calciu",
-    "D": "hormoni de natură lipidică (steroizi), sintetizați din colesterol",
+    "A": "hormoni de natură lipidică (steroizi), sintetizați din colesterol",
+    "B": "hormoni sintetizați din iod",
+    "C": "proteine, sintetizate din aminoacizi",
+    "D": "hormoni sintetizați din calciu",
     "E": "glucide, sintetizate din glucoză"
    },
    "corecte": [
-    "D"
+    "A"
    ],
    "explicatie_muffy": "Hormonii corticosuprarenalei se sintetizează din colesterol, deci sunt de natură lipidică (steroizi). Rolul lor este vital, de aceea lipsa lor îl lasă pe Radu fără putere și fără răspuns la stres.",
    "pagina": 56,
@@ -846,11 +846,11 @@
    "document": null,
    "enunt": "Ce problemă are domnul Vasile?",
    "variante": {
-    "A": "acromegalie",
-    "B": "diabet insipid",
+    "A": "boala Addison",
+    "B": "acromegalie",
     "C": "boala Conn, cu edeme și hipertensiune",
-    "D": "boala Addison",
-    "E": "mixedem"
+    "D": "mixedem",
+    "E": "diabet insipid"
    },
    "corecte": [
     "C"
@@ -878,13 +878,13 @@
    "enunt": "Lipsa cărui hormon explică pierderea de sare și apă a domnului Dorin?",
    "variante": {
     "A": "prolactina",
-    "B": "adrenalina",
-    "C": "calcitonina",
-    "D": "aldosteronul, un mineralocorticoid care reabsoarbe Na+ în schimbul K+ sau H+",
-    "E": "insulina"
+    "B": "aldosteronul, un mineralocorticoid care reabsoarbe Na+ în schimbul K+ sau H+",
+    "C": "adrenalina",
+    "D": "insulina",
+    "E": "calcitonina"
    },
    "corecte": [
-    "D"
+    "B"
    ],
    "explicatie_muffy": "Aldosteronul reține Na+, iar odată cu el clorul și, prin osmoză, apa. Când corticosuprarenala nu mai secretă destul (boala Addison), se pierd sare și apă, iar tensiunea scade.",
    "pagina": 56,
@@ -908,14 +908,14 @@
    "document": null,
    "enunt": "Excesul căror hormoni explică problemele doamnei Rodica?",
    "variante": {
-    "A": "oxitocina",
+    "A": "glucocorticoizii (cortizolul), secretați de corticosuprarenală",
     "B": "insulina",
     "C": "hormonii tiroidieni",
-    "D": "mineralocorticoizii (aldosteronul)",
-    "E": "glucocorticoizii (cortizolul), secretați de corticosuprarenală"
+    "D": "oxitocina",
+    "E": "mineralocorticoizii (aldosteronul)"
    },
    "corecte": [
-    "E"
+    "A"
    ],
    "explicatie_muffy": "Glucocorticoizii, mai ales cortizolul, produc hiperglicemie și cresc catabolismul în mușchi, de aceea membrele se subțiază. În excesul lor (sindromul Cushing) predomină dereglările metabolice: obezitate, diabet și hipertensiune.",
    "pagina": 57,
@@ -939,14 +939,14 @@
    "document": null,
    "enunt": "Ce hormoni ai suprarenalelor lui Tudor contribuie la aceste schimbări?",
    "variante": {
-    "A": "adrenalina",
+    "A": "melatonina",
     "B": "mineralocorticoizii",
-    "C": "calcitonina",
-    "D": "sexosteroizii (androgeni și estrogeni)",
-    "E": "melatonina"
+    "C": "sexosteroizii (androgeni și estrogeni)",
+    "D": "adrenalina",
+    "E": "calcitonina"
    },
    "corecte": [
-    "D"
+    "C"
    ],
    "explicatie_muffy": "Sexosteroizii suprarenalieni completează acțiunea hormonilor gonadelor în apariția caracterelor sexuale secundare: barba, mustața, vocea groasă și musculatura la băieți.",
    "pagina": 57,
@@ -1013,14 +1013,14 @@
    "document": null,
    "enunt": "Efectele hormonilor medulosuprarenalei lui Ștefan seamănă cu stimularea simpaticului. De ce?",
    "variante": {
-    "A": "medulara suprarenalei este o glandă exocrină obișnuită",
-    "B": "medulara e comandată de parasimpatic",
-    "C": "medulara suprarenalei este, anatomic și funcțional, un ganglion simpatic ai cărui neuroni nu au prelungiri",
-    "D": "medulara secretă acetilcolină",
-    "E": "medulara face parte din hipofiză"
+    "A": "medulara e comandată de parasimpatic",
+    "B": "medulara face parte din hipofiză",
+    "C": "medulara suprarenalei este o glandă exocrină obișnuită",
+    "D": "medulara suprarenalei este, anatomic și funcțional, un ganglion simpatic ai cărui neuroni nu au prelungiri",
+    "E": "medulara secretă acetilcolină"
    },
    "corecte": [
-    "C"
+    "D"
    ],
    "explicatie_muffy": "Medulosuprarenala e un ganglion simpatic modificat, cu neuroni fără prelungiri, de aceea efectele ei seamănă cu stimularea simpatică. Ea secretă 80% adrenalină și 20% noradrenalină.",
    "pagina": 57,
@@ -1044,18 +1044,18 @@
    "document": null,
    "enunt": "Cortizolul lui Mihai a crescut de la stres. Ce stimulează direct corticosuprarenala lui să secrete cortizol?",
    "variante": {
-    "A": "ACTH-ul secretat de adenohipofiză, la comanda hipotalamusului",
-    "B": "melatonina",
+    "A": "insulina",
+    "B": "ACTH-ul secretat de adenohipofiză, la comanda hipotalamusului",
     "C": "TSH-ul secretat de tiroidă",
-    "D": "ADH-ul eliberat de neurohipofiză",
-    "E": "insulina"
+    "D": "melatonina",
+    "E": "ADH-ul eliberat de neurohipofiză"
    },
    "corecte": [
-    "A"
+    "B"
    ],
    "explicatie_muffy": "Stresul ajunge la hipotalamus, care stimulează adenohipofiza să secrete ACTH, iar ACTH stimulează corticosuprarenala să secrete cortizol. Acești hormoni ajută organismul să se adapteze la agresiuni.",
    "pagina": 57,
-   "pachet": 3
+   "pachet": 4
   },
   {
    "id": "bio04-030",
@@ -1075,14 +1075,14 @@
    "document": null,
    "enunt": "Ce organ s-a mărit la doamna Elena?",
    "variante": {
-    "A": "epifiza",
-    "B": "tiroida",
-    "C": "suprarenala",
-    "D": "timusul",
+    "A": "suprarenala",
+    "B": "timusul",
+    "C": "epifiza",
+    "D": "tiroida",
     "E": "hipofiza"
    },
    "corecte": [
-    "B"
+    "D"
    ],
    "explicatie_muffy": "Tiroida se află în partea anterioară a gâtului și are doi lobi laterali uniți prin istmul tiroidian. Mărirea ei de volum se numește gușă.",
    "pagina": 58,
@@ -1106,11 +1106,11 @@
    "document": null,
    "enunt": "Tiroida Irinei nu primește destul iod. Cum își face tiroida hormonii, folosind iodul?",
    "variante": {
-    "A": "iodul e eliberat direct în sânge ca hormon",
+    "A": "iodul e folosit doar de paratiroide",
     "B": "iodează tirozina din tireoglobulină, depusă în coloid, apoi hormonii sunt eliberați în sânge sub acțiunea TSH",
-    "C": "iodul e folosit doar de paratiroide",
+    "C": "iodul se transformă direct în insulină",
     "D": "tiroida face hormoni din colesterol",
-    "E": "iodul se transformă direct în insulină"
+    "E": "iodul e eliberat direct în sânge ca hormon"
    },
    "corecte": [
     "B"
@@ -1191,13 +1191,13 @@
    "enunt": "Ce explică slăbirea Monicăi?",
    "variante": {
     "A": "excesul de melatonină",
-    "B": "lipsa de cortizol",
-    "C": "excesul de aldosteron",
-    "D": "lipsa de insulină",
-    "E": "excesul de tiroxină și triiodotironină, care cresc metabolismul bazal și consumul de energie"
+    "B": "excesul de aldosteron",
+    "C": "lipsa de cortizol",
+    "D": "excesul de tiroxină și triiodotironină, care cresc metabolismul bazal și consumul de energie",
+    "E": "lipsa de insulină"
    },
    "corecte": [
-    "E"
+    "D"
    ],
    "explicatie_muffy": "Hormonii tiroidieni cresc metabolismul bazal și consumul de energie. În hiperfuncția tiroidiană metabolismul bazal crește cu până la 100%, iar în unele forme apare și exoftalmia.",
    "pagina": 58,
@@ -1221,18 +1221,18 @@
    "document": null,
    "enunt": "Ce problemă are doamna Viorica?",
    "variante": {
-    "A": "cretinismul",
+    "A": "acromegalia",
     "B": "gușa toxică",
     "C": "boala Conn",
     "D": "mixedemul, hipotiroidismul adultului",
-    "E": "acromegalia"
+    "E": "cretinismul"
    },
    "corecte": [
     "D"
    ],
    "explicatie_muffy": "Mixedemul e hipotiroidismul adultului: metabolism scăzut, senzație de frig, piele uscată, căderea părului, letargie și creștere în greutate. Se tratează cu hormoni de substituție.",
    "pagina": 58,
-   "pachet": 5
+   "pachet": 4
   },
   {
    "id": "bio04-035",
@@ -1253,13 +1253,13 @@
    "enunt": "Ce problemă are domnul Mircea și cum se putea preveni?",
    "variante": {
     "A": "acromegalia; se previne cu insulină",
-    "B": "nanismul; se previne cu calciu",
-    "C": "gușa endemică, legată de regiunile sărace în iod; se previne cu sare iodată",
-    "D": "diabetul insipid; se previne cu apă multă",
-    "E": "boala Addison; se previne cu sare de mare"
+    "B": "boala Addison; se previne cu sare de mare",
+    "C": "diabetul insipid; se previne cu apă multă",
+    "D": "nanismul; se previne cu calciu",
+    "E": "gușa endemică, legată de regiunile sărace în iod; se previne cu sare iodată"
    },
    "corecte": [
-    "C"
+    "E"
    ],
    "explicatie_muffy": "Iodul intră în hormonii tiroidieni. Gușa endemică este o creștere a glandei, de obicei cu hipofuncție. Substanțele gușogene din alimente și apă produc hipertrofia glandei numai în regiunile sărace în iod, de aceea sarea iodată o previne.",
    "pagina": 58,
@@ -1325,14 +1325,14 @@
    "document": null,
    "enunt": "Ce hormon îi lipsește doamnei Viorica și ce face el în mod normal?",
    "variante": {
-    "A": "aldosteronul, care reține calciul",
-    "B": "parathormonul, care crește calciul din sânge prin os, intestin și rinichi",
+    "A": "tiroxina, care crește calciul",
+    "B": "insulina, care scade glicemia",
     "C": "calcitonina, care crește calciul din sânge",
-    "D": "tiroxina, care crește calciul",
-    "E": "insulina, care scade glicemia"
+    "D": "aldosteronul, care reține calciul",
+    "E": "parathormonul, care crește calciul din sânge prin os, intestin și rinichi"
    },
    "corecte": [
-    "B"
+    "E"
    ],
    "explicatie_muffy": "Parathormonul crește calcemia: activează osteoclastele, crește absorbția intestinală a calciului și reabsorbția lui în rinichi. Fără paratiroide, calciul scade și apar crampe. Calcitonina are efect invers, hipocalcemiant.",
    "pagina": 59,
@@ -1399,13 +1399,13 @@
    "enunt": "Ce celule secretă în mod normal hormonul care fixează calciul în oase?",
    "variante": {
     "A": "celulele beta din pancreas",
-    "B": "celulele foliculare care fac tiroxina",
-    "C": "celulele din medulosuprarenală",
-    "D": "celulele din neurohipofiză",
-    "E": "celulele parafoliculare „C”, din tiroidă și paratiroide"
+    "B": "celulele parafoliculare „C”, din tiroidă și paratiroide",
+    "C": "celulele din neurohipofiză",
+    "D": "celulele din medulosuprarenală",
+    "E": "celulele foliculare care fac tiroxina"
    },
    "corecte": [
-    "E"
+    "B"
    ],
    "explicatie_muffy": "Calcitonina e secretată de celulele „C” din tiroidă și paratiroide. Este hipocalcemiantă, ajută la fixarea calciului în oase, iar stimulul secreției ei este hipercalcemia.",
    "pagina": 58,
@@ -1429,14 +1429,14 @@
    "document": null,
    "enunt": "Ce glande trebuie să ferească chirurgul, ca domnul Paul să nu rămână fără parathormon?",
    "variante": {
-    "A": "suprarenalele, aflate pe tiroidă",
-    "B": "o singură paratiroidă, în istmul tiroidian",
-    "C": "timusul, aflat în lobii tiroidieni",
-    "D": "cele patru paratiroide, câte două pe fața posterioară a lobilor tiroidieni",
-    "E": "epifiza, aflată în spatele tiroidei"
+    "A": "timusul, aflat în lobii tiroidieni",
+    "B": "epifiza, aflată în spatele tiroidei",
+    "C": "suprarenalele, aflate pe tiroidă",
+    "D": "o singură paratiroidă, în istmul tiroidian",
+    "E": "cele patru paratiroide, câte două pe fața posterioară a lobilor tiroidieni"
    },
    "corecte": [
-    "D"
+    "E"
    ],
    "explicatie_muffy": "Paratiroidele sunt patru glande mici, câte două pe fața posterioară a lobilor tiroidieni. Celulele lor principale secretă parathormonul, care menține calciul din sânge.",
    "pagina": 58,
@@ -1461,17 +1461,17 @@
    "enunt": "Pancreasul domnului Ion nu mai secretă insulină. De ce slăbește, deși mănâncă mult?",
    "variante": {
     "A": "lipsa insulinei oprește digestia în stomac",
-    "B": "insulina e secretată de ficat",
+    "B": "insulina crește glicemia",
     "C": "insulina e singurul hormon anabolizant pentru toate metabolismele intermediare, deci fără ea nu se mai depozitează nimic",
     "D": "lipsa insulinei scade setea",
-    "E": "insulina crește glicemia"
+    "E": "insulina e secretată de ficat"
    },
    "corecte": [
     "C"
    ],
    "explicatie_muffy": "Insulina, descoperită prima dată de Nicolae C. Paulescu în 1921, este singurul hormon hipoglicemiant și singurul hormon anabolizant pentru toate metabolismele intermediare. Fără ea, corpul nu depozitează glucoza, grăsimile și proteinele, ci le consumă.",
    "pagina": 59,
-   "pachet": 2
+   "pachet": 3
   },
   {
    "id": "bio04-042",
@@ -1491,14 +1491,14 @@
    "document": null,
    "enunt": "Rezultatul doamnei Viorica e normal. Ce hormon i-a readus glicemia la valoarea de dinainte?",
    "variante": {
-    "A": "glucagonul",
-    "B": "tiroxina",
-    "C": "cortizolul",
-    "D": "insulina, singurul hormon hipoglicemiant",
-    "E": "adrenalina"
+    "A": "cortizolul",
+    "B": "adrenalina",
+    "C": "glucagonul",
+    "D": "tiroxina",
+    "E": "insulina, singurul hormon hipoglicemiant"
    },
    "corecte": [
-    "D"
+    "E"
    ],
    "explicatie_muffy": "Insulina este singurul hormon hipoglicemiant. Glucagonul, adrenalina, cortizolul și hormonii tiroidieni cresc glicemia. Fiindcă glicemia a revenit repede, insulina doamnei Viorica își face treaba.",
    "pagina": 59,
@@ -1522,14 +1522,14 @@
    "document": null,
    "enunt": "Ce celule ale pancreasului domnului Costel nu mai lucrează?",
    "variante": {
-    "A": "celulele parafoliculare „C”",
-    "B": "celulele care secretă enzime digestive",
-    "C": "celulele beta, cele mai numeroase din insulele Langerhans",
-    "D": "celulele alfa, care secretă glucagon",
-    "E": "celulele din medulosuprarenală"
+    "A": "celulele alfa, care secretă glucagon",
+    "B": "celulele beta, cele mai numeroase din insulele Langerhans",
+    "C": "celulele parafoliculare „C”",
+    "D": "celulele din medulosuprarenală",
+    "E": "celulele care secretă enzime digestive"
    },
    "corecte": [
-    "C"
+    "B"
    ],
    "explicatie_muffy": "În insulele Langerhans celulele beta (60–70%) secretă insulină, iar celulele alfa (circa 20%) secretă glucagon. La domnul Costel glucagonul e normal, dar insulina lipsește.",
    "pagina": 59,
@@ -1618,7 +1618,7 @@
    ],
    "explicatie_muffy": "Glucagonul crește glicemia: stimulează glicogenoliza, gluconeogeneza și lipoliza. Stimulează secreția biliară, dar scade secreția gastrică. Rezervele de glicogen se golesc însă, de aceea e mai bine ca Ioana să mănânce ceva înainte de o alergare lungă.",
    "pagina": 60,
-   "pachet": 4
+   "pachet": 5
   },
   {
    "id": "bio04-046",
@@ -1649,14 +1649,14 @@
    "document": null,
    "enunt": "Ce i s-a întâmplat domnului Ion?",
    "variante": {
-    "A": "lipsă de ADH",
-    "B": "hipoglicemie severă, care poate compromite funcția sistemului nervos",
-    "C": "lipsă de aldosteron",
-    "D": "hiperglicemie severă",
-    "E": "exces de calcitonină"
+    "A": "lipsă de aldosteron",
+    "B": "lipsă de ADH",
+    "C": "hiperglicemie severă",
+    "D": "exces de calcitonină",
+    "E": "hipoglicemie severă, care poate compromite funcția sistemului nervos"
    },
    "corecte": [
-    "B"
+    "E"
    ],
    "explicatie_muffy": "Excesul de insulină scade mult glicemia, iar sistemul nervos, care depinde de glucoză, este afectat primul. De aceea domnul Ion amețește și tremură; are nevoie imediat de zahăr.",
    "pagina": 60,
@@ -1681,13 +1681,13 @@
    "enunt": "Ce este umbra de pe radiografia Sofiei?",
    "variante": {
     "A": "pancreasul endocrin",
-    "B": "timusul, glandă endocrină până la pubertate și organ limfatic central, unde se formează limfocitele T",
+    "B": "o suprarenală",
     "C": "epifiza, aflată în piept",
-    "D": "tiroida, mărită de lipsa de iod",
-    "E": "o suprarenală"
+    "D": "timusul, glandă endocrină până la pubertate și organ limfatic central, unde se formează limfocitele T",
+    "E": "tiroida, mărită de lipsa de iod"
    },
    "corecte": [
-    "B"
+    "D"
    ],
    "explicatie_muffy": "Timusul e retrosternal, are rol endocrin până la pubertate și apoi involuează, fără să dispară complet. La un copil e mare și normal. În el, celulele stem venite din măduva hematogenă devin limfocite T.",
    "pagina": 60,
@@ -1711,14 +1711,14 @@
    "document": null,
    "enunt": "Cortizonul i-a redus lui Luca timusul. Ce este adevărat despre timus?",
    "afirmatii": {
-    "1": "funcțiile timusului sunt stimulate puternic de hormonii steroizi",
-    "2": "extractele de timus stimulează mineralizarea osoasă",
-    "3": "timusul dispare complet după pubertate",
-    "4": "extractele de timus au efecte de oprire a mitozelor"
+    "1": "extractele de timus stimulează mineralizarea osoasă",
+    "2": "funcțiile timusului sunt stimulate puternic de hormonii steroizi",
+    "3": "extractele de timus au efecte de oprire a mitozelor",
+    "4": "timusul dispare complet după pubertate"
    },
    "afirmatii_corecte": [
-    2,
-    4
+    1,
+    3
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -1728,7 +1728,7 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "C"
+    "B"
    ],
    "explicatie_muffy": "Hormonii steroizi blochează puternic funcțiile timusului și îi produc involuția, de aceea Luca are mai puțină apărare. Extractele de timus stimulează mineralizarea osoasă și opresc mitozele. După pubertate timusul involuează, dar nu dispare complet.",
    "pagina": 60,
@@ -1763,14 +1763,14 @@
    "document": null,
    "enunt": "Ce face lumina din cameră cu melatonina domnului Vasile?",
    "variante": {
-    "A": "melatonina e secretată doar ziua",
-    "B": "melatonina nu depinde de lumină",
-    "C": "lumina crește secreția de melatonină",
-    "D": "lumina reduce secreția de melatonină, iar la întuneric secreția crește",
-    "E": "melatonina e secretată de timus"
+    "A": "melatonina e secretată de timus",
+    "B": "lumina reduce secreția de melatonină, iar la întuneric secreția crește",
+    "C": "melatonina e secretată doar ziua",
+    "D": "melatonina nu depinde de lumină",
+    "E": "lumina crește secreția de melatonină"
    },
    "corecte": [
-    "D"
+    "B"
    ],
    "explicatie_muffy": "Stimulii luminoși reduc secreția de melatonină, iar la întuneric ea crește. Ca să doarmă ziua, domnul Vasile are nevoie de o cameră întunecată.",
    "pagina": 60,
@@ -1794,14 +1794,14 @@
    "document": null,
    "enunt": "Ce glandă vede medicul pe RMN-ul lui Tudor?",
    "variante": {
-    "A": "suprarenala",
-    "B": "tiroida",
-    "C": "timusul",
-    "D": "hipofiza",
-    "E": "epifiza (glanda pineală)"
+    "A": "epifiza (glanda pineală)",
+    "B": "timusul",
+    "C": "hipofiza",
+    "D": "tiroida",
+    "E": "suprarenala"
    },
    "corecte": [
-    "E"
+    "A"
    ],
    "explicatie_muffy": "Epifiza se află între tuberculii cvadrigemeni superiori și face parte din epitalamus, cu care formează un sistem neurosecretor. Ea secretă melatonină.",
    "pagina": 60,
@@ -1825,14 +1825,14 @@
    "document": null,
    "enunt": "Ce porțiune a hipofizei lui Ilie secreta prea puțin hormon de creștere?",
    "variante": {
-    "A": "adenohipofiza (lobul anterior)",
+    "A": "neurohipofiza (lobul posterior)",
     "B": "epifiza",
     "C": "lobul intermediar",
-    "D": "neurohipofiza (lobul posterior)",
-    "E": "hipotalamusul"
+    "D": "hipotalamusul",
+    "E": "adenohipofiza (lobul anterior)"
    },
    "corecte": [
-    "A"
+    "E"
    ],
    "explicatie_muffy": "Lobul anterior, cel mai dezvoltat (75%), face parte din adenohipofiză și secretă STH, prolactina și hormonii glandulotropi. Neurohipofiza doar eliberează vasopresina și oxitocina, secretate de hipotalamus.",
    "pagina": 54,
@@ -1856,14 +1856,14 @@
    "document": null,
    "enunt": "Ce hormoni ai suprarenalelor sunt în exces la Andreea?",
    "variante": {
-    "A": "aldosteronul",
-    "B": "prolactina",
-    "C": "calcitonina",
-    "D": "adrenalina, din medulosuprarenală",
-    "E": "sexosteroizii androgeni, din corticosuprarenală"
+    "A": "calcitonina",
+    "B": "adrenalina, din medulosuprarenală",
+    "C": "sexosteroizii androgeni, din corticosuprarenală",
+    "D": "aldosteronul",
+    "E": "prolactina"
    },
    "corecte": [
-    "E"
+    "C"
    ],
    "explicatie_muffy": "Corticosuprarenala secretă și sexosteroizi: androgeni și estrogeni. Androgenii determină creșterea bărbii, dezvoltarea laringelui și îngroșarea vocii. În exces, la o femeie dau semne masculine.",
    "pagina": 57,
@@ -1887,18 +1887,18 @@
    "document": null,
    "enunt": "Ce hormon, eliberat din neurohipofiză, contractă uterul la naștere?",
    "variante": {
-    "A": "aldosteronul",
-    "B": "glucagonul",
+    "A": "glucagonul",
+    "B": "STH",
     "C": "prolactina",
     "D": "oxitocina",
-    "E": "STH"
+    "E": "aldosteronul"
    },
    "corecte": [
     "D"
    ],
    "explicatie_muffy": "Oxitocina stimulează contracția musculaturii netede a uterului gravid, mai ales la travaliu, și expulzia laptelui. Prolactina stimulează producerea laptelui.",
    "pagina": 56,
-   "pachet": 4
+   "pachet": 1
   },
   {
    "id": "bio04-054",
@@ -1919,13 +1919,13 @@
    "enunt": "De ce ruperea tijei i-a oprit domnului Mircea ADH-ul, deși hipotalamusul e intact?",
    "variante": {
     "A": "ADH ajunge la hipofiză prin sistemul port",
-    "B": "ADH e produs în hipotalamusul anterior și coboară prin axoni, prin tija pituitară, până la neurohipofiză, de unde intră în sânge",
-    "C": "ADH e produs în rinichi",
+    "B": "tija nu are nicio legătură cu ADH",
+    "C": "ADH e produs în hipotalamusul anterior și coboară prin axoni, prin tija pituitară, până la neurohipofiză, de unde intră în sânge",
     "D": "ADH e produs în adenohipofiză",
-    "E": "tija nu are nicio legătură cu ADH"
+    "E": "ADH e produs în rinichi"
    },
    "corecte": [
-    "B"
+    "C"
    ],
    "explicatie_muffy": "ADH și oxitocina sunt produse de neuronii din hipotalamusul anterior (neurosecreție), coboară prin axonii lor, prin tija pituitară, și sunt eliberate în sânge din neurohipofiză. Dacă tija e ruptă, hormonul nu mai ajunge în sânge.",
    "pagina": 55,
@@ -1949,14 +1949,14 @@
    "document": null,
    "enunt": "Ce face insulina, în mod normal, ca să coboare glicemia după masă?",
    "variante": {
-    "A": "elimină glucoza prin plămâni",
-    "B": "stimulează glicogenoliza în ficat",
-    "C": "crește intrarea glucozei în mușchi și în țesutul adipos și stimulează formarea glicogenului",
-    "D": "scoate glucoza din mușchi în sânge",
-    "E": "transformă glucoza în calciu"
+    "A": "crește intrarea glucozei în mușchi și în țesutul adipos și stimulează formarea glicogenului",
+    "B": "elimină glucoza prin plămâni",
+    "C": "transformă glucoza în calciu",
+    "D": "stimulează glicogenoliza în ficat",
+    "E": "scoate glucoza din mușchi în sânge"
    },
    "corecte": [
-    "C"
+    "A"
    ],
    "explicatie_muffy": "După masă glicemia crește, celulele beta secretă insulină, iar insulina crește intrarea glucozei în mușchi și în țesutul adipos și stimulează glicogenogeneza. Astfel glicemia coboară la normal.",
    "pagina": 59,
@@ -2023,14 +2023,14 @@
    "document": null,
    "enunt": "Cum încearcă, în mod normal, corpul doamnei Lucia să scadă calciul din sânge?",
    "variante": {
-    "A": "celulele beta secretă calcitonină",
+    "A": "crește secreția de aldosteron",
     "B": "crește secreția de PTH",
-    "C": "crește secreția de aldosteron",
-    "D": "celulele „C” secretă calcitonină, iar secreția de PTH este inhibată",
+    "C": "celulele „C” secretă calcitonină, iar secreția de PTH este inhibată",
+    "D": "celulele beta secretă calcitonină",
     "E": "crește secreția de insulină"
    },
    "corecte": [
-    "D"
+    "C"
    ],
    "explicatie_muffy": "Hipercalcemia stimulează secreția de calcitonină și inhibă secreția de PTH. Calcitonina ajută la fixarea calciului în oase, iar calcemia scade.",
    "pagina": 59,
@@ -2106,14 +2106,14 @@
    "document": null,
    "enunt": "De ce i-au crescut lui Luca adrenalina și cortizolul?",
    "variante": {
-    "A": "pentru că a mâncat prea mult zahăr",
-    "B": "suprarenalele sunt stimulate în stres: emoții, încordare, traumatisme, frig sau căldură excesivă",
+    "A": "suprarenalele sunt stimulate în stres: emoții, încordare, traumatisme, frig sau căldură excesivă",
+    "B": "pentru că îi lipsește iodul",
     "C": "pentru că i-a scăzut calciul",
-    "D": "pentru că îi lipsește iodul",
-    "E": "pentru că doarme prea mult"
+    "D": "pentru că doarme prea mult",
+    "E": "pentru că a mâncat prea mult zahăr"
    },
    "corecte": [
-    "B"
+    "A"
    ],
    "explicatie_muffy": "Corticosuprarenala și medulosuprarenala sunt stimulate în stres. Hormonii lor ajută organismul să se adapteze la agresiuni interne și externe.",
    "pagina": 56,
@@ -2148,14 +2148,14 @@
    "document": null,
    "enunt": "Ce legătură are tiroida Ioanei cu problemele ei de concentrare?",
    "variante": {
-    "A": "la adult, hipofuncția tiroidiană scade atenția, memoria și capacitatea de învățare",
-    "B": "hormonii tiroidieni nu au niciun rol în sistemul nervos",
-    "C": "la adult, hipofuncția tiroidiană duce la cretinism",
-    "D": "hipofuncția tiroidiană crește metabolismul bazal",
-    "E": "excesul de tiroxină o face somnoroasă"
+    "A": "excesul de tiroxină o face somnoroasă",
+    "B": "hipofuncția tiroidiană crește metabolismul bazal",
+    "C": "hormonii tiroidieni nu au niciun rol în sistemul nervos",
+    "D": "la adult, hipofuncția tiroidiană duce la cretinism",
+    "E": "la adult, hipofuncția tiroidiană scade atenția, memoria și capacitatea de învățare"
    },
    "corecte": [
-    "A"
+    "E"
    ],
    "explicatie_muffy": "La adult, hipofuncția tiroidiană scade doar atenția, memoria și capacitatea de învățare. La copilul mic poate duce la cretinism, iar hipertiroidismul crește metabolismul bazal.",
    "pagina": 58,

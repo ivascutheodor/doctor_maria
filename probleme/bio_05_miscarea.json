@@ -36,18 +36,18 @@
    "document": null,
    "enunt": "Ce structură din oasele lui Luca îi permite încă să crească în înălțime?",
    "variante": {
-    "A": "canalul medular",
+    "A": "periostul, prin zona lui externă",
     "B": "măduva galbenă",
-    "C": "cartilajul articular",
-    "D": "periostul, prin zona lui externă",
-    "E": "cartilajul de creștere (diafizoepifizar), ale cărui celule se înmulțesc spre diafiză"
+    "C": "canalul medular",
+    "D": "cartilajul de creștere (diafizoepifizar), ale cărui celule se înmulțesc spre diafiză",
+    "E": "cartilajul articular"
    },
    "corecte": [
-    "E"
+    "D"
    ],
    "explicatie_muffy": "Oasele cresc în lungime prin cartilajele diafizoepifizare, ale căror celule se înmulțesc spre diafiză. Pe la 20–25 de ani aceste cartilaje sunt înlocuite de os, epifizele se sudează la diafize și creșterea în înălțime se oprește.",
    "pagina": 63,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio05-002",
@@ -68,13 +68,13 @@
    "enunt": "Ce structură a îngroșat osul lui Mihai, pe măsură ce s-a vindecat?",
    "variante": {
     "A": "cartilajul de creștere",
-    "B": "cartilajul articular",
-    "C": "măduva roșie",
-    "D": "zona internă, osteogenă, a periostului",
-    "E": "epifizele"
+    "B": "epifizele",
+    "C": "cartilajul articular",
+    "D": "măduva roșie",
+    "E": "zona internă, osteogenă, a periostului"
    },
    "corecte": [
-    "D"
+    "E"
    ],
    "explicatie_muffy": "Creșterea în grosime și refacerea osului se fac pe seama periostului, prin osificare de membrană. Creșterea în lungime, prin cartilajele de creștere, se încheie la sfârșitul adolescenței.",
    "pagina": 63,
@@ -120,7 +120,7 @@
    ],
    "explicatie_muffy": "Osificarea desmală, de membrană, dă bolta craniului și creșterea în grosime pe seama periostului. Oasele bazei craniului, ale membrelor și oasele scurte se formează prin osificare encondrală, pe un model de cartilaj.",
    "pagina": 63,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio05-004",
@@ -140,11 +140,11 @@
    "document": null,
    "enunt": "Ce se va întâmpla, pe la 20–25 de ani, cu banda clară de lângă capătul osului lui Tudor?",
    "variante": {
-    "A": "se va lărgi și osul va crește mai repede",
-    "B": "va deveni măduvă galbenă",
+    "A": "se va transforma în periost",
+    "B": "se va transforma în cartilaj articular",
     "C": "cartilajul de creștere va fi înlocuit de os, iar epifiza se va suda la diafiză",
-    "D": "se va transforma în cartilaj articular",
-    "E": "se va transforma în periost"
+    "D": "va deveni măduvă galbenă",
+    "E": "se va lărgi și osul va crește mai repede"
    },
    "corecte": [
     "C"
@@ -182,10 +182,10 @@
    "document": null,
    "enunt": "Ce s-a tocit pe capetele oaselor genunchiului domnului Petre?",
    "variante": {
-    "A": "măduva roșie",
+    "A": "cartilajul de creștere",
     "B": "un strat subțire de cartilaj hialin, numit cartilaj articular",
-    "C": "periostul",
-    "D": "cartilajul de creștere",
+    "C": "măduva roșie",
+    "D": "periostul",
     "E": "un strat de os spongios"
    },
    "corecte": [
@@ -256,17 +256,17 @@
    "enunt": "Ce os și-a lovit Fratele?",
    "variante": {
     "A": "femurul, un os lat",
-    "B": "fibula, un os lung",
-    "C": "rotula, un os sesamoid aflat în tendonul cvadricepsului",
-    "D": "tibia, un os lung",
-    "E": "calcaneul, un os scurt"
+    "B": "tibia, un os lung",
+    "C": "calcaneul, un os scurt",
+    "D": "rotula, un os sesamoid aflat în tendonul cvadricepsului",
+    "E": "fibula, un os lung"
    },
    "corecte": [
-    "C"
+    "D"
    ],
    "explicatie_muffy": "Rotula se află în tendonul cvadricepsului femural și este un os sesamoid. Fața ei posterioară se articulează cu epifiza distală a femurului.",
    "pagina": 63,
-   "pachet": 6
+   "pachet": 4
   },
   {
    "id": "bio05-008",
@@ -286,14 +286,14 @@
    "document": null,
    "enunt": "Ce fel de oase sunt clavicula și coasta lovite ale lui Andrei?",
    "variante": {
-    "A": "oase scurte",
-    "B": "oase alungite: predomină lungimea, dar nu au diafiză și epifize",
-    "C": "oase sesamoide",
-    "D": "oase pneumatice",
+    "A": "oase pneumatice",
+    "B": "oase sesamoide",
+    "C": "oase alungite: predomină lungimea, dar nu au diafiză și epifize",
+    "D": "oase scurte",
     "E": "oase lungi, cu diafiză și epifize"
    },
    "corecte": [
-    "B"
+    "C"
    ],
    "explicatie_muffy": "Coastele și clavicula sunt oase alungite: predomină lungimea, dar nu au diafiză și epifize, ca oasele lungi propriu-zise.",
    "pagina": 63,
@@ -317,14 +317,14 @@
    "document": null,
    "enunt": "Fruntea lui Tudor e formată de un os nepereche al neurocraniului. Care?",
    "variante": {
-    "A": "parietalul",
-    "B": "temporalul",
-    "C": "zigomaticul",
-    "D": "frontalul",
-    "E": "maxilarul"
+    "A": "temporalul",
+    "B": "maxilarul",
+    "C": "frontalul",
+    "D": "parietalul",
+    "E": "zigomaticul"
    },
    "corecte": [
-    "D"
+    "C"
    ],
    "explicatie_muffy": "Neurocraniul are patru oase nepereche (frontal, etmoid, sfenoid, occipital) și două perechi (temporale și parietale). Fruntea e formată de osul frontal.",
    "pagina": 64,
@@ -348,14 +348,14 @@
    "document": null,
    "enunt": "Ce este adevărat despre oasele feței lovite ale Monicăi?",
    "afirmatii": {
-    "1": "sfenoidul este un os al feței",
-    "2": "mandibula și vomerul sunt oase nepereche ale viscerocraniului",
-    "3": "mandibula este un os pereche",
-    "4": "fața are șase perechi de oase, între care nazalele și zigomaticele"
+    "1": "mandibula și vomerul sunt oase nepereche ale viscerocraniului",
+    "2": "sfenoidul este un os al feței",
+    "3": "fața are șase perechi de oase, între care nazalele și zigomaticele",
+    "4": "mandibula este un os pereche"
    },
    "afirmatii_corecte": [
-    2,
-    4
+    1,
+    3
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -365,11 +365,11 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "C"
+    "B"
    ],
    "explicatie_muffy": "Viscerocraniul are șase oase perechi (maxilare, palatine, nazale, lacrimale, zigomatice, cornete nazale inferioare) și două nepereche: vomerul și mandibula. Sfenoidul aparține neurocraniului.",
    "pagina": 64,
-   "pachet": 2
+   "pachet": 3
   },
   {
    "id": "bio05-011",
@@ -390,9 +390,9 @@
    "enunt": "Ce os și-a lovit Mama?",
    "variante": {
     "A": "frontalul",
-    "B": "temporalul",
-    "C": "parietalul",
-    "D": "sfenoidul",
+    "B": "sfenoidul",
+    "C": "temporalul",
+    "D": "parietalul",
     "E": "occipitalul"
    },
    "corecte": [
@@ -422,16 +422,16 @@
    "variante": {
     "A": "executarea mișcărilor trunchiului și capului",
     "B": "producerea celulelor sangvine în canalul vertebral",
-    "C": "protejarea encefalului",
-    "D": "protejarea inimii și a plămânilor",
-    "E": "protejarea măduvei spinării"
+    "C": "protejarea inimii și a plămânilor",
+    "D": "protejarea măduvei spinării",
+    "E": "protejarea encefalului"
    },
    "corecte": [
     "A"
    ],
    "explicatie_muffy": "Coloana are un triplu rol: susține corpul, protejează măduva spinării și permite mișcările trunchiului și capului. Domnul Vasile merge drept și simte bine picioarele, deci măduva e protejată, dar mușchii contractați îi blochează răsucirea. Celulele sangvine se formează în măduva roșie a oaselor.",
    "pagina": 64,
-   "pachet": 5
+   "pachet": 6
   },
   {
    "id": "bio05-013",
@@ -451,14 +451,14 @@
    "document": null,
    "enunt": "Un disc apasă pe un nerv spinal al lui Radu chiar unde iese din coloană. Pe unde ies nervii spinali?",
    "variante": {
-    "A": "prin gaura occipitală",
-    "B": "prin orificiile intervertebrale (de conjugare), delimitate de pediculii vertebrelor suprapuse",
-    "C": "prin coccige",
-    "D": "prin canalul vertebral, de-a lungul măduvei",
+    "A": "prin orificiile intervertebrale (de conjugare), delimitate de pediculii vertebrelor suprapuse",
+    "B": "prin coccige",
+    "C": "prin canalul vertebral, de-a lungul măduvei",
+    "D": "prin gaura occipitală",
     "E": "prin corpurile vertebrale"
    },
    "corecte": [
-    "B"
+    "A"
    ],
    "explicatie_muffy": "Pediculii vertebrelor suprapuse delimitează orificiile intervertebrale, pe unde ies nervii spinali. Orificiile vertebrale suprapuse formează canalul vertebral, care adăpostește măduva.",
    "pagina": 64,
@@ -482,14 +482,14 @@
    "document": null,
    "enunt": "În ce regiune a coloanei lui Ștefan e fisura?",
    "variante": {
-    "A": "regiunea coccigiană",
+    "A": "regiunea toracală, cu 12 vertebre",
     "B": "regiunea cervicală, cu 7 vertebre",
-    "C": "regiunea toracală, cu 12 vertebre",
-    "D": "regiunea lombară, cu 5 vertebre",
-    "E": "regiunea sacrală, cu 5 vertebre sudate"
+    "C": "regiunea lombară, cu 5 vertebre",
+    "D": "regiunea sacrală, cu 5 vertebre sudate",
+    "E": "regiunea coccigiană"
    },
    "corecte": [
-    "D"
+    "C"
    ],
    "explicatie_muffy": "Coloana are 7 vertebre cervicale, 12 toracale, 5 lombare, sacrul (5 vertebre sudate) și coccigele (4–5 vertebre). Sub cele toracale vin cele lombare, cele mai mari.",
    "pagina": 65,
@@ -524,14 +524,14 @@
    "document": null,
    "enunt": "Ce os o doare pe doamna Rodica?",
    "variante": {
-    "A": "coccigele",
-    "B": "o vertebră lombară",
-    "C": "femurul",
-    "D": "osul coxal",
-    "E": "osul sacru, format din cinci vertebre sudate"
+    "A": "osul sacru, format din cinci vertebre sudate",
+    "B": "coccigele",
+    "C": "osul coxal",
+    "D": "femurul",
+    "E": "o vertebră lombară"
    },
    "corecte": [
-    "E"
+    "A"
    ],
    "explicatie_muffy": "Sacrul este un os median, triunghiular, cu baza în sus, format din cinci vertebre sacrale sudate. Fețele lui laterale se articulează cu oasele coxale, iar vârful se unește cu coccigele.",
    "pagina": 64,
@@ -597,18 +597,18 @@
    "document": null,
    "enunt": "Ce coaste și-a lovit Andrei?",
    "variante": {
-    "A": "coastele unite direct cu sternul",
-    "B": "primele două perechi",
-    "C": "coaste adevărate",
+    "A": "coaste adevărate",
+    "B": "coaste flotante (libere)",
+    "C": "coastele unite direct cu sternul",
     "D": "coaste false",
-    "E": "coaste flotante (libere)"
+    "E": "primele două perechi"
    },
    "corecte": [
-    "E"
+    "B"
    ],
    "explicatie_muffy": "Primele 7 perechi sunt coaste adevărate (se leagă direct de stern), perechile VIII–X sunt false (prin cartilajul coastei VII), iar ultimele două sunt flotante: nu au cartilaj și nu ajung la stern.",
    "pagina": 65,
-   "pachet": 1
+   "pachet": 3
   },
   {
    "id": "bio05-018",
@@ -650,7 +650,7 @@
    ],
    "explicatie_muffy": "Sternul are manubriu, corp și apendice xifoid. Sunt 12 perechi de coaste: coastele false (VIII, IX, X) se leagă de stern prin cartilajul coastei VII, nu direct, iar coastele flotante nu au cartilaj.",
    "pagina": 65,
-   "pachet": 5
+   "pachet": 6
   },
   {
    "id": "bio05-019",
@@ -670,14 +670,14 @@
    "document": null,
    "enunt": "Ce os și-a lovit Bianca și cu ce se articulează?",
    "variante": {
-    "A": "humerusul, care se articulează cu sternul",
-    "B": "sternul",
-    "C": "clavicula, care se articulează medial cu manubriul sternal și lateral cu scapula",
+    "A": "clavicula, care se articulează medial cu manubriul sternal și lateral cu scapula",
+    "B": "humerusul, care se articulează cu sternul",
+    "C": "sternul",
     "D": "scapula, care se articulează cu coastele",
     "E": "prima coastă"
    },
    "corecte": [
-    "C"
+    "A"
    ],
    "explicatie_muffy": "Clavicula e un os lung în formă de „S” culcat. Medial se articulează cu manubriul sternal, lateral cu scapula, iar împreună cu scapula formează centura scapulară.",
    "pagina": 65,
@@ -701,14 +701,14 @@
    "document": null,
    "enunt": "Pe radiografia mâinii domnului Gheorghe trebuie verificat fiecare os. Câte oase are mâna întreagă?",
    "variante": {
-    "A": "30: 8 carpiene, 7 metacarpiene și 15 falange",
-    "B": "26: 7 carpiene, 5 metacarpiene și 14 falange",
-    "C": "19: 5 metacarpiene și 14 falange",
-    "D": "27: 8 carpiene, 5 metacarpiene și 14 falange",
-    "E": "24: 5 carpiene, 5 metacarpiene și 14 falange"
+    "A": "24: 5 carpiene, 5 metacarpiene și 14 falange",
+    "B": "19: 5 metacarpiene și 14 falange",
+    "C": "30: 8 carpiene, 7 metacarpiene și 15 falange",
+    "D": "26: 7 carpiene, 5 metacarpiene și 14 falange",
+    "E": "27: 8 carpiene, 5 metacarpiene și 14 falange"
    },
    "corecte": [
-    "D"
+    "E"
    ],
    "explicatie_muffy": "Mâna are 8 oase carpiene, 5 metacarpiene și 14 falange (policele are doar două), deci 27 de oase. Piciorul are 7 tarsiene, 5 metatarsiene și 14 falange.",
    "pagina": 65,
@@ -732,18 +732,18 @@
    "document": null,
    "enunt": "Câte falange are degetul mare al Sofiei, care e umflat?",
    "variante": {
-    "A": "trei, ca toate degetele",
-    "B": "două, pentru că policele are doar două falange",
-    "C": "cinci",
-    "D": "una singură",
-    "E": "patru"
+    "A": "cinci",
+    "B": "patru",
+    "C": "una singură",
+    "D": "trei, ca toate degetele",
+    "E": "două, pentru că policele are doar două falange"
    },
    "corecte": [
-    "B"
+    "E"
    ],
    "explicatie_muffy": "Policele (degetul mare de la mână) și halucele (degetul mare de la picior) au câte două falange, iar celelalte degete câte trei.",
    "pagina": 65,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio05-022",
@@ -815,14 +815,14 @@
    "document": null,
    "enunt": "Ce os l-a lovit pe Luca?",
    "variante": {
-    "A": "fibula",
-    "B": "rotula",
-    "C": "femurul",
-    "D": "calcaneul",
-    "E": "tibia"
+    "A": "femurul",
+    "B": "calcaneul",
+    "C": "tibia",
+    "D": "rotula",
+    "E": "fibula"
    },
    "corecte": [
-    "E"
+    "C"
    ],
    "explicatie_muffy": "Gamba are două oase: tibia, medială și mai voluminoasă, și fibula, laterală. Femurul, osul coapsei, este cel mai lung os din corp.",
    "pagina": 65,
@@ -848,16 +848,16 @@
    "variante": {
     "A": "tibia",
     "B": "femurul",
-    "C": "fibula",
-    "D": "osul coxal",
-    "E": "humerusul"
+    "C": "osul coxal",
+    "D": "humerusul",
+    "E": "fibula"
    },
    "corecte": [
     "B"
    ],
    "explicatie_muffy": "Membrul inferior se leagă de trunchi prin osul coxal, apoi urmează femurul în coapsă, cel mai lung os din corp, tibia și fibula în gambă și oasele piciorului.",
    "pagina": 65,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio05-025",
@@ -879,12 +879,12 @@
    "variante": {
     "A": "pârghie de gradul I",
     "B": "nu este o pârghie",
-    "C": "pârghie de gradul IV",
-    "D": "pârghie de gradul II",
-    "E": "pârghie de gradul III"
+    "C": "pârghie de gradul III",
+    "D": "pârghie de gradul IV",
+    "E": "pârghie de gradul II"
    },
    "corecte": [
-    "D"
+    "E"
    ],
    "explicatie_muffy": "Oasele și mușchii formează pârghii: gradul I la articulația craniului cu coloana, gradul II la articulația gambei cu piciorul (statul pe vârfuri) și gradul III la articulația brațului cu antebrațul.",
    "pagina": 66,
@@ -908,14 +908,14 @@
    "document": null,
    "enunt": "Ce rol al oaselor lui Radu explică de ce plumbul din sânge nu e și mai mare?",
    "variante": {
-    "A": "rolul hematopoietic",
-    "B": "rolul de protecție a organelor",
-    "C": "rolul antitoxic: oasele rețin unele substanțe toxice (Hg, Pb, F) și le eliberează treptat",
-    "D": "oasele elimină plumbul prin piele",
-    "E": "rolul de pârghie"
+    "A": "rolul antitoxic: oasele rețin unele substanțe toxice (Hg, Pb, F) și le eliberează treptat",
+    "B": "rolul de pârghie",
+    "C": "rolul hematopoietic",
+    "D": "rolul de protecție a organelor",
+    "E": "oasele elimină plumbul prin piele"
    },
    "corecte": [
-    "C"
+    "A"
    ],
    "explicatie_muffy": "Oasele rețin toxice ca mercurul, plumbul și fluorul și le eliberează treptat, ca să fie eliminate prin rinichi. Așa concentrația din sânge nu crește prea mult deodată.",
    "pagina": 66,
@@ -1034,8 +1034,8 @@
    "enunt": "De ce creierul doamnei Elena a rămas neatins, deși osul s-a fisurat?",
    "variante": {
     "A": "oasele au rol hematopoietic",
-    "B": "oasele au rol de pârghie",
-    "C": "oasele au rol antitoxic",
+    "B": "oasele au rol antitoxic",
+    "C": "oasele au rol de pârghie",
     "D": "cutia craniană protejează encefalul: e rolul de protecție al oaselor",
     "E": "oasele depozitează grăsime"
    },
@@ -1064,14 +1064,14 @@
    "document": null,
    "enunt": "Ce sunt liniile de pe CT-ul domnului Nicu?",
    "variante": {
-    "A": "fracturi",
-    "B": "amfiartroze, ca între vertebre",
-    "C": "articulații mobile, cu cavitate articulară",
-    "D": "cartilaje de creștere",
-    "E": "suturi (sindesmoze), articulații fixe în care se interpune țesut fibros"
+    "A": "amfiartroze, ca între vertebre",
+    "B": "fracturi",
+    "C": "cartilaje de creștere",
+    "D": "suturi (sindesmoze), articulații fixe în care se interpune țesut fibros",
+    "E": "articulații mobile, cu cavitate articulară"
    },
    "corecte": [
-    "E"
+    "D"
    ],
    "explicatie_muffy": "Oasele craniului se leagă prin suturi, articulații fixe în care se interpune țesut fibros (sindesmoze). Sinartrozele nu au cavitate articulară și fac mișcări foarte reduse. Domnul Nicu nu are fractură.",
    "pagina": 67,
@@ -1137,14 +1137,14 @@
    "document": null,
    "enunt": "Ce fel de articulații are domnul Vasile între corpurile vertebrale?",
    "variante": {
-    "A": "sindesmoze (suturi)",
-    "B": "artrodii (foarte mobile)",
-    "C": "sinostoze",
-    "D": "amfiartroze (semimobile)",
-    "E": "sincondroze osificate"
+    "A": "artrodii (foarte mobile)",
+    "B": "sinostoze",
+    "C": "amfiartroze (semimobile)",
+    "D": "sincondroze osificate",
+    "E": "sindesmoze (suturi)"
    },
    "corecte": [
-    "D"
+    "C"
    ],
    "explicatie_muffy": "Articulațiile dintre corpurile vertebrale, prin discurile intervertebrale, sunt amfiartroze, adică semimobile. Artrodiile au mobilitate mare.",
    "pagina": 67,
@@ -1190,7 +1190,7 @@
    ],
    "explicatie_muffy": "Sinartrozele sunt articulații fixe, fără cavitate articulară: sindesmoze (țesut fibros), sincondroze (cartilaj) și sinostoze (osificate cu vârsta). Diartrozele cuprind amfiartrozele și artrodiile.",
    "pagina": 67,
-   "pachet": 6
+   "pachet": 5
   },
   {
    "id": "bio05-034",
@@ -1210,18 +1210,18 @@
    "document": null,
    "enunt": "Ce curbură normală a coloanei lui Tudor s-a accentuat?",
    "variante": {
-    "A": "lordoza lombară",
-    "B": "cifoza cervicală",
-    "C": "cifoza toracală, cu concavitatea orientată anterior",
-    "D": "lordoza cervicală",
-    "E": "o scolioză, în plan frontal"
+    "A": "lordoza cervicală",
+    "B": "lordoza lombară",
+    "C": "cifoza cervicală",
+    "D": "o scolioză, în plan frontal",
+    "E": "cifoza toracală, cu concavitatea orientată anterior"
    },
    "corecte": [
-    "C"
+    "E"
    ],
    "explicatie_muffy": "Coloana are curburi în plan sagital: lordozele în regiunile cervicală și lombară, cu concavitatea posterior, și cifozele în regiunile toracală și sacrală, cu concavitatea anterior. Curburile în plan frontal se numesc scolioze.",
    "pagina": 65,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio05-035",
@@ -1253,13 +1253,13 @@
    "enunt": "Ce fel de articulație este glezna Ioanei, cu ligamente care s-au întins?",
    "variante": {
     "A": "o amfiartroză, ca între vertebre",
-    "B": "o sinartroză fixă",
-    "C": "o sutură",
-    "D": "o sinostoză",
-    "E": "o artrodie: articulație sinovială mobilă, cu capsulă, membrană sinovială, cavitate și ligamente"
+    "B": "o sutură",
+    "C": "o sinartroză fixă",
+    "D": "o artrodie: articulație sinovială mobilă, cu capsulă, membrană sinovială, cavitate și ligamente",
+    "E": "o sinostoză"
    },
    "corecte": [
-    "E"
+    "D"
    ],
    "explicatie_muffy": "Articulațiile mobile, artrodiile, sunt sinoviale și au suprafețe articulare, capsulă, membrană sinovială, cavitate articulară și ligamente. Sinartrozele sunt fixe, iar amfiartrozele, ca cele dintre corpurile vertebrale, sunt semimobile.",
    "pagina": 67,
@@ -1283,11 +1283,11 @@
    "document": null,
    "enunt": "Ce structură ține la locul lor suprafețele articulare ale umărului lui Andrei, alături de ligamente?",
    "variante": {
-    "A": "meniscul",
+    "A": "cartilajul de creștere",
     "B": "capsula articulară, căptușită de membrana sinovială",
-    "C": "cartilajul de creștere",
+    "C": "periostul",
     "D": "discul intervertebral",
-    "E": "periostul"
+    "E": "meniscul"
    },
    "corecte": [
     "B"
@@ -1314,14 +1314,14 @@
    "document": null,
    "enunt": "Ce face, în mod normal, un os rezistent?",
    "variante": {
-    "A": "măduva galbenă îl face dur",
+    "A": "fibrele de colagen, orientate pe liniile de forță, dau rezistența la tensiune, iar sărurile minerale duritatea",
     "B": "sărurile dau elasticitatea, colagenul duritatea",
-    "C": "fibrele de colagen, orientate pe liniile de forță, dau rezistența la tensiune, iar sărurile minerale duritatea",
-    "D": "periostul conține toate sărurile",
-    "E": "doar apa din os îl face rezistent"
+    "C": "doar apa din os îl face rezistent",
+    "D": "măduva galbenă îl face dur",
+    "E": "periostul conține toate sărurile"
    },
    "corecte": [
-    "C"
+    "A"
    ],
    "explicatie_muffy": "Osul conține 20% apă și 80% reziduu uscat. Matricea organică e formată mai ales din fibre de colagen, orientate pe liniile de forță, care dau rezistența la tensiune, iar sărurile, mai ales fosfat de calciu sub formă de hidroxiapatită, îl fac dur.",
    "pagina": 66,
@@ -1345,18 +1345,18 @@
    "document": null,
    "enunt": "Ce elemente are articulația mobilă de la degetele doamnei Rodica?",
    "variante": {
-    "A": "doar țesut fibros interpus, fără cavitate",
-    "B": "suprafețe articulare, capsulă articulară, membrană sinovială, cavitate articulară și ligamente",
-    "C": "un disc intervertebral",
+    "A": "un disc intervertebral",
+    "B": "os interpus, ca o sinostoză",
+    "C": "doar țesut fibros interpus, fără cavitate",
     "D": "doar cartilaj interpus, ca o simfiză",
-    "E": "os interpus, ca o sinostoză"
+    "E": "suprafețe articulare, capsulă articulară, membrană sinovială, cavitate articulară și ligamente"
    },
    "corecte": [
-    "B"
+    "E"
    ],
    "explicatie_muffy": "Articulațiile degetelor sunt artrodii, articulații sinoviale foarte mobile. Au suprafețe articulare, capsulă, membrană sinovială, cavitate articulară și ligamente. Țesutul interpus fibros, cartilaginos sau osos caracterizează sinartrozele.",
    "pagina": 67,
-   "pachet": 3
+   "pachet": 2
   },
   {
    "id": "bio05-039",
@@ -1376,14 +1376,14 @@
    "document": null,
    "enunt": "La Ștefan s-au rupt fibre musculare. Ce înveliș înconjoară fiecare fibră în parte?",
    "variante": {
-    "A": "fascia mușchiului",
-    "B": "periostul",
-    "C": "perimisiumul",
-    "D": "endomisiumul",
-    "E": "epimisiumul"
+    "A": "periostul",
+    "B": "perimisiumul",
+    "C": "endomisiumul",
+    "D": "epimisiumul",
+    "E": "fascia mușchiului"
    },
    "corecte": [
-    "D"
+    "C"
    ],
    "explicatie_muffy": "La exterior e fascia, sub ea epimisiumul, din care pornesc septurile perimisiumului spre interior, iar fiecare fibră e învelită de endomisium.",
    "pagina": 68,
@@ -1449,18 +1449,18 @@
    "document": null,
    "enunt": "Ce este adevărat despre tendonul care îl doare pe Fratele?",
    "variante": {
-    "A": "e capsula articulară",
+    "A": "e un ligament al articulației",
     "B": "e un tendon al tricepsului",
-    "C": "e un ligament al articulației",
-    "D": "este originea bicepsului: tendonul prins pe osul fix",
-    "E": "este inserția bicepsului: tendonul prins pe osul mobil"
+    "C": "e capsula articulară",
+    "D": "este inserția bicepsului: tendonul prins pe osul mobil",
+    "E": "este originea bicepsului: tendonul prins pe osul fix"
    },
    "corecte": [
-    "E"
+    "D"
    ],
    "explicatie_muffy": "Un tendon se prinde pe osul fix (originea), celălalt pe osul mobil (inserția). Bicepsul are mai multe origini, sus, la umăr, și se inseră pe osul antebrațului, care se mișcă la îndoirea cotului.",
    "pagina": 68,
-   "pachet": 3
+   "pachet": 2
   },
   {
    "id": "bio05-042",
@@ -1480,14 +1480,14 @@
    "document": null,
    "enunt": "Ce mușchi o doare pe Bianca?",
    "variante": {
-    "A": "pectoralul mare",
-    "B": "marele dorsal",
+    "A": "trapezul",
+    "B": "pectoralul mare",
     "C": "bicepsul",
-    "D": "deltoidul",
-    "E": "trapezul"
+    "D": "marele dorsal",
+    "E": "deltoidul"
    },
    "corecte": [
-    "D"
+    "E"
    ],
    "explicatie_muffy": "Deltoidul este principalul mușchi al umărului și realizează abducția brațului până la orizontală.",
    "pagina": 68,
@@ -1522,18 +1522,18 @@
    "document": null,
    "enunt": "Ce mușchi ai lui Luca pot fi întinși?",
    "variante": {
-    "A": "tricepsul sural",
-    "B": "bicepsul femural, semitendinosul și semimembranosul",
-    "C": "tibialul anterior",
-    "D": "croitorul și cvadricepsul",
-    "E": "adductorii"
+    "A": "tibialul anterior",
+    "B": "adductorii",
+    "C": "croitorul și cvadricepsul",
+    "D": "bicepsul femural, semitendinosul și semimembranosul",
+    "E": "tricepsul sural"
    },
    "corecte": [
-    "B"
+    "D"
    ],
    "explicatie_muffy": "Loja posterioară a coapsei are bicepsul femural, semitendinosul și semimembranosul. Croitorul și cvadricepsul sunt în loja anterioară, iar adductorii pe partea medială.",
    "pagina": 69,
-   "pachet": 5
+   "pachet": 4
   },
   {
    "id": "bio05-044",
@@ -1595,14 +1595,14 @@
    "document": null,
    "enunt": "Ce mușchi îl doare pe Tudor?",
    "variante": {
-    "A": "adductorul mare",
-    "B": "cvadricepsul",
-    "C": "bicepsul femural",
-    "D": "tricepsul sural",
-    "E": "croitorul"
+    "A": "croitorul",
+    "B": "bicepsul femural",
+    "C": "cvadricepsul",
+    "D": "adductorul mare",
+    "E": "tricepsul sural"
    },
    "corecte": [
-    "E"
+    "A"
    ],
    "explicatie_muffy": "Croitorul, din loja anterioară a coapsei, e cel mai lung mușchi al corpului și merge în diagonală. Sub el se află cvadricepsul.",
    "pagina": 69,
@@ -1626,18 +1626,18 @@
    "document": null,
    "enunt": "Ce mușchi au lucrat la Monica când a strâns coapsele pe cal?",
    "variante": {
-    "A": "deltoidul",
-    "B": "tricepsul sural",
-    "C": "cei trei adductori (mare, scurt și lung) și dreptul medial",
-    "D": "bicepsul femural și semitendinosul",
-    "E": "croitorul și cvadricepsul"
+    "A": "croitorul și cvadricepsul",
+    "B": "cei trei adductori (mare, scurt și lung) și dreptul medial",
+    "C": "bicepsul femural și semitendinosul",
+    "D": "tricepsul sural",
+    "E": "deltoidul"
    },
    "corecte": [
-    "C"
+    "B"
    ],
    "explicatie_muffy": "Pe partea medială a coapsei sunt adductorii mare, scurt și lung și dreptul medial. Prin contracție ei apropie coapsele: aceasta e adducția.",
    "pagina": 69,
-   "pachet": 4
+   "pachet": 5
   },
   {
    "id": "bio05-047",
@@ -1657,14 +1657,14 @@
    "document": null,
    "enunt": "Ce structură din fibrele musculare ale Fratelui se scurtează de fapt la contracție?",
    "variante": {
-    "A": "tendonul",
-    "B": "endomisiumul",
-    "C": "sarcomerul, cuprins între două membrane Z",
+    "A": "endomisiumul",
+    "B": "sarcomerul, cuprins între două membrane Z",
+    "C": "tendonul",
     "D": "membrana nucleară",
     "E": "periostul"
    },
    "corecte": [
-    "C"
+    "B"
    ],
    "explicatie_muffy": "Sarcomerul, unitatea miofibrilei cuprinsă între două membrane Z, este baza anatomică a contractilității, iar proteinele contractile sunt baza ei moleculară.",
    "pagina": 70,
@@ -1730,14 +1730,14 @@
    "document": null,
    "enunt": "Ce proprietăți ale mușchiului a forțat Bianca?",
    "variante": {
-    "A": "excitabilitatea și conductibilitatea",
-    "B": "secusa și tetanosul",
-    "C": "contractilitatea și tonusul",
-    "D": "doar tonusul",
-    "E": "extensibilitatea și elasticitatea"
+    "A": "secusa și tetanosul",
+    "B": "contractilitatea și tonusul",
+    "C": "excitabilitatea și conductibilitatea",
+    "D": "extensibilitatea și elasticitatea",
+    "E": "doar tonusul"
    },
    "corecte": [
-    "E"
+    "D"
    ],
    "explicatie_muffy": "Alungirea pasivă sub o forță exterioară arată extensibilitatea, iar revenirea la lungimea inițială arată elasticitatea. Forțate peste limită, fibrele se pot întinde prea mult, de aceea stretchingul se face treptat.",
    "pagina": 70,
@@ -1772,14 +1772,14 @@
    "document": null,
    "enunt": "Ce tip de contracție fac mușchii umerilor Alexandrei?",
    "variante": {
-    "A": "un tetanos complet produs de un aparat",
-    "B": "izometrică: lungimea rămâne aceeași, iar tensiunea crește",
-    "C": "nicio contracție",
-    "D": "o secusă",
-    "E": "izotonică: lungimea variază, tensiunea e constantă"
+    "A": "izotonică: lungimea variază, tensiunea e constantă",
+    "B": "o secusă",
+    "C": "izometrică: lungimea rămâne aceeași, iar tensiunea crește",
+    "D": "un tetanos complet produs de un aparat",
+    "E": "nicio contracție"
    },
    "corecte": [
-    "B"
+    "C"
    ],
    "explicatie_muffy": "În contracția izometrică lungimea rămâne aceeași, iar tensiunea crește mult. Mușchiul nu face lucru mecanic extern, iar energia se pierde sub formă de căldură. Exemplul clasic este menținerea posturii.",
    "pagina": 70,
@@ -1803,14 +1803,14 @@
    "document": null,
    "enunt": "Ce este adevărat despre contracțiile mușchilor lui Mihai?",
    "afirmatii": {
-    "1": "în contracția auxotonică variază și lungimea, și tensiunea",
-    "2": "un mușchi lucrează doar într-un singur tip de contracție",
-    "3": "contracțiile izotonice sunt caracteristice majorității mușchilor scheletici",
-    "4": "în contracția izotonică variază tensiunea, iar lungimea rămâne constantă"
+    "1": "un mușchi lucrează doar într-un singur tip de contracție",
+    "2": "în contracția auxotonică variază și lungimea, și tensiunea",
+    "3": "în contracția izotonică variază tensiunea, iar lungimea rămâne constantă",
+    "4": "contracțiile izotonice sunt caracteristice majorității mușchilor scheletici"
    },
    "afirmatii_corecte": [
-    1,
-    3
+    2,
+    4
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -1820,7 +1820,7 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "B"
+    "C"
    ],
    "explicatie_muffy": "În contracția izotonică lungimea variază, iar tensiunea rămâne constantă; în cea auxotonică variază amândouă. În activitatea obișnuită fiecare mușchi trece prin faze izometrice, izotonice și auxotonice.",
    "pagina": 71,
@@ -1844,14 +1844,14 @@
    "document": null,
    "enunt": "Ce este pauza scurtă de pe înregistrarea mușchiului lui Tudor?",
    "variante": {
-    "A": "oboseala musculară",
+    "A": "faza de latență, în care apare manifestarea electrică",
     "B": "faza de relaxare",
-    "C": "faza de contracție",
-    "D": "faza de latență, în care apare manifestarea electrică",
-    "E": "tetanosul complet"
+    "C": "tetanosul complet",
+    "D": "oboseala musculară",
+    "E": "faza de contracție"
    },
    "corecte": [
-    "D"
+    "A"
    ],
    "explicatie_muffy": "O secusă începe cu faza de latență (circa 0,01 s), în care apare manifestarea electrică, urmează faza de contracție (0,04 s) și apoi relaxarea (0,05 s). O sutime de secundă nu se simte: întârzierea de la start ține de timpul în care Tudor aude semnalul și creierul trimite comanda, care se scurtează prin antrenament.",
    "pagina": 71,
@@ -1875,14 +1875,14 @@
    "document": null,
    "enunt": "Ce fel de contracție produce aparatul în mușchiul Ioanei?",
    "variante": {
-    "A": "contracție izometrică fără stimul",
-    "B": "tetanos incomplet",
-    "C": "o singură secusă",
-    "D": "nicio contracție",
-    "E": "tetanos complet"
+    "A": "o singură secusă",
+    "B": "nicio contracție",
+    "C": "tetanos complet",
+    "D": "contracție izometrică fără stimul",
+    "E": "tetanos incomplet"
    },
    "corecte": [
-    "E"
+    "C"
    ],
    "explicatie_muffy": "La 10–20 de stimuli pe secundă secusele se sumează incomplet și apare tetanosul incomplet, cu platou dințat. La 50–100 de stimuli pe secundă apare tetanosul complet, cu platou regulat.",
    "pagina": 71,
@@ -1906,14 +1906,14 @@
    "document": null,
    "enunt": "Prin ce se deosebește tremurul Monicăi de o mișcare voluntară?",
    "variante": {
-    "A": "frisonul nu folosește mușchi",
-    "B": "contracțiile voluntare sunt secuse",
-    "C": "frisonul este o secusă, iar contracțiile voluntare sunt tetanosuri",
-    "D": "ambele sunt contracții izometrice",
-    "E": "frisonul este un tetanos complet"
+    "A": "frisonul este un tetanos complet",
+    "B": "ambele sunt contracții izometrice",
+    "C": "frisonul nu folosește mușchi",
+    "D": "contracțiile voluntare sunt secuse",
+    "E": "frisonul este o secusă, iar contracțiile voluntare sunt tetanosuri"
    },
    "corecte": [
-    "C"
+    "E"
    ],
    "explicatie_muffy": "Comanda voluntară vine la mușchi prin impulsuri de frecvență mare, deci contracțiile voluntare sunt tetanosuri. Frisonul, sistola cardiacă și contracția din reflexul miotatic sunt secuse.",
    "pagina": 71,
@@ -1937,11 +1937,11 @@
    "document": null,
    "enunt": "Cât din energia folosită de mușchii lui Radu devine căldură?",
    "variante": {
-    "A": "30%, pentru că randamentul este de 70%",
+    "A": "nimic, toată energia devine mișcare",
     "B": "100%",
     "C": "10%",
     "D": "70%, pentru că randamentul contracției este de 30%",
-    "E": "nimic, toată energia devine mișcare"
+    "E": "30%, pentru că randamentul este de 70%"
    },
    "corecte": [
     "D"
@@ -1968,14 +1968,14 @@
    "document": null,
    "enunt": "De ce lucrează mușchii lui Mihai fără oxigen la începutul efortului?",
    "variante": {
-    "A": "sângele nu ajunge deloc la mușchi",
-    "B": "mușchii folosesc doar grăsimi",
+    "A": "mușchii nu folosesc niciodată oxigen",
+    "B": "aparatul cardiovascular are nevoie de acest timp ca să crească aportul de oxigen",
     "C": "plămânii se închid la începutul efortului",
-    "D": "aparatul cardiovascular are nevoie de acest timp ca să crească aportul de oxigen",
-    "E": "mușchii nu folosesc niciodată oxigen"
+    "D": "mușchii folosesc doar grăsimi",
+    "E": "sângele nu ajunge deloc la mușchi"
    },
    "corecte": [
-    "D"
+    "B"
    ],
    "explicatie_muffy": "La începutul efortului inima și vasele nu au apucat să crească aportul de oxigen, așa că mușchiul lucrează anaerob. După circa 2 minute, energia vine mai ales din metabolismul aerob.",
    "pagina": 71,
@@ -2052,18 +2052,18 @@
    "document": null,
    "enunt": "Ce tip de contracție au făcut mușchii brațelor Ioanei, cu lucru mecanic?",
    "variante": {
-    "A": "contracția izometrică: lungimea nu se schimbă",
-    "B": "contracția izotonică: lungimea variază, iar tensiunea rămâne constantă",
+    "A": "contracția izotonică: lungimea variază, iar tensiunea rămâne constantă",
+    "B": "contracția izometrică: lungimea nu se schimbă",
     "C": "tetanosul produs de un aparat",
     "D": "o singură secusă",
     "E": "contracția fără lucru mecanic"
    },
    "corecte": [
-    "B"
+    "A"
    ],
    "explicatie_muffy": "În contracția izotonică lungimea mușchiului variază, tensiunea rămâne constantă și se face lucru mecanic; e caracteristică majorității mușchilor scheletici.",
    "pagina": 71,
-   "pachet": 4
+   "pachet": 5
   },
   {
    "id": "bio05-059",
@@ -2083,14 +2083,14 @@
    "document": null,
    "enunt": "Ce țesut formează în mod normal mușchii coapselor domnului Dorin?",
    "variante": {
-    "A": "țesut muscular de tip cardiac",
-    "B": "țesut conjunctiv reticulat",
-    "C": "țesut muscular neted, cu celule fusiforme",
-    "D": "cartilaj fibros",
-    "E": "țesut muscular striat, cu fibre multinucleate"
+    "A": "țesut conjunctiv reticulat",
+    "B": "țesut muscular striat, cu fibre multinucleate",
+    "C": "cartilaj fibros",
+    "D": "țesut muscular de tip cardiac",
+    "E": "țesut muscular neted, cu celule fusiforme"
    },
    "corecte": [
-    "E"
+    "B"
    ],
    "explicatie_muffy": "Mușchii scheletici sunt formați din țesut muscular striat; fibra musculară striată are mulți nuclei și poate măsura 5–15 cm. Miocardul e țesut striat de tip cardiac, iar mușchiul neted e în pereții organelor.",
    "pagina": 68,

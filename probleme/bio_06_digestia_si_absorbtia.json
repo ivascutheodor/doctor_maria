@@ -34,8 +34,8 @@
    "document": null,
    "enunt": "Sâmburele nu se digeră, deci va ieși singur. Pe unde trece el, după gură?",
    "variante": {
-    "A": "faringe, esofag, intestin subțire, stomac, intestin gros",
-    "B": "esofag, faringe, stomac, intestin subțire, intestin gros",
+    "A": "esofag, faringe, stomac, intestin subțire, intestin gros",
+    "B": "faringe, esofag, intestin subțire, stomac, intestin gros",
     "C": "faringe, stomac, esofag, intestin subțire, intestin gros",
     "D": "faringe, esofag, stomac, intestin gros, intestin subțire",
     "E": "faringe, esofag, stomac, intestin subțire, intestin gros"
@@ -148,14 +148,14 @@
    "document": null,
    "enunt": "Prin ce segment, comun căilor digestivă și respiratorie, a ajuns supa Fratelui spre nas?",
    "variante": {
-    "A": "esofagul",
-    "B": "stomacul",
-    "C": "traheea",
-    "D": "faringele",
+    "A": "stomacul",
+    "B": "faringele",
+    "C": "esofagul",
+    "D": "traheea",
     "E": "laringele"
    },
    "corecte": [
-    "D"
+    "B"
    ],
    "explicatie_muffy": "Faringele are trei etaje (nazo-, oro- și laringofaringe) și e comun aerului și alimentelor. Când râzi cu gura plină, mâncarea poate urca în nazofaringe.",
    "pagina": 74,
@@ -220,18 +220,18 @@
    "document": null,
    "enunt": "Ce explică faptul că Mama mestecă fără să se gândească, dar se poate și opri când vrea?",
    "variante": {
-    "A": "masticația nu are niciun centru nervos",
+    "A": "masticația e un reflex condiționat, învățat",
     "B": "masticația e doar voluntară, comandată de scoarță",
-    "C": "masticația e un reflex involuntar coordonat din trunchiul cerebral, care poate fi și controlat voluntar",
-    "D": "masticația e controlată numai de măduva spinării",
-    "E": "masticația e un reflex condiționat, învățat"
+    "C": "masticația e controlată numai de măduva spinării",
+    "D": "masticația nu are niciun centru nervos",
+    "E": "masticația e un reflex involuntar coordonat din trunchiul cerebral, care poate fi și controlat voluntar"
    },
    "corecte": [
-    "C"
+    "E"
    ],
    "explicatie_muffy": "Mestecatul e un reflex involuntar coordonat de centri din trunchiul cerebral, dar îl putem controla și voluntar.",
    "pagina": 75,
-   "pachet": 2
+   "pachet": 3
   },
   {
    "id": "bio06-007",
@@ -251,14 +251,14 @@
    "document": null,
    "enunt": "Ce valoare din analiza salivei domnului Vasile este anormală?",
    "variante": {
-    "A": "volumul de 400 mL/zi",
-    "B": "K+ mai mare decât în plasmă",
-    "C": "apa de 99,5%",
-    "D": "toate valorile sunt anormale",
+    "A": "toate valorile sunt anormale",
+    "B": "apa de 99,5%",
+    "C": "K+ mai mare decât în plasmă",
+    "D": "volumul de 400 mL/zi",
     "E": "nicio valoare nu e anormală"
    },
    "corecte": [
-    "A"
+    "D"
    ],
    "explicatie_muffy": "Normal se secretă 800–1 500 mL de salivă pe zi, deci 400 mL e prea puțin. Apa de 99,5% e normală, iar K+ e singurul electrolit cu concentrație mai mare decât în plasmă.",
    "pagina": 75,
@@ -335,14 +335,14 @@
    "document": null,
    "enunt": "Ce se petrece în gura Fratelui de devine dulce pâinea?",
    "variante": {
-    "A": "lipaza digeră grăsimile din pâine",
-    "B": "lizozimul transformă pâinea în zahăr",
+    "A": "saliva adaugă zahăr peste pâine",
+    "B": "amilaza salivară hidrolizează amidonul preparat în trepte, până la maltoză",
     "C": "pepsina digeră proteinele din pâine",
-    "D": "saliva adaugă zahăr peste pâine",
-    "E": "amilaza salivară hidrolizează amidonul preparat în trepte, până la maltoză"
+    "D": "lizozimul transformă pâinea în zahăr",
+    "E": "lipaza digeră grăsimile din pâine"
    },
    "corecte": [
-    "E"
+    "B"
    ],
    "explicatie_muffy": "Amilaza salivară scindează amidonul fiert în dextrine și apoi în maltoză, care are gust dulce. Enzima se inactivează în stomac, din cauza pH-ului acid.",
    "pagina": 75,
@@ -366,14 +366,14 @@
    "document": null,
    "enunt": "Amidonul din pâine abia apucă să fie atacat în gură. Ce se întâmplă cu amilaza salivară după ce bolul ajunge în stomac?",
    "variante": {
-    "A": "trece neschimbată până în colon",
-    "B": "digeră proteinele din stomac",
-    "C": "devine mai activă în mediul acid",
-    "D": "e inactivată de pH-ul scăzut din stomac",
-    "E": "se transformă în pepsină"
+    "A": "e inactivată de pH-ul scăzut din stomac",
+    "B": "se transformă în pepsină",
+    "C": "trece neschimbată până în colon",
+    "D": "digeră proteinele din stomac",
+    "E": "devine mai activă în mediul acid"
    },
    "corecte": [
-    "D"
+    "A"
    ],
    "explicatie_muffy": "Amilaza salivară hidrolizează amidonul preparat până la maltoză, dar numai cât stă în gură și puțin după. În stomac e inactivată de pH-ul scăzut; restul amidonului e digerat în intestin de amilaza pancreatică.",
    "pagina": 75,
@@ -397,11 +397,11 @@
    "document": null,
    "enunt": "Ce rol are mucina, care îi lipsește Anei din salivă?",
    "variante": {
-    "A": "digeră amidonul până la maltoză",
+    "A": "neutralizează HCl din stomac",
     "B": "lubrifiază alimentele, ușurând masticația și deglutiția",
-    "C": "neutralizează HCl din stomac",
-    "D": "digeră proteinele",
-    "E": "distruge bacteriile din gură"
+    "C": "distruge bacteriile din gură",
+    "D": "digeră amidonul până la maltoză",
+    "E": "digeră proteinele"
    },
    "corecte": [
     "B"
@@ -429,13 +429,13 @@
    "enunt": "Ce a împins pastila Mamei prin esofag, după ce a înghițit-o?",
    "variante": {
     "A": "doar gravitația",
-    "B": "contracțiile stomacului",
-    "C": "peristaltismul esofagului (timpul esofagian), după timpul bucal, voluntar, și cel faringian, automat",
-    "D": "respirația",
-    "E": "timpul bucal, voluntar"
+    "B": "timpul bucal, voluntar",
+    "C": "contracțiile stomacului",
+    "D": "peristaltismul esofagului (timpul esofagian), după timpul bucal, voluntar, și cel faringian, automat",
+    "E": "respirația"
    },
    "corecte": [
-    "C"
+    "D"
    ],
    "explicatie_muffy": "Mama împinge voluntar pastila spre faringe (timpul bucal), apoi timpul faringian se desfășoară automat, în 1–2 secunde, iar esofagul o duce prin peristaltism spre stomac.",
    "pagina": 76,
@@ -459,14 +459,14 @@
    "document": null,
    "enunt": "De ce a rămas Sofia fără aer cât timp a înghițit?",
    "variante": {
-    "A": "diafragma s-a rupt",
-    "B": "epiglota a rămas deschisă",
-    "C": "esofagul a apăsat pe plămâni",
-    "D": "centrul deglutiției inhibă centrul respirator din bulb, oprind respirația",
-    "E": "sucul a intrat în trahee"
+    "A": "esofagul a apăsat pe plămâni",
+    "B": "diafragma s-a rupt",
+    "C": "epiglota a rămas deschisă",
+    "D": "sucul a intrat în trahee",
+    "E": "centrul deglutiției inhibă centrul respirator din bulb, oprind respirația"
    },
    "corecte": [
-    "D"
+    "E"
    ],
    "explicatie_muffy": "În timpul deglutiției centrul deglutiției inhibă centrul respirator din bulb, în orice punct al ciclului respirator, ca alimentele să nu ajungă în trahee.",
    "pagina": 76,
@@ -531,14 +531,14 @@
    "document": null,
    "enunt": "Ce structură ar trebui, în mod normal, să împiedice urcarea conținutului din stomacul domnului Vasile?",
    "variante": {
-    "A": "sfincterul Oddi",
-    "B": "epiglota",
-    "C": "pilorul",
-    "D": "valva ileocecală",
-    "E": "musculatura circulară îngroșată din ultimii 2–5 cm ai esofagului, care funcționează ca un sfincter"
+    "A": "epiglota",
+    "B": "valva ileocecală",
+    "C": "musculatura circulară îngroșată din ultimii 2–5 cm ai esofagului, care funcționează ca un sfincter",
+    "D": "pilorul",
+    "E": "sfincterul Oddi"
    },
    "corecte": [
-    "E"
+    "C"
    ],
    "explicatie_muffy": "Capătul inferior al esofagului are musculatura circulară îngroșată pe 2–5 cm, cu contracție tonică. Ea previne refluxul conținutului gastric în esofag.",
    "pagina": 76,
@@ -615,14 +615,14 @@
    "document": null,
    "enunt": "Ce mișcare a stomacului simte Radu?",
    "variante": {
-    "A": "peristaltismul esofagian",
+    "A": "retropulsia: conținutul e împins spre pilorul închis și se întoarce",
     "B": "contracțiile segmentare ale intestinului",
-    "C": "deglutiția",
-    "D": "retropulsia: conținutul e împins spre pilorul închis și se întoarce",
+    "C": "peristaltismul esofagian",
+    "D": "deglutiția",
     "E": "mișcările în masă ale colonului"
    },
    "corecte": [
-    "D"
+    "A"
    ],
    "explicatie_muffy": "Când conținutul gastric e împins spre pilorul închis, se întoarce: aceasta e retropulsia, care amestecă bine alimentele cu sucul gastric.",
    "pagina": 77,
@@ -689,14 +689,14 @@
    "document": null,
    "enunt": "Ce a pierdut Monica pentru că stomacul ei aproape nu mai face HCl?",
    "afirmatii": {
-    "1": "activarea pepsinogenului și pH-ul potrivit pentru pepsină",
-    "2": "emulsionarea grăsimilor",
-    "3": "reducerea Fe3+ la Fe2+, mai ușor de absorbit",
-    "4": "digestia amidonului"
+    "1": "emulsionarea grăsimilor",
+    "2": "activarea pepsinogenului și pH-ul potrivit pentru pepsină",
+    "3": "digestia amidonului",
+    "4": "reducerea Fe3+ la Fe2+, mai ușor de absorbit"
    },
    "afirmatii_corecte": [
-    1,
-    3
+    2,
+    4
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -706,7 +706,7 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "B"
+    "C"
    ],
    "explicatie_muffy": "HCl activează pepsinogenul, ajută absorbția fierului și oprește bacteriile. Grăsimile sunt emulsionate de sărurile biliare, iar amidonul e digerat de amilaze.",
    "pagina": 77,
@@ -731,9 +731,9 @@
    "enunt": "Ce protejează stomacul Fratelui de propriul suc gastric?",
    "variante": {
     "A": "amilaza salivară",
-    "B": "HCl",
+    "B": "bila",
     "C": "mucusul, o glicoproteină cu rol de protecție mecanică și chimică",
-    "D": "bila",
+    "D": "HCl",
     "E": "pepsina"
    },
    "corecte": [
@@ -762,13 +762,13 @@
    "enunt": "De ce nu își digeră doamna Viorica proteinele din carne?",
    "variante": {
     "A": "pepsina lucrează doar în mediu neutru",
-    "B": "pepsinogenul e activat de bilă",
-    "C": "HCl distruge pepsina",
+    "B": "pepsinogenul e activat de HCl, iar pepsina lucrează în mediu acid (pH 1,8–3,5)",
+    "C": "pepsinogenul e activat de bilă",
     "D": "proteinele se digeră doar în gură",
-    "E": "pepsinogenul e activat de HCl, iar pepsina lucrează în mediu acid (pH 1,8–3,5)"
+    "E": "HCl distruge pepsina"
    },
    "corecte": [
-    "E"
+    "B"
    ],
    "explicatie_muffy": "Pepsinogenul devine pepsină în contact cu HCl, iar pepsina lucrează doar în mediu acid. Fără HCl, carnea rămâne nedigerată în stomac.",
    "pagina": 77,
@@ -792,14 +792,14 @@
    "document": null,
    "enunt": "Ce face gastrina în exces în stomacul domnului Dorin?",
    "variante": {
-    "A": "oprește complet secreția de HCl",
-    "B": "stimulează secreția de bilă din ficat",
-    "C": "neutralizează acidul",
-    "D": "stimulează secreția de HCl și forța contracțiilor stomacului",
-    "E": "inhibă pepsinogenul"
+    "A": "stimulează secreția de bilă din ficat",
+    "B": "stimulează secreția de HCl și forța contracțiilor stomacului",
+    "C": "oprește complet secreția de HCl",
+    "D": "inhibă pepsinogenul",
+    "E": "neutralizează acidul"
    },
    "corecte": [
-    "D"
+    "B"
    ],
    "explicatie_muffy": "Acetilcolina și gastrina cresc secreția de HCl și forța contracțiilor stomacului, iar somatostatina o inhibă. Prea multă gastrină înseamnă prea mult acid.",
    "pagina": 77,
@@ -834,14 +834,14 @@
    "document": null,
    "enunt": "De ce a ajuns alcoolul atât de repede în sângele domnului Paul?",
    "variante": {
-    "A": "alcoolul se absoarbe doar în colon",
-    "B": "alcoolul e digerat de pepsină",
-    "C": "etanolul se absoarbe chiar din stomac, alături de apă și de substanțele foarte liposolubile",
-    "D": "stomacul absoarbe toate substanțele foarte repede",
-    "E": "alcoolul trece prin plămâni"
+    "A": "alcoolul e digerat de pepsină",
+    "B": "alcoolul trece prin plămâni",
+    "C": "alcoolul se absoarbe doar în colon",
+    "D": "etanolul se absoarbe chiar din stomac, alături de apă și de substanțele foarte liposolubile",
+    "E": "stomacul absoarbe toate substanțele foarte repede"
    },
    "corecte": [
-    "C"
+    "D"
    ],
    "explicatie_muffy": "Stomacul absoarbe puține substanțe: etanolul, apa, cele foarte liposolubile și foarte puțin Na, K, glucoză și aminoacizi. Pe stomacul gol alcoolul ajunge repede în sânge.",
    "pagina": 77,
@@ -909,8 +909,8 @@
    "variante": {
     "A": "3–5 zile",
     "B": "3–5 ore",
-    "C": "5 minute",
-    "D": "30 de minute",
+    "C": "30 de minute",
+    "D": "5 minute",
     "E": "24 de ore"
    },
    "corecte": [
@@ -991,11 +991,11 @@
    "document": null,
    "enunt": "Ce neutralizează aciditatea chimului în intestinul doamnei Rodica?",
    "variante": {
-    "A": "pepsina",
-    "B": "lizozimul",
+    "A": "lizozimul",
+    "B": "HCl din duoden",
     "C": "bicarbonatul (HCO3-) secretat de celulele ductale ale pancreasului",
-    "D": "HCl din duoden",
-    "E": "amilaza salivară"
+    "D": "amilaza salivară",
+    "E": "pepsina"
    },
    "corecte": [
     "C"
@@ -1022,14 +1022,14 @@
    "document": null,
    "enunt": "În mod normal, pancreasul domnului Gheorghe nu se digeră singur. Ce îl protejează?",
    "variante": {
-    "A": "bila neutralizează proteazele în pancreas",
-    "B": "proteazele pleacă din pancreas inactive și sunt activate abia în intestin, unde enterokinaza activează tripsinogenul",
-    "C": "pancreasul nu produce proteaze",
-    "D": "HCl distruge proteazele",
-    "E": "proteazele nu digeră proteinele pancreasului"
+    "A": "proteazele pleacă din pancreas inactive și sunt activate abia în intestin, unde enterokinaza activează tripsinogenul",
+    "B": "proteazele nu digeră proteinele pancreasului",
+    "C": "bila neutralizează proteazele în pancreas",
+    "D": "pancreasul nu produce proteaze",
+    "E": "HCl distruge proteazele"
    },
    "corecte": [
-    "B"
+    "A"
    ],
    "explicatie_muffy": "Proteazele pleacă din pancreas inactive, împreună cu inhibitorul tripsinei. Abia în intestin enterokinaza activează tripsinogenul, iar tripsina activează chimotripsinogenul.",
    "pagina": 78,
@@ -1095,11 +1095,11 @@
    "document": null,
    "enunt": "Ce enzime pancreatice digeră acizii nucleici din mâncarea Fratelui?",
    "variante": {
-    "A": "amilazele",
-    "B": "lizozimul",
-    "C": "lipazele",
+    "A": "peptidazele",
+    "B": "amilazele",
+    "C": "lizozimul",
     "D": "nucleazele",
-    "E": "peptidazele"
+    "E": "lipazele"
    },
    "corecte": [
     "D"
@@ -1126,18 +1126,18 @@
    "document": null,
    "enunt": "Ce se întâmplă cu bila doamnei Viorica dacă i se scoate vezica biliară?",
    "variante": {
-    "A": "bila va fi produsă de stomac",
-    "B": "grăsimile nu se vor mai digera deloc",
-    "C": "bila va fi produsă de pancreas",
-    "D": "bila nu se mai produce deloc",
-    "E": "ficatul o produce în continuare; vezica biliară doar o depozitează între mese"
+    "A": "ficatul o produce în continuare; vezica biliară doar o depozitează între mese",
+    "B": "bila nu se mai produce deloc",
+    "C": "bila va fi produsă de stomac",
+    "D": "bila va fi produsă de pancreas",
+    "E": "grăsimile nu se vor mai digera deloc"
    },
    "corecte": [
-    "E"
+    "A"
    ],
    "explicatie_muffy": "Bila e produsă continuu de ficat, 250–1 100 mL/zi; vezica biliară doar o depozitează între mese și o eliberează la digestie. Fără vezică, bila curge direct în duoden.",
    "pagina": 78,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio06-032",
@@ -1158,17 +1158,17 @@
    "enunt": "Grăsimile ajunse în duoden pornesc contracția vezicii biliare a Monicăi. Ce hormon o contractă?",
    "variante": {
     "A": "adrenalina",
-    "B": "somatostatina",
+    "B": "insulina",
     "C": "gastrina, eliberată de stomac",
-    "D": "insulina",
-    "E": "colecistokinina, eliberată de mucoasa duodenală"
+    "D": "colecistokinina, eliberată de mucoasa duodenală",
+    "E": "somatostatina"
    },
    "corecte": [
-    "E"
+    "D"
    ],
    "explicatie_muffy": "Grăsimile din duoden stimulează eliberarea colecistokininei, care contractă vezica biliară și relaxează sfincterul Oddi, iar bila curge în duoden.",
    "pagina": 78,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio06-033",
@@ -1274,9 +1274,9 @@
    "variante": {
     "A": "le transformă în glucoză",
     "B": "le emulsionează în picături fine, stabile, fără a le digera chimic",
-    "C": "le neutralizează aciditatea",
-    "D": "le digeră chimic cu lipaza ei",
-    "E": "le absoarbe în sânge"
+    "C": "le absoarbe în sânge",
+    "D": "le neutralizează aciditatea",
+    "E": "le digeră chimic cu lipaza ei"
    },
    "corecte": [
     "B"
@@ -1303,14 +1303,14 @@
    "document": null,
    "enunt": "Ce enzimă trebuie să descompună zahărul din laptele Ioanei și ce rezultă?",
    "variante": {
-    "A": "lipaza, care descompune lactoza",
+    "A": "lactaza, care descompune lactoza în glucoză și galactoză",
     "B": "pepsina, care descompune lactoza",
     "C": "zaharaza, care descompune zaharoza în glucoză și fructoză",
-    "D": "lactaza, care descompune lactoza în glucoză și galactoză",
-    "E": "maltaza, care dă doar glucoză"
+    "D": "maltaza, care dă doar glucoză",
+    "E": "lipaza, care descompune lactoza"
    },
    "corecte": [
-    "D"
+    "A"
    ],
    "explicatie_muffy": "Lactoza din lapte e descompusă de lactază, enzimă de pe marginea în perie a enterocitelor, în glucoză și galactoză.",
    "pagina": 79,
@@ -1334,14 +1334,14 @@
    "document": null,
    "enunt": "Ce a protejat duodenul domnului Vasile de HCl venit din stomac?",
    "variante": {
-    "A": "lipaza pancreatică",
+    "A": "amilaza salivară",
     "B": "bila, care conține enzime",
-    "C": "mucusul secretat de glandele Brunner, care apără mucoasa de HCl",
-    "D": "amilaza salivară",
-    "E": "pepsina"
+    "C": "pepsina",
+    "D": "lipaza pancreatică",
+    "E": "mucusul secretat de glandele Brunner, care apără mucoasa de HCl"
    },
    "corecte": [
-    "C"
+    "E"
    ],
    "explicatie_muffy": "Glandele Brunner din duoden și criptele Lieberkühn secretă mucus, care protejează mucoasa intestinală de agresiunea HCl. La aceasta se adaugă bicarbonatul din sucul pancreatic, care neutralizează acidul.",
    "pagina": 79,
@@ -1365,18 +1365,18 @@
    "document": null,
    "enunt": "Ce molecule se absorb din zahărul din tortul Sofiei?",
    "variante": {
-    "A": "maltoză",
-    "B": "amidon",
-    "C": "doar glucoză",
+    "A": "amidon",
+    "B": "maltoză",
+    "C": "glucoză și fructoză",
     "D": "glucoză și galactoză",
-    "E": "glucoză și fructoză"
+    "E": "doar glucoză"
    },
    "corecte": [
-    "E"
+    "C"
    ],
    "explicatie_muffy": "Zaharaza descompune zaharoza în glucoză și fructoză. Lactoza ar da glucoză și galactoză, iar maltoza doar glucoză.",
    "pagina": 80,
-   "pachet": 4
+   "pachet": 2
   },
   {
    "id": "bio06-039",
@@ -1461,7 +1461,7 @@
    ],
    "explicatie_muffy": "Intestinul subțire e construit pentru absorbție: suprafață mare, perete subțire, vilozități bogat vascularizate care se și contractă. Cu mai puțin intestin, absorbția scade.",
    "pagina": 80,
-   "pachet": 1
+   "pachet": 2
   },
   {
    "id": "bio06-041",
@@ -1492,14 +1492,14 @@
    "document": null,
    "enunt": "Cum intră glucoza din băutura lui Mihai în celulele intestinului?",
    "variante": {
-    "A": "prin osmoză",
-    "B": "prin pinocitoză",
+    "A": "prin difuziune simplă prin lipide",
+    "B": "printr-un transport activ Na-dependent",
     "C": "doar prin difuziune facilitată, fără sodiu",
-    "D": "printr-un transport activ Na-dependent",
-    "E": "prin difuziune simplă prin lipide"
+    "D": "prin osmoză",
+    "E": "prin pinocitoză"
    },
    "corecte": [
-    "D"
+    "B"
    ],
    "explicatie_muffy": "Glucoza și galactoza intră în enterocite prin transport activ Na-dependent, iar fructoza prin difuziune facilitată. Apoi trec în capilare.",
    "pagina": 80,
@@ -1523,18 +1523,18 @@
    "document": null,
    "enunt": "De ce nu digeră doamna Rodica fibrele din legume?",
    "variante": {
-    "A": "bila digeră celuloza, iar ea nu are bilă",
-    "B": "pancreasul ei nu mai produce amilază",
-    "C": "în tubul digestiv uman nu există enzime pentru celuloză",
+    "A": "intestinul ei nu mai absoarbe nimic",
+    "B": "în tubul digestiv uman nu există enzime pentru celuloză",
+    "C": "pancreasul ei nu mai produce amilază",
     "D": "stomacul ei nu mai produce HCl",
-    "E": "intestinul ei nu mai absoarbe nimic"
+    "E": "bila digeră celuloza, iar ea nu are bilă"
    },
    "corecte": [
-    "C"
+    "B"
    ],
    "explicatie_muffy": "Omul nu are enzime pentru celuloză, deci fibrele rămân nedigerate. Ele ajută însă tranzitul și previn constipația. E normal.",
    "pagina": 80,
-   "pachet": 2
+   "pachet": 1
   },
   {
    "id": "bio06-043",
@@ -1555,13 +1555,13 @@
    "enunt": "De câte proteine pe zi are nevoie Mihai, ca minim, la 0,5–0,7 g pe kilogram?",
    "variante": {
     "A": "60–70 g",
-    "B": "30–42 g",
-    "C": "15 g",
-    "D": "6–7 g",
-    "E": "300–420 g"
+    "B": "300–420 g",
+    "C": "30–42 g",
+    "D": "15 g",
+    "E": "6–7 g"
    },
    "corecte": [
-    "B"
+    "C"
    ],
    "explicatie_muffy": "60 × 0,5 = 30 g și 60 × 0,7 = 42 g, deci Mihai mănâncă prea puține proteine. Ele se absorb ca aminoacizi, di- și tripeptide, prin transport activ Na-dependent.",
    "pagina": 81,
@@ -1627,14 +1627,14 @@
    "document": null,
    "enunt": "Pe ce cale au plecat grăsimile din intestinul Monicăi, de au ajuns în lichidul alb?",
    "variante": {
-    "A": "direct prin vena portă, ca glucoza",
-    "B": "pe cale limfatică, sub formă de chilomicroni formați în enterocite",
-    "C": "prin colon, nedigerate",
-    "D": "prin vasele de sânge ale stomacului",
-    "E": "prin bilă"
+    "A": "prin vasele de sânge ale stomacului",
+    "B": "prin bilă",
+    "C": "direct prin vena portă, ca glucoza",
+    "D": "prin colon, nedigerate",
+    "E": "pe cale limfatică, sub formă de chilomicroni formați în enterocite"
    },
    "corecte": [
-    "B"
+    "E"
    ],
    "explicatie_muffy": "Grăsimea e emulsionată de sărurile biliare, hidrolizată de lipază, iar produșii intră în micelii și se absorb. Enterocitul formează chilomicroni, care pleacă prin limfă; de aceea limfa devine albă ca laptele după o masă grasă.",
    "pagina": 81,
@@ -1658,14 +1658,14 @@
    "document": null,
    "enunt": "Ce este adevărat despre absorbția din intestinul domnului Petre?",
    "afirmatii": {
-    "1": "fierul se absoarbe mai ușor ca Fe3+",
-    "2": "calciul se absoarbe cu ajutorul unui transportor activat de vitamina D",
-    "3": "vitamina C scade absorbția fierului",
-    "4": "vitamina D, fiind liposolubilă, se absoarbe împreună cu lipidele, în micelii"
+    "1": "calciul se absoarbe cu ajutorul unui transportor activat de vitamina D",
+    "2": "fierul se absoarbe mai ușor ca Fe3+",
+    "3": "vitamina D, fiind liposolubilă, se absoarbe împreună cu lipidele, în micelii",
+    "4": "vitamina C scade absorbția fierului"
    },
    "afirmatii_corecte": [
-    2,
-    4
+    1,
+    3
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -1675,7 +1675,7 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "C"
+    "B"
    ],
    "explicatie_muffy": "Calciul are nevoie de un transportor activat de vitamina D, iar vitaminele liposolubile (A, D, E, K) se absorb cu grăsimile, în micelii. Fe2+ se absoarbe mai ușor decât Fe3+, iar vitamina C stimulează absorbția fierului.",
    "pagina": 81,
@@ -1699,18 +1699,18 @@
    "document": null,
    "enunt": "Cum trece apa băută de Fratele prin peretele intestinului subțire?",
    "variante": {
-    "A": "activ, cu consum de ATP",
-    "B": "doar spre stomac",
-    "C": "doar prin pompe de apă",
-    "D": "pasiv, izoosmotic, după gradientul osmotic creat de electroliți și nutrimente",
-    "E": "apa nu trece prin peretele intestinal"
+    "A": "pasiv, izoosmotic, după gradientul osmotic creat de electroliți și nutrimente",
+    "B": "apa nu trece prin peretele intestinal",
+    "C": "activ, cu consum de ATP",
+    "D": "doar spre stomac",
+    "E": "doar prin pompe de apă"
    },
    "corecte": [
-    "D"
+    "A"
    ],
    "explicatie_muffy": "Sodiul se absoarbe activ, clorul îl urmează pasiv, iar apa merge după ele, pasiv. Apa urmează mereu gradientul osmotic, așa că, odată cu sarea din chipsuri, Fratele absoarbe și apa băută.",
    "pagina": 81,
-   "pachet": 3
+   "pachet": 4
   },
   {
    "id": "bio06-048",
@@ -1731,13 +1731,13 @@
    "enunt": "Ce funcție a colonului domnului Vasile nu se face bine dacă scaunele sunt prea moi?",
    "variante": {
     "A": "secreția de bilă",
-    "B": "digestia proteinelor",
-    "C": "digestia amidonului",
-    "D": "secreția de HCl",
-    "E": "absorbția apei și a electroliților, în jumătatea proximală a colonului"
+    "B": "secreția de HCl",
+    "C": "absorbția apei și a electroliților, în jumătatea proximală a colonului",
+    "D": "digestia proteinelor",
+    "E": "digestia amidonului"
    },
    "corecte": [
-    "E"
+    "C"
    ],
    "explicatie_muffy": "Jumătatea proximală a colonului absoarbe apa și electroliții, iar cea distală depozitează materiile fecale. Când apa nu se absoarbe, scaunele rămân moi.",
    "pagina": 81,
@@ -1761,14 +1761,14 @@
    "document": null,
    "enunt": "Ce arată analiza doamnei Lucia?",
    "variante": {
-    "A": "pierde mai puțin decât normal",
-    "B": "pierde de câteva ori mai mult lichid decât normal, care e 80–200 mL pe zi",
-    "C": "pierderea e normală: zilnic se pierd prin fecale 800–1 500 mL",
-    "D": "colonul ei absoarbe peste 3 L de apă pe zi",
+    "A": "pierde de câteva ori mai mult lichid decât normal, care e 80–200 mL pe zi",
+    "B": "colonul ei absoarbe peste 3 L de apă pe zi",
+    "C": "pierde mai puțin decât normal",
+    "D": "pierderea e normală: zilnic se pierd prin fecale 800–1 500 mL",
     "E": "pierderea e normală: zilnic se pierd prin fecale 2–3 L"
    },
    "corecte": [
-    "B"
+    "A"
    ],
    "explicatie_muffy": "Din circa 1 500 mL de chim care intră în colon, doar 80–200 mL se pierd prin fecale. Colonul poate absorbi cel mult 2–3 L de apă pe zi, deci un litru pe zi e mult prea mult, iar doamna Lucia trebuie să bea lichide ca să nu se deshidrateze.",
    "pagina": 81,
@@ -1793,13 +1793,13 @@
    "enunt": "Ce mișcări ale colonului Mamei apar mai ales după micul dejun?",
    "variante": {
     "A": "contracțiile segmentare ale stomacului",
-    "B": "deglutiția",
-    "C": "mișcările în masă, un peristaltism modificat",
-    "D": "haustrațiile esofagului",
-    "E": "retropulsia"
+    "B": "retropulsia",
+    "C": "haustrațiile esofagului",
+    "D": "deglutiția",
+    "E": "mișcările în masă, un peristaltism modificat"
    },
    "corecte": [
-    "C"
+    "E"
    ],
    "explicatie_muffy": "Mișcările în masă apar de câteva ori pe zi, mai ales în prima oră după micul dejun, durează cam 15 minute și împing fecalele spre rect.",
    "pagina": 82,
@@ -1823,11 +1823,11 @@
    "document": null,
    "enunt": "De ce i-a scăzut potasiul domnului Paul în diaree?",
    "variante": {
-    "A": "stomacul secretă potasiu",
-    "B": "potasiul se pierde prin salivă",
+    "A": "potasiul se pierde prin salivă",
+    "B": "rinichii lui nu mai rețin potasiu",
     "C": "colonul doar absoarbe potasiu",
     "D": "colonul secretă potasiu, sub controlul aldosteronului, iar diareea îl pierde",
-    "E": "rinichii lui nu mai rețin potasiu"
+    "E": "stomacul secretă potasiu"
    },
    "corecte": [
     "D"
@@ -1854,14 +1854,14 @@
    "document": null,
    "enunt": "De ce poate Sofia să amâne mersul la toaletă până la pauză?",
    "variante": {
-    "A": "mișcările în masă se opresc la comandă",
+    "A": "sfincterul anal extern are fibre striate și e sub controlul ei voluntar",
     "B": "rectul nu se contractă niciodată",
     "C": "colonul absoarbe fecalele",
-    "D": "sfincterul anal extern are fibre striate și e sub controlul ei voluntar",
-    "E": "sfincterul anal intern e controlat voluntar"
+    "D": "sfincterul anal intern e controlat voluntar",
+    "E": "mișcările în masă se opresc la comandă"
    },
    "corecte": [
-    "D"
+    "A"
    ],
    "explicatie_muffy": "Fecalele ajung în rect, apare dorința, se contractă colonul distal și rectul, apoi se relaxează sfincterele. Sfincterul extern are fibre striate, de aceea Sofia poate aștepta voluntar.",
    "pagina": 82,
@@ -1885,10 +1885,10 @@
    "document": null,
    "enunt": "Ce sunt umflăturile regulate de pe colonul Anei?",
    "variante": {
-    "A": "pietre în colon",
-    "B": "glande Brunner",
+    "A": "glande Brunner",
+    "B": "diverticuli ai stomacului",
     "C": "haustre, formate prin contracțiile combinate ale musculaturii circulare și longitudinale",
-    "D": "diverticuli ai stomacului",
+    "D": "pietre în colon",
     "E": "vilozități"
    },
    "corecte": [
@@ -1969,18 +1969,18 @@
    "document": null,
    "enunt": "Ce se întâmplă în timpul faringian al înghițirii, care îl doare pe Luca?",
    "variante": {
-    "A": "peristaltism esofagian lent",
-    "B": "mișcări în masă",
-    "C": "contracții voluntare ale limbii",
-    "D": "retropulsie",
-    "E": "contracții faringiene automate, pornite din trunchiul cerebral, împing bolul spre esofag și îl țin departe de trahee"
+    "A": "contracții faringiene automate, pornite din trunchiul cerebral, împing bolul spre esofag și îl țin departe de trahee",
+    "B": "retropulsie",
+    "C": "peristaltism esofagian lent",
+    "D": "mișcări în masă",
+    "E": "contracții voluntare ale limbii"
    },
    "corecte": [
-    "E"
+    "A"
    ],
    "explicatie_muffy": "Bolul stimulează ariile receptoare de la intrarea în faringe, iar trunchiul cerebral declanșează contracții automate: alimentele merg spre esofag, nu în trahee. Procesul durează 1–2 secunde, iar centrul deglutiției oprește respirația.",
    "pagina": 76,
-   "pachet": 4
+   "pachet": 3
   },
   {
    "id": "bio06-056",
@@ -2000,18 +2000,18 @@
    "document": null,
    "enunt": "Ce rol al intestinului gros nu mai funcționează bine la Monica?",
    "variante": {
-    "A": "digestia proteinelor",
-    "B": "absorbția apei, a sodiului și a clorului rămase din chim",
-    "C": "producerea bilei",
-    "D": "digestia celulozei",
-    "E": "secreția de HCl"
+    "A": "secreția de HCl",
+    "B": "producerea bilei",
+    "C": "digestia celulozei",
+    "D": "digestia proteinelor",
+    "E": "absorbția apei, a sodiului și a clorului rămase din chim"
    },
    "corecte": [
-    "B"
+    "E"
    ],
    "explicatie_muffy": "Intestinul gros absoarbe sodiul și clorul rămase și, odată cu ele, apa, și secretă potasiu, sub controlul aldosteronului. Când e inflamat, apa nu mai e absorbită și apare diareea.",
    "pagina": 82,
-   "pachet": 3
+   "pachet": 4
   },
   {
    "id": "bio06-057",
@@ -2031,11 +2031,11 @@
    "document": null,
    "enunt": "Ce rol are, în mod normal, vezica biliară a doamnei Carmen?",
    "variante": {
-    "A": "produce enzime pentru grăsimi",
-    "B": "produce bila",
+    "A": "produce bila",
+    "B": "neutralizează acidul din stomac",
     "C": "depozitează bila produsă de ficat și o golește în duoden când se contractă, iar sfincterul Oddi se relaxează",
     "D": "absoarbe grăsimile",
-    "E": "neutralizează acidul din stomac"
+    "E": "produce enzime pentru grăsimi"
    },
    "corecte": [
     "C"
@@ -2104,14 +2104,14 @@
    "document": null,
    "enunt": "Ce produce ficatul domnului Ion, care nu mai ajunge bine în intestin?",
    "variante": {
-    "A": "insulina",
-    "B": "amilaza",
+    "A": "amilaza",
+    "B": "insulina",
     "C": "sucul pancreatic",
-    "D": "pepsina",
-    "E": "bila: hepatocitele sintetizează acizii biliari din colesterol"
+    "D": "bila: hepatocitele sintetizează acizii biliari din colesterol",
+    "E": "pepsina"
    },
    "corecte": [
-    "E"
+    "D"
    ],
    "explicatie_muffy": "Ficatul produce bila: hepatocitele sintetizează acizii biliari din colesterol. Bila nu are enzime, dar sărurile biliare emulsionează grăsimile. Vezica biliară o depozitează, iar sucul pancreatic vine din pancreas.",
    "pagina": 79,
@@ -2147,8 +2147,8 @@
    "enunt": "Ce pornește, în mod normal, dorința de defecație a doamnei Elena?",
    "variante": {
     "A": "peristaltismul esofagian",
-    "B": "secreția de bilă",
-    "C": "relaxarea sfincterului extern",
+    "B": "relaxarea sfincterului extern",
+    "C": "secreția de bilă",
     "D": "mișcările în masă, care împing fecalele în rect",
     "E": "contracțiile stomacului"
    },
@@ -2178,13 +2178,13 @@
    "enunt": "Ce substanță din saliva lui Tudor apără în mod normal gura de bacterii?",
    "variante": {
     "A": "amilaza salivară",
-    "B": "lizozimul",
-    "C": "mucina",
-    "D": "pepsina",
-    "E": "HCl"
+    "B": "pepsina",
+    "C": "HCl",
+    "D": "mucina",
+    "E": "lizozimul"
    },
    "corecte": [
-    "B"
+    "E"
    ],
    "explicatie_muffy": "Saliva conține amilază, mucină și lizozim. Lizozimul distruge unele bacterii, mucina lubrifiază, iar amilaza începe digestia amidonului. Pepsina și HCl aparțin sucului gastric.",
    "pagina": 75,
@@ -2208,11 +2208,11 @@
    "document": null,
    "enunt": "Unde se digeră proteinele din carne, în mod normal, și de ce domnul Dorin le poate digera în continuare?",
    "variante": {
-    "A": "nu se digeră deloc, se absorb întregi",
-    "B": "se digeră doar de bilă",
+    "A": "se digeră doar în stomac",
+    "B": "se digeră doar în gură",
     "C": "încep în stomac, cu pepsina, și continuă în intestin, cu enzimele pancreatice și intestinale",
-    "D": "se digeră doar în stomac",
-    "E": "se digeră doar în gură"
+    "D": "nu se digeră deloc, se absorb întregi",
+    "E": "se digeră doar de bilă"
    },
    "corecte": [
     "C"
