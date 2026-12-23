@@ -100,7 +100,7 @@ Ce fel de oase sunt clavicula și coasta lovite ale lui Andrei?
 - oase scurte
 - oase sesamoide
 - oase pneumatice
-= Coastele și clavicula sunt oase alungite: predomină lungimea, dar nu au diafiză și epifize, ca oasele lungi propriu-zise.
+= Coastele și clavicula sunt oase alungite: predomină lungimea, dar nu au diafiză și epifize, ca oasele lungi propriu-zise. Atenție: așa le clasifică manualul la p. 63; la p. 65 îi spune totuși claviculei „os lung”, cum fac și multe cărți de anatomie.
 
 ## Scheletul capului
 ? S 2 p64 R
@@ -235,7 +235,7 @@ Ce os și-a lovit Bianca și cu ce se articulează?
 - humerusul, care se articulează cu sternul
 - prima coastă
 - sternul
-= Clavicula e un os lung în formă de „S” culcat. Medial se articulează cu manubriul sternal, lateral cu scapula, iar împreună cu scapula formează centura scapulară.
+= Clavicula e un os în formă de „S” culcat. Medial se articulează cu manubriul sternal, lateral cu scapula, iar împreună cu scapula formează centura scapulară.
 
 ? S 2 p65 D
 @ Domnul Gheorghe, 61 de ani, bucătar
@@ -695,7 +695,7 @@ De ce lucrează mușchii lui Mihai fără oxigen la începutul efortului?
 Ce este adevărat despre ce se întâmplă în mușchii lui Luca?
 + metabolismul muscular este anaerob în primele 45–90 de secunde ale unui efort moderat sau intens
 + după primele 2 minute de efort, energia vine mai ales din metabolismul aerob
-+ potențialul de acțiune se propagă în lungul fibrei musculare cu 30 m/s
++ aparatul cardiovascular are nevoie de timp ca să regleze aportul de oxigen
 - în efort, mușchiul lucrează tot timpul doar anaerob
 = La început aparatul cardiovascular are nevoie de timp ca să aducă destul oxigen, de aceea mușchiul lucrează anaerob 45–90 de secunde. Apoi, după vreo 2 minute, energia vine mai ales aerob.
 
