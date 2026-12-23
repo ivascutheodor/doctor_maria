@@ -6,10 +6,10 @@
 
 ## Segmentele corpului și cavitățile
 ? S 1 p4 R
-@ Mama
+@ Doamna Simona, 48 de ani
 » „De azi-dimineață mă strânge ceva în față, la gât, când înghit.”
-! lupa | Palpezi partea din față a gâtului: sub mărul lui Adam simți o formațiune moale, cu doi lobi uniți la mijloc, care urcă atunci când Mama înghite.
-Ce organ al Mamei ai palpat?
+! lupa | Palpezi partea din față a gâtului: sub mărul lui Adam simți o formațiune moale, cu doi lobi uniți la mijloc, care urcă atunci când doamna Simona înghite.
+Ce organ al doamnei Simona ai palpat?
 + tiroida
 - diafragma
 - pericardul
@@ -18,10 +18,10 @@ Ce organ al Mamei ai palpat?
 = Gâtul are, pe lângă mușchi, oase și articulații, și câteva viscere: laringele, traheea, esofagul, tiroida și paratiroidele. Glanda în formă de fluture de sub laringe este tiroida. Diafragma e mult mai jos, între torace și abdomen.
 
 ? S 1 p4 R
-@ Fratele
+@ Vlad, 17 ani, elev
 » „Am alergat și acum, când trag aer adânc, mă înțeapă sub coaste, iar burta mi se umflă la fiecare inspir.”
 ! lupa | La fiecare inspir, abdomenul se bombează ușor; durerea e chiar sub marginea coastelor.
-Ce mușchi, care coboară la fiecare inspir, îi umflă Fratelui burta și îl înțeapă după alergare?
+Ce mușchi, care coboară la fiecare inspir, îi umflă lui Vlad burta și îl înțeapă după alergare?
 + diafragma
 - diafragma perineală
 - centura scapulară
@@ -521,10 +521,10 @@ Ce epiteliu din traheea domnului Vasile îi scoate mucusul cu praf?
 = Traheea are epiteliu pseudostratificat cilindric ciliat: pare pe mai multe straturi, iar cilii mișcă mucusul spre faringe. Epiteliul de tranziție este uroteliul.
 
 ? K 2 p11 R
-@ Mama
+@ Doamna Simona, 48 de ani
 » „M-am zgâriat la mână cu o sârmă și m-am tăiat și în gură, de la o coajă de pâine. Ambele răni mă ustură.”
 ! lupa | Pe mână, pielea are un strat de suprafață cornos; în gură, peretele e umed, fără strat cornos.
-Ce este adevărat despre cele două răni ale Mamei?
+Ce este adevărat despre cele două răni ale doamnei Simona?
 + zgârietura de pe mână a atins un epiteliu pluristratificat pavimentos keratinizat (epiderma)
 + rana din gură e într-un epiteliu pluristratificat pavimentos nekeratinizat
 - ambele răni sunt într-un epiteliu simplu cubic
@@ -626,16 +626,16 @@ Ce strat căptușește locul rănit din obrazul lui Tudor?
 = Mucoasa bucală are un epiteliu cu multe straturi de celule turtite, dar fără keratină, de aceea rămâne umedă și moale. Epiteliul keratinizat e al epidermei, iar uroteliul căptușește căile urinare.
 
 ? S 3 p11 R
-@ Mama
+@ Doamna Simona, 48 de ani
 » „Am pielea mâinilor crăpată de la frig și mi-e teamă că o să mi se jupoaie.”
 ! lupa | Pielea e aspră și crăpată, dar la frecarea cu un tifon nu se desprinde nimic de pe ea.
-Ce ține celulele epiteliului de pe mâinile Mamei lipite unele de altele, chiar și acum?
+Ce ține celulele epiteliului de pe mâinile doamnei Simona lipite unele de altele, chiar și acum?
 + o substanță intercelulară foarte puțină, numită substanță de ciment
 - o substanță intercelulară abundentă, numită substanță fundamentală
 - plasma
 - sarcoplasma
 - nucleoplasma
-= Celulele unui țesut sunt unite printr-o substanță intercelulară. Când e foarte puțină, cum e în epitelii, se numește „substanță de ciment”; când e multă, „substanță fundamentală”. Crăpăturile Mamei se închid cu o cremă grasă și mănuși pe frig.
+= Celulele unui țesut sunt unite printr-o substanță intercelulară. Când e foarte puțină, cum e în epitelii, se numește „substanță de ciment”; când e multă, „substanță fundamentală”. Crăpăturile doamnei Simona se închid cu o cremă grasă și mănuși pe frig.
 
 ? S 2 p11 L
 @ Domnul Gheorghe, 61 de ani, bucătar

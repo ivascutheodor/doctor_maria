@@ -11,8 +11,8 @@ const PAR = { negru: "#2b2220", saten: "#5a3a28", castaniu: "#7a4a2e", roscat: "
 
 // varsta: copil | tanar | adult | batran     par: style    culoare: hair colour
 const ROSTER = {
-  "Mama":           { varsta: "adult", par: "bob", culoare: "saten", haina: "#b5485d", piele: 0 },
-  "Fratele":        { varsta: "tanar", par: "scurt", culoare: "saten", haina: "#4d79b8", piele: 0 },
+  "Doamna Simona":  { varsta: "adult", par: "coc", culoare: "castaniu", haina: "#b5485d", piele: 1 },
+  "Vlad":           { varsta: "tanar", par: "ciufulit", culoare: "castaniu", haina: "#4d79b8", piele: 1 },
   "Monica":         { varsta: "tanar", par: "lung", culoare: "blond", haina: "#a98bd6", piele: 4 },
   "Sofia":          { varsta: "copil", par: "codite", culoare: "castaniu", haina: "#f29bb4", piele: 4 },
   "Luca":           { varsta: "copil", par: "ciufulit", culoare: "saten", haina: "#d9534f", piele: 1 },
@@ -31,16 +31,17 @@ const ROSTER = {
   "Domnul Vasile":  { varsta: "batran", par: "scurt", culoare: "grizonat", haina: "#3e4f7a", piele: 2, barba: "mustata" },
   "Domnul Paul":    { varsta: "batran", par: "scurt", culoare: "grizonat", haina: "#7b8a4a", piele: 1, barba: "plina" },
   "Domnul Ion":     { varsta: "batran", par: "chel", culoare: "grizonat", haina: "#55555f", piele: 2, barba: "mustata" },
+  "Domnul Petre":   { varsta: "batran", par: "chel", culoare: "alb", haina: "#8a6a4a", piele: 1, barba: "mustata", ochelari: true },
   "Doamna Elena":   { varsta: "batran", par: "bob", culoare: "grizonat", haina: "#8e5a8a", piele: 0, ochelari: true },
-  "Bunicul Petre":  { varsta: "batran", par: "chel", culoare: "alb", haina: "#8a6a4a", piele: 1, barba: "mustata", ochelari: true },
-  "Bunica Ana":     { varsta: "batran", par: "coc", culoare: "alb", haina: "#c0504d", piele: 0, ochelari: true },
 };
 
 function profil(nume) {
   if (ROSTER[nume]) return ROSTER[nume];
   // someone new: build a stable look from the name
   const h = hash(nume);
-  const stiluri = ["scurt", "lung", "bob", "coada", "cret"];
+  // Romanian first names tell us which hair fits: women's end in "a" (Irina, Doamna Lucia)
+  const femeie = !nume.startsWith("Domnul") && (nume.startsWith("Doamna") || nume.endsWith("a"));
+  const stiluri = femeie ? ["lung", "bob", "coada", "coc", "cret"] : ["scurt", "cret", "scurt", "ciufulit", "scurt"];
   const culori = Object.keys(PAR).slice(0, 5);
   return { varsta: "adult", par: stiluri[h % 5], culoare: culori[(h >> 3) % 5], haina: `hsl(${h % 360} 45% 62%)`, piele: (h >> 6) % 5 };
 }

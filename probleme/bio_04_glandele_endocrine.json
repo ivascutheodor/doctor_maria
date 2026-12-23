@@ -22,17 +22,17 @@
    "tip": "simplu",
    "dificultate": 1,
    "format": "dosarul_pacientului",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„M-a speriat un câine și am tremurat încă o oră după ce a plecat.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Fratele spune că inima i-a bătut tare mult timp după ce pericolul trecuse."
+     "text": "Vlad spune că inima i-a bătut tare mult timp după ce pericolul trecuse."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "De ce au ținut efectele sperieturii atât de mult la Fratele?",
+   "enunt": "De ce au ținut efectele sperieturii atât de mult la Vlad?",
    "variante": {
     "A": "hormonii trec prin canale direct la mușchi, într-o fracțiune de secundă",
     "B": "hormonii acționează doar pe organul care i-a produs",

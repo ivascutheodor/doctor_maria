@@ -7,7 +7,7 @@ import { s, salveaza } from "./stare.js";
 import { azi } from "./aleator.js";
 import { zile, INCEPUT } from "./zile.js";
 import { el } from "./ui.js";
-import { confetti } from "./miscare.js";
+import { deschideCadoul } from "./cadou.js";
 
 // ---------- special days ----------
 // A golden sticker waits on these days, as a wrapped gift that opens on the day itself
@@ -74,6 +74,12 @@ function amintiri(z) {
 // ---------- special days ----------
 const deDeschis = (zi) => ZILE_SPECIALE[zi] && zi <= azi() && !zile()[zi]?.auriu;
 export const cadouriDeDeschis = () => Object.keys(ZILE_SPECIALE).filter(deDeschis).length;
+
+const arata = (zi) => deschideCadoul({
+  abtibild: abtibild("auriu"), bilet: ZILE_SPECIALE[zi].bilet, buton: "Lipește abțibildul în calendar",
+});
+// For testing before the day: arataCadoul() in the console plays the scene, saves nothing.
+window.arataCadoul = () => arata("2026-12-25");
 
 // ---------- the panel ----------
 let luna = null;       // the month on screen, "2026-12"
@@ -148,10 +154,11 @@ export function deschideCalendar({ panou, laSchimbare }) {
       // opening the gift does not need a solved case: it is a present
       toate[zi] = { clinica: 0, laborator: 0, prima: 0, controale: 0, pachete: [], ...toate[zi], auriu: true, nou: true };
       salveaza();
-      deseneazaCap();
-      deseneazaGrila();
-      confetti(grila.querySelector(`[data-zi="${zi}"]`).getBoundingClientRect(), 26);
       laSchimbare?.();
+      // saved first, then played: if the game closes halfway, the gift is still hers.
+      // The calendar is redrawn when she comes back, so she sees the sticker being pasted.
+      arata(zi).then(() => { deseneazaCap(); deseneazaGrila(); deseneazaFila(); });
+      return;
     } else {
       grila.querySelector(".aleasa")?.classList.remove("aleasa");
       grila.querySelector(`[data-zi="${zi}"]`)?.classList.add("aleasa");
@@ -165,15 +172,19 @@ export function deschideCalendar({ panou, laSchimbare }) {
     const fel = z?.auriu ? "auriu" : special ? "cadou" : z?.abtibild;
     let text = null;
     if (special && zi > acum) text = `Un cadou! Se deschide pe ${data(zi).getDate()} ${LUNI[data(zi).getMonth()].toLowerCase()}. Eu nu m-am uitat înăuntru. Aproape deloc. 🐾`;
-    else if (special && !z?.auriu) text = "E ziua! Atinge cadoul din calendar ca să-l deschizi. 🎁";
+    else if (special && !z?.auriu) text = "E ziua! Atinge cadoul ca să-l deschizi. 🎁";
     else if (special) text = special.muffy;
     else if (z?.abtibild) text = zi === acum ? `Azi am lipit ${NUME[z.abtibild]}!` : `În ziua asta am lipit ${NUME[z.abtibild]}.`;
     else text = "Când rezolvi un caz azi, lipesc aici un abțibild. Sunt curioasă care o să fie!";
     fila.replaceChildren(
-      el("div", { class: "cal-mare", html: fel ? abtibild(fel) : `<img src="assets/muffy.svg" alt="Muffy">` }),
+      el("div", {
+        class: `cal-mare${deDeschis(zi) ? " apasa" : ""}`, html: fel ? abtibild(fel) : `<img src="assets/muffy.svg" alt="Muffy">`,
+        onclick: deDeschis(zi) ? () => alegeZi(zi) : null,     // the big gift opens too, not only the small one
+      }),
       el("h3", {}, special && z?.auriu ? special.titlu : numeZi(zi)),
       el("p", { class: "cal-muffy" }, text),
       ...(z?.auriu ? special?.bilet || [] : []).map((r) => el("p", { class: "cal-bilet" }, r)),
+      z?.auriu && special ? el("button", { class: "buton secundar", onclick: () => arata(zi) }, "Deschide din nou") : "",
       linii.length ? el("ul", {}, linii.map((l) => el("li", {}, l))) : "");
   }
 

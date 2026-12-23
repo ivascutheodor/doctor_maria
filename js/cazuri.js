@@ -91,7 +91,7 @@ export const capitole = () => banca.capitole;
 export const caz = (id) => banca.dupaId.get(id);
 export const capitol = (id) => banca.capitole.find((c) => c.chapter_id === id);
 
-// "Fratele, 20 de ani" -> name "Fratele", details "20 de ani"
+// "Vlad, 17 ani, elev" -> name "Vlad", details "17 ani, elev"
 export function numePacient(p) {
   const [nume, ...rest] = p.pacient.split(",");
   return { nume: nume.trim(), detalii: rest.join(",").trim() };

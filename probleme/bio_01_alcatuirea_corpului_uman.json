@@ -23,17 +23,17 @@
    "tip": "simplu",
    "dificultate": 1,
    "format": "consultatie_rapida",
-   "pacient": "Mama",
+   "pacient": "Doamna Simona, 48 de ani",
    "plangere": "„De azi-dimineață mă strânge ceva în față, la gât, când înghit.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Palpezi partea din față a gâtului: sub mărul lui Adam simți o formațiune moale, cu doi lobi uniți la mijloc, care urcă atunci când Mama înghite."
+     "text": "Palpezi partea din față a gâtului: sub mărul lui Adam simți o formațiune moale, cu doi lobi uniți la mijloc, care urcă atunci când doamna Simona înghite."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce organ al Mamei ai palpat?",
+   "enunt": "Ce organ al doamnei Simona ai palpat?",
    "variante": {
     "A": "splina",
     "B": "ficatul",
@@ -54,7 +54,7 @@
    "tip": "simplu",
    "dificultate": 1,
    "format": "consultatie_rapida",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„Am alergat și acum, când trag aer adânc, mă înțeapă sub coaste, iar burta mi se umflă la fiecare inspir.”",
    "indicii": [
     {
@@ -64,7 +64,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce mușchi, care coboară la fiecare inspir, îi umflă Fratelui burta și îl înțeapă după alergare?",
+   "enunt": "Ce mușchi, care coboară la fiecare inspir, îi umflă lui Vlad burta și îl înțeapă după alergare?",
    "variante": {
     "A": "diafragma",
     "B": "peritoneul",
@@ -1503,7 +1503,7 @@
    "tip": "grupat",
    "dificultate": 2,
    "format": "consultatie_rapida",
-   "pacient": "Mama",
+   "pacient": "Doamna Simona, 48 de ani",
    "plangere": "„M-am zgâriat la mână cu o sârmă și m-am tăiat și în gură, de la o coajă de pâine. Ambele răni mă ustură.”",
    "indicii": [
     {
@@ -1513,7 +1513,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre cele două răni ale Mamei?",
+   "enunt": "Ce este adevărat despre cele două răni ale doamnei Simona?",
    "afirmatii": {
     "1": "ambele răni sunt într-un epiteliu simplu cubic",
     "2": "zgârietura de pe mână a atins un epiteliu pluristratificat pavimentos keratinizat (epiderma)",
@@ -1812,7 +1812,7 @@
    "tip": "simplu",
    "dificultate": 3,
    "format": "consultatie_rapida",
-   "pacient": "Mama",
+   "pacient": "Doamna Simona, 48 de ani",
    "plangere": "„Am pielea mâinilor crăpată de la frig și mi-e teamă că o să mi se jupoaie.”",
    "indicii": [
     {
@@ -1822,7 +1822,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce ține celulele epiteliului de pe mâinile Mamei lipite unele de altele, chiar și acum?",
+   "enunt": "Ce ține celulele epiteliului de pe mâinile doamnei Simona lipite unele de altele, chiar și acum?",
    "variante": {
     "A": "o substanță intercelulară foarte puțină, numită substanță de ciment",
     "B": "sarcoplasma",
@@ -1833,7 +1833,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Celulele unui țesut sunt unite printr-o substanță intercelulară. Când e foarte puțină, cum e în epitelii, se numește „substanță de ciment”; când e multă, „substanță fundamentală”. Crăpăturile Mamei se închid cu o cremă grasă și mănuși pe frig.",
+   "explicatie_muffy": "Celulele unui țesut sunt unite printr-o substanță intercelulară. Când e foarte puțină, cum e în epitelii, se numește „substanță de ciment”; când e multă, „substanță fundamentală”. Crăpăturile doamnei Simona se închid cu o cremă grasă și mănuși pe frig.",
    "pagina": 11,
    "pachet": 6
   },

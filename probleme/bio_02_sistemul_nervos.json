@@ -247,17 +247,17 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "dosarul_pacientului",
-   "pacient": "Mama",
+   "pacient": "Doamna Simona, 48 de ani",
    "plangere": "„Dacă stau mult picior peste picior, îmi amorțesc degetele de la picior.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Mama spune că amorțeala începe din vârful degetelor și trece în câteva minute după ce se ridică."
+     "text": "Doamna Simona spune că amorțeala începe din vârful degetelor și trece în câteva minute după ce se ridică."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Mama nu mai simte vârful degetelor. Ce prelungire a neuronului senzitiv din ganglionul spinal ajunge până acolo, la receptorii din piele?",
+   "enunt": "Doamna Simona nu mai simte vârful degetelor. Ce prelungire a neuronului senzitiv din ganglionul spinal ajunge până acolo, la receptorii din piele?",
    "variante": {
     "A": "teaca de mielină",
     "B": "dendrita, care la acest neuron e lungă",
@@ -798,7 +798,7 @@
    "tip": "simplu",
    "dificultate": 1,
    "format": "consultatie_rapida",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„Am călcat desculț pe un cui în curte și am ridicat piciorul înainte să mă gândesc.”",
    "indicii": [
     {
@@ -808,7 +808,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Impulsul a pornit din receptorul din talpa Fratelui. Pe ce drum a mers apoi, până când a ridicat piciorul?",
+   "enunt": "Impulsul a pornit din receptorul din talpa lui Vlad. Pe ce drum a mers apoi, până când a ridicat piciorul?",
    "variante": {
     "A": "centrul nervos → calea aferentă → mușchiul → calea eferentă",
     "B": "mușchiul → calea eferentă → centrul nervos → calea aferentă",
@@ -901,17 +901,17 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "dosarul_pacientului",
-   "pacient": "Mama",
+   "pacient": "Doamna Simona, 48 de ani",
    "plangere": "„Am lăsat gazul deschis la aragaz, fără flacără, și după câteva minute nu am mai simțit mirosul, deși bucătăria mirosea.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Mama spune că, intrând din nou în bucătărie de afară, a simțit imediat mirosul."
+     "text": "Doamna Simona spune că, intrând din nou în bucătărie de afară, a simțit imediat mirosul."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "De ce nu a mai simțit Mama mirosul după câteva minute?",
+   "enunt": "De ce nu a mai simțit doamna Simona mirosul după câteva minute?",
    "variante": {
     "A": "mirosul a dispărut din cameră",
     "B": "nervul olfactiv nu ajunge la creier",
@@ -2381,17 +2381,17 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "dosarul_pacientului",
-   "pacient": "Mama",
+   "pacient": "Doamna Simona, 48 de ani",
    "plangere": "„De când lucrez în ture de noapte nu mai pot adormi seara și mi-e ba frig, ba cald.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Mama spune că schimbă tura la fiecare trei zile."
+     "text": "Doamna Simona spune că schimbă tura la fiecare trei zile."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce structură din creierul Mamei coordonează ritmul somn–veghe și termoreglarea?",
+   "enunt": "Ce structură din creierul doamnei Simona coordonează ritmul somn–veghe și termoreglarea?",
    "variante": {
     "A": "hipotalamusul",
     "B": "talamusul",

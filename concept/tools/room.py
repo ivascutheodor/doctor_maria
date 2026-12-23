@@ -179,7 +179,7 @@ cx_, cy_ = P(0.02, 1.9, 5.3)
 out.append(f'<ellipse cx="{cx_:.0f}" cy="{cy_:.0f}" rx="20" ry="30" transform="rotate(-26 {cx_:.0f} {cy_:.0f})" fill="{WHITE}" stroke="#7aa59a" stroke-width="4"/>')
 out.append(f'<path d="M{cx_:.0f},{cy_:.0f} l0,-16 M{cx_:.0f},{cy_:.0f} l9,8" stroke="#3d3550" stroke-width="2.5" stroke-linecap="round" transform="rotate(-26 {cx_:.0f} {cy_:.0f})"/>')
 
-# ---------- right wall: clinic sign, ECG screen, anatomy poster ----------
+# ---------- right wall: clinic sign, framed licence, anatomy poster ----------
 # sign "Clinica" with a heart + paw (wall-aligned using a skew transform)
 sx0, sy0 = P(1.1, 0.02, 6.05)
 # an affine transform that maps the flat sign onto the right wall plane:
@@ -189,13 +189,20 @@ out.append(f'<rect x="0" y="0" width="170" height="56" rx="14" fill="{WHITE}" st
 out.append(f'<text x="102" y="37" text-anchor="middle" font-size="25" font-weight="800" fill="#4a7f74">Clinica</text>')
 out.append(f'<g transform="translate(10,12) scale(0.9)"><path d="M16,30 C-6,14 4,-2 16,8 C28,-2 38,14 16,30Z" fill="{RED}"/><rect x="13" y="7" width="6" height="16" fill="#fff"/><rect x="8" y="12" width="16" height="6" fill="#fff"/></g>')
 out.append('</g>')
-# ECG / heart monitor (modern flat screen)
-box(1.3, 0, 3.2, 2.4, 0.12, 1.6, "#2d3142", outline=True)
-s0 = P(1.45, 0.13, 4.0)
-out.append(f'<g transform="matrix(1 0.5 0 1 {s0[0]:.1f} {s0[1]:.1f})">'
-           f'<rect x="0" y="-36" width="101" height="70" rx="4" fill="#1d3b3a"/>'
-           f'<polyline points="4,8 26,8 32,-4 38,22 46,-24 54,14 60,8 96,8" fill="none" stroke="#6ff2c4" stroke-width="3.5" stroke-linejoin="round"/>'
-           f'<text x="70" y="-14" font-size="13" font-weight="700" fill="#6ff2c4">72 ♥</text></g>')
+# Maria's framed medical licence: a wooden frame (a thin box on the wall) with the paper inside
+box(1.3, 0, 3.2, 2.4, 0.12, 1.6, "#a8744a", outline=True)
+s0 = P(1.42, 0.13, 4.62)
+out.append(f'<g transform="matrix(1 0.5 0 1 {s0[0]:.1f} {s0[1]:.1f})" text-anchor="middle">'
+           f'<rect x="0" y="0" width="104" height="75" fill="#fffaf0" stroke="#7d5232" stroke-width="1.5"/>'
+           f'<rect x="4" y="4" width="96" height="67" fill="none" stroke="#d9b45f" stroke-width="1.6"/>'
+           f'<text x="52" y="18" font-size="8.6" font-weight="800" letter-spacing="0.2" fill="#8a6a3a">LICENȚĂ DE MEDIC</text>'
+           f'<text x="52" y="38" font-size="18" font-weight="900" fill="#4a7f74">Dr. Maria</text>'
+           f'<path d="M20,45 H84 M20,51 H66" stroke="#d8cbb4" stroke-width="2.2" stroke-linecap="round"/>'
+           # red seal with two ribbon tails, and Muffy's paw as the signature
+           f'<path d="M78,56 l-4,11 l5,-3 l3,4 l1,-10 M84,56 l5,10 l-5,-2 l-3,4 l0,-10" fill="#c94d65"/>'
+           f'<circle cx="81" cy="54" r="7" fill="{RED}" stroke="#b8405a" stroke-width="1.2"/>'
+           f'<path d="M81,58 c-5,-3 -4,-7 -1.6,-7 q1.2,0 1.6,1.2 q.4,-1.2 1.6,-1.2 c2.4,0 3.4,4 -1.6,7Z" fill="#fff"/>'
+           f'<g fill="#8a7b8c"><ellipse cx="24" cy="64" rx="3.4" ry="2.8"/><circle cx="19.6" cy="60.4" r="1.4"/><circle cx="22.6" cy="58.8" r="1.5"/><circle cx="25.8" cy="58.8" r="1.5"/><circle cx="28.6" cy="60.6" r="1.4"/></g></g>')
 # anatomy poster: a simple heart diagram
 pz = P(5.75, 0.02, 5.5)
 out.append(f'<g transform="matrix(1 0.5 0 1 {pz[0]:.1f} {pz[1]:.1f})">'

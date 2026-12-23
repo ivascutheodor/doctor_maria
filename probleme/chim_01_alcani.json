@@ -126,7 +126,7 @@
    "tip": "simplu",
    "dificultate": 1,
    "format": "eticheta_gresita",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„Am scris pe borcanele din trusa de chimie formulele alcanilor după regula CnH2n, iar profesorul le-a tăiat pe toate.”",
    "indicii": [
     {
@@ -136,7 +136,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce formulă generală trebuia să folosească Fratele pentru alcani?",
+   "enunt": "Ce formulă generală trebuia să folosească Vlad pentru alcani?",
    "variante": {
     "A": "CnH2n+2",
     "B": "CnH2n-2",
@@ -497,7 +497,7 @@
    "tip": "simplu",
    "dificultate": 1,
    "format": "experiment_ratat",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„Am scos un hidrogen din modelul de etan, cum mi-a zis profesorul, și am rămas cu o bilă de carbon cu o gaură liberă.”",
    "indicii": [
     {
@@ -507,7 +507,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce a obținut Fratele, de fapt?",
+   "enunt": "Ce a obținut Vlad, de fapt?",
    "variante": {
     "A": "radicalul metil, obținut prin îndepărtarea unui atom de C",
     "B": "un radical divalent, metilen",
@@ -849,17 +849,17 @@
    "tip": "simplu",
    "dificultate": 1,
    "format": "proba_necunoscuta",
-   "pacient": "Mama",
+   "pacient": "Doamna Simona, 48 de ani",
    "plangere": "„Am simțit un miros urât, ca de ouă stricate, lângă aragaz, deși metanul nu miroase.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Mama spune că mirosul se simte doar când robinetul aragazului e deschis și flacăra nu e aprinsă."
+     "text": "Doamna Simona spune că mirosul se simte doar când robinetul aragazului e deschis și flacăra nu e aprinsă."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce simte Mama?",
+   "enunt": "Ce simte doamna Simona?",
    "variante": {
     "A": "negrul de fum",
     "B": "dioxidul de carbon",
@@ -870,7 +870,7 @@
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Alcanii inferiori sunt inodori. Ca o scurgere de gaz să fie simțită, se adaugă mercaptani, compuși cu sulf care miros neplăcut. Mama trebuie să închidă robinetul și să aerisească.",
+   "explicatie_muffy": "Alcanii inferiori sunt inodori. Ca o scurgere de gaz să fie simțită, se adaugă mercaptani, compuși cu sulf care miros neplăcut. Doamna Simona trebuie să închidă robinetul și să aerisească.",
    "pagina": 23,
    "pachet": 2
   },
@@ -1442,7 +1442,7 @@
    "tip": "calcul",
    "dificultate": 2,
    "format": "cantarul",
-   "pacient": "Mama",
+   "pacient": "Doamna Simona, 48 de ani",
    "plangere": "„Bucătăria de la țară e mică și nu are ventilație. Pe aragaz ard 11,2 L de metan pe seară.”",
    "indicii": [
     {
@@ -1452,7 +1452,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce volum de aer consumă aragazul Mamei pe seară?",
+   "enunt": "Ce volum de aer consumă aragazul doamnei Simona pe seară?",
    "variante": {
     "A": "11,2 L",
     "B": "22,4 L",

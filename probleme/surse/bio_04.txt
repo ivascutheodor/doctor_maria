@@ -6,10 +6,10 @@
 
 ## Noțiuni generale despre glandele endocrine
 ? S 1 p54 D
-@ Fratele
+@ Vlad, 17 ani, elev
 » „M-a speriat un câine și am tremurat încă o oră după ce a plecat.”
-! intrebare | Fratele spune că inima i-a bătut tare mult timp după ce pericolul trecuse.
-De ce au ținut efectele sperieturii atât de mult la Fratele?
+! intrebare | Vlad spune că inima i-a bătut tare mult timp după ce pericolul trecuse.
+De ce au ținut efectele sperieturii atât de mult la Vlad?
 + hormonii sunt eliberați direct în sânge și acționează la distanță, mai lent și mai lung decât impulsurile nervoase
 - hormonii trec prin canale direct la mușchi, într-o fracțiune de secundă
 - hormonii acționează doar pe organul care i-a produs
