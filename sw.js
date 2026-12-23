@@ -4,10 +4,10 @@
 // It sees every file request. On first install it saves all game files in a cache
 // on the iPad. After that, each request is answered from the cache at once
 // (fast, works offline), and in the background it fetches a fresh copy for next
-// time ("stale-while-revalidate"). So updates arrive by themselves on the next launch.
+// time ("stale-while-revalidate"). When a new version is published, open pages reload once.
 
 // Bump this name whenever files change, so the iPad downloads the new version.
-const CACHE = "clinica-v10";
+const CACHE = "clinica-v11";
 const FISIERE = [
   "./", "index.html", "manifest.webmanifest", "css/joc.css", "css/laborator.css", "css/gradina.css",
   "js/main.js", "js/stare.js", "js/aleator.js", "js/cazuri.js", "js/vizita.js", "js/pacienti.js", "js/ui.js", "js/laborator.js", "js/miscare.js",
@@ -37,11 +37,19 @@ self.addEventListener("install", (e) => {
 });
 
 self.addEventListener("activate", (e) => {
-  e.waitUntil(
-    caches.keys()
-      .then((chei) => Promise.all(chei.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
-      .then(() => self.clients.claim()),
-  );
+  e.waitUntil((async () => {
+    const vechi = (await caches.keys()).filter((k) => k !== CACHE);
+    await Promise.all(vechi.map((k) => caches.delete(k)));
+    await self.clients.claim();
+    // An old cache means this is an update, so any open page was drawn from the OLD files.
+    // Reload it from here: pages saved before v6 have no code of their own that reloads,
+    // so they kept showing the old game (rooms still locked) until opened a second time.
+    // Do not await navigate(): the reload needs this worker active, and the worker only
+    // becomes active when waitUntil ends, so each would wait for the other forever.
+    if (!vechi.length) return;
+    const pagini = await self.clients.matchAll({ type: "window" });
+    for (const p of pagini) p.navigate?.(p.url).catch(() => {});   // main.js also reloads, as a fallback
+  })());
 });
 
 self.addEventListener("fetch", (e) => {
