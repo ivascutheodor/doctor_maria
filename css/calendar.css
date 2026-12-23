@@ -67,3 +67,31 @@
 @media (prefers-reduced-motion: reduce) {
   .abtibild.nou, .cal-zi.asteapta .abtibild { animation: none; }
 }
+
+/* ---------- the gift opens (js/cadou.js) ---------- */
+.cadou-ecran {
+  position: absolute; inset: 0; z-index: 35;       /* over the panel and the counters, under the confetti */
+  /* one cell exactly as big as the screen; "auto" would grow with the light and push everything down */
+  display: grid; grid-template: 100% / 100%; place-items: center; overflow: hidden;
+  background: radial-gradient(circle at 50% 50%, #3b3a72, #171b40 75%);
+}
+.cadou-ecran > * { grid-area: 1 / 1; }             /* everything shares one cell: layers, not a list */
+.cadou-lumina {
+  width: 60rem; height: 60rem; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle, rgba(255, 226, 150, 0.6), rgba(255, 214, 120, 0.18) 40%, transparent 68%);
+}
+.cadou-cutie { position: relative; width: 19rem; height: 19rem; z-index: 2; transform-origin: 50% 94%; pointer-events: none; }
+.cutie-strat { position: absolute; inset: 0; }
+.cutie-strat svg { width: 100%; height: 100%; overflow: visible; display: block; }
+.cadou-bilet {
+  z-index: 1; margin-bottom: 11rem;          /* behind the box, so it comes out from inside */
+  width: 30rem; padding: 0 2rem 1.6rem; text-align: center;
+  background: var(--hartie); border-radius: 1.4rem; box-shadow: 0 1.2rem 3rem rgba(10, 12, 40, 0.45);
+}
+.cadou-abtibild { width: 8.5rem; height: 8.5rem; margin: -3.6rem auto 0.8rem; }
+.cadou-abtibild svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.cadou-bilet p { margin: 0 0 0.5rem; font-size: 1.8rem; font-weight: 900; line-height: 1.25; color: #b84d66; }
+.cadou-bilet .buton { margin-top: 0.8rem; }
+
+.cal-mare.apasa { cursor: pointer; }
+.cal-fila .buton { margin-top: 0.9rem; font-size: 0.95rem; padding: 0.6rem 1rem; }
