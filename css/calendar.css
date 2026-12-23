@@ -55,7 +55,13 @@
 .cal-fila h3 { margin: 0 0 0.4rem; font-size: 1.2rem; font-weight: 900; color: #4a7f74; }
 .cal-fila h3::first-letter { text-transform: uppercase; }
 .cal-fila p { margin: 0 0 0.6rem; font-weight: 700; }
-.cal-fila .cal-bilet { font-style: italic; text-align: left; }
+/* Theo's note: a little paper card under Muffy's words */
+.cal-fila .cal-bilet {
+  margin: 0; padding: 0.7rem 0.9rem 0; background: #fff3f5; color: #b84d66;
+  font-size: 1.15rem; font-weight: 800;
+}
+.cal-fila p:not(.cal-bilet) + .cal-bilet { border-radius: 0.9rem 0.9rem 0 0; }
+.cal-fila .cal-bilet:last-of-type { padding: 0.2rem 0.9rem 0.8rem; border-radius: 0 0 0.9rem 0.9rem; }
 .cal-fila ul { list-style: none; margin: 0.8rem 0 0; padding: 0.8rem 0 0; border-top: 2px dashed #efe4d4; text-align: left; font-weight: 700; display: grid; gap: 0.4rem; }
 
 @media (prefers-reduced-motion: reduce) {
