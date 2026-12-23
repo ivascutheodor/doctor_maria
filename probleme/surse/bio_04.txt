@@ -472,7 +472,7 @@ Ce celule secretă în mod normal hormonul care fixează calciul în oase?
 - celulele foliculare care fac tiroxina
 - celulele din medulosuprarenală
 - celulele din neurohipofiză
-= Calcitonina e secretată de celulele „C” din tiroidă și paratiroide. Este hipocalcemiantă, ajută la fixarea calciului în oase, iar stimulul secreției ei este hipercalcemia.
+= Calcitonina e secretată de celulele „C” din tiroidă și paratiroide (așa scrie manualul; la om vine în principal din tiroidă). Este hipocalcemiantă, ajută la fixarea calciului în oase, iar stimulul secreției ei este hipercalcemia.
 
 ? S 3 p58 D
 @ Domnul Paul, 63 de ani, grădinar
