@@ -9,8 +9,12 @@ Screen, and to work offline.
 
 - **The clinic** opens at night with the lights off and Muffy asleep. A tap wakes
   her: the lights come on, she hops onto the rug and says „Bună dimineața, Dr. Maria!”.
-- **Round buttons** on the edges: *Sala de așteptare*, *Jurnal*, *Laborator*, *Grădina* and
-  *Magazin* work; *Calendar* is locked and Muffy says it is coming soon.
+- **Round buttons** on the edges: *Sala de așteptare*, *Jurnal*, *Laborator*, *Grădina*,
+  *Magazin* and *Calendar*.
+- **Calendar**: a sticker for every day with at least one solved case; tap a day to see what
+  she did then. It never resets and says nothing about empty days. Special days (golden
+  sticker, wrapped until the day comes) are in `ZILE_SPECIALE` in `js/calendar.js`; Theo's
+  note goes in `bilet`. The data is in `js/zile.js`.
 - **Grădina**: a winter greenhouse with a 3x3 grid of pots (the first visit gives a brăduț).
   Tap a pot to zoom onto it: water it (lasts 6 h, then it is thirsty again; it never dies),
   each day with a watering = +10%, fully grown on day 10 (soil, sprout, bud, flower).

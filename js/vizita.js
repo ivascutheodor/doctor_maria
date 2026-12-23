@@ -304,8 +304,9 @@ export function deschideVizita(item, { laInchidere, urmator = false } = {}) {
           castig.inimioare && zboaraCastig(`+${castig.inimioare}`, deLa, "c-inimioare", 250),
         ]).then(() => actualizeazaContoare(true));
       }, 300);
+      if (castig.abtibild) setTimeout(() => toast("Muffy a lipit un abțibild nou în calendar! 🐾"), 1600);
       for (const pn of castig.pacheteNoi) {
-        setTimeout(() => toast(`Ai terminat un pachet! Muffy a deblocat 10 cazuri noi la „${pn.titlu}”. 🎁`, 5000), 1600);
+        setTimeout(() => toast(`Ai terminat un pachet! Muffy a deblocat 10 cazuri noi la „${pn.titlu}”. 🎁`, 5000), castig.abtibild ? 5400 : 1600);
       }
     }
   }

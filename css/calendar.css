@@ -1,0 +1,63 @@
+/* The sticker calendar: the month on the left, the memory of the chosen day on the right. */
+.calendar { display: grid; grid-template-columns: 1fr 17rem; gap: 1.4rem; align-items: stretch; }
+
+.cal-cap { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.5rem; text-align: center; }
+.cal-cap b { display: block; font-size: 1.25rem; font-weight: 900; line-height: 1.15; }
+.cal-cap small { color: var(--text-slab); font-weight: 700; }
+.cal-sageata {
+  width: 2.8rem; height: 2.8rem; border: 0; border-radius: 50%;
+  background: #efe6da; font-size: 1.6rem; font-weight: 900; line-height: 1;
+  transition: transform 0.3s cubic-bezier(.3, 1.6, .5, 1);
+}
+.cal-sageata:active { transform: scale(0.85); transition-duration: 0.08s; }
+.cal-sageata:disabled { opacity: 0.3; }
+
+.cal-grila { display: grid; grid-template-columns: repeat(7, 1fr); gap: 0.4rem; }
+.cal-nume { text-align: center; font-size: 0.85rem; font-weight: 800; color: var(--text-slab); }
+.cal-zi {
+  position: relative; height: 4.1rem; padding: 0;
+  border: 0.16rem solid #f0e5d6; border-radius: 0.8rem; background: var(--hartie);
+  transition: transform 0.3s cubic-bezier(.3, 1.5, .5, 1);
+}
+.cal-zi:active { transform: scale(0.93); transition-duration: 0.08s; }
+.cal-zi:disabled { cursor: default; transform: none; }
+.cal-zi.viitor { background: transparent; }
+.cal-zi .nr { position: absolute; left: 0.4rem; top: 0.15rem; font-size: 0.85rem; font-weight: 800; color: var(--text-slab); }
+.cal-zi.azi { border-color: var(--menta); }
+.cal-zi.azi .nr { color: #3d7e70; font-weight: 900; }
+.cal-zi.aleasa { border-color: var(--menta-inchis); background: #eef8f4; }
+
+.abtibild { position: absolute; left: 50%; top: 54%; width: 3.2rem; height: 3.2rem; transform: translate(-50%, -50%) rotate(var(--rotire, 0deg)); }
+.abtibild svg, .cal-mare svg { width: 100%; height: 100%; display: block; overflow: visible; }
+/* the white edge: the picture's own copy, all white and fatter, a soft grey line under it */
+.contur * { fill: #fff !important; stroke: #fff !important; stroke-width: 9px !important; stroke-dasharray: none !important; }
+.contur { filter: drop-shadow(0 1px 1.5px rgba(74, 63, 85, 0.45)); }
+/* a fresh sticker is pasted: it comes down large and gets pressed on */
+.abtibild.nou { animation: lipeste 0.6s cubic-bezier(.3, 1.3, .5, 1) 0.45s both; }
+@keyframes lipeste {
+  from { transform: translate(-50%, -110%) rotate(18deg) scale(2); opacity: 0; }
+  60% { transform: translate(-50%, -50%) rotate(var(--rotire, 0deg)) scale(0.88); opacity: 1; }
+}
+/* a gift that can be opened wiggles now and then */
+.cal-zi.asteapta .abtibild { animation: cadou-misca 1.8s ease-in-out infinite; }
+@keyframes cadou-misca {
+  0%, 60%, 100% { transform: translate(-50%, -50%) rotate(0); }
+  70%, 90% { transform: translate(-50%, -54%) rotate(-7deg); }
+  80% { transform: translate(-50%, -54%) rotate(7deg); }
+}
+
+.cal-fila {
+  background: var(--hartie); border-radius: 1.2rem; box-shadow: 0 3px 0 #efe3d2;
+  padding: 1.1rem 1.1rem 1.2rem; text-align: center; line-height: 1.35;
+}
+.cal-mare { width: 7rem; height: 7rem; margin: 0 auto 0.6rem; }
+.cal-mare img { width: 100%; height: 100%; object-fit: contain; }
+.cal-fila h3 { margin: 0 0 0.4rem; font-size: 1.2rem; font-weight: 900; color: #4a7f74; }
+.cal-fila h3::first-letter { text-transform: uppercase; }
+.cal-fila p { margin: 0 0 0.6rem; font-weight: 700; }
+.cal-fila .cal-bilet { font-style: italic; text-align: left; }
+.cal-fila ul { list-style: none; margin: 0.8rem 0 0; padding: 0.8rem 0 0; border-top: 2px dashed #efe4d4; text-align: left; font-weight: 700; display: grid; gap: 0.4rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  .abtibild.nou, .cal-zi.asteapta .abtibild { animation: none; }
+}
