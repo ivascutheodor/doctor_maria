@@ -739,7 +739,7 @@
    "tip": "simplu",
    "dificultate": 1,
    "format": "experiment_ratat",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„Am făcut o catenă lungă din trusă, dreaptă ca o riglă, dar bețișoarele nu intră drept în bile.”",
    "indicii": [
     {
@@ -749,7 +749,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce formă are, de fapt, catena Fratelui?",
+   "enunt": "Ce formă are, de fapt, catena lui Vlad?",
    "variante": {
     "A": "întotdeauna închisă într-un ciclu",
     "B": "plană, cu unghiuri de 90°",
@@ -1365,7 +1365,7 @@
    "tip": "calcul",
    "dificultate": 1,
    "format": "cantarul",
-   "pacient": "Mama",
+   "pacient": "Doamna Simona, 48 de ani",
    "plangere": "„Am o butelie de metan pentru aragazul de la țară și am adus-o să-i facem fișa de compoziție.”",
    "indicii": [
     {
@@ -1375,7 +1375,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce procent din masa metanului din butelia Mamei este carbon?",
+   "enunt": "Ce procent din masa metanului din butelia doamnei Simona este carbon?",
    "variante": {
     "A": "50%",
     "B": "80%",
@@ -1396,7 +1396,7 @@
    "tip": "calcul",
    "dificultate": 2,
    "format": "cantarul",
-   "pacient": "Mama",
+   "pacient": "Doamna Simona, 48 de ani",
    "plangere": "„Bucătăria de la țară e mică și nu are hotă. Mi-e teamă de cât CO2 face aragazul.”",
    "indicii": [
     {
@@ -1406,7 +1406,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce volum de CO2 (c.n.) produce aragazul Mamei într-o seară?",
+   "enunt": "Ce volum de CO2 (c.n.) produce aragazul doamnei Simona într-o seară?",
    "variante": {
     "A": "11,2 L",
     "B": "8 L",
@@ -1493,7 +1493,7 @@
    "tip": "grupat",
    "dificultate": 2,
    "format": "experiment_ratat",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„Am construit din trusă două molecule cu exact aceleași bile, dar au ieșit diferite și nu știu care e cea corectă.”",
    "indicii": [
     {
@@ -1503,7 +1503,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre cele două modele ale Fratelui?",
+   "enunt": "Ce este adevărat despre cele două modele ale lui Vlad?",
    "afirmatii": {
     "1": "au același tip și același număr de atomi, dar legați diferit",
     "2": "sunt izomeri de constituție, mai exact de catenă",

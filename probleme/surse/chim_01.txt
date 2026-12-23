@@ -42,10 +42,10 @@ Cum ar trebui să scrie corect pe eticheta solventului?
 
 ## Seria omoloagă și denumirea alcanilor
 ? S 1 p18 E
-@ Fratele
+@ Vlad, 17 ani, elev
 » „Am scris pe borcanele din trusa de chimie formulele alcanilor după regula CnH2n, iar profesorul le-a tăiat pe toate.”
 ! caiet | Pe borcane: CH2, C2H4, C3H6. În trusă, metanul are 4 hidrogeni, etanul 6, propanul 8.
-Ce formulă generală trebuia să folosească Fratele pentru alcani?
+Ce formulă generală trebuia să folosească Vlad pentru alcani?
 + CnH2n+2
 - CnHn+2
 - CnH2n+1
@@ -172,10 +172,10 @@ Ce reguli de pe fișa stagiarului sunt corecte?
 = Numerotarea corectă dă suma minimă a indicilor. Prefixele de multiplicare nu contează în ordinea alfabetică, iar radicalii se scriu alfabetic. De aici vin etichetele greșite.
 
 ? S 1 p19 X
-@ Fratele
+@ Vlad, 17 ani, elev
 » „Am scos un hidrogen din modelul de etan, cum mi-a zis profesorul, și am rămas cu o bilă de carbon cu o gaură liberă.”
 ! trusa | Modelul rămas: CH3–CH2–, cu o valență liberă la un carbon.
-Ce a obținut Fratele, de fapt?
+Ce a obținut Vlad, de fapt?
 + radicalul etil, obținut prin îndepărtarea unui atom de H din etan
 - o alchenă
 - radicalul metil, obținut prin îndepărtarea unui atom de C
@@ -296,16 +296,16 @@ Ce fel de substanță e, cel mai probabil, unsoarea Anei?
 = „Similarul dizolvă similarul”: alcanii nepolari se dizolvă în solvenți nepolari, ca benzina și CCl4, și au densitate mai mică decât apa, de aceea plutesc. Vaselina e un amestec de alcani superiori.
 
 ? S 1 p23 N
-@ Mama
+@ Doamna Simona, 48 de ani
 » „Am simțit un miros urât, ca de ouă stricate, lângă aragaz, deși metanul nu miroase.”
-! intrebare | Mama spune că mirosul se simte doar când robinetul aragazului e deschis și flacăra nu e aprinsă.
-Ce simte Mama?
+! intrebare | Doamna Simona spune că mirosul se simte doar când robinetul aragazului e deschis și flacăra nu e aprinsă.
+Ce simte doamna Simona?
 + mercaptanii adăugați în gaz, compuși cu sulf cu miros neplăcut: semn de scurgere
 - metanul, care are un miros puternic
 - negrul de fum
 - dioxidul de carbon
 - un produs al reacției metanului cu aerul
-= Alcanii inferiori sunt inodori. Ca o scurgere de gaz să fie simțită, se adaugă mercaptani, compuși cu sulf care miros neplăcut. Mama trebuie să închidă robinetul și să aerisească.
+= Alcanii inferiori sunt inodori. Ca o scurgere de gaz să fie simțită, se adaugă mercaptani, compuși cu sulf care miros neplăcut. Doamna Simona trebuie să închidă robinetul și să aerisească.
 
 ? S 1 p32 N
 @ Domnul Paul, 63 de ani, pescar
@@ -514,10 +514,10 @@ Ce volum de acetilenă trebuia să obțină domnul Radu, teoretic?
 
 ## Arderea și oxidarea
 ? C 2 p28 T
-@ Mama
+@ Doamna Simona, 48 de ani
 » „Bucătăria de la țară e mică și nu are ventilație. Pe aragaz ard 11,2 L de metan pe seară.”
 ! caiet | CH4 + 2O2 → CO2 + 2H2O; aerul are 20% oxigen; volume în condiții normale.
-Ce volum de aer consumă aragazul Mamei pe seară?
+Ce volum de aer consumă aragazul doamnei Simona pe seară?
 + 112 L
 - 22,4 L
 - 11,2 L

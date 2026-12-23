@@ -103,10 +103,10 @@ De ce îl doare pe domnul Costel tot mai tare, în loc să se obișnuiască?
 = Receptorii pentru durere sunt mai ales terminații libere, stimulate de factori mecanici, termici și chimici. Ei se adaptează puțin sau deloc, iar un stimul care persistă poate face durerea mai puternică. Durerea are rol de alarmă.
 
 ? S 2 p39 R
-@ Mama
+@ Doamna Simona, 48 de ani
 » „Am apucat tava din cuptor fără mănușă și m-a durut, nu doar m-a ars.”
 ! lupa | O pată roșie pe vârfurile degetelor.
-Ce receptori din degetele Mamei au fost stimulați de tava fierbinte, pe lângă cei pentru căldură?
+Ce receptori din degetele doamnei Simona au fost stimulați de tava fierbinte, pe lângă cei pentru căldură?
 + receptorii pentru durere (algoreceptorii)
 - corpusculii Krause
 - fusurile neuromusculare
@@ -226,10 +226,10 @@ Ce este adevărat despre receptorii care îi spun Biancăi poziția gleznei?
 
 ## Analizatorul olfactiv
 ? S 2 p42 R
-@ Mama
+@ Doamna Simona, 48 de ani
 » „Sunt răcită și nu mai simt mirosul cafelei de dimineață.”
 ! lupa | Nasul e înfundat, iar mucoasa din nări e umflată.
-Unde se află receptorii olfactivi ai Mamei, la care mirosul nu mai ajunge?
+Unde se află receptorii olfactivi ai doamnei Simona, la care mirosul nu mai ajunge?
 + în partea postero-superioară a foselor nazale, în mucoasa olfactivă
 - chiar la intrarea în nări
 - pe limbă
@@ -300,10 +300,10 @@ Ce condiție necesară mirosului nu mai este îndeplinită la Ana?
 
 ## Analizatorul gustativ
 ? S 2 p43 R
-@ Fratele
+@ Vlad, 17 ani, elev
 » „M-am ars pe limbă cu ciocolată caldă și acum vârful limbii e aspru, ca o perie.”
 ! lupa | Pe vârful limbii se văd multe proeminențe mici, ascuțite, ușor înroșite.
-Proeminențele aspre de pe limba Fratelui nu au muguri gustativi. Ce papile sunt?
+Proeminențele aspre de pe limba lui Vlad nu au muguri gustativi. Ce papile sunt?
 + papilele filiforme
 - papilele caliciforme
 - papilele fungiforme
@@ -433,10 +433,10 @@ Lichidul care se acumulează în ochiul doamnei Rodica e umoarea apoasă. Ce str
 
 ## Retina și fotoreceptorii
 ? S 2 p45 D
-@ Fratele
+@ Vlad, 17 ani, elev
 » „Când mă uit fix la o stea slabă, dispare. Dacă mă uit puțin pe lângă ea, o văd.”
-! intrebare | Fratele spune că ziua vede perfect și citește fără probleme.
-De ce nu vede Fratele steaua slabă când o privește direct?
+! intrebare | Vlad spune că ziua vede perfect și citește fără probleme.
+De ce nu vede Vlad steaua slabă când o privește direct?
 + în fovea centralis sunt numai conuri, adaptate pentru lumină intensă, nu bastonașe
 - în fovea centralis sunt numai bastonașe
 - fovea centralis e pata oarbă
@@ -516,10 +516,10 @@ Ochii Monicăi obosesc când se acomodează pentru aproape. Ce se întâmplă î
 = Pentru aproape, mușchiul ciliar se contractă, ligamentul se relaxează, iar cristalinul se bombează și puterea de convergență crește. Contracția prelungită a mușchiului ciliar obosește ochii; privitul în depărtare îl relaxează.
 
 ? S 2 p46 R
-@ Mama
+@ Doamna Simona, 48 de ani
 » „Nu mai pot citi bonul de la magazin decât dacă îl țin la distanța brațului.”
-! lupa | Mama citește bine textul de pe perete, dar literele mici de aproape îi apar neclare.
-De ce nu mai poate Mama citi de aproape?
+! lupa | Doamna Simona citește bine textul de pe perete, dar literele mici de aproape îi apar neclare.
+De ce nu mai poate doamna Simona citi de aproape?
 + prezbiopia: cu vârsta cristalinul devine mai gros și mai puțin elastic
 - miopia: imaginea se formează înaintea retinei
 - astigmatismul: corneea are mai multe raze de curbură
@@ -553,12 +553,12 @@ Ce centri reglează acomodarea ochilor domnului Nicu?
 
 ## Viciile de refracție
 ? S 2 p46 I
-@ Fratele
+@ Vlad, 17 ani, elev
 » „Nu văd ce scrie pe tablă din ultima bancă, dar citesc perfect cartea.”
-!- analize | Glicemia Fratelui e normală.
-!+ lupa | Fratele citește literele mari de pe panou doar de foarte aproape; când apropie obiectele, le vede clar.
-!- stetoscop | Inima Fratelui bate regulat.
-Ce problemă de vedere are Fratele și cu ce se corectează?
+!- analize | Glicemia lui Vlad e normală.
+!+ lupa | Vlad citește literele mari de pe panou doar de foarte aproape; când apropie obiectele, le vede clar.
+!- stetoscop | Inima lui Vlad bate regulat.
+Ce problemă de vedere are Vlad și cu ce se corectează?
 + miopie, corectată cu lentile divergente
 - hipermetropie, corectată cu lentile convergente
 - astigmatism, corectat cu lentile cilindrice
@@ -641,10 +641,10 @@ Ce funcție a ochilor domnului Ion e redusă?
 = Reducerea vederii diurne se numește hemeralopie, iar a celei nocturne nictalopie. Vederea diurnă și a culorilor e asigurată de conuri, cea nocturnă de bastonașe. Atenție: așa le definește manualul; în dicționarele românești (DEX) termenii sunt definiți exact invers.
 
 ? K 2 p47 L
-@ Fratele
+@ Vlad, 17 ani, elev
 » „Am trecut pe roșu cu bicicleta pentru că nu deosebesc bine roșul de verde.”
-! analize | Testul cu planșe cu buline colorate: Fratele nu vede cifra ascunsă în buline roșii pe fond verde.
-Ce este adevărat despre problema Fratelui?
+! analize | Testul cu planșe cu buline colorate: Vlad nu vede cifra ascunsă în buline roșii pe fond verde.
+Ce este adevărat despre problema lui Vlad?
 + nu are din naștere conurile pentru una dintre culorile fundamentale
 + apare aproape exclusiv la bărbați
 - se datorează lipsei bastonașelor
@@ -764,10 +764,10 @@ Ce parte a ochiului domnului Petre atingi cu vata?
 
 ## Urechea și recepția auditivă
 ? S 2 p49 R
-@ Fratele
+@ Vlad, 17 ani, elev
 » „În avion mi s-au înfundat urechile și m-au durut, iar când am înghițit s-au desfundat.”
 ! lupa | Timpanele sunt întregi.
-Ce structură i-a desfundat Fratelui urechile când a înghițit?
+Ce structură i-a desfundat lui Vlad urechile când a înghițit?
 + trompa lui Eustachio, care leagă casa timpanului de nazofaringe
 - conductul auditiv extern
 - fereastra ovală
@@ -872,23 +872,23 @@ Ce neuron al căii auzului se află în coliculul inferior?
 = Calea acustică are protoneuronul în ganglionul Corti, al doilea neuron în nucleii cohleari din punte, al treilea în coliculul inferior și al patrulea în corpul geniculat medial. Se proiectează în girul temporal superior.
 
 ? S 2 p51 R
-@ Mama
+@ Doamna Simona, 48 de ani
 » „De câteva zile am urechea dreaptă înfundată și nu mai știu de unde sună telefonul în casă.”
 ! lupa | Urechea dreaptă e înfundată cu ceară; cea stângă e curată.
-Cum își dă seama Mama, în mod normal, de unde vine sunetul?
+Cum își dă seama doamna Simona, în mod normal, de unde vine sunetul?
 + din decalajul în timp și din diferența de intensitate cu care sunetul ajunge la cele două urechi
 - doar din înălțimea sunetului
 - doar cu urechea stângă
 - din vibrațiile simțite în piele
 - cu ajutorul canalelor semicirculare
-= Sunetul ajunge puțin mai devreme și puțin mai tare la urechea mai apropiată de sursă. Creierul compară cele două semnale și apreciază direcția; cu o ureche înfundată, comparația nu mai iese. După scoaterea dopului de ceară, Mama va auzi din nou direcția.
+= Sunetul ajunge puțin mai devreme și puțin mai tare la urechea mai apropiată de sursă. Creierul compară cele două semnale și apreciază direcția; cu o ureche înfundată, comparația nu mai iese. După scoaterea dopului de ceară, doamna Simona va auzi din nou direcția.
 
 ## Analizatorul vestibular
 ? S 2 p52 D
-@ Fratele
+@ Vlad, 17 ani, elev
 » „Mă ia cu amețeală în lift doar când pornește și când se oprește, nu și cât urcă.”
-! intrebare | Fratele spune că senzația durează o secundă, de fiecare dată.
-De ce simte Fratele doar pornirea și oprirea liftului?
+! intrebare | Vlad spune că senzația durează o secundă, de fiecare dată.
+De ce simte Vlad doar pornirea și oprirea liftului?
 + receptorii din utriculă și saculă simt accelerația, nu viteza constantă
 - receptorii din utriculă simt doar rotațiile
 - urechea internă simte doar viteza
@@ -995,9 +995,9 @@ Ce este adevărat despre pielea de pe tălpile lui Mihai?
 = În epiderm nu pătrund vase, el e hrănit prin osmoză; dacă bășica sângerează, rana a ajuns în derm, unde sunt vasele. Bulbii firelor de păr și glomerulii glandelor sudoripare sunt în hipoderm.
 
 ? S 2 p44 R
-@ Mama
+@ Doamna Simona, 48 de ani
 » „La control mi-au pus picături în ochi și acum mă orbește lumina de afară.”
-! lupa | Pupilele Mamei sunt foarte largi și nu se strâng la lanternă.
+! lupa | Pupilele doamnei Simona sunt foarte largi și nu se strâng la lanternă.
 Picăturile au blocat diafragma care reglează lumina ce intră în ochi. În ce tunică a ochiului se află ea?
 + în tunica medie, vasculară, formată din coroidă, corp ciliar și iris
 - în tunica externă, fibroasă

@@ -70,7 +70,7 @@ Un caz / one case:
 | `tip` | text | `simplu` (complement simplu, 1 din 5), `grupat` (complement grupat, cheia UMF), `calcul` (chimie, 1 din 5, numeric) | single / grouped (UMF key) / numeric |
 | `dificultate` | 1–3 | 1 ușor, 2 mediu, 3 greu | easy / medium / hard |
 | `format` | text | unul din cele 7 formate (vezi §3) | one of 7 formats (see §3) |
-| `pacient` | text | cine vine la cabinet (Mama, Fratele, Monica, alții) | the patient |
+| `pacient` | text | cine vine la cabinet (Monica, Doamna Simona, Vlad, alții; niciodată rude ale Mariei) | the patient |
 | `plangere` | text | plângerea, în cuvinte de zi cu zi: un simptom sau o pățanie, niciodată doar o întrebare de teorie; nu dă răspunsul | a symptom or mishap in everyday words, never just a theory question; never names the answer |
 | `indicii` | listă | pași de examinare `{"unealta","text"}`: la biologie 1–2 (Maria trebuie să caute), la chimie 0–2 | examination steps: 1–2 in biology, 0–2 in chemistry |
 | `investigatii` | listă / null | doar la `alege_investigatia`: 3 × `{"unealta","text","util"}`, exact 1 `util: true` | only for that format: 3 options, exactly one useful |

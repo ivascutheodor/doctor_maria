@@ -79,10 +79,10 @@ Ce neuroni, caracteristici zonei lezate, comandă mișcările brațului domnului
 = Neuronii stelați sunt în coarnele anterioare, cei sferici sau ovalari în ganglionii spinali, cei piramidali în zonele motorii ale scoarței, iar cei fusiformi în stratul profund al scoarței.
 
 ? S 2 p20 D
-@ Mama
+@ Doamna Simona, 48 de ani
 » „Dacă stau mult picior peste picior, îmi amorțesc degetele de la picior.”
-! intrebare | Mama spune că amorțeala începe din vârful degetelor și trece în câteva minute după ce se ridică.
-Mama nu mai simte vârful degetelor. Ce prelungire a neuronului senzitiv din ganglionul spinal ajunge până acolo, la receptorii din piele?
+! intrebare | Doamna Simona spune că amorțeala începe din vârful degetelor și trece în câteva minute după ce se ridică.
+Doamna Simona nu mai simte vârful degetelor. Ce prelungire a neuronului senzitiv din ganglionul spinal ajunge până acolo, la receptorii din piele?
 + dendrita, care la acest neuron e lungă
 - axonul, care pătrunde în măduvă
 - corpul neuronului
@@ -261,10 +261,10 @@ Ce se petrece în sinapsele lui Luca după atâtea repetări rapide?
 
 ## Reflexul și arcul reflex
 ? S 1 p17 R
-@ Fratele
+@ Vlad, 17 ani, elev
 » „Am călcat desculț pe un cui în curte și am ridicat piciorul înainte să mă gândesc.”
 ! lupa | Un punct roșu în talpă; cuiul nu a intrat adânc.
-Impulsul a pornit din receptorul din talpa Fratelui. Pe ce drum a mers apoi, până când a ridicat piciorul?
+Impulsul a pornit din receptorul din talpa lui Vlad. Pe ce drum a mers apoi, până când a ridicat piciorul?
 + calea aferentă → centrul nervos → calea eferentă → mușchiul (efectorul)
 - calea eferentă → centrul nervos → calea aferentă → mușchiul
 - centrul nervos → calea aferentă → mușchiul → calea eferentă
@@ -296,10 +296,10 @@ De ce îl doare rana pe Andrei chiar și fără atingere?
 = Celulele lezate eliberează substanțe chimice, care excită terminațiile pentru durere. De aceea nociceptorii sunt încadrați la chemoreceptori, iar durerea continuă cât timp există aceste substanțe.
 
 ? S 2 p18 D
-@ Mama
+@ Doamna Simona, 48 de ani
 » „Am lăsat gazul deschis la aragaz, fără flacără, și după câteva minute nu am mai simțit mirosul, deși bucătăria mirosea.”
-! intrebare | Mama spune că, intrând din nou în bucătărie de afară, a simțit imediat mirosul.
-De ce nu a mai simțit Mama mirosul după câteva minute?
+! intrebare | Doamna Simona spune că, intrând din nou în bucătărie de afară, a simțit imediat mirosul.
+De ce nu a mai simțit doamna Simona mirosul după câteva minute?
 + receptorii olfactivi sunt fazici: își scad activitatea deși stimulul continuă
 - receptorii olfactivi sunt tonici: activitatea lor e constantă
 - mirosul a dispărut din cameră
@@ -792,10 +792,10 @@ De ce mai simte doamna Viorica mirosurile, deși talamusul e afectat?
 = Talamusul e stația sinaptică a aproape tuturor sensibilităților, cu trei excepții: olfactivă, vizuală și auditivă. Cea vizuală și cea auditivă au releul în metatalamus.
 
 ? S 2 p30 D
-@ Mama
+@ Doamna Simona, 48 de ani
 » „De când lucrez în ture de noapte nu mai pot adormi seara și mi-e ba frig, ba cald.”
-! intrebare | Mama spune că schimbă tura la fiecare trei zile.
-Ce structură din creierul Mamei coordonează ritmul somn–veghe și termoreglarea?
+! intrebare | Doamna Simona spune că schimbă tura la fiecare trei zile.
+Ce structură din creierul doamnei Simona coordonează ritmul somn–veghe și termoreglarea?
 + hipotalamusul
 - cerebelul
 - bulbul

@@ -244,10 +244,10 @@ Ce este adevărat despre modelele pe care i le duce Tudor profesorului?
 = Modelul I e un lanț simplu (liniar, în realitate zig-zag), modelul II are o ramificație, iar modelul III e închis, ciclic. Un ciclu din grupe CH2, doar cu legături simple, nu este aromatic.
 
 ? S 1 p9 X
-@ Fratele
+@ Vlad, 17 ani, elev
 » „Am făcut o catenă lungă din trusă, dreaptă ca o riglă, dar bețișoarele nu intră drept în bile.”
 ! trusa | Găurile din bilele de carbon sunt la circa 109° una de alta.
-Ce formă are, de fapt, catena Fratelui?
+Ce formă are, de fapt, catena lui Vlad?
 + o linie în zig-zag; e dreaptă doar pe hârtie, pentru simplitate
 - întotdeauna închisă într-un ciclu
 - plană, cu unghiuri de 90°
@@ -463,10 +463,10 @@ Ce procent de azot are ureea domnului Paul?
 = M(uree) = 12 + 16 + 2 × 14 + 4 × 1 = 60 g/mol, din care 28 g sunt azot. 28 / 60 × 100 = 46,67%, deci eticheta e corectă.
 
 ? C 1 p6 T
-@ Mama
+@ Doamna Simona, 48 de ani
 » „Am o butelie de metan pentru aragazul de la țară și am adus-o să-i facem fișa de compoziție.”
 ! caiet | Metanul: CH4; M = 16 g/mol; masa atomică a carbonului = 12.
-Ce procent din masa metanului din butelia Mamei este carbon?
+Ce procent din masa metanului din butelia doamnei Simona este carbon?
 + 75%
 - 80%
 - 12%
@@ -475,10 +475,10 @@ Ce procent din masa metanului din butelia Mamei este carbon?
 = Din 16 g de metan, 12 g sunt carbon: 12 / 16 × 100 = 75% C, restul de 25% fiind hidrogen.
 
 ? C 2 p16 T
-@ Mama
+@ Doamna Simona, 48 de ani
 » „Bucătăria de la țară e mică și nu are hotă. Mi-e teamă de cât CO2 face aragazul.”
 ! cantar | Aragazul arde 8 g de metan într-o seară. CH4 + 2O2 → CO2 + 2H2O; volum molar 22,4 L/mol.
-Ce volum de CO2 (c.n.) produce aragazul Mamei într-o seară?
+Ce volum de CO2 (c.n.) produce aragazul doamnei Simona într-o seară?
 + 11,2 L
 - 5,6 L
 - 8 L
@@ -513,10 +513,10 @@ Ce relație e între substanțele din sticlele Cristinei?
 = Au aceeași formulă moleculară, dar grupe funcționale diferite: alcool (–OH) și eter (–O–). Sunt izomeri de funcțiune, un tip de izomeri de constituție, deci nicio etichetă nu e greșită.
 
 ? K 2 p13 X
-@ Fratele
+@ Vlad, 17 ani, elev
 » „Am construit din trusă două molecule cu exact aceleași bile, dar au ieșit diferite și nu știu care e cea corectă.”
 ! trusa | Ambele modele au 4 bile de C și 10 de H; în unul catena e dreaptă, în celălalt are o ramificație.
-Ce este adevărat despre cele două modele ale Fratelui?
+Ce este adevărat despre cele două modele ale lui Vlad?
 + au același tip și același număr de atomi, dar legați diferit
 + sunt izomeri de constituție, mai exact de catenă
 + au proprietăți diferite, pentru că au structuri diferite

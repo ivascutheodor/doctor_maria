@@ -318,7 +318,7 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "consultatie_rapida",
-   "pacient": "Mama",
+   "pacient": "Doamna Simona, 48 de ani",
    "plangere": "„Am apucat tava din cuptor fără mănușă și m-a durut, nu doar m-a ars.”",
    "indicii": [
     {
@@ -328,7 +328,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce receptori din degetele Mamei au fost stimulați de tava fierbinte, pe lângă cei pentru căldură?",
+   "enunt": "Ce receptori din degetele doamnei Simona au fost stimulați de tava fierbinte, pe lângă cei pentru căldură?",
    "variante": {
     "A": "corpusculii Krause",
     "B": "baroreceptorii",
@@ -660,7 +660,7 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "consultatie_rapida",
-   "pacient": "Mama",
+   "pacient": "Doamna Simona, 48 de ani",
    "plangere": "„Sunt răcită și nu mai simt mirosul cafelei de dimineață.”",
    "indicii": [
     {
@@ -670,7 +670,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Unde se află receptorii olfactivi ai Mamei, la care mirosul nu mai ajunge?",
+   "enunt": "Unde se află receptorii olfactivi ai doamnei Simona, la care mirosul nu mai ajunge?",
    "variante": {
     "A": "în partea postero-superioară a foselor nazale, în mucoasa olfactivă",
     "B": "pe limbă",
@@ -868,7 +868,7 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "consultatie_rapida",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„M-am ars pe limbă cu ciocolată caldă și acum vârful limbii e aspru, ca o perie.”",
    "indicii": [
     {
@@ -878,7 +878,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Proeminențele aspre de pe limba Fratelui nu au muguri gustativi. Ce papile sunt?",
+   "enunt": "Proeminențele aspre de pe limba lui Vlad nu au muguri gustativi. Ce papile sunt?",
    "variante": {
     "A": "papilele dermice",
     "B": "papilele filiforme",
@@ -1252,17 +1252,17 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "dosarul_pacientului",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„Când mă uit fix la o stea slabă, dispare. Dacă mă uit puțin pe lângă ea, o văd.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Fratele spune că ziua vede perfect și citește fără probleme."
+     "text": "Vlad spune că ziua vede perfect și citește fără probleme."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "De ce nu vede Fratele steaua slabă când o privește direct?",
+   "enunt": "De ce nu vede Vlad steaua slabă când o privește direct?",
    "variante": {
     "A": "în fovea centralis sunt numai bastonașe",
     "B": "în fovea centralis sunt numai conuri, adaptate pentru lumină intensă, nu bastonașe",
@@ -1492,17 +1492,17 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "consultatie_rapida",
-   "pacient": "Mama",
+   "pacient": "Doamna Simona, 48 de ani",
    "plangere": "„Nu mai pot citi bonul de la magazin decât dacă îl țin la distanța brațului.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Mama citește bine textul de pe perete, dar literele mici de aproape îi apar neclare."
+     "text": "Doamna Simona citește bine textul de pe perete, dar literele mici de aproape îi apar neclare."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "De ce nu mai poate Mama citi de aproape?",
+   "enunt": "De ce nu mai poate doamna Simona citi de aproape?",
    "variante": {
     "A": "miopia: imaginea se formează înaintea retinei",
     "B": "astigmatismul: corneea are mai multe raze de curbură",
@@ -1585,28 +1585,28 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "alege_investigatia",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„Nu văd ce scrie pe tablă din ultima bancă, dar citesc perfect cartea.”",
    "indicii": [],
    "investigatii": [
     {
      "unealta": "analize",
-     "text": "Glicemia Fratelui e normală.",
+     "text": "Glicemia lui Vlad e normală.",
      "util": false
     },
     {
      "unealta": "lupa",
-     "text": "Fratele citește literele mari de pe panou doar de foarte aproape; când apropie obiectele, le vede clar.",
+     "text": "Vlad citește literele mari de pe panou doar de foarte aproape; când apropie obiectele, le vede clar.",
      "util": true
     },
     {
      "unealta": "stetoscop",
-     "text": "Inima Fratelui bate regulat.",
+     "text": "Inima lui Vlad bate regulat.",
      "util": false
     }
    ],
    "document": null,
-   "enunt": "Ce problemă de vedere are Fratele și cu ce se corectează?",
+   "enunt": "Ce problemă de vedere are Vlad și cu ce se corectează?",
    "variante": {
     "A": "astigmatism, corectat cu lentile cilindrice",
     "B": "miopie, corectată cu lentile convergente",
@@ -1835,17 +1835,17 @@
    "tip": "grupat",
    "dificultate": 2,
    "format": "laboratorul",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„Am trecut pe roșu cu bicicleta pentru că nu deosebesc bine roșul de verde.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Testul cu planșe cu buline colorate: Fratele nu vede cifra ascunsă în buline roșii pe fond verde."
+     "text": "Testul cu planșe cu buline colorate: Vlad nu vede cifra ascunsă în buline roșii pe fond verde."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre problema Fratelui?",
+   "enunt": "Ce este adevărat despre problema lui Vlad?",
    "afirmatii": {
     "1": "nu are din naștere conurile pentru una dintre culorile fundamentale",
     "2": "se datorează lipsei bastonașelor",
@@ -2177,7 +2177,7 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "consultatie_rapida",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„În avion mi s-au înfundat urechile și m-au durut, iar când am înghițit s-au desfundat.”",
    "indicii": [
     {
@@ -2187,7 +2187,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce structură i-a desfundat Fratelui urechile când a înghițit?",
+   "enunt": "Ce structură i-a desfundat lui Vlad urechile când a înghițit?",
    "variante": {
     "A": "melcul",
     "B": "fereastra ovală",
@@ -2489,7 +2489,7 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "consultatie_rapida",
-   "pacient": "Mama",
+   "pacient": "Doamna Simona, 48 de ani",
    "plangere": "„De câteva zile am urechea dreaptă înfundată și nu mai știu de unde sună telefonul în casă.”",
    "indicii": [
     {
@@ -2499,7 +2499,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Cum își dă seama Mama, în mod normal, de unde vine sunetul?",
+   "enunt": "Cum își dă seama doamna Simona, în mod normal, de unde vine sunetul?",
    "variante": {
     "A": "din decalajul în timp și din diferența de intensitate cu care sunetul ajunge la cele două urechi",
     "B": "doar cu urechea stângă",
@@ -2510,7 +2510,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Sunetul ajunge puțin mai devreme și puțin mai tare la urechea mai apropiată de sursă. Creierul compară cele două semnale și apreciază direcția; cu o ureche înfundată, comparația nu mai iese. După scoaterea dopului de ceară, Mama va auzi din nou direcția.",
+   "explicatie_muffy": "Sunetul ajunge puțin mai devreme și puțin mai tare la urechea mai apropiată de sursă. Creierul compară cele două semnale și apreciază direcția; cu o ureche înfundată, comparația nu mai iese. După scoaterea dopului de ceară, doamna Simona va auzi din nou direcția.",
    "pagina": 51,
    "pachet": 5
   },
@@ -2520,17 +2520,17 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "dosarul_pacientului",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„Mă ia cu amețeală în lift doar când pornește și când se oprește, nu și cât urcă.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Fratele spune că senzația durează o secundă, de fiecare dată."
+     "text": "Vlad spune că senzația durează o secundă, de fiecare dată."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "De ce simte Fratele doar pornirea și oprirea liftului?",
+   "enunt": "De ce simte Vlad doar pornirea și oprirea liftului?",
    "variante": {
     "A": "receptorii din utriculă simt doar rotațiile",
     "B": "urechea internă simte doar viteza",
@@ -2855,12 +2855,12 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "consultatie_rapida",
-   "pacient": "Mama",
+   "pacient": "Doamna Simona, 48 de ani",
    "plangere": "„La control mi-au pus picături în ochi și acum mă orbește lumina de afară.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Pupilele Mamei sunt foarte largi și nu se strâng la lanternă."
+     "text": "Pupilele doamnei Simona sunt foarte largi și nu se strâng la lanternă."
     }
    ],
    "investigatii": null,

@@ -243,7 +243,7 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "consultatie_rapida",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„Am căzut în genunchi pe asfalt și mă doare chiar pe osul rotund din față.”",
    "indicii": [
     {
@@ -253,7 +253,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce os și-a lovit Fratele?",
+   "enunt": "Ce os și-a lovit Vlad?",
    "variante": {
     "A": "femurul, un os lat",
     "B": "tibia, un os lung",
@@ -377,7 +377,7 @@
    "tip": "simplu",
    "dificultate": 1,
    "format": "consultatie_rapida",
-   "pacient": "Mama",
+   "pacient": "Doamna Simona, 48 de ani",
    "plangere": "„M-am ridicat brusc și m-am lovit cu ceafa de raftul din bucătărie.”",
    "indicii": [
     {
@@ -387,7 +387,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce os și-a lovit Mama?",
+   "enunt": "Ce os și-a lovit doamna Simona?",
    "variante": {
     "A": "frontalul",
     "B": "sfenoidul",
@@ -865,7 +865,7 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "consultatie_rapida",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„Mă doare călcâiul când stau mult pe vârfuri la ora de sport.”",
    "indicii": [
     {
@@ -875,7 +875,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce tip de pârghie face piciorul Fratelui când stă pe vârfuri?",
+   "enunt": "Ce tip de pârghie face piciorul lui Vlad când stă pe vârfuri?",
    "variante": {
     "A": "pârghie de gradul I",
     "B": "nu este o pârghie",
@@ -1437,7 +1437,7 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "consultatie_rapida",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„Am ridicat ghiozdanul foarte greu și acum mă doare în plica cotului.”",
    "indicii": [
     {
@@ -1447,7 +1447,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre tendonul care îl doare pe Fratele?",
+   "enunt": "Ce este adevărat despre tendonul care îl doare pe Vlad?",
    "variante": {
     "A": "e un ligament al articulației",
     "B": "e un tendon al tricepsului",
@@ -1645,7 +1645,7 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "consultatie_rapida",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„Mi-a intrat cârcel în gambă noaptea și mușchiul s-a scurtat ca un ghem.”",
    "indicii": [
     {
@@ -1655,7 +1655,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce structură din fibrele musculare ale Fratelui se scurtează de fapt la contracție?",
+   "enunt": "Ce structură din fibrele musculare ale lui Vlad se scurtează de fapt la contracție?",
    "variante": {
     "A": "endomisiumul",
     "B": "sarcomerul, cuprins între două membrane Z",

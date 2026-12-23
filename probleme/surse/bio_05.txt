@@ -79,10 +79,10 @@ Ce este adevărat despre oasele fisurate ale domnului Costel?
 = La oasele lungi predomină lungimea (femur, tibie), la cele late lățimea și înălțimea (parietal, scapulă, stern, coxal), iar la oasele scurte cele trei dimensiuni sunt aproape egale (carpiene, tarsiene).
 
 ? S 2 p63 R
-@ Fratele
+@ Vlad, 17 ani, elev
 » „Am căzut în genunchi pe asfalt și mă doare chiar pe osul rotund din față.”
 ! lupa | Durerea e pe osul mic, mobil, din fața genunchiului, prins în tendonul mușchiului coapsei.
-Ce os și-a lovit Fratele?
+Ce os și-a lovit Vlad?
 + rotula, un os sesamoid aflat în tendonul cvadricepsului
 - tibia, un os lung
 - fibula, un os lung
@@ -127,10 +127,10 @@ Ce este adevărat despre oasele feței lovite ale Monicăi?
 = Viscerocraniul are șase oase perechi (maxilare, palatine, nazale, lacrimale, zigomatice, cornete nazale inferioare) și două nepereche: vomerul și mandibula. Sfenoidul aparține neurocraniului.
 
 ? S 1 p63 R
-@ Mama
+@ Doamna Simona, 48 de ani
 » „M-am ridicat brusc și m-am lovit cu ceafa de raftul din bucătărie.”
 ! lupa | Un cucui mic chiar în partea de jos și din spate a capului.
-Ce os și-a lovit Mama?
+Ce os și-a lovit doamna Simona?
 + occipitalul
 - frontalul
 - parietalul
@@ -300,10 +300,10 @@ Ce os și-a rupt Tudor?
 
 ## Rolurile oaselor și compoziția lor
 ? S 2 p66 R
-@ Fratele
+@ Vlad, 17 ani, elev
 » „Mă doare călcâiul când stau mult pe vârfuri la ora de sport.”
 ! lupa | Durerea e la locul unde tendonul gros al gambei se prinde de călcâi.
-Ce tip de pârghie face piciorul Fratelui când stă pe vârfuri?
+Ce tip de pârghie face piciorul lui Vlad când stă pe vârfuri?
 + pârghie de gradul II
 - pârghie de gradul I
 - pârghie de gradul III
@@ -494,10 +494,10 @@ Mușchiul slăbit al domnului Ion e cel din jurul gurii. Ce este adevărat despr
 = Bicepsul și tricepsul sunt fusiformi, diafragma e o cupolă, orbicularii și sfincterele sunt circulari, iar marele dorsal și marele drept abdominal sunt patrulateri. Trapezul are formă de trapez.
 
 ? S 2 p68 R
-@ Fratele
+@ Vlad, 17 ani, elev
 » „Am ridicat ghiozdanul foarte greu și acum mă doare în plica cotului.”
 ! lupa | Durerea e la locul unde tendonul bicepsului se prinde pe osul antebrațului, care se mișcă la îndoire.
-Ce este adevărat despre tendonul care îl doare pe Fratele?
+Ce este adevărat despre tendonul care îl doare pe Vlad?
 + este inserția bicepsului: tendonul prins pe osul mobil
 - este originea bicepsului: tendonul prins pe osul fix
 - e un ligament al articulației
@@ -568,10 +568,10 @@ Ce mușchi au lucrat la Monica când a strâns coapsele pe cal?
 
 ## Fiziologia mușchilor scheletici
 ? S 2 p70 R
-@ Fratele
+@ Vlad, 17 ani, elev
 » „Mi-a intrat cârcel în gambă noaptea și mușchiul s-a scurtat ca un ghem.”
 ! lupa | Mușchiul gambei e scurtat și tare, apoi se relaxează după masaj.
-Ce structură din fibrele musculare ale Fratelui se scurtează de fapt la contracție?
+Ce structură din fibrele musculare ale lui Vlad se scurtează de fapt la contracție?
 + sarcomerul, cuprins între două membrane Z
 - membrana nucleară
 - periostul

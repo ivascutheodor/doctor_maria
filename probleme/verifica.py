@@ -259,6 +259,9 @@ def verifica_fisier(cale, ids, erori):
         if max(s.values()) > 3:
             err(f"pachetul {k}: o subtemă apare de mai mult de 3 ori")
         pc = collections.Counter(x["pacient"].split(",")[0] for x in caz)
+        # Theo, 23.12.2026: ar fi ciudat ca Maria să-și trateze familia
+        for rud in set(pc) & {"Mama", "Tata", "Fratele", "Sora", "Bunicul", "Bunica"}:
+            err(f"pachetul {k}: pacientul „{rud}” e din familia Mariei; alege altă persoană")
         if max(pc.values()) > 2:
             err(f"pachetul {k}: același pacient de mai mult de 2 ori {pc.most_common(1)}")
         lt = collections.Counter(L for x in caz if x["tip"] != "grupat" for L in x["corecte"])

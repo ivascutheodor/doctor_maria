@@ -40,10 +40,10 @@ Organele Monicăi arată bine. Ce este adevărat despre organele care o ajută s
 = Glandele anexe ale tubului digestiv sunt glandele salivare, ficatul și pancreasul. Ficatul produce bila, vezica biliară doar o depozitează, iar sucul pancreatic, cu lipaze, ajunge în duoden. Splina nu e glandă digestivă.
 
 ? S 1 p74 R
-@ Fratele
+@ Vlad, 17 ani, elev
 » „Am râs cu gura plină la masă și mi-a ieșit supa pe nas. M-a usturat tot nasul.”
 ! lupa | Nările sunt ușor iritate; în gât nu e nimic blocat.
-Prin ce segment, comun căilor digestivă și respiratorie, a ajuns supa Fratelui spre nas?
+Prin ce segment, comun căilor digestivă și respiratorie, a ajuns supa lui Vlad spre nas?
 + faringele
 - esofagul
 - laringele
@@ -64,10 +64,10 @@ Ce a pierdut domnul Petre pentru că nu mai poate mesteca bine?
 = Masticația fragmentează alimentele, formează bolul și pune alimentele în contact cu receptorii de gust și miros. În gură nu se absorb lipide și nici nu se digeră celuloza.
 
 ? S 2 p75 D
-@ Mama
+@ Doamna Simona, 48 de ani
 » „Mestec gumă toată ziua la birou și uneori îmi mușc obrazul fără să-mi dau seama.”
-! intrebare | Mama spune că se oprește imediat ce se gândește la asta.
-Ce explică faptul că Mama mestecă fără să se gândească, dar se poate și opri când vrea?
+! intrebare | Doamna Simona spune că se oprește imediat ce se gândește la asta.
+Ce explică faptul că doamna Simona mestecă fără să se gândească, dar se poate și opri când vrea?
 + masticația e un reflex involuntar coordonat din trunchiul cerebral, care poate fi și controlat voluntar
 - masticația e doar voluntară, comandată de scoarță
 - masticația e controlată numai de măduva spinării
@@ -99,12 +99,12 @@ Ce pierde doamna Lucia pentru că are prea puțină salivă?
 = Saliva protejează mucoasa (răcește și diluează), are lizozim bactericid și ajută gustul. Saliva nu digeră proteinele; ea începe doar digestia amidonului.
 
 ? S 2 p75 I
-@ Fratele
+@ Vlad, 17 ani, elev
 » „Pâinea mi se face dulce în gură dacă o țin mult. Credeam că am o problemă la dinți.”
-!- microscop | Frotiul din gingie al Fratelui e normal.
-!+ intrebare | Fratele spune că pâinea se face dulce doar după ce o mestecă un minut.
-!- stetoscop | Plămânii Fratelui se aud curat.
-Ce se petrece în gura Fratelui de devine dulce pâinea?
+!- microscop | Frotiul din gingie al lui Vlad e normal.
+!+ intrebare | Vlad spune că pâinea se face dulce doar după ce o mestecă un minut.
+!- stetoscop | Plămânii lui Vlad se aud curat.
+Ce se petrece în gura lui Vlad de devine dulce pâinea?
 + amilaza salivară hidrolizează amidonul preparat în trepte, până la maltoză
 - pepsina digeră proteinele din pâine
 - lipaza digeră grăsimile din pâine
@@ -138,16 +138,16 @@ Ce rol are mucina, care îi lipsește Anei din salivă?
 
 ## Deglutiția
 ? S 2 p76 R
-@ Mama
+@ Doamna Simona, 48 de ani
 » „Am înghițit o pastilă mare și am simțit-o cum coboară încet, ca un nod, până în piept.”
-! lupa | Mama nu are nicio greutate în respirație; durerea a trecut.
-Ce a împins pastila Mamei prin esofag, după ce a înghițit-o?
+! lupa | Doamna Simona nu are nicio greutate în respirație; durerea a trecut.
+Ce a împins pastila doamnei Simona prin esofag, după ce a înghițit-o?
 + peristaltismul esofagului (timpul esofagian), după timpul bucal, voluntar, și cel faringian, automat
 - doar gravitația
 - timpul bucal, voluntar
 - contracțiile stomacului
 - respirația
-= Mama împinge voluntar pastila spre faringe (timpul bucal), apoi timpul faringian se desfășoară automat, în 1–2 secunde, iar esofagul o duce prin peristaltism spre stomac.
+= Doamna Simona împinge voluntar pastila spre faringe (timpul bucal), apoi timpul faringian se desfășoară automat, în 1–2 secunde, iar esofagul o duce prin peristaltism spre stomac.
 
 ? S 2 p76 R
 @ Sofia, 8 ani
@@ -186,12 +186,12 @@ Ce structură ar trebui, în mod normal, să împiedice urcarea conținutului di
 
 ## Digestia gastrică
 ? K 2 p77 I
-@ Mama
+@ Doamna Simona, 48 de ani
 » „După masa de Crăciun am stomacul plin ca o minge și mă tot frământă.”
-!- microscop | Frotiul de sânge al Mamei e normal.
+!- microscop | Frotiul de sânge al doamnei Simona e normal.
 !+ lupa | Abdomenul de sus e plin, dar moale; se aud zgomote de amestec.
-!- analize | Glicemia Mamei e ușor crescută după masă.
-Ce face acum stomacul Mamei cu masa de Crăciun?
+!- analize | Glicemia doamnei Simona e ușor crescută după masă.
+Ce face acum stomacul doamnei Simona cu masa de Crăciun?
 + stochează alimentele, relaxându-se receptiv
 + le amestecă cu secrețiile gastrice
 + le evacuează treptat în duoden, ca chim gastric
@@ -233,10 +233,10 @@ Ce a pierdut Monica pentru că stomacul ei aproape nu mai face HCl?
 = HCl activează pepsinogenul, ajută absorbția fierului și oprește bacteriile. Grăsimile sunt emulsionate de sărurile biliare, iar amidonul e digerat de amilaze.
 
 ? S 2 p77 D
-@ Fratele
+@ Vlad, 17 ani, elev
 » „Am vărsat și a ieșit ceva foarte acru, care m-a ars în gât.”
-! intrebare | Fratele se miră că stomacul îl doare doar puțin, deși înăuntru e ceva atât de acru.
-Ce protejează stomacul Fratelui de propriul suc gastric?
+! intrebare | Vlad se miră că stomacul îl doare doar puțin, deși înăuntru e ceva atât de acru.
+Ce protejează stomacul lui Vlad de propriul suc gastric?
 + mucusul, o glicoproteină cu rol de protecție mecanică și chimică
 - pepsina
 - HCl
@@ -283,10 +283,10 @@ De ce a ajuns alcoolul atât de repede în sângele domnului Paul?
 = Stomacul absoarbe puține substanțe: etanolul, apa, cele foarte liposolubile și foarte puțin Na, K, glucoză și aminoacizi. Pe stomacul gol alcoolul ajunge repede în sânge.
 
 ? K 2 p77 D
-@ Fratele
+@ Vlad, 17 ani, elev
 » „Când miros sarmalele, mă arde stomacul de foame, chiar înainte să mănânc.”
-! intrebare | Fratele spune că arsura apare imediat ce simte mirosul din bucătărie.
-Ce este adevărat despre secreția de HCl care îl arde pe Fratele?
+! intrebare | Vlad spune că arsura apare imediat ce simte mirosul din bucătărie.
+Ce este adevărat despre secreția de HCl care îl arde pe Vlad?
 + gastrina stimulează secreția de HCl
 + somatostatina inhibă secreția de HCl
 + acetilcolina, eliberată de nervi, stimulează secreția de HCl
@@ -355,10 +355,10 @@ Ce este adevărat despre ce s-a întâmplat cu masa lui Mihai?
 = Amilaza pancreatică hidrolizează amidonul și glicogenul până la dizaharide, dar nu celuloza: pentru celuloză nu avem enzime.
 
 ? S 2 p78 R
-@ Fratele
+@ Vlad, 17 ani, elev
 » „Am mâncat mult caviar de Crăciun și am citit că are mult ADN. Mi-e frică să nu-mi rămână în corp.”
-! lupa | Fratele arată bine; abdomenul e moale și nu doare la apăsare.
-Ce enzime pancreatice digeră acizii nucleici din mâncarea Fratelui?
+! lupa | Vlad arată bine; abdomenul e moale și nu doare la apăsare.
+Ce enzime pancreatice digeră acizii nucleici din mâncarea lui Vlad?
 + nucleazele
 - peptidazele
 - lipazele
@@ -463,10 +463,10 @@ Ce molecule se absorb din zahărul din tortul Sofiei?
 = Zaharaza descompune zaharoza în glucoză și fructoză. Lactoza ar da glucoză și galactoză, iar maltoza doar glucoză.
 
 ? K 3 p80 D
-@ Fratele
+@ Vlad, 17 ani, elev
 » „Am mâncat un sandviș mare cu pâine, șuncă și unt și am avut arsuri.”
-! intrebare | Fratele spune că a mâncat sandvișul în cinci minute, aproape nemestecat.
-Ce este adevărat despre digestia sandvișului Fratelui?
+! intrebare | Vlad spune că a mâncat sandvișul în cinci minute, aproape nemestecat.
+Ce este adevărat despre digestia sandvișului lui Vlad?
 + amidonul din pâine începe să fie digerat în gură
 + proteinele din șuncă încep să fie digerate în stomac de pepsină, care digeră 20–30% din ele
 + lipaza gastrică poate hidroliza grăsimile deja emulsionate
@@ -558,16 +558,16 @@ Ce este adevărat despre absorbția din intestinul domnului Petre?
 = Calciul are nevoie de un transportor activat de vitamina D, iar vitaminele liposolubile (A, D, E, K) se absorb cu grăsimile, în micelii. Fe2+ se absoarbe mai ușor decât Fe3+, iar vitamina C stimulează absorbția fierului.
 
 ? S 2 p81 R
-@ Fratele
+@ Vlad, 17 ani, elev
 » „Am mâncat o pungă mare de chipsuri foarte sărate, mi-a fost o sete îngrozitoare și am băut un litru de apă.”
-! lupa | Fratele are buzele uscate; lângă el e o pungă mare de chipsuri, goală.
-Cum trece apa băută de Fratele prin peretele intestinului subțire?
+! lupa | Vlad are buzele uscate; lângă el e o pungă mare de chipsuri, goală.
+Cum trece apa băută de Vlad prin peretele intestinului subțire?
 + pasiv, izoosmotic, după gradientul osmotic creat de electroliți și nutrimente
 - activ, cu consum de ATP
 - doar prin pompe de apă
 - doar spre stomac
 - apa nu trece prin peretele intestinal
-= Sodiul se absoarbe activ, clorul îl urmează pasiv, iar apa merge după ele, pasiv. Apa urmează mereu gradientul osmotic, așa că, odată cu sarea din chipsuri, Fratele absoarbe și apa băută.
+= Sodiul se absoarbe activ, clorul îl urmează pasiv, iar apa merge după ele, pasiv. Apa urmează mereu gradientul osmotic, așa că, odată cu sarea din chipsuri, Vlad absoarbe și apa băută.
 
 ## Intestinul gros și defecația
 ? S 2 p81 R
@@ -595,10 +595,10 @@ Ce arată analiza doamnei Lucia?
 = Din circa 1 500 mL de chim care intră în colon, doar 80–200 mL se pierd prin fecale. Un litru pe zi e deci mult prea mult, iar doamna Lucia trebuie să bea lichide ca să nu se deshidrateze.
 
 ? S 2 p82 D
-@ Mama
+@ Doamna Simona, 48 de ani
 » „Imediat după micul dejun trebuie să fug la toaletă și am întârziat de trei ori la serviciu.”
-! intrebare | Mama spune că restul zilei nu are probleme.
-Ce mișcări ale colonului Mamei apar mai ales după micul dejun?
+! intrebare | Doamna Simona spune că restul zilei nu are probleme.
+Ce mișcări ale colonului doamnei Simona apar mai ales după micul dejun?
 + mișcările în masă, un peristaltism modificat
 - contracțiile segmentare ale stomacului
 - retropulsia

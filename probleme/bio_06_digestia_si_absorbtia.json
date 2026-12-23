@@ -136,7 +136,7 @@
    "tip": "simplu",
    "dificultate": 1,
    "format": "consultatie_rapida",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„Am râs cu gura plină la masă și mi-a ieșit supa pe nas. M-a usturat tot nasul.”",
    "indicii": [
     {
@@ -146,7 +146,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Prin ce segment, comun căilor digestivă și respiratorie, a ajuns supa Fratelui spre nas?",
+   "enunt": "Prin ce segment, comun căilor digestivă și respiratorie, a ajuns supa lui Vlad spre nas?",
    "variante": {
     "A": "stomacul",
     "B": "faringele",
@@ -208,17 +208,17 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "dosarul_pacientului",
-   "pacient": "Mama",
+   "pacient": "Doamna Simona, 48 de ani",
    "plangere": "„Mestec gumă toată ziua la birou și uneori îmi mușc obrazul fără să-mi dau seama.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Mama spune că se oprește imediat ce se gândește la asta."
+     "text": "Doamna Simona spune că se oprește imediat ce se gândește la asta."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce explică faptul că Mama mestecă fără să se gândească, dar se poate și opri când vrea?",
+   "enunt": "Ce explică faptul că doamna Simona mestecă fără să se gândească, dar se poate și opri când vrea?",
    "variante": {
     "A": "masticația e un reflex condiționat, învățat",
     "B": "masticația e doar voluntară, comandată de scoarță",
@@ -312,28 +312,28 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "alege_investigatia",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„Pâinea mi se face dulce în gură dacă o țin mult. Credeam că am o problemă la dinți.”",
    "indicii": [],
    "investigatii": [
     {
      "unealta": "microscop",
-     "text": "Frotiul din gingie al Fratelui e normal.",
+     "text": "Frotiul din gingie al lui Vlad e normal.",
      "util": false
     },
     {
      "unealta": "intrebare",
-     "text": "Fratele spune că pâinea se face dulce doar după ce o mestecă un minut.",
+     "text": "Vlad spune că pâinea se face dulce doar după ce o mestecă un minut.",
      "util": true
     },
     {
      "unealta": "stetoscop",
-     "text": "Plămânii Fratelui se aud curat.",
+     "text": "Plămânii lui Vlad se aud curat.",
      "util": false
     }
    ],
    "document": null,
-   "enunt": "Ce se petrece în gura Fratelui de devine dulce pâinea?",
+   "enunt": "Ce se petrece în gura lui Vlad de devine dulce pâinea?",
    "variante": {
     "A": "saliva adaugă zahăr peste pâine",
     "B": "amilaza salivară hidrolizează amidonul preparat în trepte, până la maltoză",
@@ -416,17 +416,17 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "consultatie_rapida",
-   "pacient": "Mama",
+   "pacient": "Doamna Simona, 48 de ani",
    "plangere": "„Am înghițit o pastilă mare și am simțit-o cum coboară încet, ca un nod, până în piept.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Mama nu are nicio greutate în respirație; durerea a trecut."
+     "text": "Doamna Simona nu are nicio greutate în respirație; durerea a trecut."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce a împins pastila Mamei prin esofag, după ce a înghițit-o?",
+   "enunt": "Ce a împins pastila doamnei Simona prin esofag, după ce a înghițit-o?",
    "variante": {
     "A": "doar gravitația",
     "B": "timpul bucal, voluntar",
@@ -437,7 +437,7 @@
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "Mama împinge voluntar pastila spre faringe (timpul bucal), apoi timpul faringian se desfășoară automat, în 1–2 secunde, iar esofagul o duce prin peristaltism spre stomac.",
+   "explicatie_muffy": "Doamna Simona împinge voluntar pastila spre faringe (timpul bucal), apoi timpul faringian se desfășoară automat, în 1–2 secunde, iar esofagul o duce prin peristaltism spre stomac.",
    "pagina": 76,
    "pachet": 3
   },
@@ -550,13 +550,13 @@
    "tip": "grupat",
    "dificultate": 2,
    "format": "alege_investigatia",
-   "pacient": "Mama",
+   "pacient": "Doamna Simona, 48 de ani",
    "plangere": "„După masa de Crăciun am stomacul plin ca o minge și mă tot frământă.”",
    "indicii": [],
    "investigatii": [
     {
      "unealta": "microscop",
-     "text": "Frotiul de sânge al Mamei e normal.",
+     "text": "Frotiul de sânge al doamnei Simona e normal.",
      "util": false
     },
     {
@@ -566,12 +566,12 @@
     },
     {
      "unealta": "analize",
-     "text": "Glicemia Mamei e ușor crescută după masă.",
+     "text": "Glicemia doamnei Simona e ușor crescută după masă.",
      "util": false
     }
    ],
    "document": null,
-   "enunt": "Ce face acum stomacul Mamei cu masa de Crăciun?",
+   "enunt": "Ce face acum stomacul doamnei Simona cu masa de Crăciun?",
    "afirmatii": {
     "1": "stochează alimentele, relaxându-se receptiv",
     "2": "le amestecă cu secrețiile gastrice",
@@ -718,17 +718,17 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "dosarul_pacientului",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„Am vărsat și a ieșit ceva foarte acru, care m-a ars în gât.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Fratele se miră că stomacul îl doare doar puțin, deși înăuntru e ceva atât de acru."
+     "text": "Vlad se miră că stomacul îl doare doar puțin, deși înăuntru e ceva atât de acru."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce protejează stomacul Fratelui de propriul suc gastric?",
+   "enunt": "Ce protejează stomacul lui Vlad de propriul suc gastric?",
    "variante": {
     "A": "amilaza salivară",
     "B": "bila",
@@ -853,17 +853,17 @@
    "tip": "grupat",
    "dificultate": 2,
    "format": "dosarul_pacientului",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„Când miros sarmalele, mă arde stomacul de foame, chiar înainte să mănânc.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Fratele spune că arsura apare imediat ce simte mirosul din bucătărie."
+     "text": "Vlad spune că arsura apare imediat ce simte mirosul din bucătărie."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre secreția de HCl care îl arde pe Fratele?",
+   "enunt": "Ce este adevărat despre secreția de HCl care îl arde pe Vlad?",
    "afirmatii": {
     "1": "gastrina stimulează secreția de HCl",
     "2": "somatostatina inhibă secreția de HCl",
@@ -1083,17 +1083,17 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "consultatie_rapida",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„Am mâncat mult caviar de Crăciun și am citit că are mult ADN. Mi-e frică să nu-mi rămână în corp.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Fratele arată bine; abdomenul e moale și nu doare la apăsare."
+     "text": "Vlad arată bine; abdomenul e moale și nu doare la apăsare."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce enzime pancreatice digeră acizii nucleici din mâncarea Fratelui?",
+   "enunt": "Ce enzime pancreatice digeră acizii nucleici din mâncarea lui Vlad?",
    "variante": {
     "A": "peptidazele",
     "B": "amilazele",
@@ -1384,17 +1384,17 @@
    "tip": "grupat",
    "dificultate": 3,
    "format": "dosarul_pacientului",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„Am mâncat un sandviș mare cu pâine, șuncă și unt și am avut arsuri.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Fratele spune că a mâncat sandvișul în cinci minute, aproape nemestecat."
+     "text": "Vlad spune că a mâncat sandvișul în cinci minute, aproape nemestecat."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre digestia sandvișului Fratelui?",
+   "enunt": "Ce este adevărat despre digestia sandvișului lui Vlad?",
    "afirmatii": {
     "1": "amidonul din pâine începe să fie digerat în gură",
     "2": "proteinele din șuncă încep să fie digerate în stomac de pepsină, care digeră 20–30% din ele",
@@ -1687,17 +1687,17 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "consultatie_rapida",
-   "pacient": "Fratele",
+   "pacient": "Vlad, 17 ani, elev",
    "plangere": "„Am mâncat o pungă mare de chipsuri foarte sărate, mi-a fost o sete îngrozitoare și am băut un litru de apă.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Fratele are buzele uscate; lângă el e o pungă mare de chipsuri, goală."
+     "text": "Vlad are buzele uscate; lângă el e o pungă mare de chipsuri, goală."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Cum trece apa băută de Fratele prin peretele intestinului subțire?",
+   "enunt": "Cum trece apa băută de Vlad prin peretele intestinului subțire?",
    "variante": {
     "A": "pasiv, izoosmotic, după gradientul osmotic creat de electroliți și nutrimente",
     "B": "apa nu trece prin peretele intestinal",
@@ -1708,7 +1708,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Sodiul se absoarbe activ, clorul îl urmează pasiv, iar apa merge după ele, pasiv. Apa urmează mereu gradientul osmotic, așa că, odată cu sarea din chipsuri, Fratele absoarbe și apa băută.",
+   "explicatie_muffy": "Sodiul se absoarbe activ, clorul îl urmează pasiv, iar apa merge după ele, pasiv. Apa urmează mereu gradientul osmotic, așa că, odată cu sarea din chipsuri, Vlad absoarbe și apa băută.",
    "pagina": 81,
    "pachet": 4
   },
@@ -1780,17 +1780,17 @@
    "tip": "simplu",
    "dificultate": 2,
    "format": "dosarul_pacientului",
-   "pacient": "Mama",
+   "pacient": "Doamna Simona, 48 de ani",
    "plangere": "„Imediat după micul dejun trebuie să fug la toaletă și am întârziat de trei ori la serviciu.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Mama spune că restul zilei nu are probleme."
+     "text": "Doamna Simona spune că restul zilei nu are probleme."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce mișcări ale colonului Mamei apar mai ales după micul dejun?",
+   "enunt": "Ce mișcări ale colonului doamnei Simona apar mai ales după micul dejun?",
    "variante": {
     "A": "contracțiile segmentare ale stomacului",
     "B": "retropulsia",
