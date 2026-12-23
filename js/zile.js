@@ -9,6 +9,10 @@
 import { s } from "./stare.js";
 import { azi, rng, alege, plusZile } from "./aleator.js";
 
+// The calendar begins on Christmas Day, when Maria gets the game (Theo, 2026-12-23).
+// Days before it (from building and testing) are not recorded and not shown.
+export const INCEPUT = "2026-12-25";
+
 // The kinds of stickers (their drawings are in calendar.js).
 export const ABTIBILDE = ["labuta", "bradut", "inima", "eprubeta", "stea", "fulg", "floare", "stetoscop"];
 
@@ -28,7 +32,7 @@ export function zile() {
   const st = s();
   if (!st.calendar) {
     st.calendar = {};
-    const vechi = Object.entries(st.cazuri).filter(([, c]) => c.rezolvat && c.cand);
+    const vechi = Object.entries(st.cazuri).filter(([, c]) => c.rezolvat && c.cand >= INCEPUT);
     vechi.sort((a, b) => a[1].cand.localeCompare(b[1].cand));
     for (const [id, c] of vechi) {
       const z = (st.calendar[c.cand] ||= ziNoua());
@@ -37,6 +41,8 @@ export function zile() {
       z.abtibild ||= abtibildPentru(c.cand, st.calendar);
     }
   }
+  // dates written as "2026-12-25" sort like words, so < means "earlier"
+  for (const zi of Object.keys(st.calendar)) if (zi < INCEPUT) delete st.calendar[zi];
   return st.calendar;
 }
 
@@ -44,6 +50,7 @@ export function zile() {
 export function noteazaCaz({ loc, prima, control, primulControl, pachete }) {
   const toate = zile();
   const zi = azi();
+  if (zi < INCEPUT) return false;
   const z = (toate[zi] = { ...ziNoua(), ...toate[zi] });
   z[loc]++;
   if (prima) z.prima++;

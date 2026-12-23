@@ -5,7 +5,7 @@
 
 import { s, salveaza } from "./stare.js";
 import { azi } from "./aleator.js";
-import { zile } from "./zile.js";
+import { zile, INCEPUT } from "./zile.js";
 import { el } from "./ui.js";
 import { confetti } from "./miscare.js";
 
@@ -15,7 +15,8 @@ import { confetti } from "./miscare.js";
 // `bilet` is Theo's note, his to write: one text per paragraph. While it is empty, only
 // Muffy's line shows, so Maria never sees an unfinished text.
 const ZILE_SPECIALE = {
-  "2026-12-25": { titlu: "Crăciun fericit!", muffy: "Crăciun fericit, Dr. Maria! 🎄 Abțibildul ăsta e auriu, pentru că e doar al tău.", bilet: [] },
+  "2026-12-25": { titlu: "Un cadou pentru tine", muffy: "Abțibildul ăsta e auriu, pentru că e doar al tău. Și Theo ți-a lăsat un bilet! 🎄",
+    bilet: ["Crăciun fericit, scumpa mea!", "Te iubesc din toată inima!"] },
 };
 
 // ---------- the drawings (64 × 64) ----------
@@ -86,14 +87,14 @@ const lunaPlus = (l, n) => {
 
 export function deschideCalendar({ panou, laSchimbare }) {
   const acum = azi();
-  luna = acum.slice(0, 7);
-  aleasa = acum;
+  aleasa = acum < INCEPUT ? INCEPUT : acum;
+  luna = aleasa.slice(0, 7);
   const cap = el("div", { class: "cal-cap" });
   const grila = el("div", { class: "cal-grila" });
   const fila = el("div", { class: "cal-fila" });
 
   // Arrows go from the first month with something in it to the last one (or today's).
-  const cuCeva = [...Object.keys(zile()), ...Object.keys(ZILE_SPECIALE), acum].map((z) => z.slice(0, 7)).sort();
+  const cuCeva = [...Object.keys(zile()), ...Object.keys(ZILE_SPECIALE), aleasa].map((z) => z.slice(0, 7)).sort();
   const prima = cuCeva[0], ultima = cuCeva[cuCeva.length - 1];
 
   function deseneazaCap() {
@@ -113,9 +114,10 @@ export function deschideCalendar({ panou, laSchimbare }) {
   function deseneazaGrila() {
     const [an, m] = luna.split("-").map(Number);
     const cateAre = new Date(an, m, 0).getDate();               // day 0 of the next month = last day of this one
-    const goale = (new Date(an, m - 1, 1).getDay() + 6) % 7;    // our week starts on Monday
+    const primaZi = INCEPUT.startsWith(luna) ? Number(INCEPUT.slice(8)) : 1;   // the first month starts on its first day
+    const goale = (new Date(an, m - 1, primaZi).getDay() + 6) % 7;             // our week starts on Monday
     const patrate = [];
-    for (let n = 1; n <= cateAre; n++) {
+    for (let n = primaZi; n <= cateAre; n++) {
       const zi = `${luna}-${doua(n)}`;
       const z = zile()[zi];
       const fel = z?.auriu ? "auriu" : ZILE_SPECIALE[zi] ? "cadou" : z?.abtibild;

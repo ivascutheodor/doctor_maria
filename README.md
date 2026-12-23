@@ -12,7 +12,8 @@ Screen, and to work offline.
 - **Round buttons** on the edges: *Sala de așteptare*, *Jurnal*, *Laborator*, *Grădina*,
   *Magazin* and *Calendar*.
 - **Calendar**: a sticker for every day with at least one solved case; tap a day to see what
-  she did then. It never resets and says nothing about empty days. Special days (golden
+  she did then. It starts on 25 Dec 2026 (`INCEPUT` in `js/zile.js`),
+  never resets and says nothing about empty days. Special days (golden
   sticker, wrapped until the day comes) are in `ZILE_SPECIALE` in `js/calendar.js`; Theo's
   note goes in `bilet`. The data is in `js/zile.js`.
 - **Grădina**: a winter greenhouse with a 3x3 grid of pots (the first visit gives a brăduț).
