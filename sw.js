@@ -7,11 +7,11 @@
 // time ("stale-while-revalidate"). When a new version is published, open pages reload once.
 
 // Bump this name whenever files change, so the iPad downloads the new version.
-const CACHE = "clinica-v11";
+const CACHE = "clinica-v12";
 const FISIERE = [
-  "./", "index.html", "manifest.webmanifest", "css/joc.css", "css/laborator.css", "css/gradina.css",
+  "./", "index.html", "manifest.webmanifest", "css/joc.css", "css/laborator.css", "css/gradina.css", "css/calendar.css",
   "js/main.js", "js/stare.js", "js/aleator.js", "js/cazuri.js", "js/vizita.js", "js/pacienti.js", "js/ui.js", "js/laborator.js", "js/miscare.js",
-  "js/gradina.js", "js/magazin.js", "js/decor.js",
+  "js/gradina.js", "js/magazin.js", "js/decor.js", "js/zile.js", "js/calendar.js",
   "assets/camera.svg", "assets/muffy.svg", "assets/muffy_doarme.svg", "assets/maria.svg",
   "assets/laborator.svg", "assets/muffy_lab.svg", "assets/maria_lab.svg",
   "assets/gradina.svg", "assets/gradina_aproape.svg", "assets/muffy_gradina.svg", "assets/gradina.json",

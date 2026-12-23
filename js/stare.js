@@ -25,6 +25,7 @@ function stareNoua() {
     gradina: null,  // garden: { ghivece: [9 × null | { id, plantat, zile: [days watered], udat }], ierbar: { id: days } }
     cumparate: {},  // shop: item id -> when it was bought
     scoase: {},     // bought things Maria took off / put away (still hers, free to put back)
+    calendar: null, // date -> what Maria did that day and its sticker (js/zile.js); never reset
     rafturi: null,  // what stands on each shop shelf, place by place (refilled when she walks in)
   };
 }

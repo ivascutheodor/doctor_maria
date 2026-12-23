@@ -5,6 +5,7 @@
 
 import { rng, alege, azi, plusZile } from "./aleator.js";
 import { s, salveaza } from "./stare.js";
+import { zile, noteazaCaz } from "./zile.js";
 
 export const CAPITOLE = [
   "bio_01_alcatuirea_corpului_uman",
@@ -295,7 +296,10 @@ export function inregistreaza(p, rezultat, eControl) {
   const st = s();
   const c = info(p.id);
   const zi = azi();
-  const castig = { banuti: 0, inimioare: 0, pacheteNoi: [] };
+  const castig = { banuti: 0, inimioare: 0, pacheteNoi: [], abtibild: false };
+  zile();   // an older save builds its calendar now, before this case is added to it
+  const controlReusit = eControl && rezultat === "prima";
+  const primulControl = controlReusit && !Object.values(st.cazuri).some((x) => x.control?.facut);
 
   if (eControl) {
     if (rezultat === "prima") {
@@ -316,6 +320,10 @@ export function inregistreaza(p, rezultat, eControl) {
     castig.pacheteNoi = verificaPachete(cap).map((nr) => ({ titlu: cap.titlu, nr }));
   }
 
+  castig.abtibild = noteazaCaz({
+    loc: locCaz(p), prima: rezultat === "prima", control: controlReusit, primulControl,
+    pachete: castig.pacheteNoi.map((x) => x.titlu),
+  });
   st.banuti += castig.banuti;
   st.inimioare += castig.inimioare;
   const z = coada(locCaz(p));

@@ -16,6 +16,7 @@ import { ascunde, anuleazaIesirea, IESIRE_BULA } from "./miscare.js";
 import { initGradina, deschideGradina, incarcaDate } from "./gradina.js";
 import { initMagazin, deschideMagazin } from "./magazin.js";
 import { aplicaDecor } from "./decor.js";
+import { deschideCalendar, cadouriDeDeschis } from "./calendar.js";
 
 const joc = $("#joc");
 let bulaTimer = null;
@@ -37,7 +38,7 @@ const BUTOANE = [
   { id: "laborator", text: "Laborator", parte: "stanga", actiune: () => deschideLaborator() },
   { id: "gradina", text: "Grădina", parte: "dreapta", actiune: () => deschideGradina() },
   { id: "magazin", text: "Magazin", parte: "dreapta", actiune: () => deschideMagazin() },
-  { id: "calendar", text: "Calendar", parte: "dreapta", inCurand: "Calendarul cu abțibilduri vine în curând! 📅" },
+  { id: "calendar", text: "Calendar", parte: "dreapta", actiune: () => deschideCalendar({ panou, laSchimbare: actualizeazaInsigna }) },
 ];
 
 function deseneazaButoane() {
@@ -59,7 +60,7 @@ function deseneazaButoane() {
 }
 
 function actualizeazaInsigna() {
-  for (const [id, n] of [["#b-sala", s().zi?.coada.length || 0], ["#b-laborator", probeAsteapta()]]) {
+  for (const [id, n] of [["#b-sala", s().zi?.coada.length || 0], ["#b-laborator", probeAsteapta()], ["#b-calendar", cadouriDeDeschis()]]) {
     const btn = $(id);
     if (!btn) continue;
     const veche = btn.querySelector(".insigna");
