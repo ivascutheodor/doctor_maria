@@ -28,7 +28,7 @@ Screen, and to work offline.
   time Maria walks in, the next thing in line takes that place, so the shelves never empty.
   Every thing has a *slot* (one rug, one hat, one picture on the wall...): the new one goes out,
   the old one goes to **Dulapul meu**, where anything can be put on / taken off for free.
-  The letter from Theo is a placeholder text in `js/magazin.js` (`SCRISOARE`).
+  The letter from Theo is in `js/magazin.js` (`SCRISOARE`).
 - **Laborator**: the chemistry room. It slides in from the clinic; Maria and Muffy wear
   safety goggles, and today's **samples** stand on the bench as flasks to tap. The clinic gets
   only biology patients, the lab only chemistry samples, and there is **no daily limit**:
