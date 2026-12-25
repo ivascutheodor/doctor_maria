@@ -300,11 +300,15 @@ function dulap() {
     grupa("Doar pentru tine", (c) => c === "scrisoare"));
 }
 
-// Theo's letter. The text is Theo's to write: edit SCRISOARE below.
+// Theo's letter, word for word as he approved it (2026-12-25). One line = one paragraph.
 const SCRISOARE = [
   "Dragă Dr. Maria,",
-  "(Aici Theo îți scrie ceva doar pentru tine.)",
-  "Cu drag, Theo",
+  "Am făcut jocul ăsta pentru că voiam să fiu lângă tine și când înveți, chiar și atunci când nu pot fi acolo. În zilele în care materia pare prea multă, intră în clinică. Muffy te așteaptă și nu se supără niciodată dacă greșești.",
+  "Nici eu. Nu trebuie să știi totul din prima ca să fiu mândru de tine. Sunt deja, pentru cât muncești și pentru omul care ești.",
+  "Într-o zi o să ai o clinică adevărată și un halat pe care scrie numele tău. Eu o să-mi amintesc că am fost primul care ți-a spus „doamna doctor”.",
+  "Te iubesc,",
+  "Theo",
+  "P.S. Muffy zice că și ea te iubește, dar că ar vrea întâi hrană umedă.",
 ];
 function scrisoare() {
   ajutor.panou("O scrisoare pentru tine", null,
