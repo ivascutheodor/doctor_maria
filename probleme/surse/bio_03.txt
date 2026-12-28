@@ -19,14 +19,14 @@ Ochii domnului Ion sunt sănătoși. Ce segment al analizatorului vizual este af
 
 ? K 2 p38 R
 @ Domnul Vasile, 58 de ani, șofer de autobuz
-» „După o lovitură la cap sunt somnoros toată ziua, deși simt bine unde mă atingi.”
-! lupa | Domnul Vasile arată exact locul unde îl atingi, dar ațipește cât vorbiți.
-Atingerea ajunge la scoarță pe două căi. Ce este adevărat despre ele?
-+ calea directă are puține sinapse și conduce rapid
-+ calea directă se proiectează într-o arie corticală specifică
-- calea indirectă conduce la fel de rapid
-- calea indirectă se proiectează într-o arie specifică
-= Calea directă e rapidă și precisă, de aceea domnul Vasile arată exact locul atins. Calea indirectă, prin sistemul reticular activator, conduce lent și se proiectează difuz pe scoarță, menținând starea de veghe.
+» „Mi-a căzut în cap o valiză din plasa autobuzului. Simt bine orice atingere, dar adorm din picioare: ieri am ațipit la semafor și m-au trezit claxoanele.”
+! lupa | Domnul Vasile arată exact locul unde îl atingi, dar i se închid ochii cât vorbiți.
+Atingerea ajunge la scoarță pe două căi, iar la domnul Vasile una nu mai lucrează bine. Ce este adevărat?
++ calea directă, cu puține sinapse, conduce rapid și lucrează bine la el
++ calea indirectă, prin sistemul reticular activator, ține scoarța trează
+- calea indirectă se proiectează într-o arie specifică a scoarței
+- calea directă se proiectează difuz pe toată scoarța
+= Calea directă e rapidă și ajunge într-o arie corticală specifică, de aceea domnul Vasile arată exact locul atins. Calea indirectă conduce lent și se proiectează difuz pe scoarță, menținând starea de veghe. Până nu e investigat, nu trebuie să mai conducă.
 
 ## Pielea
 ? S 1 p38 R
@@ -81,14 +81,14 @@ Ce receptori din tălpile Biancăi nu mai simt vibrațiile?
 
 ? K 2 p39 R
 @ Doamna Elena, 68 de ani, pensionară
-» „Nu mai simt dacă apa de la robinet e caldă sau rece pe dosul mâinii.”
+» „Am spălat vasele în apă clocotită și nu mi-am dat seama. Am aflat că frige abia când mi-am văzut mâinile roșii ca racul.”
 ! lupa | Pe dosul mâinii, doamna Elena nu deosebește o eprubetă caldă de una rece; atingerea e simțită.
-Ce este adevărat despre receptorii pentru temperatură din pielea doamnei Elena?
+Ce este adevărat despre receptorii pentru temperatură, care nu au avertizat-o?
 + corpusculii Ruffini sunt considerați receptori pentru cald
 + corpusculii Krause sunt considerați receptori pentru rece
 - receptorii pentru cald sunt mai numeroși decât cei pentru rece
-- receptorii tactili sunt mai numeroși în pielea cu păr
-= Corpusculii Ruffini sunt considerați receptori pentru cald, iar corpusculii Krause pentru rece. Receptorii pentru rece îi depășesc numeric pe cei pentru cald, iar receptorii tactili sunt mai numeroși în pielea fără păr.
+- corpusculii Meissner sunt cei care simt apa clocotită
+= Corpusculii Ruffini sunt considerați receptori pentru cald, iar corpusculii Krause pentru rece. Receptorii pentru rece îi depășesc numeric pe cei pentru cald. Corpusculii Meissner sunt pentru tact, care la doamna Elena a rămas bun.
 
 ? S 2 p39 D
 @ Domnul Costel, 55 de ani, tâmplar
@@ -180,13 +180,13 @@ Ce receptori o protejează pe Ioana, oprind contracția când tendonul e întins
 
 ? K 3 p41 R
 @ Ștefan, 17 ani, handbalist
-» „După antrenamente grele, mușchii coapsei îmi rămân tari chiar și când stau.”
+» „Am făcut trei sute de genuflexiuni pe un pariu. L-am câștigat, dar de două zile coapsele îmi stau tari ca lemnul și când dorm.”
 ! lupa | Coapsele lui Ștefan sunt încordate în repaus; nu îl doare la palpare.
-Tonusul mușchilor lui Ștefan e menținut cu ajutorul fusurilor neuromusculare. Ce este adevărat despre ele?
-+ fibrele din interiorul lor se numesc fibre intrafusale
-+ fibrele intrafusale sunt dispuse paralel cu cele extrafusale
-- fibrele intrafusale primesc comenzi de la motoneuronii alfa
-- porțiunea centrală a fibrelor intrafusale este contractilă
+Mușchii lui sunt ținuți încordați cu ajutorul fusurilor neuromusculare. Ce este adevărat despre fibrele din interiorul fusurilor?
++ sunt așezate paralel cu fibrele extrafusale
++ primesc comenzi de la motoneuronii gama
+- primesc comenzi de la motoneuronii alfa
+- partea lor din mijloc este contractilă
 = Fusul are 5–10 fibre intrafusale, paralele cu cele extrafusale. Capetele lor sunt contractile, iar centrul nu. Fibrele intrafusale primesc comenzi de la motoneuronii gama, iar fibrele extrafusale de la motoneuronii alfa.
 
 ? S 3 p41 R
@@ -263,14 +263,14 @@ Pe unde trec axonii celulelor olfactive, rupți la fractura lui Tudor?
 
 ? K 2 p42 D
 @ Radu, 42 de ani, zidar
-» „De când lucrez în praf de ciment, simt tot mai slab mirosurile.”
+» „Mi-a ars cina de s-a umplut casa de fum, iar eu stăteam liniștit la doi metri de aragaz. De când lucrez în praf de ciment, nu mai simt niciun miros.”
 ! intrebare | Radu spune că nasul îi e mereu uscat și plin de praf.
-Ce este adevărat despre mirosul lui Radu?
-+ substanța trebuie să fie volatilă, ca să ajungă în nări
-+ substanța trebuie să fie solubilă, ca să traverseze mucusul
-+ există aproximativ 50 de mirosuri primare
-- calea olfactivă trece prin talamus
-= Ca să fie mirosită, o substanță trebuie să fie volatilă și solubilă, ca să traverseze mucusul. Din combinarea celor circa 50 de mirosuri primare omul deosebește până la 10 000 de mirosuri. Calea olfactivă nu are legături directe cu talamusul.
+Ce trebuia să se întâmple ca Radu să simtă mirosul de ars?
++ particulele mirositoare să fie volatile și să-i ajungă în nări
++ ele să se dizolve și să străbată mucusul, care la Radu e uscat
+- semnalul să treacă prin talamus înainte să ajungă la scoarță
+- mucoasa să simtă doar unul dintre cele cinci mirosuri care există
+= Ca să fie mirosită, o substanță trebuie să fie volatilă și solubilă, ca să traverseze mucusul. Calea olfactivă nu are legături directe cu talamusul. Există circa 50 de mirosuri primare, din care omul deosebește până la 10 000 de mirosuri.
 
 ? S 2 p43 D
 @ Doamna Rodica, 50 de ani, croitoreasă
@@ -446,14 +446,14 @@ De ce nu vede Vlad steaua slabă când o privește direct?
 
 ? K 2 p45 D
 @ Domnul Costel, 55 de ani, tâmplar
-» „Seara, la volan, văd tot mai prost, dar ziua văd bine culorile semafoarelor.”
-! intrebare | Domnul Costel spune că problema a apărut treptat, în ultimul an.
+» „Aseară era să calc un om pe trecere. Nu l-am văzut deloc până la doi metri de mașină. Ziua văd perfect și deosebesc orice culoare.”
+! intrebare | Domnul Costel spune că vederea de seară a slăbit treptat, în ultimul an.
 Ce este adevărat despre fotoreceptorii domnului Costel?
-+ celulele cu bastonașe sunt circa 125 de milioane
-+ celulele cu conuri sunt 6–7 milioane
-+ bastonașele sunt adaptate pentru vederea nocturnă
++ bastonașele, care lucrează la lumină slabă, sunt cele afectate
++ conurile, care lucrează ziua și văd culorile, sunt bune
++ în mod normal, bastonașele sunt mult mai multe decât conurile
 + conurile sunt mai numeroase în pata galbenă
-= Sunt circa 125 de milioane de bastonașe, pentru lumină slabă, și 6–7 milioane de conuri, pentru vederea diurnă, colorată, mai numeroase în pata galbenă. La domnul Costel lucrează bine conurile, dar nu bastonașele.
+= Sunt circa 125 de milioane de bastonașe, pentru lumină slabă, și 6–7 milioane de conuri, pentru vederea diurnă, colorată, mai numeroase în pata galbenă. Până la tratament, domnul Costel nu trebuie să conducă seara.
 
 ? S 2 p45 L
 @ Monica, 34 de ani, contabilă
@@ -607,14 +607,14 @@ Ce se petrece în retina lui Mihai de începe să vadă treptat?
 
 ? K 3 p46 D
 @ Doamna Viorica, 59 de ani, vânzătoare
-» „Seara, când se aprind felinarele, ochii mei se obișnuiesc foarte greu cu întunericul.”
+» „S-a luat curentul în magazin. După câteva minute, toți clienții vedeau rafturile, numai eu am rămas ca oarba și am dărâmat un turn de conserve.”
 ! intrebare | Doamna Viorica spune că ziua vede bine și deosebește culorile.
-Ce este adevărat despre pigmenții vizuali ai doamnei Viorica?
-+ bastonașele conțin un singur pigment, rodopsina
-+ pigmentul vizual se descompune la lumină în retinen și opsină
-+ conurile conțin trei feluri de iodopsine
-- retinenul diferă de la un pigment la altul, iar opsina e comună
-= Retinenul (derivat din vitamina A) e comun tuturor pigmenților, iar opsina diferă. Bastonașele au doar rodopsină și sunt mult mai sensibile decât conurile; unui bastonaș îi ajunge o singură cuantă de lumină.
+Ca să vadă pe întuneric, ochii ei trebuie să-și refacă pigmentul din bastonașe. Ce este adevărat despre pigmenții vizuali?
++ bastonașele au un singur pigment, rodopsina
++ lumina îi descompune în retinen și opsină
++ conurile au trei feluri de iodopsine
+- opsina e aceeași la toți pigmenții, iar retinenul diferă
+= Retinenul, care vine din vitamina A, e comun tuturor pigmenților, iar opsina diferă. La întuneric rodopsina se reface și bastonașele devin mult mai sensibile. Dacă se reface prea încet, ochiul rămâne „orb” când se stinge lumina.
 
 ? S 2 p47 D
 @ Domnul Petre, 75 de ani, pensionar
@@ -664,28 +664,28 @@ Ce ar trebui să vadă Irina pe ecran, dacă toate conurile ei lucrează normal?
 = Stimularea egală a celor trei tipuri de conuri dă senzația de alb. Roșu, verde și albastru sunt culorile primare, din care se pot obține toate celelalte.
 
 ## Calea optică și aria vizuală
-? S 2 p47 L
+? S 3 p47 L
 @ Domnul Liviu, 60 de ani, profesor
-» „Mă lovesc de tocurile ușilor, pe ambele părți. Nu văd ce e lângă mine, doar ce e în față.”
-! analize | RMN: o formațiune care apasă pe chiasma optică, sub creier.
-De ce o leziune în chiasma optică îi strică domnului Nicu vederea laterală la ambii ochi?
-+ în chiasmă se încrucișează fibrele din retina nazală, care primesc imaginile din câmpul lateral
-- în chiasmă se încrucișează fibrele din retina temporală
-- chiasma conține doar fibre de la un singur ochi
-- chiasma e aria vizuală primară
-- chiasma e în lobul frontal
-= Nervul optic duce fibrele unui ochi la chiasmă. Acolo se încrucișează fibrele din jumătatea nazală a fiecărei retine, care primesc imaginile din partea laterală a câmpului vizual; apăsarea pe chiasmă le afectează pe amândouă.
+» „Am rupt ambele oglinzi ale mașinii în aceeași săptămână și mă lovesc de tocurile ușilor, pe ambele părți. În față văd bine.”
+! analize | Testul de câmp vizual: lipsesc jumătățile dinspre tâmple la ambii ochi. RMN: o tumoră hipofizară apasă pe chiasma optică.
+De ce o leziune în chiasma optică îi strică domnului Liviu tocmai jumătățile dinspre tâmple?
++ acolo se încrucișează fibrele din jumătatea nazală a fiecărei retine
+- acolo se încrucișează fibrele din jumătatea temporală a fiecărei retine
+- acolo se termină toate fibrele nervilor optici
+- acolo se află conurile celor doi ochi
+- acolo se unesc cele două câmpuri vizuale într-unul singur
+= În chiasmă se încrucișează numai axonii din câmpul nazal al retinei. Jumătatea nazală a retinei vede partea dinspre tâmplă, deci se pierde vederea laterală la ambii ochi. Fibrele temporale rămân pe aceeași parte.
 
 ? K 3 p47 L
 @ Domnul Paul, 63 de ani, grădinar
-» „Nu văd nimic din partea dreaptă, cu niciun ochi.”
+» „Am tuns doar jumătatea stângă a gardului viu și eram convins că am terminat. La masă las neatinsă mâncarea din dreapta farfuriei. Pur și simplu n-o văd.”
 ! analize | CT: leziune în tractul optic stâng, după chiasmă.
 Ce este adevărat despre fibrele căii optice ale domnului Paul?
 + în chiasmă se încrucișează axonii din câmpul intern (nazal) al retinei
-+ axonii din câmpul temporal trec în tractul optic de aceeași parte
-+ tractul optic conține fibre de la ambii ochi
++ axonii din câmpul temporal rămân de aceeași parte
++ tractul lezat conține fibre de la ambii ochi
 - nervul optic conține fibre de la ambii ochi
-= În chiasmă se încrucișează fibrele nazale, cele temporale rămân de aceeași parte. Nervul optic are fibre de la un singur ochi, iar tractul optic de la ambii; de aceea leziunea tractului stâng strică aceeași jumătate de câmp la ambii ochi.
+= În chiasmă se încrucișează fibrele nazale, cele temporale rămân de aceeași parte. Nervul optic are fibre de la un singur ochi, iar tractul optic de la ambii; de aceea leziunea tractului stâng strică aceeași jumătate de câmp, cea dreaptă, la ambii ochi.
 
 ? S 2 p48 L
 @ Doamna Viorica, 59 de ani, vânzătoare
@@ -801,14 +801,14 @@ Ce mușchi a protejat-o pe Ioana de vibrațiile puternice?
 
 ? K 3 p49 D
 @ Domnul Gheorghe, 61 de ani, bucătar
-» „Îmi vâjâie urechea dreaptă și aud înfundat de o săptămână.”
-! intrebare | Domnul Gheorghe spune că vâjâitul se întețește noaptea.
-Problema domnului Gheorghe e în melcul urechii interne. Ce este adevărat despre lichidele din melc?
+» „De Revelion a explodat o petardă lângă capul meu. De atunci îmi țiuie urechea dreaptă ca un ceainic și aud totul ca de sub apă.”
+! intrebare | Domnul Gheorghe spune că țiuitul se întețește noaptea. Timpanul a fost controlat și e întreg.
+Zgomotul i-a lovit melcul urechii interne. Ce este adevărat despre interiorul melcului?
 + rampa vestibulară conține perilimfă
 + rampa timpanică conține perilimfă
 + canalul cohlear conține endolimfă
-- organul Corti stă pe fereastra ovală
-= Rampele vestibulară și timpanică conțin perilimfă, iar canalul cohlear endolimfă. Organul Corti stă pe membrana bazilară. La vârful melcului rampele comunică prin helicotremă.
++ organul Corti stă pe membrana bazilară
+= Rampele vestibulară și timpanică conțin perilimfă, iar canalul cohlear endolimfă. Organul Corti stă pe membrana bazilară, iar celulele lui auditive pot fi distruse de un zgomot foarte puternic. La vârful melcului rampele comunică prin helicotremă.
 
 ? S 2 p51 L
 @ Monica, 34 de ani, contabilă
@@ -850,14 +850,14 @@ Urechile Sofiei sunt în regulă. Ce sunete poate auzi omul?
 
 ? K 2 p51 D
 @ Ioana, 35 de ani, profesoară de sport
-» „Am răgușit și la telefon lumea nu-mi mai recunoaște vocea, deși vorbesc la fel de tare și pe același ton.”
-! intrebare | Ioana spune că vocea e „aspră”, dar nici mai groasă, nici mai încet.
-Ce este adevărat despre ce s-a schimbat la vocea Ioanei?
-+ înălțimea sunetului e determinată de frecvența undelor
-+ intensitatea e determinată de amplitudine
-+ timbrul e dat de vibrațiile armonice superioare, care s-au schimbat la Ioana
-- timbrul e determinat de frecvență
-= Înălțimea ține de frecvență, intensitatea de amplitudine, iar timbrul de vibrațiile armonice superioare care însoțesc sunetul. Ioana vorbește la fel de tare și pe același ton, dar timbrul s-a schimbat, de aceea nu e recunoscută.
+» „Banca mi-a blocat contul. Sistemul ei mă recunoaște după voce, iar de când am răgușit zice că nu sunt eu. Vorbesc la fel de tare și pe același ton ca înainte.”
+! intrebare | Ioana spune că vocea e „aspră”, dar nici mai groasă, nici mai înceată.
+Ce nu mai recunoaște banca la vocea Ioanei?
+- înălțimea, care ține de amplitudinea undelor
+- intensitatea, care ține de frecvența undelor
+- înălțimea, care ține de vibrațiile armonice superioare
++ timbrul, care ține de vibrațiile armonice superioare
+= Înălțimea ține de frecvență, intensitatea de amplitudine, iar timbrul de vibrațiile armonice superioare care însoțesc sunetul. Ioana vorbește la fel de tare și pe același ton, dar timbrul s-a schimbat.
 
 ? S 2 p50 L
 @ Domnul Nicu, 47 de ani, electrician
@@ -912,24 +912,24 @@ Ce receptori ai Biancăi simt rotația?
 
 ? K 2 p52 D
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „Am amețeli când mă aplec sau mă întorc în pat, câteva secunde.”
-! intrebare | Doamna Rodica spune că amețeala apare doar la schimbarea poziției capului.
-Amețeala doamnei Rodica vine de la otolite. Ce este adevărat despre ele?
+» „M-am întors pe partea dreaptă în pat și dulapul a început să zboare prin cameră. M-am ținut cu mâinile de saltea. După câteva secunde s-a oprit.”
+! intrebare | Doamna Rodica spune că amețeala apare doar când schimbă poziția capului.
+Problema vine de la otolitele din urechea ei internă. Ce este adevărat despre ele?
 + sunt granule de carbonat de calciu și magneziu
-+ informează centrii despre poziția capului față de gravitație, chiar când capul stă nemișcat
++ în mod normal, stau în membrana otolitică a maculelor din utriculă și saculă
 + sunt mai dense decât endolimfa
-+ se află în membrana otolitică a maculelor din utriculă și saculă
-= Otolitele se află în membrana otolitică a maculelor din utriculă și saculă. Fiind mai dense decât endolimfa, ele apasă pe cili când capul stă nemișcat și sunt împinse în sens opus la accelerațiile liniare.
++ spun centrilor cum stă capul față de gravitație, chiar când e nemișcat
+= Otolitele se află în membrana otolitică a maculelor din utriculă și saculă. Fiind mai dense decât endolimfa, ele apasă pe cili când capul stă nemișcat și sunt împinse în sens opus la accelerațiile liniare. Dacă ajung unde nu trebuie, camera „se învârte”.
 
 ? K 3 p51 R
 @ Domnul Costel, 55 de ani, tâmplar
-» „Mă ia cu amețeală, ochii parcă îmi fug singuri și nu pot sta drept.”
+» „Am coborât de pe scară și podeaua s-a făcut punte de vapor. Ochii îmi fug singuri într-o parte, picioarele îmi sunt moi și nu pot sta drept.”
 ! lupa | Ochii domnului Costel tresar ritmic într-o parte; mușchii picioarelor sunt moi; se clatină când stă în picioare.
-Toate cele trei probleme vin de la căile vestibulare. Ce este adevărat despre ele?
-+ fasciculul vestibulo-spinal controlează tonusul muscular
-+ fasciculul vestibulo-cerebelos controlează echilibrul static și dinamic
-+ fasciculul vestibulo-nuclear controlează mișcările globilor oculari
-- fasciculul vestibulo-spinal controlează mișcările globilor oculari
+Toate cele trei probleme vin de la căile vestibulare. Ce legătură este corectă?
++ picioarele moi: fasciculul spre măduvă, vestibulo-spinal
++ clătinatul: fasciculul spre cerebel, vestibulo-cerebelos
++ ochii care fug: fasciculul spre nucleii nervilor III, IV și VI
+- ochii care fug: fasciculul vestibulo-spinal
 = Fiecare fascicul vestibular are rolul lui: spre măduvă pentru tonus, spre cerebel pentru echilibru, spre nucleii nervilor III, IV și VI pentru mișcările ochilor, iar spre talamus pentru proiecția pe scoarță.
 
 ? S 2 p52 D

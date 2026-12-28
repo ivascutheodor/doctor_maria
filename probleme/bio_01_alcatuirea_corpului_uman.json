@@ -86,21 +86,21 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Luca, 12 ani, jucător de fotbal",
-   "plangere": "„M-a lovit mingea în coapsă și acum mă doare tot piciorul, până la gleznă.”",
+   "plangere": "„Am sărit de pe garaj într-o grămadă de zăpadă. Sub zăpadă era o bancă. Acum șchiopătez și mă doare până la gleznă.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Vânătaie mare pe fața din față a coapsei; genunchiul și glezna se mișcă normal."
+     "text": "O vânătaie cât o farfurie, între șold și genunchi; genunchiul și glezna se mișcă normal."
     }
    ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce este adevărat despre piciorul lovit al lui Luca?",
    "afirmatii": {
-    "1": "coapsa, gamba și piciorul formează porțiunea liberă a membrului inferior",
-    "2": "membrul inferior se prinde de trunchi prin centura scapulară",
-    "3": "membrul inferior se prinde de trunchi prin centura pelviană",
-    "4": "gamba este segmentul dintre trunchi și coapsă"
+    "1": "s-a lovit la coapsă, primul segment al porțiunii libere a membrului",
+    "2": "membrul lovit se prinde de trunchi prin centura scapulară",
+    "3": "mai jos de locul lovit urmează gamba și apoi piciorul",
+    "4": "vânătaia e pe gambă, segmentul dintre trunchi și coapsă"
    },
    "afirmatii_corecte": [
     1,
@@ -116,7 +116,7 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Membrul inferior se prinde de trunchi prin centura pelviană; centura scapulară este a membrului superior. Porțiunea liberă are trei segmente: coapsa, gamba și piciorul. Gamba e între coapsă și picior.",
+   "explicatie_muffy": "Membrul inferior se prinde de trunchi prin centura pelviană; centura scapulară este a membrului superior. Porțiunea liberă are trei segmente: coapsa, gamba și piciorul.",
    "pagina": 4,
    "pachet": 4
   },
@@ -169,7 +169,7 @@
    "dificultate": 3,
    "format": "consultatie_rapida",
    "pacient": "Domnul Vasile, 58 de ani, șofer de autobuz",
-   "plangere": "„Am dureri în piept când respir adânc, de când am avut gripă.”",
+   "plangere": "„Mi-a sărit o căprioară în fața autobuzului. Am frânat și m-am izbit cu pieptul de volan. De atunci nu pot trage aer până la capăt.”",
    "indicii": [
     {
      "unealta": "stetoscop",
@@ -178,7 +178,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Durerea domnului Vasile pornește din cutia toracică. Care dintre aceste cavități se află în torace, deci pot fi locul problemei lui?",
+   "enunt": "Volanul l-a lovit în torace. În care dintre aceste cavități cauți problema, pentru că se află acolo?",
    "afirmatii": {
     "1": "mediastinul",
     "2": "cavitatea pleurală",
@@ -417,27 +417,27 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Doamna Elena, 68 de ani, pensionară",
-   "plangere": "„Sunt mereu obosită și palidă, iar de la o vreme îmi amorțesc degetele.”",
+   "plangere": "„De un an trăiesc doar cu ceai și pâine prăjită, fiindcă nu mai am chef să gătesc. Acum îmi amorțesc degetele și obosesc până la cutia poștală.”",
    "indicii": [
     {
      "unealta": "microscop",
-     "text": "Pe frotiul de sânge al doamnei Elena, hematiile sunt mai puține și vizibil mai mari decât cele dintr-un frotiu de control."
+     "text": "Frotiul de sânge: hematii puține, cu diametrul de circa 11 μ."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Hematiile doamnei Elena sunt prea mari. Ce diametru are, în mod normal, o hematie?",
+   "enunt": "Ce au hematiile doamnei Elena?",
    "variante": {
-    "A": "50–100 μ",
-    "B": "150–200 μ",
-    "C": "aproximativ 7,5 μ",
-    "D": "2–3 μ",
-    "E": "5–15 cm"
+    "A": "sunt prea mari: o hematie normală are 2–3 μ",
+    "B": "sunt prea mici: o hematie normală are 150–200 μ",
+    "C": "sunt prea mari: o hematie normală are cam 7,5 μ",
+    "D": "sunt prea mici: o hematie normală are 20–30 μ",
+    "E": "au mărimea normală, doar că sunt puține"
    },
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Hematia normală are în jur de 7,5 μ. Celulele au în medie 20–30 μ, ovulul 150–200 μ, iar fibra musculară striată poate ajunge la 5–15 cm. Nucleul are între 3 și 20 μ.",
+   "explicatie_muffy": "Hematia normală are în jur de 7,5 μ. Celulele au în medie 20–30 μ, iar ovulul 150–200 μ. Hematii mari și puține apar când lipsesc din hrană vitamine de care are nevoie măduva, deci doamna Elena trebuie să mănânce din nou variat.",
    "pagina": 5,
    "pachet": 1
   },
@@ -510,21 +510,21 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Doamna Rodica, 50 de ani, croitoreasă",
-   "plangere": "„Am un disconfort în capul pieptului după masă de câteva săptămâni.”",
+   "plangere": "„Am dureri de stomac și mi-au făcut o biopsie. Pe hârtie scrie că celulele au «nucleul împins la margine». N-am dormit toată noaptea, sunt sigură că e ceva rău.”",
    "indicii": [
     {
      "unealta": "microscop",
-     "text": "Proba din mucoasa stomacului: celule cu mult mucus, cu nucleul împins spre bază, nu în mijloc."
+     "text": "Proba din mucoasa stomacului: celule pline cu mucus, toate la fel, așezate ordonat."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre nucleul celulelor din proba doamnei Rodica?",
+   "enunt": "Ce este adevărat despre nucleele care o sperie pe doamna Rodica?",
    "afirmatii": {
-    "1": "ar trebui să fie mereu în centrul celulei, deci e un semn de boală",
-    "2": "conține materialul genetic și controlează metabolismul celulei",
-    "3": "membrana lui are o singură foiță, fără pori",
-    "4": "în aceste celule mucoase este excentric, ceea ce e normal pentru ele"
+    "1": "un nucleu sănătos se află mereu în centrul celulei",
+    "2": "în celulele mucoase e normal ca nucleul să fie excentric",
+    "3": "fiind împins la margine, nucleul nu mai controlează metabolismul celulei",
+    "4": "și în celulele adipoase nucleul stă la margine"
    },
    "afirmatii_corecte": [
     2,
@@ -540,7 +540,7 @@
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Nucleul coordonează procesele celulare și are de obicei forma celulei. Nu e însă mereu central: în celulele adipoase și mucoase e excentric. Membrana nucleară e dublă și are pori.",
+   "explicatie_muffy": "Nucleul conține materialul genetic și coordonează celula oriunde ar sta. De obicei e central, dar în celulele adipoase și mucoase e excentric, pentru că grăsimea sau mucusul ocupă locul. Doamna Rodica poate dormi liniștită în privința asta.",
    "pagina": 7,
    "pachet": 4
   },
@@ -1710,25 +1710,26 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Bianca, 19 ani, balerină",
-   "plangere": "„După repetiție simt cum inima îmi bate repede, iar mușchii picioarelor tremură de oboseală.”",
+   "plangere": "„Am dansat trei spectacole într-o zi. La final reflectoarele m-au orbit, inima îmi bătea în gât și picioarele n-au mai vrut. Am căzut în fața a o mie de oameni.”",
    "indicii": [
     {
      "unealta": "stetoscop",
-     "text": "Bătăi cardiace regulate, mai rapide după efort."
+     "text": "Bătăi regulate, rapide după efort. Pupilele se strâng normal când aprinzi lanterna."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre mușchii obosiți ai Biancăi?",
+   "enunt": "Ce este adevărat despre mușchii care au lucrat pe scenă la Bianca?",
    "afirmatii": {
-    "1": "mușchii picioarelor ei sunt din țesut muscular neted",
-    "2": "mușchii picioarelor ei sunt din țesut muscular striat",
-    "3": "miocardul ei este țesut muscular neted visceral",
-    "4": "inima ei bate datorită țesutului muscular striat de tip cardiac"
+    "1": "mușchii picioarelor ei sunt din țesut muscular striat",
+    "2": "inima ei are țesut muscular striat de tip cardiac",
+    "3": "mușchii din iris, care i-au strâns pupilele, sunt din țesut neted",
+    "4": "inima ei are țesut neted, ca pereții stomacului"
    },
    "afirmatii_corecte": [
+    1,
     2,
-    4
+    3
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -1738,9 +1739,9 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "C"
+    "A"
    ],
-   "explicatie_muffy": "Mușchii picioarelor sunt striați scheletici, iar inima e țesut striat de tip cardiac. Țesutul neted există ca visceral (în pereții organelor) și multiunitar (de exemplu în iris).",
+   "explicatie_muffy": "Mușchii picioarelor sunt striați scheletici, iar miocardul e striat de tip cardiac. Țesutul neted poate fi visceral, în pereții organelor, sau multiunitar, cum e în iris.",
    "pagina": 11,
    "pachet": 5
   },
@@ -1751,27 +1752,27 @@
    "dificultate": 1,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Sunt palidă și obosită de o lună, iar seara mi se taie respirația pe scări.”",
+   "plangere": "„Sunt palidă și obosită de o lună și am vrut să aflu dacă e ceva moștenit. Am trimis la un test genetic doar globulele mele roșii. Mi-au dat banii înapoi: n-au avut ce citi în ele.”",
    "indicii": [
     {
      "unealta": "microscop",
-     "text": "În picătura de sânge a Anei, celulele roșii sunt rare: mici discuri care plutesc într-un lichid gălbui."
+     "text": "În picătura de sânge a Anei, celulele roșii sunt niște discuri mici și netede. Cele albe au câte o pată violetă în interior."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ana are prea puține celule roșii. Ce particularitate au celulele roșii adulte din sângele ei?",
+   "enunt": "De ce nu s-a putut face testul Anei din globulele roșii?",
    "variante": {
-    "A": "nu au nucleu: sunt celule anucleate",
-    "B": "au mulți nuclei, ca fibra musculară striată",
-    "C": "formează pseudopode, ca leucocitele",
-    "D": "au doi nuclei, ca hepatocitele",
-    "E": "au prelungiri permanente, ca neuronii"
+    "A": "hematia adultă nu are nucleu",
+    "B": "hematia adultă are doi nuclei, care se încurcă la citire",
+    "C": "hematia adultă nu are membrană",
+    "D": "hematia adultă trăiește doar câteva secunde",
+    "E": "hematia adultă are zeci de nuclei, ca fibra musculară striată"
    },
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Majoritatea celulelor au un nucleu, dar există excepții: hepatocitele au doi, fibra musculară striată are mulți, iar hematia adultă nu are niciunul. Leucocitele formează pseudopode temporare. Sângele e un țesut conjunctiv fluid, cu celulele plutind în plasmă.",
+   "explicatie_muffy": "Materialul genetic se află în nucleu, iar hematia adultă este anucleată. Testul se face din celulele albe, care au nucleu. Hepatocitul are doi nuclei, iar fibra musculară striată mulți.",
    "pagina": 7,
    "pachet": 1
   },
@@ -1794,9 +1795,9 @@
    "enunt": "Ce strat căptușește locul rănit din obrazul lui Tudor?",
    "variante": {
     "A": "un epiteliu pseudostratificat cilindric ciliat",
-    "B": "uroteliul (epiteliu de tranziție)",
+    "B": "un epiteliu pluristratificat pavimentos keratinizat",
     "C": "un epiteliu simplu cubic",
-    "D": "un epiteliu pluristratificat pavimentos keratinizat",
+    "D": "uroteliul (epiteliu de tranziție)",
     "E": "un epiteliu pluristratificat pavimentos nekeratinizat"
    },
    "corecte": [
@@ -1825,10 +1826,10 @@
    "enunt": "Ce ține celulele epiteliului de pe mâinile doamnei Simona lipite unele de altele, chiar și acum?",
    "variante": {
     "A": "o substanță intercelulară foarte puțină, numită substanță de ciment",
-    "B": "sarcoplasma",
-    "C": "o substanță intercelulară abundentă, numită substanță fundamentală",
+    "B": "nucleoplasma",
+    "C": "sarcoplasma",
     "D": "plasma",
-    "E": "nucleoplasma"
+    "E": "o substanță intercelulară abundentă, numită substanță fundamentală"
    },
    "corecte": [
     "A"
@@ -1855,10 +1856,10 @@
    "document": null,
    "enunt": "Ce celule, care fac parte din țesutul nervos, s-au înmulțit la domnul Gheorghe?",
    "variante": {
-    "A": "fibrele de colagen",
-    "B": "hematiile",
-    "C": "celulele adipoase",
-    "D": "fibrele musculare",
+    "A": "fibrele musculare",
+    "B": "celulele adipoase",
+    "C": "fibrele de colagen",
+    "D": "hematiile",
     "E": "celulele gliale (nevroglia), care susțin și hrănesc neuronii"
    },
    "corecte": [
@@ -1886,9 +1887,9 @@
    "document": null,
    "enunt": "S-au rupt celule din mușchiul coapsei lui Radu. Ce au deosebit aceste celule?",
    "variante": {
-    "A": "sunt neuroni, celule stelate",
-    "B": "sunt hematii, celule fără nucleu",
-    "C": "sunt celule adipoase, globuloase",
+    "A": "sunt celule adipoase, globuloase",
+    "B": "sunt neuroni, celule stelate",
+    "C": "sunt hematii, celule fără nucleu",
     "D": "sunt fibre musculare striate, celule foarte lungi, cu mulți nuclei",
     "E": "sunt hepatocite, celule cu doi nuclei"
    },
@@ -1918,8 +1919,8 @@
    "enunt": "Lichidul din jurul celulelor domnului Ion a devenit mai concentrat. Ce se întâmplă cu celulele lui?",
    "variante": {
     "A": "pierd apă prin osmoză și se micșorează",
-    "B": "pierd apă doar prin transport activ, cu ATP",
-    "C": "primesc sare prin osmoză",
+    "B": "primesc sare prin osmoză",
+    "C": "pierd apă doar prin transport activ, cu ATP",
     "D": "primesc apă prin osmoză și se umflă",
     "E": "nu se schimbă, apa nu trece prin membrană"
    },
@@ -1937,21 +1938,21 @@
    "dificultate": 3,
    "format": "consultatie_rapida",
    "pacient": "Mihai, 30 de ani, maratonist",
-   "plangere": "„Am vomitat după cursă și nu pot ține nimic în stomac. Mă simt complet stors.”",
+   "plangere": "„Am căzut imediat după linia de sosire, la 35 de grade. În ambulanță, asistentul era gata să-mi pună în venă apă distilată în loc de ser. L-a oprit cineva în ultima clipă.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Buze crăpate, pliul pielii revine greu."
+     "text": "Buze crăpate, pliul pielii revine greu, vena e pregătită pentru perfuzie."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Mihai are nevoie de perfuzie. Ce este adevărat despre ce s-ar întâmpla cu hematiile lui în funcție de soluția aleasă?",
+   "enunt": "Ce s-ar fi întâmplat cu hematiile lui Mihai în apa distilată?",
    "afirmatii": {
-    "1": "într-o soluție mai concentrată, apa intră în hematii",
-    "2": "într-o soluție mult mai diluată decât citoplasma, apa intră în hematii și acestea se umflă",
-    "3": "într-o soluție mai diluată, hematiile pierd apă prin transport activ",
-    "4": "într-o soluție mult mai concentrată, apa iese din hematii și acestea se micșorează"
+    "1": "ar fi pierdut apă și s-ar fi zbârcit",
+    "2": "apa ar fi intrat în ele prin osmoză",
+    "3": "ar fi scos apa afară cu ajutorul unei pompe pentru apă",
+    "4": "s-ar fi umflat, până la spargere"
    },
    "afirmatii_corecte": [
     2,
@@ -1967,7 +1968,7 @@
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Osmoza merge mereu de la soluția diluată spre cea concentrată, fără consum de energie. În soluția diluată hematiile primesc apă, în cea concentrată pierd apă, iar într-o soluție izotonă schimbul e echilibrat.",
+   "explicatie_muffy": "Apa trece prin osmoză de la soluția mai diluată spre cea mai concentrată, fără consum de energie. În apă distilată hematiile primesc apă și se umflă. Într-o soluție prea concentrată ar pierde apă, iar într-una izotonă, ca serul fiziologic, schimbul e echilibrat.",
    "pagina": 9,
    "pachet": 6
   },
@@ -2000,11 +2001,11 @@
    "document": null,
    "enunt": "În intestinul lui Mihai, glucoza intră în celule doar împreună cu sodiul, folosind energia mișcării acestuia. Ce tip de transport este?",
    "variante": {
-    "A": "pinocitoză",
+    "A": "transport activ primar (pompă)",
     "B": "transport activ secundar (cotransport)",
-    "C": "difuziune simplă",
-    "D": "transport activ primar (pompă)",
-    "E": "osmoză"
+    "C": "pinocitoză",
+    "D": "osmoză",
+    "E": "difuziune simplă"
    },
    "corecte": [
     "B"
@@ -2031,10 +2032,10 @@
    "document": null,
    "enunt": "Durerea a plecat ca impuls pe nervii Cristinei. Ce se întâmplă cu membrana fibrelor nervoase în timpul impulsului?",
    "variante": {
-    "A": "membrana rămâne la potențialul de repaus",
-    "B": "ionii de K+ intră masiv în celulă",
-    "C": "pompa de Na+/K+ se oprește definitiv",
-    "D": "interiorul devine și mai negativ, permanent",
+    "A": "pompa de Na+/K+ se oprește definitiv",
+    "B": "membrana rămâne la potențialul de repaus",
+    "C": "interiorul devine și mai negativ, permanent",
+    "D": "ionii de K+ intră masiv în celulă",
     "E": "interiorul devine pentru scurt timp pozitiv față de exterior (până la aproximativ +40 mV)"
    },
    "corecte": [
@@ -2114,11 +2115,11 @@
    "document": null,
    "enunt": "Ce sunt prelungirile observate la domnul Petre și cum îl ajută?",
    "variante": {
-    "A": "miofibrile, care contractă celula",
-    "B": "dendrite, care conduc impulsuri",
+    "A": "dendrite, care conduc impulsuri",
+    "B": "microvili, care absorb nutrienți",
     "C": "pseudopode, care înglobează bacterii",
     "D": "cili, care împing mucusul și particulele reținute spre gât",
-    "E": "microvili, care absorb nutrienți"
+    "E": "miofibrile, care contractă celula"
    },
    "corecte": [
     "D"

@@ -292,15 +292,34 @@ def penalizare_pachet(cazuri, nr_pachet, subteme, max_format=MAX_FORMAT_PACHET):
     return pen
 
 
-def imparte_in_pachete(meta, lista, subteme):
-    """Pune fiecărui caz câmpul "pachet" (1, 2, 3...): pachete de 10, de la blând la greu."""
+PRET_MUTARE = 50           # cât costă să muți un caz care avea deja un pachet (o regulă încălcată = 100)
+
+
+def pachete_vechi(meta):
+    """Pachetele din JSON-ul existent (id -> pachet), ca să nu se amestece cazurile deja deblocate de Maria."""
+    cale = os.path.join(AICI, meta["chapter"] + ".json")
+    if not os.path.exists(cale):
+        return {}
+    with open(cale, encoding="utf-8") as f:
+        return {p["id"]: p["pachet"] for p in json.load(f)["probleme"]}
+
+
+def imparte_in_pachete(meta, lista, subteme, vechi):
+    """Pune fiecărui caz câmpul "pachet" (1, 2, 3...): pachete de 10, de la blând la greu.
+
+    Cazurile vechi își păstrează pachetul (se mută doar dacă altfel s-ar încălca o regulă);
+    cele noi umplu locurile rămase, tot de la blând la greu."""
     rnd = random.Random("pachete-" + meta["chapter"])
     max_format = MAX_FORMAT_PACHET_BIO if meta.get("materie") == "biologie" else MAX_FORMAT_PACHET
     n = len(lista)
     ordine = sorted(range(n), key=lambda i: (lista[i]["dificultate"], rnd.random()))
-    pachet = [0] * n
-    for rang, i in enumerate(ordine):
-        pachet[i] = rang // MARIME_PACHET + 1
+    pachet = [vechi.get(p["id"], 0) for p in lista]
+    ocupate = collections.Counter(pachet)
+    libere = [k for k in range(1, -(-n // MARIME_PACHET) + 1)
+              for _ in range(min(MARIME_PACHET, n - (k - 1) * MARIME_PACHET) - ocupate[k])]
+    for i, k in zip([i for i in ordine if not pachet[i]], libere):
+        pachet[i] = k
+    pret = [PRET_MUTARE if p["id"] in vechi else 1 for p in lista]
     ideal = list(pachet)
     k = max(pachet)
 
@@ -309,7 +328,7 @@ def imparte_in_pachete(meta, lista, subteme):
         return penalizare_pachet(cazuri, p, subteme, max_format)
 
     def cost_dif(i):  # cât de departe e cazul de locul lui după dificultate
-        return abs(pachet[i] - ideal[i])
+        return abs(pachet[i] - ideal[i]) * pret[i]
 
     costuri = {p: cost_pachet(p) for p in range(1, k + 1)}
     for _ in range(40000):
@@ -337,7 +356,7 @@ def main():
             continue
         meta, subteme, probleme = parseaza(os.path.join(SURSE, nume))
         lista = aseaza(meta, probleme)
-        rele = imparte_in_pachete(meta, lista, subteme)
+        rele = imparte_in_pachete(meta, lista, subteme, pachete_vechi(meta))
         if rele:
             print(f'  atenție: {meta["chapter"]}: pachetele {rele} nu respectă toate regulile de amestec')
         doc = {"chapter_id": meta["chapter"], "materie": meta["materie"], "titlu": meta["titlu"],

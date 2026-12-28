@@ -69,13 +69,13 @@ Ce s-a tocit pe capetele oaselor genunchiului domnului Petre?
 ## Clasificarea oaselor
 ? K 2 p63 L
 @ Domnul Costel, 55 de ani, tâmplar
-» „Am căzut de pe scară: mă doare coapsa, capul și încheietura mâinii.”
-! analize | Radiografii: fisură în femur, în osul parietal și în două oase de la încheietura mâinii.
+» „Reparam un pod vechi și a cedat scândura sub mine. Am trecut prin tavan și am aterizat în bucătărie. Mă doare coapsa, capul și încheietura mâinii.”
+! analize | Radiografii: trei fisuri: în coapsă, în partea laterală a bolții craniului și la încheietura mâinii.
 Ce este adevărat despre oasele fisurate ale domnului Costel?
 + femurul este un os lung, cu diafiză și epifize
 + parietalul este un os lat
-+ oasele de la încheietura mâinii (carpiene) sunt oase scurte
-- parietalul este un os scurt
++ carpienele sunt oase scurte
+- femurul este un os lat, fiind cel mai mare din corp
 = La oasele lungi predomină lungimea (femur, tibie), la cele late lățimea și înălțimea (parietal, scapulă, stern, coxal), iar la oasele scurte cele trei dimensiuni sunt aproape egale (carpiene, tarsiene).
 
 ? S 2 p63 R
@@ -117,14 +117,14 @@ Fruntea lui Tudor e formată de un os nepereche al neurocraniului. Care?
 
 ? K 2 p64 L
 @ Monica, 34 de ani, contabilă
-» „Am avut un accident de mașină și mă doare toată fața: nasul, pomeții și falca.”
+» „M-a lovit airbagul drept în față. M-a salvat, dar mă dor nasul, pomeții și falca, iar când mușc aud un pocnet.”
 ! analize | Radiografie: fisuri în oasele nazale, într-un zigomatic și în mandibulă.
-Ce este adevărat despre oasele feței lovite ale Monicăi?
-+ mandibula și vomerul sunt oase nepereche ale viscerocraniului
-+ fața are șase perechi de oase, între care nazalele și zigomaticele
-- sfenoidul este un os al feței
-- mandibula este un os pereche
-= Viscerocraniul are șase oase perechi (maxilare, palatine, nazale, lacrimale, zigomatice, cornete nazale inferioare) și două nepereche: vomerul și mandibula. Sfenoidul aparține neurocraniului.
+Ce este adevărat despre oasele lovite ale Monicăi?
++ mandibula este un os nepereche al feței
++ nazalele și zigomaticele sunt oase perechi ale feței
+- toate trei fac parte din neurocraniu
+- mandibula este un os pereche, ca maxilarul
+= Viscerocraniul are șase oase perechi (maxilare, palatine, nazale, lacrimale, zigomatice, cornete nazale inferioare) și două nepereche: vomerul și mandibula. Neurocraniul formează cutia craniană.
 
 ? S 1 p63 R
 @ Doamna Simona, 48 de ani
@@ -263,13 +263,13 @@ Câte falange are degetul mare al Sofiei, care e umflat?
 
 ? K 2 p65 L
 @ Domnul Paul, 63 de ani, grădinar
-» „Am căzut pe șold și mă doare tot bazinul când merg.”
+» „Am întors spatele unui berbec și mi-a venit cu coarnele în șold. Am zburat peste gard. Acum mă doare tot bazinul la fiecare pas.”
 ! analize | Radiografie: o fisură în osul coxal drept, aproape de locul unde se unește cu sacrul.
 Ce este adevărat despre bazinul domnului Paul?
-+ osul coxal provine din sudarea ilionului, ischionului și pubisului
-+ posterior, oasele coxale se articulează cu sacrul, formând bazinul
++ osul fisurat provine din sudarea ilionului, ischionului și pubisului
++ în spate, oasele coxale se articulează cu sacrul
+- osul fisurat este un os scurt
 - bazinul este format doar din sacru
-- osul coxal este un os scurt
 = Coxalul s-a format din trei oase sudate (ilion, ischion, pubis), ca adaptare la stațiunea bipedă, și e un os lat. Bazinul e format din sacru și cele două oase coxale.
 
 ? S 2 p65 I
@@ -336,12 +336,12 @@ De ce se recoltează măduva domnului Dorin din stern, un os lat?
 
 ? K 2 p66 L
 @ Doamna Lucia, 71 de ani, pensionară
-» „Mi-am rupt încheietura mâinii la o căzătură foarte ușoară.”
+» „Mi-am rupt încheietura deschizând un borcan de murături. Un borcan! Am auzit un pocnet și credeam că e capacul.”
 ! analize | Densitatea oaselor e scăzută; osul are mai puține săruri minerale decât normal.
-Ce este adevărat despre compoziția oaselor doamnei Lucia?
-+ matricea organică este formată în cea mai mare parte din fibre de colagen
+Ce este adevărat despre oasele doamnei Lucia?
++ sărurile care îi lipsesc dau, în mod normal, duritatea osului
 + cea mai importantă substanță cristalină din os este hidroxiapatita
-- osul conține 80% apă
+- osul normal conține 80% apă
 - colagenul dă duritatea, iar sărurile rezistența la tensiune
 = Osul conține 20% apă și 80% reziduu uscat. Fibrele de colagen sunt orientate pe liniile de forță și dau rezistența la tensiune, iar sărurile, mai ales fosfat de calciu sub formă de hidroxiapatită, dau duritatea. Cu mai puține săruri, osul se rupe ușor.
 
@@ -484,14 +484,14 @@ La Ștefan s-au rupt fibre musculare. Ce înveliș înconjoară fiecare fibră �
 
 ? K 2 p68 R
 @ Domnul Ion, 72 de ani, fost miner
-» „Nu-mi mai pot strânge buzele să fluier și supa îmi curge pe colțul gurii.”
-! lupa | Mușchiul din jurul gurii, pe partea dreaptă, nu se strânge.
-Mușchiul slăbit al domnului Ion e cel din jurul gurii. Ce este adevărat despre forma mușchilor?
-+ orbicularul buzelor este un mușchi circular
+» „Am vrut să suflu în lumânările de pe tort și aerul a ieșit tot pe colțul gurii. N-am stins niciuna. Și ciorba îmi curge tot pe acolo.”
+! lupa | Mușchiul din jurul gurii, pe partea dreaptă, nu se strânge. Burta se umflă normal la inspir, iar brațele îndoaie cotul cu forță.
+Ce este adevărat despre forma mușchilor domnului Ion?
++ orbicularul buzelor, cel slăbit, este un mușchi circular
 + bicepsul este un mușchi fusiform
-+ diafragma are formă de cupolă
++ diafragma, care lucrează la inspir, are formă de cupolă
 - marele dorsal este un mușchi circular
-= Bicepsul și tricepsul sunt fusiformi, diafragma e o cupolă, orbicularii și sfincterele sunt circulari, iar marele dorsal și marele drept abdominal sunt patrulateri. Trapezul are formă de trapez.
+= Bicepsul și tricepsul sunt fusiformi, diafragma e o cupolă, orbicularii și sfincterele sunt circulari, iar marele dorsal și marele drept abdominal sunt patrulateri. Fără orbicularul buzelor nu poți sufla în lumânări.
 
 ? S 2 p68 R
 @ Vlad, 17 ani, elev
@@ -618,10 +618,10 @@ Ce tip de contracție fac mușchii umerilor Alexandrei?
 
 ? K 2 p71 D
 @ Mihai, 30 de ani, maratonist
-» „Mă dor mușchii coapselor după ce am alergat la vale.”
-! intrebare | Mihai spune că mușchii s-au încordat și s-au lungit în același timp la fiecare pas.
-Ce este adevărat despre contracțiile mușchilor lui Mihai?
-+ în contracția auxotonică variază și lungimea, și tensiunea
+» „Am coborât un munte în alergare, zece kilometri numai la vale. Azi pot urca scările, dar le cobor cu spatele, ținându-mă de balustradă.”
+! intrebare | Mihai spune că, la fiecare pas la vale, coapsele i se încordau și se lungeau în același timp.
+Ce este adevărat despre contracțiile din coapsele lui Mihai?
++ la vale a fost o contracție auxotonică: au variat și lungimea, și tensiunea
 + contracțiile izotonice sunt caracteristice majorității mușchilor scheletici
 - un mușchi lucrează doar într-un singur tip de contracție
 - în contracția izotonică variază tensiunea, iar lungimea rămâne constantă

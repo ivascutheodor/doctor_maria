@@ -23,7 +23,7 @@
    "dificultate": 1,
    "format": "comanda",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Profesorul ne-a cerut pentru experiment doar gaze care nu decolorează apa de brom. Am pe raft cinci butelii.”",
+   "plangere": "„Fac practică pe un submarin de cercetare. Filtrul de aer are apă de brom, iar un gaz care o decolorează ne lasă fără filtru la două sute de metri adâncime. Am cinci butelii pe chei și plecăm într-o oră.”",
    "indicii": [
     {
      "unealta": "lupa",
@@ -32,9 +32,9 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre gazele de pe raftul lui Tudor?",
+   "enunt": "Ce este adevărat despre buteliile de pe chei?",
    "afirmatii": {
-    "1": "CH3–CH3 și CH3–CH2–CH3 sunt alcani, cu legături simple, deci pot fi luate",
+    "1": "CH3–CH3 și CH3–CH2–CH3 sunt alcani, cu legături simple, deci pot urca la bord",
     "2": "CH2=CH2 este o alchenă",
     "3": "CH≡CH este o alchină",
     "4": "CH2=CH–CH=CH2 este un alcan"
@@ -54,7 +54,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Alcanii au doar legături simple și nu decolorează apa de brom. Alchenele au o legătură dublă, alchinele o legătură triplă, iar alcadienele, ca 1,3-butadiena, două legături duble: toate acestea decolorează apa de brom.",
+   "explicatie_muffy": "Alcanii au doar legături simple și nu decolorează apa de brom. Alchenele au o legătură dublă, alchinele o legătură triplă, iar alcadienele, ca 1,3-butadiena, două legături duble: toate acestea ar strica filtrul.",
    "pagina": 17,
    "pachet": 2
   },
@@ -96,16 +96,16 @@
    "dificultate": 2,
    "format": "eticheta_gresita",
    "pacient": "Monica, 34 de ani, profesoară",
-   "plangere": "„Pe un solvent din laborator scrie «ciclohexan – alcan», iar un elev zice că eticheta e greșită.”",
+   "plangere": "„Am pierdut zece mii de lei la un concurs TV. Întrebarea era dacă ciclohexanul este un alcan, eu am zis «nu», iar juriul m-a eliminat. Am depus contestație și îmi trebuie o dovadă.”",
    "indicii": [
     {
      "unealta": "trusa",
-     "text": "Modelul solventului: 6 grupe CH2 legate într-un inel, doar cu legături simple."
+     "text": "Modelul ciclohexanului: 6 grupe CH2 legate într-un inel, doar cu legături simple."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Cum ar trebui să scrie corect pe eticheta solventului?",
+   "enunt": "Ce scrie Monica în contestație că este ciclohexanul?",
    "variante": {
     "A": "hidrocarbură aromatică",
     "B": "hidrocarbură saturată ciclică (cicloalcan)",
@@ -116,7 +116,7 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Ciclohexanul are doar legături simple, deci e saturat, dar catena lui e închisă, deci e un cicloalcan. Alcanii sunt hidrocarburi saturate aciclice, de aceea elevul are dreptate.",
+   "explicatie_muffy": "Ciclohexanul are doar legături simple, deci e saturat, dar catena lui e închisă, deci e un cicloalcan. Alcanii sunt hidrocarburi saturate aciclice. Monica a avut dreptate, iar juriul îi datorează banii.",
    "pagina": 17,
    "pachet": 4
   },
@@ -127,16 +127,16 @@
    "dificultate": 1,
    "format": "eticheta_gresita",
    "pacient": "Vlad, 17 ani, elev",
-   "plangere": "„Am scris pe borcanele din trusa de chimie formulele alcanilor după regula CnH2n, iar profesorul le-a tăiat pe toate.”",
+   "plangere": "„Am scris un program care reglează aerul la arzătorul din sera școlii. I-am spus că orice alcan are formula CnH2n. La prima pornire flacăra a făcut fum și roșiile s-au umplut de funingine.”",
    "indicii": [
     {
-     "unealta": "caiet",
-     "text": "Pe borcane: CH2, C2H4, C3H6. În trusă, metanul are 4 hidrogeni, etanul 6, propanul 8."
+     "unealta": "trusa",
+     "text": "În modele, metanul are 4 hidrogeni, etanul 6, propanul 8. Programul crede că au 2, 4 și 6."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce formulă generală trebuia să folosească Vlad pentru alcani?",
+   "enunt": "Ce formulă generală trebuie pusă în program?",
    "variante": {
     "A": "CnH2n+2",
     "B": "CnH2n-2",
@@ -147,7 +147,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Alcanii au formula generală CnH2n+2: CH4, C2H6, C3H8. CnH2n corespunde alchenelor, iar CnH2n-2 alchinelor și alcadienelor.",
+   "explicatie_muffy": "Alcanii au formula generală CnH2n+2: CH4, C2H6, C3H8. Cu prea puțini hidrogeni în calcul, programul a dat prea puțin aer și gazul a ars incomplet. CnH2n corespunde alchenelor, iar CnH2n-2 alchinelor și alcadienelor.",
    "pagina": 18,
    "pachet": 2
   },
@@ -157,17 +157,17 @@
    "tip": "simplu",
    "dificultate": 1,
    "format": "proba_necunoscuta",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un flacon de solvent și-a pierdut eticheta; a rămas doar formula pe capac.”",
+   "pacient": "Andrei, 24 de ani, mecanic auto",
+   "plangere": "„Înainte de raliu, cineva a turnat în rezervor un lichid dintr-o sticlă de laborator. La prima urcare motorul a început să bată ca un ciocan și am abandonat cursa.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Pe capac scrie C7H16."
+     "text": "Pe dopul sticlei se mai citește: C7H16, catenă dreaptă."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce nume scrie Ana pe noua etichetă?",
+   "enunt": "Ce alcan a ajuns în rezervorul lui Andrei?",
    "variante": {
     "A": "hexan",
     "B": "nonan",
@@ -178,7 +178,7 @@
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Primii patru alcani au nume uzuale (metan, etan, propan, butan), iar de la al cincilea se adaugă sufixul „an” la numărul grecesc: pentan, hexan, heptan (7), octan, nonan, decan.",
+   "explicatie_muffy": "De la al cincilea termen, numele alcanului vine din numărul grecesc plus sufixul „an”: pentan, hexan, heptan (7), octan, nonan, decan. n-Heptanul are cifra octanică 0, de aceea motorul a detonat.",
    "pagina": 18,
    "pachet": 3
   },
@@ -229,17 +229,17 @@
    "tip": "calcul",
    "dificultate": 2,
    "format": "proba_necunoscuta",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am un lichid volatil, fără etichetă, dintr-o fabrică de spumă. Analiza arată că e un alcan.”",
+   "pacient": "Corina, 38 de ani, inginer chimist",
+   "plangere": "„A bubuit hala unde facem bile de polistiren. Lichidul care umflă bilele s-a evaporat, iar vaporii au ajuns la o priză. Pompierii vor să știe ce lichid era.”",
    "indicii": [
     {
      "unealta": "cantar",
-     "text": "Masa molară a lichidului: 72 g/mol. Mase atomice C = 12, H = 1."
+     "text": "Lichidul este un alcan cu masa molară 72 g/mol. Mase atomice C = 12, H = 1."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce alcan e în flaconul Anei?",
+   "enunt": "Ce formulă le dă Corina pompierilor?",
    "variante": {
     "A": "C6H12",
     "B": "C5H10",
@@ -250,7 +250,7 @@
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Masa molară a unui alcan este 14n + 2. Din 14n + 2 = 72 rezultă n = 5, adică pentanul C5H12.",
+   "explicatie_muffy": "Masa molară a unui alcan este 14n + 2. Din 14n + 2 = 72 rezultă n = 5, adică pentanul, C5H12. El fierbe pe la 36 °C, se evaporă ușor și de aceea se folosește la umflarea polistirenului.",
    "pagina": 32,
    "pachet": 3
   },
@@ -260,17 +260,17 @@
    "tip": "calcul",
    "dificultate": 1,
    "format": "cantarul",
-   "pacient": "Domnul Paul, 63 de ani, grădinar",
-   "plangere": "„Am o butelie pentru grătar: e un alcan, iar analiza zice doar că are 8 atomi de hidrogen în moleculă.”",
+   "pacient": "Teodora, 26 de ani, chimistă",
+   "plangere": "„O sondă spațială a trecut prin aerul portocaliu de pe Titan și a prins un alcan. Semnalul s-a întrerupt și mi-a ajuns doar o parte din raport.”",
    "indicii": [
     {
      "unealta": "caiet",
-     "text": "Formula generală a alcanilor: CnH2n+2."
+     "text": "Ultimul rând primit de la sondă: „8 atomi de hidrogen în moleculă”. Alcanii: CnH2n+2."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Câți atomi are în total o moleculă din gazul domnului Paul?",
+   "enunt": "Câți atomi are în total molecula prinsă pe Titan?",
    "variante": {
     "A": "10",
     "B": "11",
@@ -281,7 +281,7 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "2n + 2 = 8 dă n = 3, deci alcanul este propanul C3H8, cu 3 + 8 = 11 atomi.",
+   "explicatie_muffy": "2n + 2 = 8 dă n = 3, deci alcanul este propanul, C3H8, cu 3 + 8 = 11 atomi. Propan chiar s-a găsit în atmosfera lui Titan, un satelit al lui Saturn.",
    "pagina": 32,
    "pachet": 1
   },
@@ -292,16 +292,16 @@
    "dificultate": 2,
    "format": "proba_necunoscuta",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un alcan cu catenă dreaptă a fost trimis fără etichetă; aparatul numără doar legăturile.”",
+   "plangere": "„Trei cizmari din același atelier au venit cu tălpile amorțite. Toți lipesc pantofi într-o cameră fără geam, cu un adeziv care miroase a benzină. Am luat o probă din solvent.”",
    "indicii": [
     {
      "unealta": "caiet",
-     "text": "Rezultatul aparatului: 5 legături C–C; nicio legătură dublă."
+     "text": "Solventul e un alcan cu catenă dreaptă. Aparatul a numărat 5 legături C–C în moleculă."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce formulă are alcanul din flaconul Anei?",
+   "enunt": "Ce formulă are solventul din adeziv?",
    "variante": {
     "A": "C6H12",
     "B": "C7H16",
@@ -312,7 +312,7 @@
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Într-o catenă aciclică cu n atomi de carbon sunt n – 1 legături C–C. Cu 5 legături, catena are 6 atomi de carbon, deci formula este C6H14.",
+   "explicatie_muffy": "Într-o catenă aciclică cu n atomi de carbon sunt n – 1 legături C–C. Cu 5 legături, catena are 6 atomi de carbon: hexanul, C6H14. Vaporii lui, respirați luni la rând, lezează nervii, deci atelierul are nevoie de aerisire și de alt adeziv.",
    "pagina": 32,
    "pachet": 5
   },
@@ -364,27 +364,31 @@
    "dificultate": 2,
    "format": "comanda",
    "pacient": "Elisa, 31 de ani, farmacistă",
-   "plangere": "„Trebuie să comand etaloane pentru toți izomerii hexanului, ca să verificăm un solvent.”",
+   "plangere": "„Un solvent vândut drept «hexan pur» a stricat un lot de ulei. Ca să prind ce era în el, îmi trebuie câte o mostră din fiecare izomer C6H14, iar o mostră costă cât un salariu.”",
    "indicii": [
     {
      "unealta": "caiet",
-     "text": "Tabelul laboratorului: C4H10 – 2 izomeri, C5H12 – 3, C6H14 – 5, C7H16 – 9, C10H22 – 75."
+     "text": "C4H10 are 2 izomeri, C5H12 are 3."
+    },
+    {
+     "unealta": "trusa",
+     "text": "Catena cea mai lungă poate avea 6, 5 sau 4 atomi de carbon."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Câte flacoane trebuie să comande Elisa?",
+   "enunt": "Câte mostre plătește Elisa?",
    "variante": {
     "A": "3",
     "B": "9",
     "C": "2",
-    "D": "75",
+    "D": "7",
     "E": "5"
    },
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Numărul de izomeri de catenă crește cu numărul de atomi de C: C6H14, hexanul, are 5 izomeri.",
+   "explicatie_muffy": "Izomerii C6H14 sunt: n-hexan, 2-metilpentan, 3-metilpentan, 2,2-dimetilbutan și 2,3-dimetilbutan, deci 5. Numărul crește repede: C7H16 are deja 9.",
    "pagina": 19,
    "pachet": 4
   },
@@ -426,16 +430,20 @@
    "dificultate": 3,
    "format": "eticheta_gresita",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Colegul a etichetat flaconul cu CH3–CH2–CH(CH3)–CH(C2H5)–CH2–CH3 drept «4-metil-3-etilhexan».”",
+   "plangere": "„Oficiul de brevete mi-a respins cererea după doi ani de muncă. Zice că substanța mea, «4-metil-3-etilhexan», nu are un nume corect și că mai am o zi să-l schimb.”",
    "indicii": [
     {
+     "unealta": "trusa",
+     "text": "Modelul substanței: CH3–CH2–CH(CH3)–CH(C2H5)–CH2–CH3."
+    },
+    {
      "unealta": "caiet",
-     "text": "Regula laboratorului: radicalii se scriu în ordine alfabetică; la egalitatea sumei indicilor, primul radical în ordine alfabetică primește indicele mai mic."
+     "text": "Regula: radicalii se scriu în ordine alfabetică. La egalitatea sumei indicilor, primul radical alfabetic primește indicele mai mic."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce denumire corectă scrie Ana pe flacon?",
+   "enunt": "Ce denumire trece Ana în cerere?",
    "variante": {
     "A": "4-etil-3-metilhexan",
     "B": "2-etil-3-metilhexan",
@@ -457,16 +465,16 @@
    "dificultate": 2,
    "format": "eticheta_gresita",
    "pacient": "Domnul Radu, 42 de ani, chimist la rafinărie",
-   "plangere": "„Stagiarul a făcut etichetele izoalcanilor după o fișă de reguli găsită pe internet, și jumătate sunt greșite.”",
+   "plangere": "„Un stagiar a cerut unui robot de pe internet regulile de denumire și a tipărit două mii de etichete pentru izoalcani. Jumătate s-au întors de la clienți.”",
    "indicii": [
     {
      "unealta": "caiet",
-     "text": "Fișa stagiarului: „Catena de bază e cea mai lungă. La catene egale, cea mai ramificată. Numerotarea dă suma MAXIMĂ a indicilor. Prefixele di, tri schimbă ordinea alfabetică.”"
+     "text": "Regulile robotului: „Catena de bază e cea mai lungă. La catene egale, cea mai ramificată. Numerotarea dă suma MAXIMĂ a indicilor. Prefixele di, tri schimbă ordinea alfabetică.”"
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce reguli de pe fișa stagiarului sunt corecte?",
+   "enunt": "Ce reguli pot rămâne pe perete?",
    "afirmatii": {
     "1": "numerotarea trebuie să dea suma maximă a indicilor de poziție",
     "2": "catena de bază este cea mai lungă catenă de atomi de carbon",
@@ -498,27 +506,27 @@
    "dificultate": 1,
    "format": "experiment_ratat",
    "pacient": "Vlad, 17 ani, elev",
-   "plangere": "„Am scos un hidrogen din modelul de etan, cum mi-a zis profesorul, și am rămas cu o bilă de carbon cu o gaură liberă.”",
+   "plangere": "„În jocul meu video, eroul lovește cu laserul o moleculă de etan și îi smulge un hidrogen. Jocul e cumpărat de școli, așa că ce rămâne pe ecran trebuie să fie corect.”",
    "indicii": [
     {
      "unealta": "trusa",
-     "text": "Modelul rămas: CH3–CH2–, cu o valență liberă la un carbon."
+     "text": "Pe ecran rămâne CH3–CH2–, cu o valență liberă la un carbon."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce a obținut Vlad, de fapt?",
+   "enunt": "Ce a rămas pe ecran după lovitura de laser?",
    "variante": {
-    "A": "radicalul metil, obținut prin îndepărtarea unui atom de C",
-    "B": "un radical divalent, metilen",
-    "C": "radicalul etil, obținut prin îndepărtarea unui atom de H din etan",
-    "D": "o greșeală: un alcan nu poate pierde un hidrogen",
-    "E": "o alchenă"
+    "A": "radicalul metil",
+    "B": "radicalul divalent metilen",
+    "C": "radicalul etil",
+    "D": "o moleculă de metan",
+    "E": "o moleculă de etenă"
    },
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Fără un atom de H, alcanul devine radical: metanul dă metil (CH3–), etanul dă etil (CH3–CH2–); sufixul „an” devine „il”. Fără doi atomi de H de la același carbon apar radicalii divalenți, de exemplu metilen.",
+   "explicatie_muffy": "Fără un atom de H, alcanul devine radical: metanul dă metil (CH3–), etanul dă etil (CH3–CH2–), iar sufixul „an” devine „il”. Fără doi atomi de H de la același carbon apar radicalii divalenți, de exemplu metilen.",
    "pagina": 19,
    "pachet": 1
   },
@@ -529,7 +537,7 @@
    "dificultate": 2,
    "format": "alege_investigatia",
    "pacient": "Domnul Radu, 42 de ani, chimist la rafinărie",
-   "plangere": "„Am trei lichide incolore din fracțiunea de benzină și clientul vrea doar neopentanul.”",
+   "plangere": "„S-a stricat răcirea în depozit și afară sunt 25 de grade. Am trei sticle închise cu pentani. Neopentanul fierbe la 9 grade, deci sticla lui poate crăpa prima, dar nu știu care e.”",
    "indicii": [],
    "investigatii": [
     {
@@ -544,12 +552,12 @@
     },
     {
      "unealta": "flacara",
-     "text": "Toate trei ard cu flacără luminoasă.",
+     "text": "O picătură din fiecare arde cu flacără luminoasă.",
      "util": false
     }
    ],
    "document": null,
-   "enunt": "Care este neopentanul și ce denumire IUPAC are?",
+   "enunt": "Ce sticlă duce domnul Radu prima la gheață și ce denumire IUPAC are substanța din ea?",
    "variante": {
     "A": "CH3–C(CH3)2–CH3, 2-metilbutan",
     "B": "CH3–CH(CH3)–CH2–CH3, 2,2-dimetilpropan",
@@ -570,17 +578,17 @@
    "tip": "simplu",
    "dificultate": 1,
    "format": "proba_necunoscuta",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Un flacon a venit cu eticheta ruptă; analiza a dat formula de structură.”",
+   "pacient": "Cosmin, 28 de ani, pilot de curse",
+   "plangere": "„M-au descalificat după cursă. Comisarii au găsit în benzina mea un compus care nu era trecut în actele echipei, iar contestația trebuie să-l numească exact.”",
    "indicii": [
     {
-     "unealta": "caiet",
-     "text": "CH3–CH(CH3)–CH(CH3)–CH3: catena cea mai lungă are 4 atomi de C, cu câte o grupă metil pe atomii 2 și 3."
+     "unealta": "trusa",
+     "text": "Modelul compusului găsit: CH3–CH(CH3)–CH(CH3)–CH3."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce denumire IUPAC scrie Ana pe etichetă?",
+   "enunt": "Ce nume trece Cosmin în contestație?",
    "variante": {
     "A": "2,3-dimetilbutan",
     "B": "izohexan",
@@ -602,7 +610,7 @@
    "dificultate": 2,
    "format": "eticheta_gresita",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Am scris «2-etilbutan» pe eticheta unui flacon cu CH3–CH(C2H5)–CH2–CH3, iar profesoara a tăiat-o.”",
+   "plangere": "„Am vrut să comand pentru un proiect CH3–CH(C2H5)–CH2–CH3 și am scris «2-etilbutan». Magazinul mi-a blocat contul: zice că substanța nu există în niciun catalog din lume.”",
    "indicii": [
     {
      "unealta": "trusa",
@@ -611,7 +619,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce trebuia să scrie Tudor pe etichetă?",
+   "enunt": "Ce trebuia să scrie Tudor în comandă?",
    "variante": {
     "A": "3-etilbutan",
     "B": "3-metilpentan",
@@ -622,7 +630,7 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Catena de bază trebuie să fie cea mai lungă: trecând prin grupa etil, are 5 atomi. Rămâne o grupă metil pe C3, deci 3-metilpentan.",
+   "explicatie_muffy": "Catena de bază trebuie să fie cea mai lungă: trecând prin grupa etil, are 5 atomi. Rămâne o grupă metil pe C3, deci 3-metilpentan. Substanța există, dar sub alt nume.",
    "pagina": 20,
    "pachet": 3
   },
@@ -633,27 +641,27 @@
    "dificultate": 1,
    "format": "experiment_ratat",
    "pacient": "Mihai, 30 de ani, inginer",
-   "plangere": "„Am printat 3D un model al butanului, cu atomii de carbon pe o linie dreaptă, și bilele nu se potrivesc pe bețișoare.”",
+   "plangere": "„Mâine se inaugurează un parc de joacă, iar toboganul e o moleculă uriașă de butan. Am desenat carbonii pe o linie dreaptă și acum barele de metal nu se potrivesc în sfere.”",
    "indicii": [
     {
-     "unealta": "trusa",
-     "text": "În trusa de chimie, găurile bilelor de carbon sunt orientate spre colțurile unui tetraedru."
+     "unealta": "lupa",
+     "text": "Găurile sferelor de carbon au fost turnate corect: sunt îndreptate spre colțurile unui tetraedru."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "De ce nu se potrivește modelul drept al lui Mihai?",
+   "enunt": "De ce nu se potrivește desenul lui Mihai?",
    "variante": {
-    "A": "valențele carbonului sunt orientate tetraedric, la 109°28', deci catena e în zig-zag",
-    "B": "atomul de carbon e plan",
-    "C": "unghiurile dintre legături sunt de 90°",
-    "D": "alcanii au legături π",
+    "A": "unghiul dintre valențele carbonului este de 109°28', deci catena e în zig-zag",
+    "B": "atomul de carbon din alcani e plan",
+    "C": "unghiurile dintre legături trebuie să fie de 90°",
+    "D": "alcanii au legături π, care îndoaie barele",
     "E": "atomii de carbon sunt legați ionic"
    },
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "În alcani carbonul are geometrie tetraedrică, iar unghiul dintre valențe e de 109°28'. De aceea catenele de peste trei atomi de C au formă de zig-zag.",
+   "explicatie_muffy": "În alcani carbonul are geometrie tetraedrică, iar unghiul dintre valențe e de 109°28'. De aceea catenele de peste trei atomi de C au formă de zig-zag. Toboganul va avea cotituri, ceea ce copiilor o să le placă.",
    "pagina": 22,
    "pachet": 1
   },
@@ -663,22 +671,22 @@
    "tip": "grupat",
    "dificultate": 2,
    "format": "experiment_ratat",
-   "pacient": "Cristina, 45 de ani, profesoară de chimie",
-   "plangere": "„Am făcut un model de etan în care legătura C–C e lipită și nu se poate roti, iar elevii zic că e greșit.”",
+   "pacient": "Bianca, 34 de ani, animatoare 3D",
+   "plangere": "„Am făcut pentru planetariu un film cu o moleculă de etan. Programatorul a înțepenit legătura C–C, «ca să nu se rupă». La premieră, trei chimiști din sală au început să râdă.”",
    "indicii": [
     {
      "unealta": "trusa",
-     "text": "În trusa reală, cele două grupe CH3 ale etanului se rotesc liber în jurul bețișorului C–C."
+     "text": "În trusa reală, cele două grupe CH3 ale etanului se rotesc ușor una față de alta."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre structura alcanilor?",
+   "enunt": "Ce este adevărat despre etanul din filmul Biancăi?",
    "afirmatii": {
     "1": "rotația în jurul legăturii simple C–C este imposibilă",
-    "2": "carbonul din alcani are orbitali sp2",
-    "3": "unghiul dintre valențe este de 120°",
-    "4": "alcanii conțin numai legături σ, C–C și C–H"
+    "2": "carbonul din etan are orbitali sp2",
+    "3": "unghiul dintre valențele carbonului este de 120°",
+    "4": "are numai legături σ, C–C și C–H"
    },
    "afirmatii_corecte": [
     4
@@ -693,7 +701,7 @@
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "În jurul legăturii simple C–C rotația este posibilă. În alcani carbonul are 4 orbitali sp3, orientați tetraedric, la 109°28', iar toate legăturile sunt σ.",
+   "explicatie_muffy": "În jurul legăturii simple C–C rotația este posibilă. În alcani carbonul are 4 orbitali sp3, orientați tetraedric, la 109°28', iar toate legăturile sunt σ. În film, capetele moleculei trebuie să se poată roti.",
    "pagina": 22,
    "pachet": 4
   },
@@ -746,19 +754,19 @@
    "dificultate": 2,
    "format": "comanda",
    "pacient": "Domnul Radu, 42 de ani, chimist la rafinărie",
-   "plangere": "„Clientul vrea izomerul pentanului care fierbe primul, ca să-l scot din amestec prin distilare.”",
+   "plangere": "„O stațiune are un izvor cu apă de doar 25 de grade și vrea curent din el. Turbina merge cu vaporii unui pentan, dar numai dacă pentanul fierbe la căldura apei din izvor.”",
    "indicii": [
     {
      "unealta": "caiet",
-     "text": "Punctele de fierbere: n-pentan 36,1 °C; izopentan (2-metilbutan) 27,8 °C; neopentan (2,2-dimetilpropan) 9,4 °C."
+     "text": "Puncte de fierbere: n-pentan 36,1 °C; izopentan (2-metilbutan) 27,8 °C; neopentan (2,2-dimetilpropan) 9,4 °C."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce izomer trimite domnul Radu și de ce fierbe el primul?",
+   "enunt": "Ce pentan trimite domnul Radu și de ce fierbe el cel mai ușor?",
    "variante": {
     "A": "izopentanul: are o singură ramificație",
-    "B": "toți fierb la aceeași temperatură, fiind izomeri",
+    "B": "oricare: fiind izomeri, fierb la aceeași temperatură",
     "C": "n-pentanul, pentru că are cei mai mulți atomi de hidrogen",
     "D": "neopentanul: la același număr de atomi de C, izomerul cel mai ramificat fierbe cel mai jos",
     "E": "n-pentanul: catena liniară fierbe cel mai jos"
@@ -766,7 +774,7 @@
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "La același număr de atomi de C, izomerul cel mai ramificat fierbe cel mai jos: neopentanul la 9,4 °C, izopentanul la 27,8 °C, n-pentanul la 36,1 °C.",
+   "explicatie_muffy": "La același număr de atomi de C, izomerul cel mai ramificat fierbe cel mai jos. Apa de 25 °C poate fierbe doar neopentanul (9,4 °C). Izopentanul și n-pentanul ar rămâne lichide.",
    "pagina": 23,
    "pachet": 3
   },
@@ -776,22 +784,22 @@
    "tip": "grupat",
    "dificultate": 1,
    "format": "proba_necunoscuta",
-   "pacient": "Domnul Radu, 42 de ani, chimist la rafinărie",
-   "plangere": "„Am un amestec de patru alcani cu catenă dreaptă și trebuie să știu ce iese primul din coloana de distilare.”",
+   "pacient": "Domnul Petre, 55 de ani, tehnician la o stație de gaze",
+   "plangere": "„S-a oprit răcirea la rezervorul ținut la minus 180 de grade și lichidul din el se încălzește încet. Trebuie să pun la supapă butelia potrivită pentru fiecare gaz, în ordinea în care iese.”",
    "indicii": [
     {
      "unealta": "caiet",
-     "text": "Componente: metan, etan, butan, hexan."
+     "text": "În rezervor: metan, etan, butan și hexan, toate cu catenă dreaptă."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre distilarea amestecului domnului Radu?",
+   "enunt": "Ce este adevărat despre ce iese pe supapă?",
    "afirmatii": {
     "1": "metanul iese primul",
-    "2": "etanul fierbe înaintea butanului",
-    "3": "hexanul iese ultimul",
-    "4": "butanul fierbe înaintea etanului"
+    "2": "etanul iese înaintea butanului",
+    "3": "hexanul rămâne ultimul",
+    "4": "butanul iese înaintea etanului"
    },
    "afirmatii_corecte": [
     1,
@@ -808,7 +816,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "La n-alcani punctele de fierbere cresc odată cu numărul de atomi de C: metan < etan < butan < hexan.",
+   "explicatie_muffy": "La n-alcani punctele de fierbere cresc odată cu numărul de atomi de C: metan < etan < butan < hexan. Hexanul fierbe pe la 69 °C, deci la temperatura camerei rămâne lichid în rezervor.",
    "pagina": 22,
    "pachet": 5
   },
@@ -818,28 +826,28 @@
    "tip": "simplu",
    "dificultate": 1,
    "format": "proba_necunoscuta",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am o unsoare albă dintr-un borcan fără etichetă și am pus-o în trei eprubete.”",
+   "pacient": "Mihai, 30 de ani, explorator de peșteri",
+   "plangere": "„Am găsit într-un buncăr din război o cutie de tablă cu o unsoare albă, neatinsă de optzeci de ani. Lângă ea erau și arme, și truse medicale, așa că n-am pus mâna.”",
    "indicii": [
     {
      "unealta": "reactiv",
-     "text": "Unsoarea plutește pe apă, nedizolvată, dar se dizolvă în benzină și în CCl4."
+     "text": "Unsoarea plutește pe apă, nedizolvată. În benzină și în CCl4 se dizolvă repede."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce fel de substanță e, cel mai probabil, unsoarea Anei?",
+   "enunt": "Ce este, cel mai probabil, unsoarea din buncăr?",
    "variante": {
-    "A": "o substanță polară, solubilă în apă",
-    "B": "o substanță care reacționează chimic cu benzina",
+    "A": "o sare, care se dizolvă în CCl4",
+    "B": "un metal alcalin, ținut la adăpost de aer",
     "C": "o substanță mai densă decât apa",
-    "D": "o sare, care se dizolvă în CCl4",
-    "E": "alcani superiori (vaselină), nepolari: se dizolvă în solvenți nepolari, nu în apă, și sunt mai ușori decât ea"
+    "D": "o substanță polară, solubilă în apă",
+    "E": "vaselină, adică alcani superiori, nepolari și mai ușori decât apa"
    },
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "„Similarul dizolvă similarul”: alcanii nepolari se dizolvă în solvenți nepolari, ca benzina și CCl4, și au densitate mai mică decât apa, de aceea plutesc. Vaselina e un amestec de alcani superiori.",
+   "explicatie_muffy": "„Similarul dizolvă similarul”: alcanii nepolari se dizolvă în solvenți nepolari, ca benzina și CCl4, și au densitate mai mică decât apa. Vaselina e un amestec de alcani superiori, bună și pentru unsul armelor, și pentru unguente. Fiind foarte stabilă, a rezistat optzeci de ani.",
    "pagina": 23,
    "pachet": 1
   },
@@ -946,8 +954,8 @@
    "tip": "grupat",
    "dificultate": 2,
    "format": "experiment_ratat",
-   "pacient": "Cristina, 45 de ani, profesoară de chimie",
-   "plangere": "„Am pus clor și metan la lumină și am vrut doar cloroform, dar în balon am găsit patru compuși.”",
+   "pacient": "Elisa, 31 de ani, restauratoare de tablouri",
+   "plangere": "„Voiam cloroform curat, ca să scot lacul îngălbenit de pe un tablou de acum două secole. Am lăsat metan cu clor la lumină, iar în balon am găsit patru lichide și gaze, nu unul.”",
    "indicii": [
     {
      "unealta": "reactiv",
@@ -956,7 +964,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre experimentul Cristinei?",
+   "enunt": "Ce este adevărat despre ce s-a petrecut în balonul Elisei?",
    "afirmatii": {
     "1": "la fiecare etapă un atom de H e înlocuit cu un atom de Cl",
     "2": "primul se formează CH3Cl, clorometanul",
@@ -978,7 +986,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Clorurarea metanului la lumină e o substituție în trepte: clorometan, diclorometan, triclorometan (cloroform), tetraclorometan. De aceea în balon apare un amestec.",
+   "explicatie_muffy": "Clorurarea metanului la lumină e o substituție în trepte: clorometan, diclorometan, triclorometan (cloroform), tetraclorometan. De aceea apare un amestec, din care cloroformul trebuie separat înainte să atingă tabloul.",
    "pagina": 25,
    "pachet": 5
   },
@@ -1020,16 +1028,16 @@
    "dificultate": 2,
    "format": "proba_necunoscuta",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am un lichid dintr-o clorurare a metanului, scăpat fără etichetă.”",
+   "plangere": "„Un om s-a trezit amețit într-o cameră de hotel, fără portofel. Poliția a găsit sub pat o batistă și o sticluță cu un lichid dulceag, obținut din clor și metan.”",
    "indicii": [
     {
      "unealta": "reactiv",
-     "text": "Analiza elementală: 89,12% clor. Mase atomice: C = 12, H = 1, Cl = 35,5."
+     "text": "Analiza elementală a lichidului: 89,12% clor. Mase atomice: C = 12, H = 1, Cl = 35,5."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce compus e în flaconul Anei?",
+   "enunt": "Ce compus era pe batistă?",
    "variante": {
     "A": "CH2Cl2",
     "B": "CH3Cl",
@@ -1040,7 +1048,7 @@
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "Procentele de clor: CH3Cl 70,30%, CH2Cl2 83,53%, CHCl3 89,12%, CCl4 92,21%. Compusul este cloroformul.",
+   "explicatie_muffy": "Procentele de clor: CH3Cl 70,30%, CH2Cl2 83,53%, CHCl3 89,12%, CCl4 92,21%. Compusul este cloroformul, folosit odinioară ca anestezic.",
    "pagina": 33,
    "pachet": 6
   },
@@ -1051,16 +1059,16 @@
    "dificultate": 2,
    "format": "comanda",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am 2 mol de metan și vreau să-i transform pe toți în cloroform. Trebuie să comand clorul.”",
+   "plangere": "„Facem cloroform pentru o fabrică de teflon. Clorul e otrăvitor, iar șeful de tură nu mă lasă să aduc în hală nici măcar un litru peste cât se consumă.”",
    "indicii": [
     {
      "unealta": "caiet",
-     "text": "CH4 + 3Cl2 → CHCl3 + 3HCl (lumină); volumul molar 22,4 L/mol."
+     "text": "CH4 + 3Cl2 → CHCl3 + 3HCl (lumină). În reactor sunt 2 mol de metan, care se transformă complet. Volumul molar: 22,4 L/mol."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce volum de Cl2 (c.n.) comandă Ana?",
+   "enunt": "Ce volum de Cl2 (c.n.) aduce Ana în hală?",
    "variante": {
     "A": "134,4 L",
     "B": "22,4 L",
@@ -1082,7 +1090,7 @@
    "dificultate": 2,
    "format": "experiment_ratat",
    "pacient": "Doamna Corina, 38 de ani, inginer chimist",
-   "plangere": "„Am monoclorurat propan la lumină ca să obțin un singur produs, dar în balon am găsit două.”",
+   "plangere": "„O fabrică de medicamente ne-a returnat zece butoaie. Ceruse un singur derivat monoclorurat al propanului, iar aparatul ei arată două. Noi am pus doar propan, clor și lumină.”",
    "indicii": [
     {
      "unealta": "trusa",
@@ -1091,18 +1099,18 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce compuși a obținut doamna Corina?",
+   "enunt": "Ce compuși sunt în butoaiele returnate?",
    "variante": {
     "A": "1-cloropropan și 2-cloropropan, izomeri de poziție",
-    "B": "niciunul: propanul nu reacționează cu clorul",
-    "C": "1-, 2- și 3-cloropropan",
-    "D": "4 compuși diferiți",
-    "E": "doar 1-cloropropan"
+    "B": "propenă și acid clorhidric",
+    "C": "1-cloropropan și 3-cloropropan, izomeri de poziție",
+    "D": "1-, 2- și 3-cloropropan",
+    "E": "clorometan și cloroetan, omologi"
    },
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Cei doi carboni marginali sunt echivalenți și dau 1-cloropropan, iar cel din mijloc dă 2-cloropropan. Cei doi compuși sunt izomeri de poziție.",
+   "explicatie_muffy": "Cei doi carboni marginali sunt echivalenți și dau 1-cloropropan, iar cel din mijloc dă 2-cloropropan. „3-Cloropropanul” este tot 1-cloropropan, numerotat din celălalt capăt.",
    "pagina": 25,
    "pachet": 3
   },
@@ -1113,7 +1121,7 @@
    "dificultate": 3,
    "format": "comanda",
    "pacient": "Domnul Radu, 42 de ani, chimist la rafinărie",
-   "plangere": "„Un client vrea un singur derivat monoclorurat, fără amestecuri, pornind de la un pentan.”",
+   "plangere": "„Un laborator care face medicamente aruncă tot lotul dacă găsește doi izomeri în loc de unul. Vrea un derivat monoclorurat curat, pornind de la un pentan, și îmi dă o singură încercare.”",
    "indicii": [
     {
      "unealta": "trusa",
@@ -1122,7 +1130,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce pentan trimite domnul Radu clientului?",
+   "enunt": "Ce pentan trimite domnul Radu?",
    "variante": {
     "A": "izopentanul (2-metilbutan)",
     "B": "oricare dintre ei",
@@ -1331,7 +1339,7 @@
    ],
    "explicatie_muffy": "Prin cracare se rup legături C–C și se formează alcani și alchene mai mici. Alchenele decolorează apa de brom, alcanii nu.",
    "pagina": 27,
-   "pachet": 4
+   "pachet": 3
   },
   {
    "id": "chim01-040",
@@ -1340,11 +1348,11 @@
    "dificultate": 2,
    "format": "eticheta_gresita",
    "pacient": "Domnul Radu, 42 de ani, chimist la rafinărie",
-   "plangere": "„În raportul de cracare a n-butanului scrie că a ieșit și propan. Mi se pare imposibil.”",
+   "plangere": "„Un consultant ne cere cincizeci de mii de euro pentru o metodă secretă: din n-butan, prin cracare, scoate propan curat. Directorul e gata să semneze.”",
    "indicii": [
     {
      "unealta": "caiet",
-     "text": "Raportul spune că s-au obținut trei feluri de produși, printre care și propan, iar gazul a decolorat apa de brom."
+     "text": "Broșura consultantului: „Legătura C–C se rupe la cald, iar gazul obținut decolorează apa de brom.”"
     }
    ],
    "investigatii": null,
@@ -1370,7 +1378,7 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Cracarea rupe o legătură C–C și dă un alcan mai mic și o alchenă: CH4 + C3H6 sau C2H6 + C2H4. Propanul (3 atomi de C) ar trebui să apară alături de o alchenă cu un singur atom de C, care nu există.",
+   "explicatie_muffy": "Cracarea rupe o legătură C–C și dă un alcan mai mic și o alchenă: CH4 + C3H6 sau C2H6 + C2H4. Propanul, cu 3 atomi de C, ar trebui să apară alături de o alchenă cu un singur atom de C, care nu există. Directorul nu trebuie să semneze.",
    "pagina": 27,
    "pachet": 1
   },
@@ -1381,27 +1389,27 @@
    "dificultate": 2,
    "format": "eticheta_gresita",
    "pacient": "Andrei, 24 de ani, tehnician la rafinărie",
-   "plangere": "„Pe fișa instalației scrie «piroliză la 500 °C», dar colegii o numesc cracare.”",
+   "plangere": "„A ars un cuptor de la noi, iar asigurarea nu vrea să plătească. Polița acoperă cracarea, nu și piroliza, iar pe fișa cuptorului cineva a scris «piroliză».”",
    "indicii": [
     {
      "unealta": "caiet",
-     "text": "Regula rafinăriei: descompunerea termică se numește diferit după temperatura la care are loc."
+     "text": "Jurnalul cuptorului: alcani încălziți la 500 °C în toată ziua accidentului."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Cum trebuie numită corect descompunerea de pe fișa lui Andrei?",
+   "enunt": "Ce poate dovedi Andrei la asigurare?",
    "variante": {
-    "A": "izomerizare",
-    "B": "dehidrogenare",
-    "C": "piroliză, pentru că orice descompunere termică e piroliză",
-    "D": "cracare, pentru că are loc sub 650 °C",
-    "E": "ardere"
+    "A": "la 500 °C are loc izomerizarea",
+    "B": "la 500 °C alcanii nu se descompun deloc",
+    "C": "la 500 °C are loc piroliza, pentru că orice descompunere termică e piroliză",
+    "D": "la 500 °C are loc cracarea, pentru că temperatura e sub 650 °C",
+    "E": "la 500 °C are loc doar arderea"
    },
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "Ambele sunt descompuneri termice. Cracarea are loc până la 650 °C și rupe legături C–C, iar piroliza, peste 650 °C („scindare prin foc”), are loc și cu dehidrogenare.",
+   "explicatie_muffy": "Ambele sunt descompuneri termice. Cracarea are loc până la 650 °C și rupe legături C–C, iar piroliza, peste 650 °C („scindare prin foc”), are loc și cu dehidrogenare. Pe fișă scria greșit, deci asigurarea trebuie să plătească.",
    "pagina": 26,
    "pachet": 5
   },
@@ -1505,7 +1513,7 @@
    "dificultate": 3,
    "format": "comanda",
    "pacient": "Mihai, 30 de ani, inginer energetician",
-   "plangere": "„Furnizorul de gaz ne vinde metanul la metru cub, iar eu am doar căldura pe mol.”",
+   "plangere": "„Vine un ger de minus 20 și am de încălzit un spital de campanie. Contorul de metan merge la metru cub, iar în tabele găsesc doar căldura dată de un mol.”",
    "indicii": [
     {
      "unealta": "caiet",
@@ -1514,18 +1522,18 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce putere calorică are metanul lui Mihai, pe metru cub?",
+   "enunt": "Ce căldură dă fiecare metru cub de metan (c.n.)?",
    "variante": {
-    "A": "aproximativ 19 866 kJ/m3",
-    "B": "aproximativ 3 973 kJ/m3",
-    "C": "aproximativ 39 732 kJ/m3",
-    "D": "22 400 kJ/m3",
-    "E": "890 kJ/m3"
+    "A": "aproximativ 19 866 kJ",
+    "B": "aproximativ 3 973 kJ",
+    "C": "aproximativ 39 732 kJ",
+    "D": "22 400 kJ",
+    "E": "890 kJ"
    },
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Un m3 de metan conține 1 000 / 22,4 = 44,64 mol. 44,64 × 890 ≈ 39 732 kJ, deci puterea calorică este de circa 39 732 kJ/m3.",
+   "explicatie_muffy": "Un m3 de metan conține 1 000 / 22,4 = 44,64 mol. 44,64 × 890 ≈ 39 732 kJ. Aceasta este puterea calorică a metanului: circa 39 732 kJ/m3.",
    "pagina": 29,
    "pachet": 6
   },
@@ -1535,9 +1543,13 @@
    "tip": "calcul",
    "dificultate": 3,
    "format": "cantarul",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am ars 9,2 g dintr-un amestec de metan și etan, cu număr egal de moli, într-o cameră închisă.”",
+   "pacient": "Dan, 33 de ani, pompier",
+   "plangere": "„Am o cameră închisă unde învățăm să stingem gaze aprinse. Înainte să bag oamenii înăuntru, trebuie să știu cât aer mănâncă focul din ea.”",
    "indicii": [
+    {
+     "unealta": "cantar",
+     "text": "Se ard 9,2 g de amestec de metan și etan, cu număr egal de moli."
+    },
     {
      "unealta": "caiet",
      "text": "CH4 + 2O2 → CO2 + 2H2O; C2H6 + 7/2 O2 → 2CO2 + 3H2O; aerul are 20% O2."
@@ -1545,7 +1557,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce volum de aer (c.n.) a consumat arderea Anei?",
+   "enunt": "Ce volum de aer (c.n.) consumă focul?",
    "variante": {
     "A": "246,4 L",
     "B": "123,2 L",
@@ -1695,7 +1707,7 @@
    "dificultate": 2,
    "format": "eticheta_gresita",
    "pacient": "Mihai, 30 de ani, inginer energetician",
-   "plangere": "„Colegii au făcut o schemă cu produsele din metan pentru noua fabrică, dar două săgeți sunt greșite.”",
+   "plangere": "„Investitorii intră pe ușă într-o jumătate de oră, iar schema fabricii noastre de metan, de pe peretele de trei metri, are două săgeți greșite. Trebuie să știu ce acopăr cu vopsea.”",
    "indicii": [
     {
      "unealta": "caiet",
@@ -1704,7 +1716,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce poate păstra Mihai corect din schemă?",
+   "enunt": "Ce poate rămâne pe perete?",
    "afirmatii": {
     "1": "cu vapori de apă, pe nichel, se obține metanal",
     "2": "la 400 °C și 60 atm, din metan se obține metanol",
@@ -1797,22 +1809,22 @@
    "tip": "grupat",
    "dificultate": 2,
    "format": "eticheta_gresita",
-   "pacient": "Cristina, 45 de ani, profesoară de chimie",
-   "plangere": "„Am pus patru flacoane pe un raft, de la cel mai puțin la cel mai mult oxidat, dar un elev le-a mutat.”",
+   "pacient": "Domnul Gheorghe, 61 de ani, viticultor",
+   "plangere": "„Un butoi de vin a rămas desfundat, iar la nunta de sâmbătă am turnat în pahare oțet. Am rămas și fără vin, și fără clienți, și vreau să văd ce s-a petrecut în butoi.”",
    "indicii": [
     {
-     "unealta": "caiet",
-     "text": "Flacoanele: R–CH3; R–CH2–OH; R–CH=O; R–COOH."
+     "unealta": "reactiv",
+     "text": "În butoi s-au găsit trei substanțe: CH3–CH2–OH, puțin CH3–CH=O și mult CH3–COOH."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre gradul de oxidare al compușilor de pe raft?",
+   "enunt": "Ce este adevărat despre drumul vinului spre oțet?",
    "afirmatii": {
-    "1": "R–CH3 e cel mai puțin oxidat",
-    "2": "alcoolul R–CH2–OH e mai puțin oxidat decât aldehida R–CH=O",
-    "3": "acidul R–COOH e cel mai oxidat",
-    "4": "aldehida e mai oxidată decât acidul carboxilic"
+    "1": "etanolul e mai puțin oxidat decât etanalul",
+    "2": "acidul acetic e cel mai oxidat dintre cele trei",
+    "3": "etanul ar fi fost și mai puțin oxidat decât etanolul",
+    "4": "etanalul e mai oxidat decât acidul acetic"
    },
    "afirmatii_corecte": [
     1,
@@ -1829,7 +1841,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Gradul de oxidare crește cu numărul de legături ale carbonului cu oxigenul: hidrocarbură < alcool < compus carbonilic < acid carboxilic.",
+   "explicatie_muffy": "Gradul de oxidare crește cu numărul de legături ale carbonului cu oxigenul: hidrocarbură < alcool < compus carbonilic < acid carboxilic. Aerul intrat în butoi a dus etanolul, prin etanal, până la acid acetic.",
    "pagina": 29,
    "pachet": 5
   },
@@ -1919,7 +1931,7 @@
    ],
    "explicatie_muffy": "Benzina este un bun solvent pentru grăsimi și le dizolvă din membranele celulare. De aceea se folosesc mănuși de cauciuc și diluanți speciali.",
    "pagina": 31,
-   "pachet": 3
+   "pachet": 4
   },
   {
    "id": "chim01-057",

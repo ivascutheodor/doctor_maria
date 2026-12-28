@@ -7,14 +7,14 @@
 ## Clasificarea hidrocarburilor
 ? K 1 p17 O
 @ Tudor, 16 ani, elev
-» „Profesorul ne-a cerut pentru experiment doar gaze care nu decolorează apa de brom. Am pe raft cinci butelii.”
+» „Fac practică pe un submarin de cercetare. Filtrul de aer are apă de brom, iar un gaz care o decolorează ne lasă fără filtru la două sute de metri adâncime. Am cinci butelii pe chei și plecăm într-o oră.”
 ! lupa | Pe butelii scrie: CH3–CH3; CH2=CH2; CH≡CH; CH2=CH–CH=CH2; CH3–CH2–CH3.
-Ce este adevărat despre gazele de pe raftul lui Tudor?
-+ CH3–CH3 și CH3–CH2–CH3 sunt alcani, cu legături simple, deci pot fi luate
+Ce este adevărat despre buteliile de pe chei?
++ CH3–CH3 și CH3–CH2–CH3 sunt alcani, cu legături simple, deci pot urca la bord
 + CH2=CH2 este o alchenă
 + CH≡CH este o alchină
 - CH2=CH–CH=CH2 este un alcan
-= Alcanii au doar legături simple și nu decolorează apa de brom. Alchenele au o legătură dublă, alchinele o legătură triplă, iar alcadienele, ca 1,3-butadiena, două legături duble: toate acestea decolorează apa de brom.
+= Alcanii au doar legături simple și nu decolorează apa de brom. Alchenele au o legătură dublă, alchinele o legătură triplă, iar alcadienele, ca 1,3-butadiena, două legături duble: toate acestea ar strica filtrul.
 
 ? S 1 p17 N
 @ Sofia, 8 ani
@@ -30,40 +30,40 @@ Ce fel de substanță e în sticluța Sofiei?
 
 ? S 2 p17 E
 @ Monica, 34 de ani, profesoară
-» „Pe un solvent din laborator scrie «ciclohexan – alcan», iar un elev zice că eticheta e greșită.”
-! trusa | Modelul solventului: 6 grupe CH2 legate într-un inel, doar cu legături simple.
-Cum ar trebui să scrie corect pe eticheta solventului?
+» „Am pierdut zece mii de lei la un concurs TV. Întrebarea era dacă ciclohexanul este un alcan, eu am zis «nu», iar juriul m-a eliminat. Am depus contestație și îmi trebuie o dovadă.”
+! trusa | Modelul ciclohexanului: 6 grupe CH2 legate într-un inel, doar cu legături simple.
+Ce scrie Monica în contestație că este ciclohexanul?
 + hidrocarbură saturată ciclică (cicloalcan)
 - alcan aciclic
 - alchină
 - alchenă ciclică
 - hidrocarbură aromatică
-= Ciclohexanul are doar legături simple, deci e saturat, dar catena lui e închisă, deci e un cicloalcan. Alcanii sunt hidrocarburi saturate aciclice, de aceea elevul are dreptate.
+= Ciclohexanul are doar legături simple, deci e saturat, dar catena lui e închisă, deci e un cicloalcan. Alcanii sunt hidrocarburi saturate aciclice. Monica a avut dreptate, iar juriul îi datorează banii.
 
 ## Seria omoloagă și denumirea alcanilor
 ? S 1 p18 E
 @ Vlad, 17 ani, elev
-» „Am scris pe borcanele din trusa de chimie formulele alcanilor după regula CnH2n, iar profesorul le-a tăiat pe toate.”
-! caiet | Pe borcane: CH2, C2H4, C3H6. În trusă, metanul are 4 hidrogeni, etanul 6, propanul 8.
-Ce formulă generală trebuia să folosească Vlad pentru alcani?
+» „Am scris un program care reglează aerul la arzătorul din sera școlii. I-am spus că orice alcan are formula CnH2n. La prima pornire flacăra a făcut fum și roșiile s-au umplut de funingine.”
+! trusa | În modele, metanul are 4 hidrogeni, etanul 6, propanul 8. Programul crede că au 2, 4 și 6.
+Ce formulă generală trebuie pusă în program?
 + CnH2n+2
 - CnHn+2
 - CnH2n+1
 - CnH2n-2
 - CnH2n
-= Alcanii au formula generală CnH2n+2: CH4, C2H6, C3H8. CnH2n corespunde alchenelor, iar CnH2n-2 alchinelor și alcadienelor.
+= Alcanii au formula generală CnH2n+2: CH4, C2H6, C3H8. Cu prea puțini hidrogeni în calcul, programul a dat prea puțin aer și gazul a ars incomplet. CnH2n corespunde alchenelor, iar CnH2n-2 alchinelor și alcadienelor.
 
 ? S 1 p18 N
-@ Ana, 27 de ani, laborantă
-» „Un flacon de solvent și-a pierdut eticheta; a rămas doar formula pe capac.”
-! lupa | Pe capac scrie C7H16.
-Ce nume scrie Ana pe noua etichetă?
+@ Andrei, 24 de ani, mecanic auto
+» „Înainte de raliu, cineva a turnat în rezervor un lichid dintr-o sticlă de laborator. La prima urcare motorul a început să bată ca un ciocan și am abandonat cursa.”
+! lupa | Pe dopul sticlei se mai citește: C7H16, catenă dreaptă.
+Ce alcan a ajuns în rezervorul lui Andrei?
 + heptan
 - nonan
 - pentan
 - hexan
 - octan
-= Primii patru alcani au nume uzuale (metan, etan, propan, butan), iar de la al cincilea se adaugă sufixul „an” la numărul grecesc: pentan, hexan, heptan (7), octan, nonan, decan.
+= De la al cincilea termen, numele alcanului vine din numărul grecesc plus sufixul „an”: pentan, hexan, heptan (7), octan, nonan, decan. n-Heptanul are cifra octanică 0, de aceea motorul a detonat.
 
 ? K 1 p18 E
 @ Domnul Vasile, 58 de ani, șofer
@@ -77,40 +77,40 @@ Ce este adevărat despre gazele domnului Vasile?
 = Fiecare alcan diferă de cel precedent printr-o grupă –CH2–, numită rație de omolog: etanul C2H6 și propanul C3H8 sunt omologi. Izomerii au aceeași formulă moleculară, deci vânzătorul greșește.
 
 ? C 2 p32 N
-@ Ana, 27 de ani, laborantă
-» „Am un lichid volatil, fără etichetă, dintr-o fabrică de spumă. Analiza arată că e un alcan.”
-! cantar | Masa molară a lichidului: 72 g/mol. Mase atomice C = 12, H = 1.
-Ce alcan e în flaconul Anei?
+@ Corina, 38 de ani, inginer chimist
+» „A bubuit hala unde facem bile de polistiren. Lichidul care umflă bilele s-a evaporat, iar vaporii au ajuns la o priză. Pompierii vor să știe ce lichid era.”
+! cantar | Lichidul este un alcan cu masa molară 72 g/mol. Mase atomice C = 12, H = 1.
+Ce formulă le dă Corina pompierilor?
 + C5H12
 - C6H14
 - C5H10
 - C6H12
 - C4H10
-= Masa molară a unui alcan este 14n + 2. Din 14n + 2 = 72 rezultă n = 5, adică pentanul C5H12.
+= Masa molară a unui alcan este 14n + 2. Din 14n + 2 = 72 rezultă n = 5, adică pentanul, C5H12. El fierbe pe la 36 °C, se evaporă ușor și de aceea se folosește la umflarea polistirenului.
 
 ? C 1 p32 T
-@ Domnul Paul, 63 de ani, grădinar
-» „Am o butelie pentru grătar: e un alcan, iar analiza zice doar că are 8 atomi de hidrogen în moleculă.”
-! caiet | Formula generală a alcanilor: CnH2n+2.
-Câți atomi are în total o moleculă din gazul domnului Paul?
+@ Teodora, 26 de ani, chimistă
+» „O sondă spațială a trecut prin aerul portocaliu de pe Titan și a prins un alcan. Semnalul s-a întrerupt și mi-a ajuns doar o parte din raport.”
+! caiet | Ultimul rând primit de la sondă: „8 atomi de hidrogen în moleculă”. Alcanii: CnH2n+2.
+Câți atomi are în total molecula prinsă pe Titan?
 + 11
 - 14
 - 10
 - 12
 - 8
-= 2n + 2 = 8 dă n = 3, deci alcanul este propanul C3H8, cu 3 + 8 = 11 atomi.
+= 2n + 2 = 8 dă n = 3, deci alcanul este propanul, C3H8, cu 3 + 8 = 11 atomi. Propan chiar s-a găsit în atmosfera lui Titan, un satelit al lui Saturn.
 
 ? C 2 p32 N
 @ Ana, 27 de ani, laborantă
-» „Un alcan cu catenă dreaptă a fost trimis fără etichetă; aparatul numără doar legăturile.”
-! caiet | Rezultatul aparatului: 5 legături C–C; nicio legătură dublă.
-Ce formulă are alcanul din flaconul Anei?
+» „Trei cizmari din același atelier au venit cu tălpile amorțite. Toți lipesc pantofi într-o cameră fără geam, cu un adeziv care miroase a benzină. Am luat o probă din solvent.”
+! caiet | Solventul e un alcan cu catenă dreaptă. Aparatul a numărat 5 legături C–C în moleculă.
+Ce formulă are solventul din adeziv?
 + C6H14
 - C6H12
 - C7H16
 - C5H12
 - C4H10
-= Într-o catenă aciclică cu n atomi de carbon sunt n – 1 legături C–C. Cu 5 legături, catena are 6 atomi de carbon, deci formula este C6H14.
+= Într-o catenă aciclică cu n atomi de carbon sunt n – 1 legături C–C. Cu 5 legături, catena are 6 atomi de carbon: hexanul, C6H14. Vaporii lui, respirați luni la rând, lezează nervii, deci atelierul are nevoie de aerisire și de alt adeziv.
 
 ## Izomeria și denumirea izoalcanilor
 ? K 2 p19 N
@@ -126,15 +126,16 @@ Ce este adevărat despre gazele din butelia domnului Vasile?
 
 ? S 2 p19 O
 @ Elisa, 31 de ani, farmacistă
-» „Trebuie să comand etaloane pentru toți izomerii hexanului, ca să verificăm un solvent.”
-! caiet | Tabelul laboratorului: C4H10 – 2 izomeri, C5H12 – 3, C6H14 – 5, C7H16 – 9, C10H22 – 75.
-Câte flacoane trebuie să comande Elisa?
+» „Un solvent vândut drept «hexan pur» a stricat un lot de ulei. Ca să prind ce era în el, îmi trebuie câte o mostră din fiecare izomer C6H14, iar o mostră costă cât un salariu.”
+! caiet | C4H10 are 2 izomeri, C5H12 are 3.
+! trusa | Catena cea mai lungă poate avea 6, 5 sau 4 atomi de carbon.
+Câte mostre plătește Elisa?
 + 5
 - 2
 - 3
 - 9
-- 75
-= Numărul de izomeri de catenă crește cu numărul de atomi de C: C6H14, hexanul, are 5 izomeri.
+- 7
+= Izomerii C6H14 sunt: n-hexan, 2-metilpentan, 3-metilpentan, 2,2-dimetilbutan și 2,3-dimetilbutan, deci 5. Numărul crește repede: C7H16 are deja 9.
 
 ? S 2 p21 E
 @ Andrei, 24 de ani, mecanic auto
@@ -150,9 +151,10 @@ Ce formulă trebuia desenată pe bidonul lui Andrei?
 
 ? S 3 p20 E
 @ Ana, 27 de ani, laborantă
-» „Colegul a etichetat flaconul cu CH3–CH2–CH(CH3)–CH(C2H5)–CH2–CH3 drept «4-metil-3-etilhexan».”
-! caiet | Regula laboratorului: radicalii se scriu în ordine alfabetică; la egalitatea sumei indicilor, primul radical în ordine alfabetică primește indicele mai mic.
-Ce denumire corectă scrie Ana pe flacon?
+» „Oficiul de brevete mi-a respins cererea după doi ani de muncă. Zice că substanța mea, «4-metil-3-etilhexan», nu are un nume corect și că mai am o zi să-l schimb.”
+! trusa | Modelul substanței: CH3–CH2–CH(CH3)–CH(C2H5)–CH2–CH3.
+! caiet | Regula: radicalii se scriu în ordine alfabetică. La egalitatea sumei indicilor, primul radical alfabetic primește indicele mai mic.
+Ce denumire trece Ana în cerere?
 + 3-etil-4-metilhexan
 - 3-metil-4-etilhexan
 - 4-metil-3-etilhexan
@@ -162,9 +164,9 @@ Ce denumire corectă scrie Ana pe flacon?
 
 ? K 2 p20 E
 @ Domnul Radu, 42 de ani, chimist la rafinărie
-» „Stagiarul a făcut etichetele izoalcanilor după o fișă de reguli găsită pe internet, și jumătate sunt greșite.”
-! caiet | Fișa stagiarului: „Catena de bază e cea mai lungă. La catene egale, cea mai ramificată. Numerotarea dă suma MAXIMĂ a indicilor. Prefixele di, tri schimbă ordinea alfabetică.”
-Ce reguli de pe fișa stagiarului sunt corecte?
+» „Un stagiar a cerut unui robot de pe internet regulile de denumire și a tipărit două mii de etichete pentru izoalcani. Jumătate s-au întors de la clienți.”
+! caiet | Regulile robotului: „Catena de bază e cea mai lungă. La catene egale, cea mai ramificată. Numerotarea dă suma MAXIMĂ a indicilor. Prefixele di, tri schimbă ordinea alfabetică.”
+Ce reguli pot rămâne pe perete?
 + catena de bază este cea mai lungă catenă de atomi de carbon
 - numerotarea trebuie să dea suma maximă a indicilor de poziție
 + la catene egale, se alege catena cu cele mai multe ramificații
@@ -173,23 +175,23 @@ Ce reguli de pe fișa stagiarului sunt corecte?
 
 ? S 1 p19 X
 @ Vlad, 17 ani, elev
-» „Am scos un hidrogen din modelul de etan, cum mi-a zis profesorul, și am rămas cu o bilă de carbon cu o gaură liberă.”
-! trusa | Modelul rămas: CH3–CH2–, cu o valență liberă la un carbon.
-Ce a obținut Vlad, de fapt?
-+ radicalul etil, obținut prin îndepărtarea unui atom de H din etan
-- o alchenă
-- radicalul metil, obținut prin îndepărtarea unui atom de C
-- un radical divalent, metilen
-- o greșeală: un alcan nu poate pierde un hidrogen
-= Fără un atom de H, alcanul devine radical: metanul dă metil (CH3–), etanul dă etil (CH3–CH2–); sufixul „an” devine „il”. Fără doi atomi de H de la același carbon apar radicalii divalenți, de exemplu metilen.
+» „În jocul meu video, eroul lovește cu laserul o moleculă de etan și îi smulge un hidrogen. Jocul e cumpărat de școli, așa că ce rămâne pe ecran trebuie să fie corect.”
+! trusa | Pe ecran rămâne CH3–CH2–, cu o valență liberă la un carbon.
+Ce a rămas pe ecran după lovitura de laser?
++ radicalul etil
+- o moleculă de etenă
+- radicalul metil
+- radicalul divalent metilen
+- o moleculă de metan
+= Fără un atom de H, alcanul devine radical: metanul dă metil (CH3–), etanul dă etil (CH3–CH2–), iar sufixul „an” devine „il”. Fără doi atomi de H de la același carbon apar radicalii divalenți, de exemplu metilen.
 
 ? S 2 p21 I
 @ Domnul Radu, 42 de ani, chimist la rafinărie
-» „Am trei lichide incolore din fracțiunea de benzină și clientul vrea doar neopentanul.”
+» „S-a stricat răcirea în depozit și afară sunt 25 de grade. Am trei sticle închise cu pentani. Neopentanul fierbe la 9 grade, deci sticla lui poate crăpa prima, dar nu știu care e.”
 !- lupa | Cele trei lichide arată la fel: incolore și limpezi.
 !+ caiet | Formulele, după analiză: CH3–(CH2)3–CH3; CH3–CH(CH3)–CH2–CH3; CH3–C(CH3)2–CH3.
-!- flacara | Toate trei ard cu flacără luminoasă.
-Care este neopentanul și ce denumire IUPAC are?
+!- flacara | O picătură din fiecare arde cu flacără luminoasă.
+Ce sticlă duce domnul Radu prima la gheață și ce denumire IUPAC are substanța din ea?
 + CH3–C(CH3)2–CH3, 2,2-dimetilpropan
 - CH3–C(CH3)2–CH3, 2-metilbutan
 - CH3–(CH2)3–CH3, n-pentan
@@ -198,10 +200,10 @@ Care este neopentanul și ce denumire IUPAC are?
 = Prefixul „neo” arată două grupe metil pe al doilea carbon al catenei de bază: 2,2-dimetilpropan. Prefixul „izo” arată o grupă metil pe al doilea carbon, ca în 2-metilbutan (izopentan).
 
 ? S 1 p20 N
-@ Ana, 27 de ani, laborantă
-» „Un flacon a venit cu eticheta ruptă; analiza a dat formula de structură.”
-! caiet | CH3–CH(CH3)–CH(CH3)–CH3: catena cea mai lungă are 4 atomi de C, cu câte o grupă metil pe atomii 2 și 3.
-Ce denumire IUPAC scrie Ana pe etichetă?
+@ Cosmin, 28 de ani, pilot de curse
+» „M-au descalificat după cursă. Comisarii au găsit în benzina mea un compus care nu era trecut în actele echipei, iar contestația trebuie să-l numească exact.”
+! trusa | Modelul compusului găsit: CH3–CH(CH3)–CH(CH3)–CH3.
+Ce nume trece Cosmin în contestație?
 + 2,3-dimetilbutan
 - izohexan
 - 2-metilpentan
@@ -211,39 +213,39 @@ Ce denumire IUPAC scrie Ana pe etichetă?
 
 ? S 2 p20 E
 @ Tudor, 16 ani, elev
-» „Am scris «2-etilbutan» pe eticheta unui flacon cu CH3–CH(C2H5)–CH2–CH3, iar profesoara a tăiat-o.”
+» „Am vrut să comand pentru un proiect CH3–CH(C2H5)–CH2–CH3 și am scris «2-etilbutan». Magazinul mi-a blocat contul: zice că substanța nu există în niciun catalog din lume.”
 ! trusa | Muffy reface modelul și numără o catenă care trece prin grupa etil: 5 atomi de carbon.
-Ce trebuia să scrie Tudor pe etichetă?
+Ce trebuia să scrie Tudor în comandă?
 + 3-metilpentan
 - 2-etilbutan
 - 3-etilbutan
 - hexan
 - 2-metilpentan
-= Catena de bază trebuie să fie cea mai lungă: trecând prin grupa etil, are 5 atomi. Rămâne o grupă metil pe C3, deci 3-metilpentan.
+= Catena de bază trebuie să fie cea mai lungă: trecând prin grupa etil, are 5 atomi. Rămâne o grupă metil pe C3, deci 3-metilpentan. Substanța există, dar sub alt nume.
 
 ## Structura alcanilor
 ? S 1 p22 X
 @ Mihai, 30 de ani, inginer
-» „Am printat 3D un model al butanului, cu atomii de carbon pe o linie dreaptă, și bilele nu se potrivesc pe bețișoare.”
-! trusa | În trusa de chimie, găurile bilelor de carbon sunt orientate spre colțurile unui tetraedru.
-De ce nu se potrivește modelul drept al lui Mihai?
-+ valențele carbonului sunt orientate tetraedric, la 109°28', deci catena e în zig-zag
-- alcanii au legături π
-- unghiurile dintre legături sunt de 90°
-- atomul de carbon e plan
+» „Mâine se inaugurează un parc de joacă, iar toboganul e o moleculă uriașă de butan. Am desenat carbonii pe o linie dreaptă și acum barele de metal nu se potrivesc în sfere.”
+! lupa | Găurile sferelor de carbon au fost turnate corect: sunt îndreptate spre colțurile unui tetraedru.
+De ce nu se potrivește desenul lui Mihai?
++ unghiul dintre valențele carbonului este de 109°28', deci catena e în zig-zag
+- alcanii au legături π, care îndoaie barele
+- unghiurile dintre legături trebuie să fie de 90°
+- atomul de carbon din alcani e plan
 - atomii de carbon sunt legați ionic
-= În alcani carbonul are geometrie tetraedrică, iar unghiul dintre valențe e de 109°28'. De aceea catenele de peste trei atomi de C au formă de zig-zag.
+= În alcani carbonul are geometrie tetraedrică, iar unghiul dintre valențe e de 109°28'. De aceea catenele de peste trei atomi de C au formă de zig-zag. Toboganul va avea cotituri, ceea ce copiilor o să le placă.
 
 ? K 2 p22 X
-@ Cristina, 45 de ani, profesoară de chimie
-» „Am făcut un model de etan în care legătura C–C e lipită și nu se poate roti, iar elevii zic că e greșit.”
-! trusa | În trusa reală, cele două grupe CH3 ale etanului se rotesc liber în jurul bețișorului C–C.
-Ce este adevărat despre structura alcanilor?
+@ Bianca, 34 de ani, animatoare 3D
+» „Am făcut pentru planetariu un film cu o moleculă de etan. Programatorul a înțepenit legătura C–C, «ca să nu se rupă». La premieră, trei chimiști din sală au început să râdă.”
+! trusa | În trusa reală, cele două grupe CH3 ale etanului se rotesc ușor una față de alta.
+Ce este adevărat despre etanul din filmul Biancăi?
 - rotația în jurul legăturii simple C–C este imposibilă
-- carbonul din alcani are orbitali sp2
-- unghiul dintre valențe este de 120°
-+ alcanii conțin numai legături σ, C–C și C–H
-= În jurul legăturii simple C–C rotația este posibilă. În alcani carbonul are 4 orbitali sp3, orientați tetraedric, la 109°28', iar toate legăturile sunt σ.
+- carbonul din etan are orbitali sp2
+- unghiul dintre valențele carbonului este de 120°
++ are numai legături σ, C–C și C–H
+= În jurul legăturii simple C–C rotația este posibilă. În alcani carbonul are 4 orbitali sp3, orientați tetraedric, la 109°28', iar toate legăturile sunt σ. În film, capetele moleculei trebuie să se poată roti.
 
 ## Proprietăți fizice
 ? S 2 p22 I
@@ -262,38 +264,38 @@ Care dintre butelii e cu gaz, la temperatura obișnuită?
 
 ? S 2 p23 O
 @ Domnul Radu, 42 de ani, chimist la rafinărie
-» „Clientul vrea izomerul pentanului care fierbe primul, ca să-l scot din amestec prin distilare.”
-! caiet | Punctele de fierbere: n-pentan 36,1 °C; izopentan (2-metilbutan) 27,8 °C; neopentan (2,2-dimetilpropan) 9,4 °C.
-Ce izomer trimite domnul Radu și de ce fierbe el primul?
+» „O stațiune are un izvor cu apă de doar 25 de grade și vrea curent din el. Turbina merge cu vaporii unui pentan, dar numai dacă pentanul fierbe la căldura apei din izvor.”
+! caiet | Puncte de fierbere: n-pentan 36,1 °C; izopentan (2-metilbutan) 27,8 °C; neopentan (2,2-dimetilpropan) 9,4 °C.
+Ce pentan trimite domnul Radu și de ce fierbe el cel mai ușor?
 + neopentanul: la același număr de atomi de C, izomerul cel mai ramificat fierbe cel mai jos
 - n-pentanul: catena liniară fierbe cel mai jos
 - izopentanul: are o singură ramificație
-- toți fierb la aceeași temperatură, fiind izomeri
+- oricare: fiind izomeri, fierb la aceeași temperatură
 - n-pentanul, pentru că are cei mai mulți atomi de hidrogen
-= La același număr de atomi de C, izomerul cel mai ramificat fierbe cel mai jos: neopentanul la 9,4 °C, izopentanul la 27,8 °C, n-pentanul la 36,1 °C.
+= La același număr de atomi de C, izomerul cel mai ramificat fierbe cel mai jos. Apa de 25 °C poate fierbe doar neopentanul (9,4 °C). Izopentanul și n-pentanul ar rămâne lichide.
 
 ? K 1 p22 N
-@ Domnul Radu, 42 de ani, chimist la rafinărie
-» „Am un amestec de patru alcani cu catenă dreaptă și trebuie să știu ce iese primul din coloana de distilare.”
-! caiet | Componente: metan, etan, butan, hexan.
-Ce este adevărat despre distilarea amestecului domnului Radu?
+@ Domnul Petre, 55 de ani, tehnician la o stație de gaze
+» „S-a oprit răcirea la rezervorul ținut la minus 180 de grade și lichidul din el se încălzește încet. Trebuie să pun la supapă butelia potrivită pentru fiecare gaz, în ordinea în care iese.”
+! caiet | În rezervor: metan, etan, butan și hexan, toate cu catenă dreaptă.
+Ce este adevărat despre ce iese pe supapă?
 + metanul iese primul
-+ etanul fierbe înaintea butanului
-+ hexanul iese ultimul
-- butanul fierbe înaintea etanului
-= La n-alcani punctele de fierbere cresc odată cu numărul de atomi de C: metan < etan < butan < hexan.
++ etanul iese înaintea butanului
++ hexanul rămâne ultimul
+- butanul iese înaintea etanului
+= La n-alcani punctele de fierbere cresc odată cu numărul de atomi de C: metan < etan < butan < hexan. Hexanul fierbe pe la 69 °C, deci la temperatura camerei rămâne lichid în rezervor.
 
 ? S 1 p23 N
-@ Ana, 27 de ani, laborantă
-» „Am o unsoare albă dintr-un borcan fără etichetă și am pus-o în trei eprubete.”
-! reactiv | Unsoarea plutește pe apă, nedizolvată, dar se dizolvă în benzină și în CCl4.
-Ce fel de substanță e, cel mai probabil, unsoarea Anei?
-+ alcani superiori (vaselină), nepolari: se dizolvă în solvenți nepolari, nu în apă, și sunt mai ușori decât ea
-- o substanță polară, solubilă în apă
+@ Mihai, 30 de ani, explorator de peșteri
+» „Am găsit într-un buncăr din război o cutie de tablă cu o unsoare albă, neatinsă de optzeci de ani. Lângă ea erau și arme, și truse medicale, așa că n-am pus mâna.”
+! reactiv | Unsoarea plutește pe apă, nedizolvată. În benzină și în CCl4 se dizolvă repede.
+Ce este, cel mai probabil, unsoarea din buncăr?
++ vaselină, adică alcani superiori, nepolari și mai ușori decât apa
 - o sare, care se dizolvă în CCl4
+- o substanță polară, solubilă în apă
 - o substanță mai densă decât apa
-- o substanță care reacționează chimic cu benzina
-= „Similarul dizolvă similarul”: alcanii nepolari se dizolvă în solvenți nepolari, ca benzina și CCl4, și au densitate mai mică decât apa, de aceea plutesc. Vaselina e un amestec de alcani superiori.
+- un metal alcalin, ținut la adăpost de aer
+= „Similarul dizolvă similarul”: alcanii nepolari se dizolvă în solvenți nepolari, ca benzina și CCl4, și au densitate mai mică decât apa. Vaselina e un amestec de alcani superiori, bună și pentru unsul armelor, și pentru unguente. Fiind foarte stabilă, a rezistat optzeci de ani.
 
 ? S 1 p23 N
 @ Doamna Simona, 48 de ani
@@ -334,15 +336,15 @@ De ce nu s-au stricat lumânările domnului Petre?
 
 ## Reacția de substituție
 ? K 2 p25 X
-@ Cristina, 45 de ani, profesoară de chimie
-» „Am pus clor și metan la lumină și am vrut doar cloroform, dar în balon am găsit patru compuși.”
+@ Elisa, 31 de ani, restauratoare de tablouri
+» „Voiam cloroform curat, ca să scot lacul îngălbenit de pe un tablou de acum două secole. Am lăsat metan cu clor la lumină, iar în balon am găsit patru lichide și gaze, nu unul.”
 ! reactiv | În balon: CH3Cl, CH2Cl2, CHCl3 și CCl4.
-Ce este adevărat despre experimentul Cristinei?
+Ce este adevărat despre ce s-a petrecut în balonul Elisei?
 + la fiecare etapă un atom de H e înlocuit cu un atom de Cl
 + primul se formează CH3Cl, clorometanul
 + CHCl3, cloroformul, se formează înaintea CCl4
 - CCl4 se formează primul
-= Clorurarea metanului la lumină e o substituție în trepte: clorometan, diclorometan, triclorometan (cloroform), tetraclorometan. De aceea în balon apare un amestec.
+= Clorurarea metanului la lumină e o substituție în trepte: clorometan, diclorometan, triclorometan (cloroform), tetraclorometan. De aceea apare un amestec, din care cloroformul trebuie separat înainte să atingă tabloul.
 
 ? S 1 p25 N
 @ Doamna Elena, 68 de ani, fostă asistentă de anestezie
@@ -358,21 +360,21 @@ Ce substanță e în sticluța doamnei Elena?
 
 ? C 2 p33 N
 @ Ana, 27 de ani, laborantă
-» „Am un lichid dintr-o clorurare a metanului, scăpat fără etichetă.”
-! reactiv | Analiza elementală: 89,12% clor. Mase atomice: C = 12, H = 1, Cl = 35,5.
-Ce compus e în flaconul Anei?
+» „Un om s-a trezit amețit într-o cameră de hotel, fără portofel. Poliția a găsit sub pat o batistă și o sticluță cu un lichid dulceag, obținut din clor și metan.”
+! reactiv | Analiza elementală a lichidului: 89,12% clor. Mase atomice: C = 12, H = 1, Cl = 35,5.
+Ce compus era pe batistă?
 + CHCl3
 - CH3Cl
 - CH2Cl2
 - C2H5Cl
 - CCl4
-= Procentele de clor: CH3Cl 70,30%, CH2Cl2 83,53%, CHCl3 89,12%, CCl4 92,21%. Compusul este cloroformul.
+= Procentele de clor: CH3Cl 70,30%, CH2Cl2 83,53%, CHCl3 89,12%, CCl4 92,21%. Compusul este cloroformul, folosit odinioară ca anestezic.
 
 ? C 2 p34 O
 @ Ana, 27 de ani, laborantă
-» „Am 2 mol de metan și vreau să-i transform pe toți în cloroform. Trebuie să comand clorul.”
-! caiet | CH4 + 3Cl2 → CHCl3 + 3HCl (lumină); volumul molar 22,4 L/mol.
-Ce volum de Cl2 (c.n.) comandă Ana?
+» „Facem cloroform pentru o fabrică de teflon. Clorul e otrăvitor, iar șeful de tură nu mă lasă să aduc în hală nici măcar un litru peste cât se consumă.”
+! caiet | CH4 + 3Cl2 → CHCl3 + 3HCl (lumină). În reactor sunt 2 mol de metan, care se transformă complet. Volumul molar: 22,4 L/mol.
+Ce volum de Cl2 (c.n.) aduce Ana în hală?
 + 134,4 L
 - 44,8 L
 - 89,6 L
@@ -382,21 +384,21 @@ Ce volum de Cl2 (c.n.) comandă Ana?
 
 ? S 2 p25 X
 @ Doamna Corina, 38 de ani, inginer chimist
-» „Am monoclorurat propan la lumină ca să obțin un singur produs, dar în balon am găsit două.”
+» „O fabrică de medicamente ne-a returnat zece butoaie. Ceruse un singur derivat monoclorurat al propanului, iar aparatul ei arată două. Noi am pus doar propan, clor și lumină.”
 ! trusa | În modelul propanului, atomii de H stau pe carbonii marginali și pe carbonul din mijloc.
-Ce compuși a obținut doamna Corina?
+Ce compuși sunt în butoaiele returnate?
 + 1-cloropropan și 2-cloropropan, izomeri de poziție
+- 1-cloropropan și 3-cloropropan, izomeri de poziție
+- clorometan și cloroetan, omologi
 - 1-, 2- și 3-cloropropan
-- doar 1-cloropropan
-- 4 compuși diferiți
-- niciunul: propanul nu reacționează cu clorul
-= Cei doi carboni marginali sunt echivalenți și dau 1-cloropropan, iar cel din mijloc dă 2-cloropropan. Cei doi compuși sunt izomeri de poziție.
+- propenă și acid clorhidric
+= Cei doi carboni marginali sunt echivalenți și dau 1-cloropropan, iar cel din mijloc dă 2-cloropropan. „3-Cloropropanul” este tot 1-cloropropan, numerotat din celălalt capăt.
 
 ? S 3 p33 O
 @ Domnul Radu, 42 de ani, chimist la rafinărie
-» „Un client vrea un singur derivat monoclorurat, fără amestecuri, pornind de la un pentan.”
+» „Un laborator care face medicamente aruncă tot lotul dacă găsește doi izomeri în loc de unul. Vrea un derivat monoclorurat curat, pornind de la un pentan, și îmi dă o singură încercare.”
 ! trusa | Modelele celor trei pentani: n-pentan, izopentan, neopentan.
-Ce pentan trimite domnul Radu clientului?
+Ce pentan trimite domnul Radu?
 + neopentanul (2,2-dimetilpropan)
 - izopentanul (2-metilbutan)
 - n-pentanul
@@ -479,26 +481,26 @@ Ce s-a format din parafina Anei?
 
 ? K 2 p27 E
 @ Domnul Radu, 42 de ani, chimist la rafinărie
-» „În raportul de cracare a n-butanului scrie că a ieșit și propan. Mi se pare imposibil.”
-! caiet | Raportul spune că s-au obținut trei feluri de produși, printre care și propan, iar gazul a decolorat apa de brom.
+» „Un consultant ne cere cincizeci de mii de euro pentru o metodă secretă: din n-butan, prin cracare, scoate propan curat. Directorul e gata să semneze.”
+! caiet | Broșura consultantului: „Legătura C–C se rupe la cald, iar gazul obținut decolorează apa de brom.”
 Ce este adevărat despre cracarea n-butanului?
 - se poate obține propan
 + se pot obține metan și propenă
 - se obțin doar alcani
 + se pot obține etan și etenă
-= Cracarea rupe o legătură C–C și dă un alcan mai mic și o alchenă: CH4 + C3H6 sau C2H6 + C2H4. Propanul (3 atomi de C) ar trebui să apară alături de o alchenă cu un singur atom de C, care nu există.
+= Cracarea rupe o legătură C–C și dă un alcan mai mic și o alchenă: CH4 + C3H6 sau C2H6 + C2H4. Propanul, cu 3 atomi de C, ar trebui să apară alături de o alchenă cu un singur atom de C, care nu există. Directorul nu trebuie să semneze.
 
 ? S 2 p26 E
 @ Andrei, 24 de ani, tehnician la rafinărie
-» „Pe fișa instalației scrie «piroliză la 500 °C», dar colegii o numesc cracare.”
-! caiet | Regula rafinăriei: descompunerea termică se numește diferit după temperatura la care are loc.
-Cum trebuie numită corect descompunerea de pe fișa lui Andrei?
-+ cracare, pentru că are loc sub 650 °C
-- piroliză, pentru că orice descompunere termică e piroliză
-- izomerizare
-- ardere
-- dehidrogenare
-= Ambele sunt descompuneri termice. Cracarea are loc până la 650 °C și rupe legături C–C, iar piroliza, peste 650 °C („scindare prin foc”), are loc și cu dehidrogenare.
+» „A ars un cuptor de la noi, iar asigurarea nu vrea să plătească. Polița acoperă cracarea, nu și piroliza, iar pe fișa cuptorului cineva a scris «piroliză».”
+! caiet | Jurnalul cuptorului: alcani încălziți la 500 °C în toată ziua accidentului.
+Ce poate dovedi Andrei la asigurare?
++ la 500 °C are loc cracarea, pentru că temperatura e sub 650 °C
+- la 500 °C are loc piroliza, pentru că orice descompunere termică e piroliză
+- la 500 °C are loc izomerizarea
+- la 500 °C are loc doar arderea
+- la 500 °C alcanii nu se descompun deloc
+= Ambele sunt descompuneri termice. Cracarea are loc până la 650 °C și rupe legături C–C, iar piroliza, peste 650 °C („scindare prin foc”), are loc și cu dehidrogenare. Pe fișă scria greșit, deci asigurarea trebuie să plătească.
 
 ? C 2 p27 T
 @ Domnul Radu, 42 de ani, chimist la rafinărie
@@ -539,21 +541,22 @@ Ce volum de CO2 (c.n.) a umplut cortul domnului Vasile?
 
 ? C 3 p29 O
 @ Mihai, 30 de ani, inginer energetician
-» „Furnizorul de gaz ne vinde metanul la metru cub, iar eu am doar căldura pe mol.”
+» „Vine un ger de minus 20 și am de încălzit un spital de campanie. Contorul de metan merge la metru cub, iar în tabele găsesc doar căldura dată de un mol.”
 ! caiet | La arderea unui mol de metan se degajă 890 kJ; 1 m3 = 1 000 L; volumul molar 22,4 L/mol.
-Ce putere calorică are metanul lui Mihai, pe metru cub?
-+ aproximativ 39 732 kJ/m3
-- 890 kJ/m3
-- 22 400 kJ/m3
-- aproximativ 19 866 kJ/m3
-- aproximativ 3 973 kJ/m3
-= Un m3 de metan conține 1 000 / 22,4 = 44,64 mol. 44,64 × 890 ≈ 39 732 kJ, deci puterea calorică este de circa 39 732 kJ/m3.
+Ce căldură dă fiecare metru cub de metan (c.n.)?
++ aproximativ 39 732 kJ
+- 890 kJ
+- 22 400 kJ
+- aproximativ 19 866 kJ
+- aproximativ 3 973 kJ
+= Un m3 de metan conține 1 000 / 22,4 = 44,64 mol. 44,64 × 890 ≈ 39 732 kJ. Aceasta este puterea calorică a metanului: circa 39 732 kJ/m3.
 
 ? C 3 p34 T
-@ Ana, 27 de ani, laborantă
-» „Am ars 9,2 g dintr-un amestec de metan și etan, cu număr egal de moli, într-o cameră închisă.”
+@ Dan, 33 de ani, pompier
+» „Am o cameră închisă unde învățăm să stingem gaze aprinse. Înainte să bag oamenii înăuntru, trebuie să știu cât aer mănâncă focul din ea.”
+! cantar | Se ard 9,2 g de amestec de metan și etan, cu număr egal de moli.
 ! caiet | CH4 + 2O2 → CO2 + 2H2O; C2H6 + 7/2 O2 → 2CO2 + 3H2O; aerul are 20% O2.
-Ce volum de aer (c.n.) a consumat arderea Anei?
+Ce volum de aer (c.n.) consumă focul?
 + 123,2 L
 - 112 L
 - 246,4 L
@@ -612,9 +615,9 @@ Ce masă de negru de fum obține fabrica, teoretic?
 
 ? K 2 p31 E
 @ Mihai, 30 de ani, inginer energetician
-» „Colegii au făcut o schemă cu produsele din metan pentru noua fabrică, dar două săgeți sunt greșite.”
+» „Investitorii intră pe ușă într-o jumătate de oră, iar schema fabricii noastre de metan, de pe peretele de trei metri, are două săgeți greșite. Trebuie să știu ce acopăr cu vopsea.”
 ! caiet | Schema: „CH4 + H2O (Ni, 800 °C) → metanal. CH4 + ½O2 (400 °C, 60 atm) → CH3OH. CH4 + NH3 + 3/2 O2 (Pt, 1 000 °C) → HCN + 3H2O. Metanal la 400 °C și 60 atm.”
-Ce poate păstra Mihai corect din schemă?
+Ce poate rămâne pe perete?
 + la 400 °C și 60 atm, din metan se obține metanol
 - cu vapori de apă, pe nichel, se obține metanal
 + amonoxidarea metanului dă acid cianhidric
@@ -646,15 +649,15 @@ Ce volum total de gaz de sinteză (CO + H2) livrează domnul Radu?
 = Fiecare mol de metan dă 1 mol de CO și 2 mol de H2, adică 3 mol de gaz. Din 4 mol rezultă 12 mol, adică 12 × 22,4 = 268,8 L.
 
 ? K 2 p29 E
-@ Cristina, 45 de ani, profesoară de chimie
-» „Am pus patru flacoane pe un raft, de la cel mai puțin la cel mai mult oxidat, dar un elev le-a mutat.”
-! caiet | Flacoanele: R–CH3; R–CH2–OH; R–CH=O; R–COOH.
-Ce este adevărat despre gradul de oxidare al compușilor de pe raft?
-+ R–CH3 e cel mai puțin oxidat
-+ alcoolul R–CH2–OH e mai puțin oxidat decât aldehida R–CH=O
-+ acidul R–COOH e cel mai oxidat
-- aldehida e mai oxidată decât acidul carboxilic
-= Gradul de oxidare crește cu numărul de legături ale carbonului cu oxigenul: hidrocarbură < alcool < compus carbonilic < acid carboxilic.
+@ Domnul Gheorghe, 61 de ani, viticultor
+» „Un butoi de vin a rămas desfundat, iar la nunta de sâmbătă am turnat în pahare oțet. Am rămas și fără vin, și fără clienți, și vreau să văd ce s-a petrecut în butoi.”
+! reactiv | În butoi s-au găsit trei substanțe: CH3–CH2–OH, puțin CH3–CH=O și mult CH3–COOH.
+Ce este adevărat despre drumul vinului spre oțet?
++ etanolul e mai puțin oxidat decât etanalul
++ acidul acetic e cel mai oxidat dintre cele trei
++ etanul ar fi fost și mai puțin oxidat decât etanolul
+- etanalul e mai oxidat decât acidul acetic
+= Gradul de oxidare crește cu numărul de legături ale carbonului cu oxigenul: hidrocarbură < alcool < compus carbonilic < acid carboxilic. Aerul intrat în butoi a dus etanolul, prin etanal, până la acid acetic.
 
 ## Metanul. Acțiunea alcanilor asupra omului
 ? S 1 p30 I

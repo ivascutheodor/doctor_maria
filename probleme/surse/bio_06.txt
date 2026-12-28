@@ -19,24 +19,24 @@ Sâmburele nu se digeră, deci va ieși singur. Pe unde trece el, după gură?
 
 ? K 2 p74 D
 @ Tudor, 16 ani, elev
-» „Am arsuri sub coaste după masă de două luni. La endoscopie mi-au luat o probă chiar de după stomac.”
-! intrebare | Tudor îți arată biletul: „Biopsie prelevată la 3 cm după pilor.”
-Ce este adevărat despre locul de unde s-a luat proba lui Tudor?
-+ duodenul este prima porțiune a intestinului subțire
-+ după duoden urmează jejunul și ileonul
-+ cecul este prima porțiune a intestinului gros, departe de locul probei
-- duodenul face parte din intestinul gros
-= Duodenul este prima porțiune a intestinului subțire, chiar după stomac; urmează jejunul și ileonul. Cecul este prima porțiune a intestinului gros.
+» „Am înghițit o cameră video cât o pastilă, ca să vadă medicii de ce mă doare burta. Pe ecran a trecut de stomac, apoi s-a oprit și stă pe loc de o oră.”
+! intrebare | Tudor îți arată ultimul mesaj al camerei: „3 cm după pilor”.
+Ce este adevărat despre locul unde s-a oprit camera lui Tudor?
++ este în duoden, prima porțiune a intestinului subțire
++ dacă pornește din nou, urmează jejunul și apoi ileonul
++ mai are mult până la cec, prima porțiune a intestinului gros
+- este deja în intestinul gros
+= Imediat după pilor începe duodenul, prima porțiune a intestinului subțire. Urmează jejunul și ileonul, apoi cecul, primul segment al intestinului gros. Astfel de camere chiar se folosesc și ies singure.
 
 ? K 2 p75 L
 @ Monica, 34 de ani, contabilă
-» „Mă doare în partea dreaptă, sub coaste, după mâncăruri grase.”
+» „Am mâncat la Paște miel, slănină și salată cu maioneză, toate la aceeași masă. De atunci parcă am un bolovan sub coastele din dreapta.”
 ! analize | Ecografie: ficat, vezică biliară și pancreas cu aspect normal; nicio piatră.
-Organele Monicăi arată bine. Ce este adevărat despre organele care o ajută să digere grăsimile?
-+ ficatul, o glandă anexă a tubului digestiv, produce bila
-- vezica biliară produce bila
-+ pancreasul, tot o glandă anexă, își varsă sucul în duoden
-- splina participă la digestia grăsimilor
+Ce organe se luptă acum cu grăsimile din masa Monicăi?
++ ficatul, care produce bila
+- vezica biliară, care produce bila
++ pancreasul, care își varsă sucul în duoden
+- splina, care produce lipaze
 = Glandele anexe ale tubului digestiv sunt glandele salivare, ficatul și pancreasul. Ficatul produce bila, vezica biliară doar o depozitează, iar sucul pancreatic, cu lipaze, ajunge în duoden. Splina nu e glandă digestivă.
 
 ? S 1 p74 R
@@ -308,14 +308,14 @@ Cam cât îi trebuie prânzului lui Mihai să ajungă de la pilor la valva ileoc
 
 ? K 2 p78 L
 @ Domnul Paul, 63 de ani, grădinar
-» „Am balonări după masă și mi-e teamă că intestinul nu lucrează bine.”
-! analize | Înregistrarea mișcărilor intestinului subțire arată contracții regulate.
-Rezultatul domnului Paul e normal. Ce este adevărat despre intestinul lui subțire?
-+ contracțiile segmentare amestecă chimul de 8–12 ori pe minut
-+ undele peristaltice împing chimul spre colon
-+ undele peristaltice mută chimul cu 0,5–2 cm/s
-- contracțiile segmentare împing chimul înapoi spre stomac
-= Contracțiile segmentare amestecă chimul cu secrețiile, iar undele peristaltice îl împing încet spre colon, cu 0,5–2 cm/s.
+» „În toiul slujbei, când era liniște deplină, burta mea a început să cânte. S-a întors toată biserica spre mine. Mi-e teamă că intestinul meu nu lucrează bine.”
+! analize | Înregistrarea mișcărilor intestinului subțire arată contracții regulate, normale.
+Ce a făcut, de fapt, intestinul subțire al domnului Paul?
++ prin contracții segmentare, a amestecat chimul de 8–12 ori pe minut
++ prin unde peristaltice, a împins chimul spre colon
++ a mutat chimul încet, cu 0,5–2 cm/s
+- a împins chimul înapoi, spre stomac
+= Contracțiile segmentare amestecă chimul cu secrețiile, iar undele peristaltice îl împing încet spre colon, cu 0,5–2 cm/s. Zgomotele vin de la gazele și lichidul mișcate prin intestin. Domnul Paul e sănătos.
 
 ? S 2 p78 I
 @ Doamna Rodica, 50 de ani, croitoreasă
@@ -464,14 +464,14 @@ Ce molecule se absorb din zahărul din tortul Sofiei?
 
 ? K 3 p80 D
 @ Vlad, 17 ani, elev
-» „Am mâncat un sandviș mare cu pâine, șuncă și unt și am avut arsuri.”
-! intrebare | Vlad spune că a mâncat sandvișul în cinci minute, aproape nemestecat.
-Ce este adevărat despre digestia sandvișului lui Vlad?
-+ amidonul din pâine începe să fie digerat în gură
-+ proteinele din șuncă încep să fie digerate în stomac de pepsină, care digeră 20–30% din ele
+» „Am câștigat un concurs: opt sandvișuri cu unt și șuncă în zece minute. Trofeul e frumos, dar de atunci mă arde stomacul și râgâi a șuncă.”
+! intrebare | Vlad spune că n-a mestecat aproape nimic, ca să câștige timp.
+Ce este adevărat despre soarta sandvișurilor lui Vlad?
++ amidonul din pâine începe să fie digerat în gură, dar la el a stat acolo foarte puțin
++ pepsina din stomac digeră 20–30% din proteinele din șuncă
 + lipaza gastrică poate hidroliza grăsimile deja emulsionate
-- grăsimile din unt sunt digerate în intestin de tripsină
-= Tripsina e o enzimă pentru proteine; grăsimile din unt sunt digerate de lipaze, după emulsionarea cu săruri biliare. Bila nu are enzime.
+- grăsimile din unt vor fi digerate în intestin de tripsină
+= Tripsina e o enzimă pentru proteine; grăsimile din unt sunt digerate de lipaze, după emulsionarea cu săruri biliare. Mestecatul fragmentează hrana, de aceea stomacul lui Vlad are acum mult de lucru.
 
 ## Absorbția intestinală
 ? K 2 p80 D

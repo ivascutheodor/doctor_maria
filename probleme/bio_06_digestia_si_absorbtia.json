@@ -54,21 +54,21 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Am arsuri sub coaste după masă de două luni. La endoscopie mi-au luat o probă chiar de după stomac.”",
+   "plangere": "„Am înghițit o cameră video cât o pastilă, ca să vadă medicii de ce mă doare burta. Pe ecran a trecut de stomac, apoi s-a oprit și stă pe loc de o oră.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Tudor îți arată biletul: „Biopsie prelevată la 3 cm după pilor.”"
+     "text": "Tudor îți arată ultimul mesaj al camerei: „3 cm după pilor”."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre locul de unde s-a luat proba lui Tudor?",
+   "enunt": "Ce este adevărat despre locul unde s-a oprit camera lui Tudor?",
    "afirmatii": {
-    "1": "duodenul este prima porțiune a intestinului subțire",
-    "2": "după duoden urmează jejunul și ileonul",
-    "3": "cecul este prima porțiune a intestinului gros, departe de locul probei",
-    "4": "duodenul face parte din intestinul gros"
+    "1": "este în duoden, prima porțiune a intestinului subțire",
+    "2": "dacă pornește din nou, urmează jejunul și apoi ileonul",
+    "3": "mai are mult până la cec, prima porțiune a intestinului gros",
+    "4": "este deja în intestinul gros"
    },
    "afirmatii_corecte": [
     1,
@@ -85,7 +85,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Duodenul este prima porțiune a intestinului subțire, chiar după stomac; urmează jejunul și ileonul. Cecul este prima porțiune a intestinului gros.",
+   "explicatie_muffy": "Imediat după pilor începe duodenul, prima porțiune a intestinului subțire. Urmează jejunul și ileonul, apoi cecul, primul segment al intestinului gros. Astfel de camere chiar se folosesc și ies singure.",
    "pagina": 74,
    "pachet": 3
   },
@@ -96,7 +96,7 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Monica, 34 de ani, contabilă",
-   "plangere": "„Mă doare în partea dreaptă, sub coaste, după mâncăruri grase.”",
+   "plangere": "„Am mâncat la Paște miel, slănină și salată cu maioneză, toate la aceeași masă. De atunci parcă am un bolovan sub coastele din dreapta.”",
    "indicii": [
     {
      "unealta": "analize",
@@ -105,12 +105,12 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Organele Monicăi arată bine. Ce este adevărat despre organele care o ajută să digere grăsimile?",
+   "enunt": "Ce organe se luptă acum cu grăsimile din masa Monicăi?",
    "afirmatii": {
-    "1": "ficatul, o glandă anexă a tubului digestiv, produce bila",
-    "2": "vezica biliară produce bila",
-    "3": "pancreasul, tot o glandă anexă, își varsă sucul în duoden",
-    "4": "splina participă la digestia grăsimilor"
+    "1": "ficatul, care produce bila",
+    "2": "vezica biliară, care produce bila",
+    "3": "pancreasul, care își varsă sucul în duoden",
+    "4": "splina, care produce lipaze"
    },
    "afirmatii_corecte": [
     1,
@@ -927,21 +927,21 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Domnul Paul, 63 de ani, grădinar",
-   "plangere": "„Am balonări după masă și mi-e teamă că intestinul nu lucrează bine.”",
+   "plangere": "„În toiul slujbei, când era liniște deplină, burta mea a început să cânte. S-a întors toată biserica spre mine. Mi-e teamă că intestinul meu nu lucrează bine.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Înregistrarea mișcărilor intestinului subțire arată contracții regulate."
+     "text": "Înregistrarea mișcărilor intestinului subțire arată contracții regulate, normale."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Rezultatul domnului Paul e normal. Ce este adevărat despre intestinul lui subțire?",
+   "enunt": "Ce a făcut, de fapt, intestinul subțire al domnului Paul?",
    "afirmatii": {
-    "1": "contracțiile segmentare amestecă chimul de 8–12 ori pe minut",
-    "2": "undele peristaltice împing chimul spre colon",
-    "3": "undele peristaltice mută chimul cu 0,5–2 cm/s",
-    "4": "contracțiile segmentare împing chimul înapoi spre stomac"
+    "1": "prin contracții segmentare, a amestecat chimul de 8–12 ori pe minut",
+    "2": "prin unde peristaltice, a împins chimul spre colon",
+    "3": "a mutat chimul încet, cu 0,5–2 cm/s",
+    "4": "a împins chimul înapoi, spre stomac"
    },
    "afirmatii_corecte": [
     1,
@@ -958,7 +958,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Contracțiile segmentare amestecă chimul cu secrețiile, iar undele peristaltice îl împing încet spre colon, cu 0,5–2 cm/s.",
+   "explicatie_muffy": "Contracțiile segmentare amestecă chimul cu secrețiile, iar undele peristaltice îl împing încet spre colon, cu 0,5–2 cm/s. Zgomotele vin de la gazele și lichidul mișcate prin intestin. Domnul Paul e sănătos.",
    "pagina": 78,
    "pachet": 3
   },
@@ -1385,21 +1385,21 @@
    "dificultate": 3,
    "format": "dosarul_pacientului",
    "pacient": "Vlad, 17 ani, elev",
-   "plangere": "„Am mâncat un sandviș mare cu pâine, șuncă și unt și am avut arsuri.”",
+   "plangere": "„Am câștigat un concurs: opt sandvișuri cu unt și șuncă în zece minute. Trofeul e frumos, dar de atunci mă arde stomacul și râgâi a șuncă.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Vlad spune că a mâncat sandvișul în cinci minute, aproape nemestecat."
+     "text": "Vlad spune că n-a mestecat aproape nimic, ca să câștige timp."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre digestia sandvișului lui Vlad?",
+   "enunt": "Ce este adevărat despre soarta sandvișurilor lui Vlad?",
    "afirmatii": {
-    "1": "amidonul din pâine începe să fie digerat în gură",
-    "2": "proteinele din șuncă încep să fie digerate în stomac de pepsină, care digeră 20–30% din ele",
+    "1": "amidonul din pâine începe să fie digerat în gură, dar la el a stat acolo foarte puțin",
+    "2": "pepsina din stomac digeră 20–30% din proteinele din șuncă",
     "3": "lipaza gastrică poate hidroliza grăsimile deja emulsionate",
-    "4": "grăsimile din unt sunt digerate în intestin de tripsină"
+    "4": "grăsimile din unt vor fi digerate în intestin de tripsină"
    },
    "afirmatii_corecte": [
     1,
@@ -1416,7 +1416,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Tripsina e o enzimă pentru proteine; grăsimile din unt sunt digerate de lipaze, după emulsionarea cu săruri biliare. Bila nu are enzime.",
+   "explicatie_muffy": "Tripsina e o enzimă pentru proteine; grăsimile din unt sunt digerate de lipaze, după emulsionarea cu săruri biliare. Mestecatul fragmentează hrana, de aceea stomacul lui Vlad are acum mult de lucru.",
    "pagina": 80,
    "pachet": 5
   },

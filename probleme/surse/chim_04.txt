@@ -43,14 +43,14 @@ Ce trebuie să scrie corect pe butoi?
 
 ? K 2 p65 N
 @ Iulia, 29 de ani, studentă la chimie
-» „Am patru flacoane cu alcadiene fără etichete și trebuie să le sortez pe rafturi după cum sunt așezate dublele legături.”
-! trusa | I: CH2=C=CH2. II: CH2=CH–CH=CH2. III: CH2=CH–CH2–CH=CH2. IV: CH2=C(CH3)–CH=CH2.
-Ce este adevărat despre flacoanele Iuliei?
-+ în flaconul I dublele legături sunt cumulate
-+ în flaconul II dublele legături sunt conjugate
+» „Pisica a trecut noaptea peste raftul de probe și acum am patru flacoane cu alcadiene și patru etichete pe jos. Una dintre ele face cauciuc bun, celelalte îmi strică lotul.”
+! trusa | Modelele, după analiză: I: CH2=C=CH2. II: CH2=CH–CH=CH2. III: CH2=CH–CH2–CH=CH2. IV: CH2=C(CH3)–CH=CH2.
+Ce este adevărat despre flacoanele răsturnate ale Iuliei?
+- flaconul I are duble legături conjugate
++ flacoanele II și IV sunt cele bune pentru cauciuc, pentru că au duble legături conjugate
+- flaconul III are duble legături cumulate
 + în flaconul III dublele legături sunt izolate
-- flaconul III conține o alcadienă conjugată
-= Cumulate înseamnă că ambele duble legături pleacă de la același carbon (propadiena, alena). Conjugate înseamnă separate de o singură legătură simplă (1,3-butadiena, izoprenul). Izolate înseamnă separate de mai multe legături simple (1,4-pentadiena).
+= Cumulate înseamnă că ambele duble legături pleacă de la același carbon, ca în propadienă. Conjugate înseamnă separate de o singură legătură simplă, ca în 1,3-butadienă și în izopren: ele polimerizează 1,4 și dau cauciuc. Izolate înseamnă separate de mai multe legături simple, ca în 1,4-pentadienă.
 
 ? S 2 p65 N
 @ Domnul Grigore, 47 de ani, tehnolog la o fabrică de cauciuc
@@ -66,9 +66,9 @@ Ce nume trece domnul Grigore în registru?
 
 ? S 2 p65 T
 @ Cristina, 45 de ani, profesoară de chimie
-» „Am trei modele de alcadiene în trusă și vreau să le pun în vitrină în ordine, de la cea cu dublele legături cele mai apropiate.”
+» „Am o cameră de evadare cu temă de chimie. Seiful se deschide doar dacă pun trei modele în ordine, de la dublele legături cele mai apropiate la cele mai depărtate, iar cronometrul arată două minute.”
 ! trusa | 1 – CH2=CH–CH2–CH=CH2; 2 – CH2=C=CH2; 3 – CH2=CH–CH=CH2.
-În ce ordine le pune Cristina în vitrină?
+Ce cod deschide seiful Cristinei?
 + 2 – 3 – 1
 - 3 – 2 – 1
 - 1 – 3 – 2
@@ -78,9 +78,9 @@ Ce nume trece domnul Grigore în registru?
 
 ? S 2 p66 T
 @ Vlad, 17 ani, elev
-» „Am o minge nouă din cauciuc de izopren și am construit molecula de izopren cu trusa de chimie.”
-! trusa | Modelul are două tije duble între atomii de carbon, iar restul tijelor sunt simple.
-Câte legături π are o moleculă de izopren?
+» „Mi-am făcut acasă o lampă care ar trebui să arate ca o moleculă de izopren. Pentru fiecare legătură π trebuie să lipesc câte o bandă de leduri, iar banda e scumpă și n-am voie să greșesc.”
+! trusa | Modelul de izopren are cinci atomi de carbon; doi bețișoare între ei sunt duble, restul sunt simple.
+Câte benzi de leduri îi trebuie lui Vlad?
 + 2
 - 1
 - 3
@@ -90,9 +90,9 @@ Câte legături π are o moleculă de izopren?
 
 ? S 2 p65 O
 @ Ana, 27 de ani, laborantă
-» „Am primit o butelie pe care scrie doar «C4H6, aciclic». Ca să aflu ce e în ea, comand câte un etalon din fiecare substanță posibilă.”
+» „După cutremur, de pe o butelie a căzut jumătate de etichetă. A rămas doar «C4H6, catenă deschisă». Până nu aflu ce e, n-o mișc, așa că cer de la furnizor câte o probă din fiecare substanță posibilă.”
 ! caiet | Formula CnH2n-2 o au și alchinele, și alcadienele.
-Câte etaloane trebuie să comande Ana?
+Câte probe trebuie să ceară Ana?
 + 4: 1-butina, 2-butina, 1,2-butadiena și 1,3-butadiena
 - 2: doar 1-butina și 2-butina
 - 2: doar 1,2- și 1,3-butadiena
@@ -138,40 +138,42 @@ Ce masă de 1,4-dibromo-2-butenă trebuia să cântărească Ana?
 
 ? C 2 p66 O
 @ Domnul Radu, 42 de ani, chimist la rafinărie
-» „Bromurez complet 5,4 g de 1,3-butadienă și trebuie să comand bromul.”
-! caiet | CH2=CH–CH=CH2 + 2Br2 → CH2Br–CHBr–CHBr–CH2Br; M(C4H6) = 54; M(Br2) = 160.
-Ce masă de brom trebuie să comande domnul Radu?
+» „Dintr-o butelie de butadienă scapă gaz în hala închisă. Am legat furtunul la un vas cu brom, ca să rețină tot ce iese, dar dacă pun prea puțin brom, restul ajunge în plămânii noștri.”
+! cantar | În butelie mai sunt 5,4 g de 1,3-butadienă.
+! caiet | Bromul e în exces, deci se consumă ambele duble legături. M(C4H6) = 54; M(Br2) = 160.
+Ce masă de brom reține toată butadiena?
 + 32 g
 - 16 g
 - 64 g
 - 8 g
 - 54 g
-= 5,4 g de butadienă înseamnă 0,1 mol, care adiționează 0,2 mol de Br2: 0,2 × 160 = 32 g.
+= 5,4 g de butadienă înseamnă 0,1 mol. Fiecare moleculă are două duble legături, deci adiționează 2 mol de Br2: 0,2 × 160 = 32 g.
 
 ? C 2 p65 O
 @ Ștefan, 45 de ani, tehnolog
-» „Hidrogenez total 2,7 g de 1,3-butadienă și trebuie să comand hidrogenul.”
-! caiet | Fiecare dublă legătură adiționează un mol de H2; M(C4H6) = 54 g/mol; volumul molar 22,4 L/mol.
-Ce volum de H2 (c.n.) trebuie să comande Ștefan?
+» „Vreau să transform un rest de butadienă, care devine periculos dacă îl ținem mult în depozit, în butan de brichetă. Butelia mea de hidrogen e aproape goală și nu știu dacă ajunge.”
+! cantar | Restul de 1,3-butadienă: 2,7 g. M(C4H6) = 54 g/mol.
+! caiet | Catalizator de nichel; volumul molar 22,4 L/mol.
+Ce volum de H2 (c.n.) trebuie să mai fie în butelie?
 + 2,24 L
 - 1,12 L
 - 4,48 L
 - 0,56 L
 - 22,4 L
-= 2,7 g înseamnă 0,05 mol de butadienă; cu două duble legături, consumă 0,1 mol de H2, adică 2,24 L. Produsul este butanul.
+= 2,7 g înseamnă 0,05 mol de butadienă. Ca să ajungă la butan, fiecare mol adiționează 2 mol de H2, câte unul la fiecare dublă legătură: 0,1 mol, adică 2,24 L.
 
 ? K 2 p66 I
 @ Mihai, 30 de ani, inginer
-» „Fabrica a primit o cisternă de butadienă, iar șeful vrea s-o folosească fără să știe ce se poate face cu ea.”
-!- lupa | Cisterna e etanșă și are eticheta de gaz inflamabil.
-!+ apa_de_brom | Butadiena decolorează apa de brom, iar soluția de KMnO4 își pierde culoarea violetă.
+» „Un tren cu cisterne s-a oprit în gara noastră și pe una scrie doar «gaz inflamabil». Dacă e butan, pleacă mai departe. Dacă e butadienă, trebuie păzită, fiindcă poate reacționa chiar în cisternă.”
+!- lupa | Cisterna e etanșă și nu are lovituri.
+!+ apa_de_brom | O probă de gaz decolorează apa de brom, iar soluția de KMnO4 își pierde culoarea violetă.
 !- cantar | Cisterna e plină.
-Ce reacții poate face fabrica lui Mihai cu butadiena?
+Ce reacții poate da gazul din cisternă, dacă e butadienă?
 + adiție
 + oxidare
 + polimerizare
-+ copolimerizare, pentru cauciucuri sintetice
-= Având două duble legături, alcadienele dau toate reacțiile alchenelor: adiție, oxidare, polimerizare. Pentru cauciucurile sintetice este importantă copolimerizarea.
++ copolimerizare, cu alt monomer
+= Având două duble legături, butadiena dă toate reacțiile alchenelor: adiție, oxidare, polimerizare. Butanul ar fi lăsat apa de brom colorată. Prin copolimerizare din butadienă se fac cauciucuri sintetice.
 
 ## Polimerizarea alcadienelor
 ? S 2 p66 N
@@ -363,15 +365,15 @@ Din ce material e comutatorul lui Mihai?
 ## Cauciucul sintetic și copolimerizarea
 ? S 2 p68 O
 @ Domnul Grigore, 47 de ani, tehnolog la o fabrică de cauciuc
-» „Fabrica de anvelope cere de zece ori mai mult cauciuc decât pot da plantațiile cu care lucrăm.”
-! caiet | Comanda: cauciuc elastic, care să se poată vulcaniza ca cel natural.
-Ce soluție are domnul Grigore pentru comandă?
-+ cauciuc sintetic, care are proprietăți asemănătoare și se poate vulcaniza la fel
-- cauciuc natural nevulcanizat
-- gutapercă
-- ebonită
-- polietenă
-= Cauciucul sintetic a apărut tocmai pentru că producția de cauciuc natural nu mai făcea față cererii. Are proprietăți asemănătoare și se prelucrează și vulcanizează la fel.
+» „O ciupercă a uscat jumătate din plantația de Hevea de unde ne vine latexul. Avem comandă de anvelope pentru toate ambulanțele din județ și materia primă ajunge pentru două zile.”
+! caiet | Comanda cere un material elastic, care să se poată încălzi cu sulf în aceleași matrițe. În depozit avem butadienă și izopren.
+Ce poate face domnul Grigore ca ambulanțele să aibă anvelope?
++ să treacă la cauciuc sintetic, care se prelucrează și se vulcanizează la fel
+- să pună în matrițe cauciuc natural nevulcanizat, ca să economisească
+- să folosească gutapercă, fiindcă are aceeași formulă
+- să folosească ebonită, fiindcă e mai tare
+- să folosească polietenă de la fabrica de pungi
+= Cauciucul sintetic a apărut tocmai pentru că plantațiile nu mai făceau față cererii. Are proprietăți asemănătoare cu cele ale cauciucului natural și se prelucrează și se vulcanizează la fel. Gutaperca e sfărâmicioasă, iar ebonita nu e elastică.
 
 ? K 2 p68 E
 @ Andrei, 24 de ani, mecanic auto
@@ -423,14 +425,14 @@ Ce raport molar butadienă : acrilonitril are, de fapt, lotul lui Ștefan?
 
 ? K 2 p69 O
 @ Domnul Grigore, 47 de ani, tehnolog la o fabrică de cauciuc
-» „Primim comenzi de cauciuc sintetic de la mulți clienți și trebuie să plănuim producția pe anul viitor.”
-! caiet | Clienții de anul trecut: firme din industria auto, din construcții și din agricultură.
-Ce este adevărat despre comenzile domnului Grigore?
-+ industria de anvelope folosește mai mult de jumătate din producția mondială de cauciuc
-+ cauciucul sintetic se folosește la furtunuri, garnituri și benzi transportoare
-- cauciucul sintetic nu poate fi vulcanizat
-- cauciucul sintetic nu se folosește în industria auto
-= Cauciucul sintetic se folosește aproape peste tot. Cel mai mare consumator e industria de anvelope, iar cauciucul sintetic se prelucrează și se vulcanizează la fel ca cel natural.
+» „A luat foc depozitul și am salvat doar cisternele cu butadienă, stiren și acrilonitril. Până luni trebuie să livrez anvelope, furtunuri de benzină și bandă transportoare pentru o mină.”
+! caiet | Harta reactoarelor: în fiecare pot polimeriza deodată doi monomeri diferiți.
+Ce este adevărat despre ce poate livra domnul Grigore?
++ din butadienă și stiren poate face cauciucul cel mai potrivit pentru anvelope
++ din butadienă și acrilonitril poate face furtunurile de benzină
+- fără latex din Hevea nu poate livra nimic elastic
++ banda transportoare se poate face din cauciuc sintetic
+= Butadiena cu stirenul dă Buna S, cel mai potrivit pentru anvelope. Butadiena cu acrilonitrilul dă Buna N, insolubil în alcani, bun pentru furtunuri de benzină. Cauciucul sintetic se folosește și la benzi transportoare, garnituri sau curele.
 
 ? C 3 p70 T
 @ Domnul Radu, 42 de ani, chimist la rafinărie
@@ -456,3 +458,291 @@ Ce masă de butadienă trebuia să cântărească domnul Radu?
 - 1 – 2 – 3 – 4
 - 2 – 3 – 1 – 4
 = Din latex se obține cauciucul brut, cis-poliizopren. El se amestecă cu sulf și se modelează, iar obiectul modelat se încălzește în formă, ca să se vulcanizeze și să devină elastic pe un domeniu larg de temperatură.
+
+## Definiție, denumire, clasificare
+? K 3 p65 E
+@ Radu, 42 de ani, sudor
+» „Pe butelia veche cu care tai metal scrie «metilacetilenă și propadienă, C3H4». Vânzătorul zice că e același gaz scris de două ori, ca să pară mai scump.”
+! trusa | Modelele celor două gaze: CH≡C–CH3 și CH2=C=CH2.
+! reactiv | La testul cu [Ag(NH3)2]OH apare un precipitat, iar din vas mai iese doar unul dintre gaze.
+Ce este adevărat despre gazele din butelia lui Radu?
++ sunt izomeri de funcțiune: o alchină și o alcadienă
+- propadiena are duble legături conjugate
++ propadiena nu reacționează cu reactivul Tollens
+- sunt aceeași substanță, cu două denumiri
+= Propina și propadiena au aceeași formulă, C3H4, dar fac parte din clase diferite. În propadienă (alenă) dublele legături sunt cumulate, pe același carbon. Doar propina are hidrogen la carbonul triplu legat, deci doar ea dă precipitat cu reactivul Tollens.
+
+? S 2 p65 E
+@ Elisa, 31 de ani, farmacistă
+» „Vama mi-a oprit un colet cu un solvent. Pe factură scrie «4,5-dimetil-2,5-hexadienă» și, dacă nu trimit până la prânz numele corect, îl întorc din drum.”
+! trusa | Modelul substanței din colet: CH2=C(CH3)–CH(CH3)–CH=CH–CH3.
+Ce nume trimite Elisa la vamă?
++ 2,3-dimetil-1,4-hexadienă
+- 4,5-dimetil-2,5-hexadienă
+- 2,3-dimetil-1,3-hexadienă
+- 2,3-dimetil-1,4-pentadienă
+- 4,5-dimetil-2,4-hexadienă
+= Catena de bază are 6 atomi de carbon și se numerotează de la capătul care dă dublelor legături cele mai mici numere: 1 și 4, nu 2 și 5. Grupele metil ajung atunci la C2 și C3.
+
+? K 2 p65 N
+@ Doamna Rodica, 50 de ani, cofetăreasă
+» „Siropul meu cu conservant a prins mucegai și acum miroase a petrol lampant. N-a fost niciun strop de petrol în cofetărie, dar inspectorul vrea să mă închidă.”
+! reactiv | Din aerul de deasupra siropului s-a separat o hidrocarbură cu 5 atomi de carbon în catenă dreaptă și două duble legături, la C1 și la C3.
+! caiet | Fișa conservantului: unele mucegaiuri rup o grupă COOH din acidul sorbic și lasă în urmă o hidrocarbură mirositoare.
+Ce este adevărat despre hidrocarbura din siropul doamnei Rodica?
++ este 1,3-pentadiena
++ este izomeră cu izoprenul
+- are duble legături izolate
++ are formula moleculară C5H8
+= Mucegaiul poate transforma acidul sorbic în 1,3-pentadienă, care miroase a petrol. Dublele ei legături sunt despărțite de o singură legătură simplă, deci sunt conjugate. Izoprenul are tot formula C5H8, dar catena lui e ramificată. Siropul trebuie aruncat.
+
+? S 2 p65 N
+@ Domnul Aurel, 66 de ani, pădurar
+» „Pe caniculă, peste pădurea mea de stejari se face o ceață albăstruie. Senzorul de incendiu urlă că e hidrocarbură în aer, dar nu arde nimic și nu trece nicio conductă pe aici.”
+! cantar | Vaporii prinși lângă frunze sunt de 34 de ori mai grei decât hidrogenul, M(H2) = 2.
+! trusa | Catena e ramificată și are două legături duble, separate de o legătură simplă.
+Ce hidrocarbură scot stejarii domnului Aurel?
++ izopren
+- 1,3-butadienă
+- 1,3-pentadienă
+- propadienă
+- 1,4-pentadienă
+= M = 34 × 2 = 68 g/mol, adică C5H8. Dintre alcadienele C5H8, izoprenul (2-metil-1,3-butadiena) e cel conjugat și ramificat. Mulți copaci scot izopren în aer când e foarte cald, deci alarma e falsă, dar hidrocarbura e adevărată.
+
+## Reacții de adiție
+? S 2 p66 X
+@ Bianca, 34 de ani, tehnician într-un laborator de sinteză
+» „Voiam un derivat de butadienă cu doi atomi de brom. A sunat alarma de incendiu, am ieșit afară și robinetul cu brom a rămas deschis peste balon jumătate de oră.”
+! apa_de_brom | Produsul din balon nu mai decolorează apa de brom.
+Ce s-a format în balonul uitat de Bianca?
++ 1,2,3,4-tetrabromobutan
+- 1,4-dibromo-2-butenă
+- 3,4-dibromo-1-butenă
+- 1,4-dibromobutan
+- 2,3-dibromobutan
+= Cu un mol de brom rămâne o dublă legătură, care ar decolora apa de brom. Cu brom în exces se adiționează 2 mol, câte unul pentru fiecare dublă legătură, și apare derivatul tetrabromurat, saturat.
+
+? K 2 p66 X
+@ Domnul Ștefan, 51 de ani, inginer la o fabrică de neopren
+» „Fac monomer pentru costume de scafandru și am nevoie de 3,4-dicloro-1-butenă. Am trecut clor prin butadienă, mol la mol, iar din reactor a curs mai ales altceva.”
+! trusa | Modelele celor două lichide din reactor: ClCH2–CH=CH–CH2Cl și CH2=CH–CHCl–CH2Cl.
+Ce este adevărat despre cele două lichide din reactorul domnului Ștefan?
++ au aceeași formulă moleculară, C4H6Cl2
++ cel nedorit s-a format prin adiție în pozițiile 1,4
++ cel dorit s-a format prin adiție în pozițiile 3,4
++ amândouă pot decolora apa de brom
+= Clorul se adiționează la butadienă asemănător cu bromul: în pozițiile 1,4 și în pozițiile 3,4. Cei doi produși sunt izomeri și fiecare mai are câte o dublă legătură, deci decolorează apa de brom.
+
+? S 3 p66 I
+@ Andrei, 24 de ani, tehnician la un depozit de butelii
+» „Cineva a schimbat între ele etichetele a două butelii, una cu 1-butenă și una cu 1,3-butadienă. Dacă trimit butena la reactorul de cauciuc, stric un lot de zece tone.”
+!- lupa | Buteliile au aceeași culoare și același robinet.
+!- apa_de_brom | Ambele gaze decolorează apa de brom.
+!+ cantar | 0,1 mol din gazul din butelia din stânga consumă cel mult 32 g de brom. M(Br2) = 160 g/mol.
+Ce gaz e în butelia din stânga?
++ 1,3-butadienă, pentru că fiecare moleculă leagă două molecule de brom
+- 1-butenă, pentru că fiecare moleculă leagă o moleculă de brom
+- 1-butenă, pentru că fiecare moleculă leagă două molecule de brom
+- 1,3-butadienă, pentru că fiecare moleculă leagă o moleculă de brom
+- niciunul dintre ele: gazul e butan
+= 32 g de brom înseamnă 0,2 mol, adică 2 mol de brom la fiecare mol de gaz. Butena are o singură dublă legătură și ar fi consumat doar 16 g. Decolorarea singură nu le deosebește, pentru că ambele sunt nesaturate.
+
+? K 3 p66 E
+@ Teodora, 26 de ani, chimistă
+» „Un stagiar a pus în dulapul cu substanțe saturate flaconul cu produsul principal dintre butadienă și brom, 1 mol la 1 mol. Pe etichetă a scris «1,2-dibromobutan». A doua zi, dopul sărise.”
+! reactiv | Analiza produsului: C4H6Br2, cu câte un atom de brom la fiecare capăt al catenei.
+Ce este adevărat despre substanța din flaconul Teodorei?
+- este un compus saturat
+- s-a format prin adiție în pozițiile 3,4
+- eticheta stagiarului e corectă
++ mai poate adiționa un mol de brom
+= Produsul principal este 1,4-dibromo-2-butena. După adiția 1,4 rămâne o dublă legătură între C2 și C3, deci compusul e nesaturat și mai poate adiționa brom, până la 1,2,3,4-tetrabromobutan.
+
+## Polimerizarea alcadienelor
+? S 1 p66 N
+@ Domnul Radu, 42 de ani, chimist la rafinărie
+» „O țeavă în care a rămas butadienă uitată din primăvară s-a umflat și a crăpat ca o conservă. Înăuntru nu mai e gaz, ci o masă albă, ca floricelele de porumb.”
+! reactiv | Masa albă conține doar C și H, în aceeași proporție ca gazul, dar masa ei molară e de mii de ori mai mare.
+Ce s-a petrecut cu butadiena în țeavă?
++ a polimerizat: moleculele s-au legat între ele în lanțuri uriașe
+- a ars, iar masa albă e cenușă
+- s-a hidrogenat până la butan
+- s-a vulcanizat cu aerul din țeavă
+- a înghețat, fiindcă țeava e afară
+= Alcadienele conjugate polimerizează, iar polimerul are aceeași compoziție procentuală ca monomerul. În instalații, urmele de oxigen pot porni reacția în locuri uitate. Polimerul crește și poate crăpa țeava, de aceea butadiena se depozitează cu inhibitori.
+
+? K 3 p67 X
+@ Ștefan, 45 de ani, tehnolog
+» „Cineva a umblat noaptea la reactorul de Buna. Dimineața, în loc de cauciuc pentru anvelope, am scos un material moale, din care nu iese nimic bun.”
+! trusa | Bucata de lanț arată așa: –CH2–CH(CH=CH2)–CH2–CH(CH=CH2)–.
+Ce este adevărat despre materialul scos de Ștefan?
+- lanțurile s-au format prin adiții 1,4
+- are lanțuri filiforme, fără ramificații
+- este polimerul cu cea mai mare importanță industrială
++ are aceeași compoziție procentuală ca polibutadiena obișnuită
+= În anumite condiții butadiena polimerizează prin adiții 1,2. Lanțul are atunci ramificații –CH=CH2, iar polimerul nu are importanță industrială. Compoziția rămâne (C4H6)n, pentru că atomii sunt aceiași, doar legați altfel.
+
+? C 3 p70 T
+@ Dan, 33 de ani, pompier
+» „A ars un magazin de scufundări și fumul din costume ne-a înțepat ochii prin mască. Costumele erau din neopren, iar clorul din ele a ieșit ca acid clorhidric.”
+! cantar | A ars complet neopren pur: 177 g.
+! caiet | Unitatea neoprenului: C4H5Cl. Fiecare atom de Cl formează o moleculă de HCl. C = 12, H = 1, Cl = 35,5.
+Ce masă de acid clorhidric a ieșit în fum?
++ 73 g
+- 36,5 g
+- 146 g
+- 71 g
+- 177 g
+= M(C4H5Cl) = 88,5 g/mol, deci 177 g înseamnă 2 mol de unități, cu 2 mol de clor. Rezultă 2 mol de HCl: 2 × 36,5 = 73 g. De aceea pompierii intră în astfel de fum cu aparat de respirat.
+
+? C 3 p70 T
+@ Domnul Grigore, 47 de ani, tehnolog la o fabrică de cauciuc
+» „Poliția a confiscat alcool de contrabandă și, în loc să-l verse, ni l-a dat nouă. Îl trecem în butadienă, iar din ea facem cauciuc pentru saltele de judo.”
+! cantar | Etanol pur în alcoolul confiscat: 460 kg.
+! caiet | 2CH3–CH2–OH → CH2=CH–CH=CH2 + 2H2O + H2, randament 75%. Toată butadiena obținută polimerizează. M(C2H5OH) = 46; M(C4H6) = 54.
+Ce masă de cauciuc obține domnul Grigore?
++ 202,5 kg
+- 270 kg
+- 405 kg
+- 345 kg
+- 540 kg
+= 460 kg înseamnă 10 kmol de etanol, care dau teoretic 5 kmol de butadienă, adică 270 kg. Cu randament 75% rămân 202,5 kg. La polimerizare masa nu se schimbă, deci ies 202,5 kg de cauciuc.
+
+## Cauciucul natural
+? K 2 p68 X
+@ Domnul Victor, 60 de ani, ghid de expediții
+» „În Antarctica, la minus 45 de grade, mi-am lovit mănușa din cauciuc brut de o ladă și s-a spart ca o farfurie. Cizmele, tot din cauciuc, se îndoaie fără nicio problemă.”
+! caiet | Fișa cizmelor: cauciuc natural încălzit la 135 °C cu 2% sulf. Fișa mănușilor: cauciuc natural, fără alte adaosuri.
+Ce este adevărat despre echipamentul domnului Victor?
++ sub 0 °C cauciucul brut cristalizează și devine casant
++ cizmele rămân elastice până pe la –70 °C
++ între lanțurile de poliizopren din cizme există punți de sulf
+- mănușile s-ar fi purtat la fel și dacă erau vulcanizate
+= Cauciucul brut e elastic doar între 0 și 30 °C, iar la ger se sparge la lovire. Prin vulcanizare apar punți de sulf între macromolecule și domeniul de elasticitate se lărgește: –70 până la +140 °C.
+
+? S 2 p68 X
+@ Domnul Petre, 75 de ani, restaurator de motociclete
+» „Am copt în cuptor garnituri pentru o motocicletă din 1938. Am pus sulf «după ochi». Din matriță au ieșit niște rondele negre, tari ca piatra, și una a crăpat când am strâns șurubul.”
+! cantar | Restul amestecului necopt: 35 g de sulf la 100 g de cauciuc.
+Ce a greșit domnul Petre?
++ a pus prea mult sulf și a obținut ebonită
+- a pus prea puțin sulf și cauciucul a rămas brut
+- a încălzit amestecul și cauciucul s-a transformat în gutapercă
+- a folosit cauciuc natural, care nu se poate vulcaniza
+- a lăsat cauciucul la aer și s-a dizolvat
+= Pentru garnituri elastice ajung 0,5–5% sulf. Cu 25–40% sulf cauciucul devine ebonită: dură, rezistentă și deloc elastică. E bună ca izolator electric, nu ca garnitură.
+
+? K 3 p68 N
+@ Doamna Corina, 52 de ani, curatoare la un muzeu
+» „Am despăturit un impermeabil din 1830, făcut din două pânze lipite cu cauciuc. Stratul dintre pânze s-a făcut firimituri în mâinile mele. A stat aproape două sute de ani la aer, într-un dulap.”
+! lupa | Firimiturile sunt uscate și crăpate, fără urme de apă sau de mucegai.
+! reactiv | Polimer (C5H8)n, fără niciun atom de sulf.
+Ce este adevărat despre cauciucul din impermeabil?
+- a fost vulcanizat înainte de a fi pus între pânze
+- s-a dizolvat în ploaie, fiind solubil în apă
+- este un cauciuc sintetic
++ a îmbătrânit sub acțiunea oxigenului din aer
+= Cauciucul natural este insolubil în apă, de aceea ținea ploaia afară. În timp însă oxigenul îl „îmbătrânește” și îl face sfărâmicios. Fără sulf în el, nu fusese vulcanizat, iar cauciucul sintetic nici nu exista în 1830.
+
+? S 2 p68 I
+@ Domnul Vasile, 58 de ani, șofer de cisternă
+» „Am călcat cu amândouă cizmele într-o baltă de benzină. Cizma dreaptă, peticită de mine cu cauciuc brut, s-a făcut cleioasă și a rămas lipită de asfalt. Cea stângă, din fabrică, n-are nimic.”
+!- lupa | Cizma stângă e murdară, dar întreagă.
+!- cantar | Cizmele cântăreau la fel când erau noi.
+!+ reactiv | În cauciucul cizmei stângi se găsește 3% sulf, legat între lanțuri. În petic nu este deloc sulf.
+De ce a rezistat cizma stângă a domnului Vasile?
++ cauciucul vulcanizat nu se dizolvă în hidrocarburi
+- cauciucul brut nu se dizolvă în benzină
+- benzina dizolvă doar cauciucul care conține sulf
+- cizma stângă e din gutapercă
+- sulful a transformat benzina în apă
+= Cauciucul brut se dizolvă în benzină, benzen și sulfură de carbon, de aceea peticul s-a făcut clei. Punțile de sulf leagă lanțurile între ele, iar cauciucul vulcanizat nu se mai dizolvă în hidrocarburi.
+
+? S 3 p67 N
+@ Cosmin, 28 de ani, scafandru
+» „Am scos de pe fundul mării o bucată de cablu de telegraf de pe la 1860. Firul de cupru e învelit într-un material maroniu. Credeam că e cauciuc, dar nu se întinde deloc și se sfărâmă între degete.”
+! reactiv | Învelișul e un polimer natural (C5H8)n.
+! trusa | În model, grupele –CH2– ale catenei stau de o parte și de alta a fiecărei duble legături.
+Din ce e făcut învelișul cablului găsit de Cosmin?
++ gutapercă, adică trans-poliizopren
+- cauciuc natural, adică cis-poliizopren
+- polibutadienă
+- neopren
+- ebonită
+= Gutaperca și cauciucul natural au aceeași formulă, (C5H8)n, dar se deosebesc prin așezarea grupelor CH2 față de dubla legătură. Forma trans e sfărâmicioasă și lipsită de elasticitate. Primele cabluri telegrafice de sub mare chiar au fost izolate cu gutapercă.
+
+## Cauciucul sintetic și copolimerizarea
+? C 2 p70 T
+@ Domnul Grigore, 47 de ani, tehnolog la o fabrică de cauciuc
+» „Un studio de film vrea anvelope de camion ca în Primul Război Mondial, din primul cauciuc sintetic german. Am refăcut rețeta Bayer de atunci, iar la premieră nu pot veni cu roți lipsă.”
+! cantar | În reactor am pus 2 t de 2,3-dimetil-1,3-butadienă.
+! caiet | Reacția de polimerizare are randamentul de 60%.
+Ce masă de cauciuc iese din reactor?
++ 1 200 kg
+- 2 000 kg
+- 800 kg
+- 600 kg
+- 3 333 kg
+= La polimerizare, masa polimerului este egală cu masa monomerului transformat: 60% din 2 000 kg înseamnă 1 200 kg. Acesta a fost primul cauciuc sintetic fabricat la scară industrială.
+
+? S 2 p68 N
+@ Domnul Nelu, 58 de ani, mecanic de locomotivă
+» „Burduful dintre vagoane, din cauciuc natural, crapă la doi ani, tot la soare și în vânt. La trenul celălalt burduful ține de doisprezece ani, pe aceeași linie.”
+! reactiv | Burduful bun conține un atom de clor la fiecare patru atomi de carbon. Burduful crăpat nu conține clor.
+De ce ține mai mult burduful de la trenul celălalt?
++ e din neopren, care rezistă mai bine la oxidare decât cauciucul natural
+- e din Buna N, care conține clor
+- e din cauciuc natural nevulcanizat
+- e din gutapercă, care e mai elastică
+- e din ebonită, care se îndoaie mai ușor
+= Un atom de clor la patru atomi de carbon arată unitatea cloroprenului, C4H5Cl. Neoprenul vulcanizat are proprietăți mecanice comparabile cu ale cauciucului natural, dar rezistă mai bine la oxidare, adică îmbătrânește mai greu.
+
+? C 3 p69 T
+@ Teodora, 26 de ani, chimistă
+» „Fac un lot de cauciuc Buna N pentru mănușile unei echipe care curăță plaja de petrol după un naufragiu. Echipa pleacă la noapte iar materialul trebuie să ajungă pentru toți.”
+! caiet | Rețeta: butadienă și acrilonitril în raport molar 1 : 3. M(C4H6) = 54; M(C3H3N) = 53.
+! cantar | În reactor sunt 10 mol de butadienă și cantitatea potrivită de acrilonitril. Totul polimerizează.
+Ce masă de cauciuc obține Teodora?
++ 2 130 g
+- 2 150 g
+- 1 070 g
+- 1 590 g
+- 540 g
+= La 10 mol de butadienă merg 30 mol de acrilonitril. Masa copolimerului este suma maselor celor doi monomeri: 10 × 54 + 30 × 53 = 540 + 1 590 = 2 130 g.
+
+? K 2 p68 E
+@ Andrei, 24 de ani, mecanic auto
+» „Am găsit pe internet anvelope «Buna S» la jumătate de preț. În anunț scrie că sunt dintr-un singur monomer, din latex de Hevea, că au azot în lanț și că nu se pot vulcaniza.”
+! reactiv | Analiza unei bucăți din anvelopă: unități de butadienă și unități de stiren.
+Ce afirmații din anunț despre cauciucul Buna S sunt adevărate?
+- este obținut dintr-un singur monomer
+- este obținut din latex de Hevea brasiliensis
+- are azot în lanț
+- nu se poate vulcaniza
+= Buna S este copolimerul butadienei cu stirenul: are doi monomeri, e sintetic și conține doar C și H. Azot are Buna N, făcut cu acrilonitril. Cauciucul sintetic se vulcanizează la fel ca cel natural. Anvelopa poate fi bună, dar vânzătorul nu știe ce vinde.
+
+? S 2 p69 O
+@ Cristina, 45 de ani, asistentă medicală
+» „Mănușile din latex îmi umplu mâinile de bășici, așa că n-am voie nimic din arborele de cauciuc. În plus, dau toată ziua cu ulei de parafină, iar perechea de probă s-a topit pe mine.”
+! caiet | Uleiul de parafină este un amestec de alcani. Catalogul are mănuși din patru feluri de cauciuc și din gutapercă.
+Ce mănuși comandă Cristina?
++ din cauciuc butadien-acrilonitrilic, sintetic și insolubil în alcani
+- din cauciuc natural brut, insolubil în alcani
+- din cauciuc natural vulcanizat, fiindcă nu mai conține latex
+- din ebonită, fiindcă e foarte elastică
+- din gutapercă, fiindcă e sintetică
+= Buna N, cauciucul butadien-acrilonitrilic, nu vine din latex și este insolubil în alcani, deci rezistă la uleiul de parafină. Este chiar materialul mănușilor „de nitril” din spitale.
+
+## Cauciucul natural
+? C 3 p67 T
+@ Domnul Aurel, 66 de ani, pădurar
+» „Cineva aruncă gunoaie într-o peșteră din pădure și le dă foc. Ieri au ars acolo mingi și cizme vechi de cauciuc, iar când am intrat după ei m-a luat cu amețeală.”
+! cantar | Cauciuc natural ars complet: 68 g.
+! caiet | Fiecare unitate: C5H8 + 7O2 → 5CO2 + 4H2O; M(C5H8) = 68; aerul are 20% oxigen; volumul molar 22,4 L/mol.
+Ce volum de aer (c.n.) a rămas fără oxigen în peșteră?
++ 784 L
+- 156,8 L
+- 112 L
+- 560 L
+- 31,36 L
+= 68 g de cauciuc înseamnă 1 mol de unități C5H8, care consumă 7 mol de O2, adică 156,8 L. Aerul are 20% oxigen, deci volumul de aer e de 5 ori mai mare: 784 L. Într-un loc închis, focul ia oxigenul de care ai nevoie ca să respiri.

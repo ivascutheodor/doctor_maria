@@ -202,11 +202,11 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Domnul Costel, 55 de ani, tâmplar",
-   "plangere": "„Am căzut de pe scară: mă doare coapsa, capul și încheietura mâinii.”",
+   "plangere": "„Reparam un pod vechi și a cedat scândura sub mine. Am trecut prin tavan și am aterizat în bucătărie. Mă doare coapsa, capul și încheietura mâinii.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Radiografii: fisură în femur, în osul parietal și în două oase de la încheietura mâinii."
+     "text": "Radiografii: trei fisuri: în coapsă, în partea laterală a bolții craniului și la încheietura mâinii."
     }
    ],
    "investigatii": null,
@@ -215,8 +215,8 @@
    "afirmatii": {
     "1": "femurul este un os lung, cu diafiză și epifize",
     "2": "parietalul este un os lat",
-    "3": "oasele de la încheietura mâinii (carpiene) sunt oase scurte",
-    "4": "parietalul este un os scurt"
+    "3": "carpienele sunt oase scurte",
+    "4": "femurul este un os lat, fiind cel mai mare din corp"
    },
    "afirmatii_corecte": [
     1,
@@ -337,7 +337,7 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Monica, 34 de ani, contabilă",
-   "plangere": "„Am avut un accident de mașină și mă doare toată fața: nasul, pomeții și falca.”",
+   "plangere": "„M-a lovit airbagul drept în față. M-a salvat, dar mă dor nasul, pomeții și falca, iar când mușc aud un pocnet.”",
    "indicii": [
     {
      "unealta": "analize",
@@ -346,12 +346,12 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre oasele feței lovite ale Monicăi?",
+   "enunt": "Ce este adevărat despre oasele lovite ale Monicăi?",
    "afirmatii": {
-    "1": "mandibula și vomerul sunt oase nepereche ale viscerocraniului",
-    "2": "sfenoidul este un os al feței",
-    "3": "fața are șase perechi de oase, între care nazalele și zigomaticele",
-    "4": "mandibula este un os pereche"
+    "1": "mandibula este un os nepereche al feței",
+    "2": "toate trei fac parte din neurocraniu",
+    "3": "nazalele și zigomaticele sunt oase perechi ale feței",
+    "4": "mandibula este un os pereche, ca maxilarul"
    },
    "afirmatii_corecte": [
     1,
@@ -367,7 +367,7 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Viscerocraniul are șase oase perechi (maxilare, palatine, nazale, lacrimale, zigomatice, cornete nazale inferioare) și două nepereche: vomerul și mandibula. Sfenoidul aparține neurocraniului.",
+   "explicatie_muffy": "Viscerocraniul are șase oase perechi (maxilare, palatine, nazale, lacrimale, zigomatice, cornete nazale inferioare) și două nepereche: vomerul și mandibula. Neurocraniul formează cutia craniană.",
    "pagina": 64,
    "pachet": 3
   },
@@ -752,7 +752,7 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Domnul Paul, 63 de ani, grădinar",
-   "plangere": "„Am căzut pe șold și mă doare tot bazinul când merg.”",
+   "plangere": "„Am întors spatele unui berbec și mi-a venit cu coarnele în șold. Am zburat peste gard. Acum mă doare tot bazinul la fiecare pas.”",
    "indicii": [
     {
      "unealta": "analize",
@@ -763,10 +763,10 @@
    "document": null,
    "enunt": "Ce este adevărat despre bazinul domnului Paul?",
    "afirmatii": {
-    "1": "bazinul este format doar din sacru",
-    "2": "osul coxal provine din sudarea ilionului, ischionului și pubisului",
-    "3": "osul coxal este un os scurt",
-    "4": "posterior, oasele coxale se articulează cu sacrul, formând bazinul"
+    "1": "osul fisurat este un os scurt",
+    "2": "osul fisurat provine din sudarea ilionului, ischionului și pubisului",
+    "3": "bazinul este format doar din sacru",
+    "4": "în spate, oasele coxale se articulează cu sacrul"
    },
    "afirmatii_corecte": [
     2,
@@ -970,7 +970,7 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Doamna Lucia, 71 de ani, pensionară",
-   "plangere": "„Mi-am rupt încheietura mâinii la o căzătură foarte ușoară.”",
+   "plangere": "„Mi-am rupt încheietura deschizând un borcan de murături. Un borcan! Am auzit un pocnet și credeam că e capacul.”",
    "indicii": [
     {
      "unealta": "analize",
@@ -979,10 +979,10 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre compoziția oaselor doamnei Lucia?",
+   "enunt": "Ce este adevărat despre oasele doamnei Lucia?",
    "afirmatii": {
-    "1": "matricea organică este formată în cea mai mare parte din fibre de colagen",
-    "2": "osul conține 80% apă",
+    "1": "sărurile care îi lipsesc dau, în mod normal, duritatea osului",
+    "2": "osul normal conține 80% apă",
     "3": "cea mai importantă substanță cristalină din os este hidroxiapatita",
     "4": "colagenul dă duritatea, iar sărurile rezistența la tensiune"
    },
@@ -1396,20 +1396,20 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Domnul Ion, 72 de ani, fost miner",
-   "plangere": "„Nu-mi mai pot strânge buzele să fluier și supa îmi curge pe colțul gurii.”",
+   "plangere": "„Am vrut să suflu în lumânările de pe tort și aerul a ieșit tot pe colțul gurii. N-am stins niciuna. Și ciorba îmi curge tot pe acolo.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Mușchiul din jurul gurii, pe partea dreaptă, nu se strânge."
+     "text": "Mușchiul din jurul gurii, pe partea dreaptă, nu se strânge. Burta se umflă normal la inspir, iar brațele îndoaie cotul cu forță."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Mușchiul slăbit al domnului Ion e cel din jurul gurii. Ce este adevărat despre forma mușchilor?",
+   "enunt": "Ce este adevărat despre forma mușchilor domnului Ion?",
    "afirmatii": {
-    "1": "orbicularul buzelor este un mușchi circular",
+    "1": "orbicularul buzelor, cel slăbit, este un mușchi circular",
     "2": "bicepsul este un mușchi fusiform",
-    "3": "diafragma are formă de cupolă",
+    "3": "diafragma, care lucrează la inspir, are formă de cupolă",
     "4": "marele dorsal este un mușchi circular"
    },
    "afirmatii_corecte": [
@@ -1427,7 +1427,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Bicepsul și tricepsul sunt fusiformi, diafragma e o cupolă, orbicularii și sfincterele sunt circulari, iar marele dorsal și marele drept abdominal sunt patrulateri. Trapezul are formă de trapez.",
+   "explicatie_muffy": "Bicepsul și tricepsul sunt fusiformi, diafragma e o cupolă, orbicularii și sfincterele sunt circulari, iar marele dorsal și marele drept abdominal sunt patrulateri. Fără orbicularul buzelor nu poți sufla în lumânări.",
    "pagina": 68,
    "pachet": 3
   },
@@ -1792,19 +1792,19 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Mihai, 30 de ani, maratonist",
-   "plangere": "„Mă dor mușchii coapselor după ce am alergat la vale.”",
+   "plangere": "„Am coborât un munte în alergare, zece kilometri numai la vale. Azi pot urca scările, dar le cobor cu spatele, ținându-mă de balustradă.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Mihai spune că mușchii s-au încordat și s-au lungit în același timp la fiecare pas."
+     "text": "Mihai spune că, la fiecare pas la vale, coapsele i se încordau și se lungeau în același timp."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre contracțiile mușchilor lui Mihai?",
+   "enunt": "Ce este adevărat despre contracțiile din coapsele lui Mihai?",
    "afirmatii": {
     "1": "un mușchi lucrează doar într-un singur tip de contracție",
-    "2": "în contracția auxotonică variază și lungimea, și tensiunea",
+    "2": "la vale a fost o contracție auxotonică: au variat și lungimea, și tensiunea",
     "3": "în contracția izotonică variază tensiunea, iar lungimea rămâne constantă",
     "4": "contracțiile izotonice sunt caracteristice majorității mușchilor scheletici"
    },

@@ -31,14 +31,14 @@ Ce mușchi, care coboară la fiecare inspir, îi umflă lui Vlad burta și îl �
 
 ? K 2 p4 R
 @ Luca, 12 ani, jucător de fotbal
-» „M-a lovit mingea în coapsă și acum mă doare tot piciorul, până la gleznă.”
-! lupa | Vânătaie mare pe fața din față a coapsei; genunchiul și glezna se mișcă normal.
+» „Am sărit de pe garaj într-o grămadă de zăpadă. Sub zăpadă era o bancă. Acum șchiopătez și mă doare până la gleznă.”
+! lupa | O vânătaie cât o farfurie, între șold și genunchi; genunchiul și glezna se mișcă normal.
 Ce este adevărat despre piciorul lovit al lui Luca?
-+ coapsa, gamba și piciorul formează porțiunea liberă a membrului inferior
-+ membrul inferior se prinde de trunchi prin centura pelviană
-- membrul inferior se prinde de trunchi prin centura scapulară
-- gamba este segmentul dintre trunchi și coapsă
-= Membrul inferior se prinde de trunchi prin centura pelviană; centura scapulară este a membrului superior. Porțiunea liberă are trei segmente: coapsa, gamba și piciorul. Gamba e între coapsă și picior.
++ s-a lovit la coapsă, primul segment al porțiunii libere a membrului
++ mai jos de locul lovit urmează gamba și apoi piciorul
+- membrul lovit se prinde de trunchi prin centura scapulară
+- vânătaia e pe gambă, segmentul dintre trunchi și coapsă
+= Membrul inferior se prinde de trunchi prin centura pelviană; centura scapulară este a membrului superior. Porțiunea liberă are trei segmente: coapsa, gamba și piciorul.
 
 ? S 2 p4 I
 @ Monica, 34 de ani, contabilă
@@ -56,9 +56,9 @@ Ce este adevărat despre piciorul lovit al lui Luca?
 
 ? K 3 p4 R
 @ Domnul Vasile, 58 de ani, șofer de autobuz
-» „Am dureri în piept când respir adânc, de când am avut gripă.”
+» „Mi-a sărit o căprioară în fața autobuzului. Am frânat și m-am izbit cu pieptul de volan. De atunci nu pot trage aer până la capăt.”
 ! stetoscop | La inspirul adânc se aude o frecătură în dreapta jos, în piept; inima bate regulat.
-Durerea domnului Vasile pornește din cutia toracică. Care dintre aceste cavități se află în torace, deci pot fi locul problemei lui?
+Volanul l-a lovit în torace. În care dintre aceste cavități cauți problema, pentru că se află acolo?
 + mediastinul
 + cavitatea pleurală
 + cavitatea pericardică
@@ -143,15 +143,15 @@ Ce este adevărat despre locul rănilor domnului Paul?
 ## Celula: formă, dimensiuni, nucleu
 ? S 2 p5 L
 @ Doamna Elena, 68 de ani, pensionară
-» „Sunt mereu obosită și palidă, iar de la o vreme îmi amorțesc degetele.”
-! microscop | Pe frotiul de sânge al doamnei Elena, hematiile sunt mai puține și vizibil mai mari decât cele dintr-un frotiu de control.
-Hematiile doamnei Elena sunt prea mari. Ce diametru are, în mod normal, o hematie?
-+ aproximativ 7,5 μ
-- 2–3 μ
-- 150–200 μ
-- 50–100 μ
-- 5–15 cm
-= Hematia normală are în jur de 7,5 μ. Celulele au în medie 20–30 μ, ovulul 150–200 μ, iar fibra musculară striată poate ajunge la 5–15 cm. Nucleul are între 3 și 20 μ.
+» „De un an trăiesc doar cu ceai și pâine prăjită, fiindcă nu mai am chef să gătesc. Acum îmi amorțesc degetele și obosesc până la cutia poștală.”
+! microscop | Frotiul de sânge: hematii puține, cu diametrul de circa 11 μ.
+Ce au hematiile doamnei Elena?
++ sunt prea mari: o hematie normală are cam 7,5 μ
+- sunt prea mici: o hematie normală are 20–30 μ
+- sunt prea mici: o hematie normală are 150–200 μ
+- sunt prea mari: o hematie normală are 2–3 μ
+- au mărimea normală, doar că sunt puține
+= Hematia normală are în jur de 7,5 μ. Celulele au în medie 20–30 μ, iar ovulul 150–200 μ. Hematii mari și puține apar când lipsesc din hrană vitamine de care are nevoie măduva, deci doamna Elena trebuie să mănânce din nou variat.
 
 ? S 2 p7 L
 @ Domnul Gheorghe, 61 de ani, bucătar
@@ -179,14 +179,14 @@ Din ce celule e făcută umflătura domnului Costel?
 
 ? K 2 p7 L
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „Am un disconfort în capul pieptului după masă de câteva săptămâni.”
-! microscop | Proba din mucoasa stomacului: celule cu mult mucus, cu nucleul împins spre bază, nu în mijloc.
-Ce este adevărat despre nucleul celulelor din proba doamnei Rodica?
-+ conține materialul genetic și controlează metabolismul celulei
-+ în aceste celule mucoase este excentric, ceea ce e normal pentru ele
-- ar trebui să fie mereu în centrul celulei, deci e un semn de boală
-- membrana lui are o singură foiță, fără pori
-= Nucleul coordonează procesele celulare și are de obicei forma celulei. Nu e însă mereu central: în celulele adipoase și mucoase e excentric. Membrana nucleară e dublă și are pori.
+» „Am dureri de stomac și mi-au făcut o biopsie. Pe hârtie scrie că celulele au «nucleul împins la margine». N-am dormit toată noaptea, sunt sigură că e ceva rău.”
+! microscop | Proba din mucoasa stomacului: celule pline cu mucus, toate la fel, așezate ordonat.
+Ce este adevărat despre nucleele care o sperie pe doamna Rodica?
++ în celulele mucoase e normal ca nucleul să fie excentric
++ și în celulele adipoase nucleul stă la margine
+- un nucleu sănătos se află mereu în centrul celulei
+- fiind împins la margine, nucleul nu mai controlează metabolismul celulei
+= Nucleul conține materialul genetic și coordonează celula oriunde ar sta. De obicei e central, dar în celulele adipoase și mucoase e excentric, pentru că grăsimea sau mucusul ocupă locul. Doamna Rodica poate dormi liniștită în privința asta.
 
 ? S 2 p5 L
 @ Irina, 22 de ani, studentă
@@ -592,26 +592,26 @@ Ganglionii limfatici ai lui Andrei s-au umflat din cauza infecției. Ce țesut l
 
 ? K 2 p11 R
 @ Bianca, 19 ani, balerină
-» „După repetiție simt cum inima îmi bate repede, iar mușchii picioarelor tremură de oboseală.”
-! stetoscop | Bătăi cardiace regulate, mai rapide după efort.
-Ce este adevărat despre mușchii obosiți ai Biancăi?
+» „Am dansat trei spectacole într-o zi. La final reflectoarele m-au orbit, inima îmi bătea în gât și picioarele n-au mai vrut. Am căzut în fața a o mie de oameni.”
+! stetoscop | Bătăi regulate, rapide după efort. Pupilele se strâng normal când aprinzi lanterna.
+Ce este adevărat despre mușchii care au lucrat pe scenă la Bianca?
 + mușchii picioarelor ei sunt din țesut muscular striat
-+ inima ei bate datorită țesutului muscular striat de tip cardiac
-- mușchii picioarelor ei sunt din țesut muscular neted
-- miocardul ei este țesut muscular neted visceral
-= Mușchii picioarelor sunt striați scheletici, iar inima e țesut striat de tip cardiac. Țesutul neted există ca visceral (în pereții organelor) și multiunitar (de exemplu în iris).
++ inima ei are țesut muscular striat de tip cardiac
++ mușchii din iris, care i-au strâns pupilele, sunt din țesut neted
+- inima ei are țesut neted, ca pereții stomacului
+= Mușchii picioarelor sunt striați scheletici, iar miocardul e striat de tip cardiac. Țesutul neted poate fi visceral, în pereții organelor, sau multiunitar, cum e în iris.
 
 ? S 1 p7 L
 @ Ana, 27 de ani, laborantă
-» „Sunt palidă și obosită de o lună, iar seara mi se taie respirația pe scări.”
-! microscop | În picătura de sânge a Anei, celulele roșii sunt rare: mici discuri care plutesc într-un lichid gălbui.
-Ana are prea puține celule roșii. Ce particularitate au celulele roșii adulte din sângele ei?
-+ nu au nucleu: sunt celule anucleate
-- au doi nuclei, ca hepatocitele
-- au mulți nuclei, ca fibra musculară striată
-- au prelungiri permanente, ca neuronii
-- formează pseudopode, ca leucocitele
-= Majoritatea celulelor au un nucleu, dar există excepții: hepatocitele au doi, fibra musculară striată are mulți, iar hematia adultă nu are niciunul. Leucocitele formează pseudopode temporare. Sângele e un țesut conjunctiv fluid, cu celulele plutind în plasmă.
+» „Sunt palidă și obosită de o lună și am vrut să aflu dacă e ceva moștenit. Am trimis la un test genetic doar globulele mele roșii. Mi-au dat banii înapoi: n-au avut ce citi în ele.”
+! microscop | În picătura de sânge a Anei, celulele roșii sunt niște discuri mici și netede. Cele albe au câte o pată violetă în interior.
+De ce nu s-a putut face testul Anei din globulele roșii?
++ hematia adultă nu are nucleu
+- hematia adultă are doi nuclei, care se încurcă la citire
+- hematia adultă are zeci de nuclei, ca fibra musculară striată
+- hematia adultă nu are membrană
+- hematia adultă trăiește doar câteva secunde
+= Materialul genetic se află în nucleu, iar hematia adultă este anucleată. Testul se face din celulele albe, care au nucleu. Hepatocitul are doi nuclei, iar fibra musculară striată mulți.
 
 ? S 2 p11 R
 @ Tudor, 16 ani, elev
@@ -677,14 +677,14 @@ Lichidul din jurul celulelor domnului Ion a devenit mai concentrat. Ce se întâ
 
 ? K 3 p9 R
 @ Mihai, 30 de ani, maratonist
-» „Am vomitat după cursă și nu pot ține nimic în stomac. Mă simt complet stors.”
-! lupa | Buze crăpate, pliul pielii revine greu.
-Mihai are nevoie de perfuzie. Ce este adevărat despre ce s-ar întâmpla cu hematiile lui în funcție de soluția aleasă?
-+ într-o soluție mult mai diluată decât citoplasma, apa intră în hematii și acestea se umflă
-+ într-o soluție mult mai concentrată, apa iese din hematii și acestea se micșorează
-- într-o soluție mai concentrată, apa intră în hematii
-- într-o soluție mai diluată, hematiile pierd apă prin transport activ
-= Osmoza merge mereu de la soluția diluată spre cea concentrată, fără consum de energie. În soluția diluată hematiile primesc apă, în cea concentrată pierd apă, iar într-o soluție izotonă schimbul e echilibrat.
+» „Am căzut imediat după linia de sosire, la 35 de grade. În ambulanță, asistentul era gata să-mi pună în venă apă distilată în loc de ser. L-a oprit cineva în ultima clipă.”
+! lupa | Buze crăpate, pliul pielii revine greu, vena e pregătită pentru perfuzie.
+Ce s-ar fi întâmplat cu hematiile lui Mihai în apa distilată?
++ apa ar fi intrat în ele prin osmoză
++ s-ar fi umflat, până la spargere
+- ar fi pierdut apă și s-ar fi zbârcit
+- ar fi scos apa afară cu ajutorul unei pompe pentru apă
+= Apa trece prin osmoză de la soluția mai diluată spre cea mai concentrată, fără consum de energie. În apă distilată hematiile primesc apă și se umflă. Într-o soluție prea concentrată ar pierde apă, iar într-una izotonă, ca serul fiziologic, schimbul e echilibrat.
 
 ? S 3 p9 I
 @ Mihai, 30 de ani, maratonist
