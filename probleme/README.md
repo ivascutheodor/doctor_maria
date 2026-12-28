@@ -39,8 +39,8 @@ Maria **never sees the whole bank**: per chapter she sees only the current pack 
 | `chim_01_alcani.json` | chimie | Hidrocarburi. Alcani | 17–34 | 58 | 6 |
 | `chim_02_alchene.json` | chimie | Alchene. Mase plastice | 35–54 | 54 | 6 |
 | `chim_03_alchine.json` | chimie | Alchine. Acetilena | 55–64 | 44 | 5 |
-| `chim_04_alcadiene.json` | chimie | Alcadiene. Cauciucul natural și sintetic | 65–70 | 37 | 4 |
-| **Total** | | | | **652** | **69** |
+| `chim_04_alcadiene.json` | chimie | Alcadiene. Cauciucul natural și sintetic | 65–70 | 60 | 6 |
+| **Total** | | | | **675** | **71** |
 
 Paginile sunt cele din manual (câmpul `pagini`). / Pages are textbook pages (the `pagini` field).
 
@@ -130,8 +130,8 @@ Scopul: Maria să nu observe niciun tipar. / Goal: Maria should never notice a p
 10. Fără pierdere, fără pedeapsă: o greșeală înseamnă doar că acel caz nu urcă în contor; Muffy explică blând. / No losing, no punishment.
 
 Literele corecte sunt deja echilibrate și în fișiere, ca să nu existe o „literă preferată” nici înainte de amestecare:
-- **o singură variantă (simplu, calcul):** în fiecare capitol fiecare literă A–E e corectă de același număr de ori (diferență de cel mult 1), în ordine întâmplătoare, fără aceeași literă de 3 ori la rând și fără „scări” (A B C D, E D C B...). Pe tot setul: A=93 B=94 C=93 D=94 E=94.
-- **grupat:** litera vine din câte afirmații sunt adevărate (A = 1, 2, 3; B = 1, 3; C = 2, 4; D = doar 4; E = toate sau niciuna), deci nu se poate amesteca; se pot alege doar B sau C când sunt două adevărate. Acum: A=86 B=41 C=39 D=4 E=14. D și E devin mai dese doar rescriind afirmații.
+- **o singură variantă (simplu, calcul):** în fiecare capitol fiecare literă A–E e corectă de același număr de ori (diferență de cel mult 1), în ordine întâmplătoare, fără aceeași literă de 3 ori la rând și fără „scări” (A B C D, E D C B...). Pe tot setul: A=96 B=97 C=96 D=97 E=97.
+- **grupat:** litera vine din câte afirmații sunt adevărate (A = 1, 2, 3; B = 1, 3; C = 2, 4; D = doar 4; E = toate sau niciuna), deci nu se poate amesteca; se pot alege doar B sau C când sunt două adevărate. Acum: A=84 B=43 C=39 D=8 E=18. D și E devin mai dese doar rescriind afirmații.
 Correct letters are already balanced in every chapter.
 
 ---
@@ -144,7 +144,7 @@ Correct letters are already balanced in every chapter.
 - **Un pachet e terminat** când toate cele 10 cazuri au fost rezolvate corect măcar o dată (a doua încercare, cu ajutorul lui Muffy, e în regulă). Atunci se deblochează următorul pachet al capitolului.
 - **Contorul** = cazuri corecte din prima / cazuri deblocate. Exemplu: termină pachetul 1 cu 7 din prima → `7/10`; se deblochează pachetul 2 → `7/20`. Cazurile greșite din prima nu urcă contorul și revin mai târziu ca „control”.
 - În pachet, ordinea e aleatorie la afișare (seed pe zi), iar pachetele din capitole diferite se intercalează (regulile din §4 rămân valabile).
-- Pachetele le calculează `construieste.py` automat, determinist; `verifica.py` controlează mărimea și amestecul fiecărui pachet.
+- Pachetele le calculează `construieste.py` automat, determinist; `verifica.py` controlează mărimea și amestecul fiecărui pachet. La o nouă construire, cazurile existente își păstrează pachetul (citit din JSON-ul vechi), iar cele noi umplu locurile libere; un caz vechi se mută doar dacă altfel s-ar încălca o regulă. / Existing cases keep their pack on rebuild; new ones fill the free slots.
 
 Each chapter is split into packs of 10 (`pachet`); only pack 1 is unlocked at first. Pack 1 is the gentle core across the main subtopics; later packs go deeper and harder. A pack is done when all 10 have been answered correctly at least once (retries with Muffy's help count); then the next one unlocks. The counter is first-try correct / unlocked (e.g. `7/10` → `7/20`); missed cases come back later as a review "control". Order inside a pack is shuffled with a daily seed, and chapters still interleave.
 ---

@@ -31,14 +31,14 @@ Ce parte a sistemului nervos este apăsată la doamna Elena?
 
 ? K 2 p13 D
 @ Domnul Ion, 72 de ani, fost miner
-» „Îmi simt bine mâna stângă când o atingi, dar nu reușesc s-o ridic.”
-! intrebare | Domnul Ion spune că problema a apărut brusc, de ieri dimineață.
-Centrii nervoși ai domnului Ion primesc informații, dar comenzile nu mai pleacă bine. Ce este adevărat despre un centru nervos?
-+ compartimentul senzitiv primește informațiile culese de receptori
-+ compartimentul motor transmite comenzile la efectori
-- activitatea senzitivă se desfășoară complet separat de cea motorie
+» „M-am trezit și mâna stângă nu mai era a mea. Simt că mă frige cana, dar nu pot să-i dau drumul. M-am ars stând și uitându-mă la ea.”
+! intrebare | Domnul Ion spune că totul a început brusc, ieri dimineață, și că simte orice atingere pe mână.
+Ce este adevărat despre centrii nervoși care ar trebui să miște mâna domnului Ion?
++ compartimentul lor senzitiv primește în continuare informații de la receptori
++ compartimentul motor nu-și mai trimite bine comenzile la efectori
+- un centru nervos are doar funcție motorie, deci ar trebui să nu simtă nimic
 - funcția psihică apare la nivelul fiecărui segment al măduvei
-= Orice centru nervos are un compartiment senzitiv, care primește informațiile de la receptori, și unul motor, care trimite comenzi la efectori. Separarea lor e doar schematică, iar funcția psihică apare la nivelul emisferelor cerebrale.
+= Orice centru nervos are un compartiment senzitiv, care primește informațiile de la receptori, și unul motor, care trimite comenzi la efectori. Domnul Ion simte, dar nu poate acționa. Funcția psihică apare la nivelul emisferelor cerebrale.
 
 ## Neuronul
 ? S 2 p13 I
@@ -57,13 +57,13 @@ Durerea domnului Mircea pornește din neuronii unui ganglion spinal. Ce fel de n
 
 ? K 2 p13 D
 @ Doamna Lucia, 71 de ani, pensionară
-» „Aud tot mai prost cu urechea dreaptă și mă ia cu amețeală când mă întorc în pat.”
-! intrebare | Doamna Lucia spune că amețeala durează câteva secunde și că nu a avut febră.
-Problema doamnei Lucia e la neuronii din ganglionii nervului auzului și echilibrului. Ce este adevărat despre acești neuroni?
-+ ganglionul spiral Corti are neuroni bipolari
-+ ganglionul vestibular Scarpa are neuroni bipolari
-- sunt neuroni pseudounipolari, ca în ganglionul spinal
-- sunt neuroni multipolari, ca în coarnele anterioare ale măduvei
+» „Am căzut peste masa cu lumânări, în biserică, fiindcă totul s-a învârtit cu mine. Iar cu urechea dreaptă nu mai aud corul de vreo două luni.”
+! intrebare | Doamna Lucia spune că amețeala vine când mișcă repede capul și că n-a avut febră.
+Problema e la neuronii din ganglionii nervului auzului și echilibrului. Ce este adevărat despre acești neuroni ai doamnei Lucia?
++ cei din ganglionul spiral Corti, pentru auz, sunt bipolari
++ cei din ganglionul vestibular Scarpa, pentru echilibru, sunt bipolari
+- sunt pseudounipolari, ca în ganglionul spinal
+- sunt multipolari, ca în coarnele anterioare ale măduvei
 = Neuronii bipolari se află în ganglionii Corti și Scarpa, în retină și în mucoasa olfactivă. Coarnele anterioare au neuroni multipolari, iar ganglionul spinal are neuroni pseudounipolari.
 
 ? S 2 p13 L
@@ -92,14 +92,14 @@ Doamna Simona nu mai simte vârful degetelor. Ce prelungire a neuronului senziti
 
 ? K 2 p14 R
 @ Sofia, 8 ani
-» „M-am ars la deget de la tava cu prăjituri și am tras mâna imediat.”
-! lupa | O înroșire mică pe vârful degetului arătător.
-Ce este adevărat despre drumul impulsului prin neuronii Sofiei?
-+ axonul este unic și conduce impulsul celulifug
-+ dendritele conduc impulsul celulipet
-- axonul conduce impulsul spre corpul neuronului
-- fiecare neuron are mai mulți axoni
-= Axonul e unic și duce impulsul de la corpul neuronului spre periferie (celulifug). Dendritele aduc impulsul spre corp (celulipet). Axonul se termină cu ramificații și butoni terminali.
+» „Am vrut să fur o prăjitură chiar din tava scoasă din cuptor. N-am apucat: degetul meu a sărit singur înapoi și acum are o bubă roșie.”
+! lupa | O arsură mică pe vârful degetului arătător.
+Ce drum a făcut impulsul prin neuronul senzitiv din degetul Sofiei?
++ prelungirea dendritică l-a dus de la piele spre corpul neuronului
++ axonul l-a dus de la corpul neuronului mai departe
+- axonul l-a adus de la piele spre corpul neuronului
+- a plecat pe mai mulți axoni ai aceluiași neuron
+= Dendritele aduc impulsul spre corpul neuronului (celulipet), iar axonul, unic, îl duce de la corp mai departe (celulifug). Axonul se termină cu ramificații și butoni terminali.
 
 ? S 2 p14 D
 @ Radu, 42 de ani, zidar
@@ -189,13 +189,13 @@ Impulsul de durere al lui Tudor merge doar înainte, spre măduvă, și nu se î
 ## Sinapsa
 ? K 2 p15 R
 @ Bianca, 19 ani, balerină
-» „După repetițiile lungi îmi zvâcnește singur un mușchi din gambă.”
-! lupa | Sub piele se văd mici zvâcnituri ale mușchiului gambei, care trec după odihnă.
-Comanda ajunge de la nerv la mușchiul Biancăi printr-o sinapsă. Ce este adevărat?
-+ sinapsa este conexiunea funcțională dintre un neuron și o altă celulă
-+ sinapsa dintre nerv și mușchi se numește placă motorie
-+ la sinapsele chimice transmiterea se face într-un singur sens
-+ sinapsa chimică are membrană presinaptică, fantă sinaptică și membrană postsinaptică
+» „Mai e o oră până la premieră și un mușchi din gambă îmi zvâcnește singur, de parcă ar avea viața lui. Se vede prin colanți.”
+! lupa | Sub piele, mușchiul gambei tresare scurt, apoi se liniștește când Bianca se întinde.
+Comanda ajunge de la nerv la mușchiul Biancăi printr-o sinapsă chimică. Ce este adevărat despre ea?
++ leagă un neuron de o altă celulă, aici o fibră musculară
++ i se spune placă motorie
++ lasă semnalul să treacă într-un singur sens
++ are între cele două membrane un spațiu, fanta sinaptică
 = Sinapsa leagă un neuron de altă celulă: în SNC de alt neuron, în SNP și de o fibră musculară sau o celulă secretorie. Sinapsa chimică are membrană presinaptică, fantă și membrană postsinaptică, iar transmiterea e unidirecțională.
 
 ? S 2 p16 R
@@ -212,13 +212,13 @@ Ce mediator duce comanda de la nerv la mușchi, la plăcile motorii ale domnului
 
 ? K 3 p16 L
 @ Doamna Elena, 68 de ani, pensionară
-» „Simt cum inima îmi zvâcnește din când în când, ca un ciocănel.”
+» „Am dansat o sârbă întreagă la o nuntă și inima mi-a făcut o tumbă în piept. Apoi încă una. M-am așezat și am strâns de mână scaunul.”
 ! analize | Electrocardiograma arată bătăi regulate, cu câteva bătăi în plus, izolate.
-Celulele inimii doamnei Elena își transmit impulsul prin sinapse electrice. Ce este adevărat despre aceste sinapse?
-+ se găsesc în miocard
-+ se găsesc și în mușchiul neted
-- se găsesc la placa motorie
-- se găsesc în ganglionii vegetativi
+Celulele inimii doamnei Elena își dau impulsul una alteia prin sinapse electrice. Unde mai lucrează astfel de sinapse?
++ în mușchiul neted
++ în unele regiuni ale creierului
+- la placa motorie
+- în ganglionii vegetativi
 = Sinapsele electrice leagă direct celule de aceeași mărime și se găsesc în miocard, în mușchiul neted și în unele regiuni ale creierului. Placa motorie, aproape toate sinapsele SNC și ganglionii vegetativi folosesc sinapse chimice.
 
 ? S 3 p16 R
@@ -274,9 +274,9 @@ Impulsul a pornit din receptorul din talpa lui Vlad. Pe ce drum a mers apoi, pâ
 
 ? K 2 p18 R
 @ Domnul Vasile, 58 de ani, șofer de autobuz
-» „Când mă ridic brusc din pat mi se întunecă în fața ochilor câteva secunde.”
+» „M-am ridicat brusc de la volan, la capăt de linie, și mi s-a făcut negru în fața ochilor. Am apucat bara în ultima clipă. După câteva secunde eram bine.”
 ! stetoscop | Tensiunea scade puțin la ridicare și revine după câteva secunde; inima accelerează.
-Corpul domnului Vasile corectează tensiunea cu ajutorul unor receptori care primesc stimuli din interiorul organismului. Care dintre următorii receptori sunt de acest tip (interoreceptori)?
+Ce receptori primesc semnale din interiorul corpului și îl ajută pe domnul Vasile să-și revină?
 + baroreceptorii
 + chemoreceptorii din viscere
 - receptorii pentru tact din piele
@@ -468,10 +468,10 @@ De ce nu poate arăta doamna Elena exact unde o doare?
 ## Căile descendente
 ? K 2 p22 L
 @ Domnul Aurel, 66 de ani, pensionar
-» „Mâna și piciorul drept mi-au slăbit brusc aseară.”
+» „Aseară mi-a căzut cana din mâna dreaptă. M-am aplecat s-o iau și m-am prăbușit, pentru că nici piciorul drept nu m-a mai ținut.”
 ! analize | CT: leziune în emisfera stângă, pe drumul comenzilor pentru mișcări.
-Ce este adevărat despre calea lezată la domnul Aurel?
-+ circa 75% din fibre se încrucișează în bulb, formând fasciculul corticospinal lateral
+De ce s-a prăbușit domnul Aurel tocmai pe partea dreaptă? Ce este adevărat despre calea lezată?
++ circa 75% din fibrele ei trec de partea cealaltă în bulb
 + controlează motilitatea voluntară
 + pornește din ariile motorii ale scoarței cerebrale
 - fibrele ei directe se încrucișează în nucleii bazali
@@ -515,13 +515,13 @@ Un singur nerv spinal e prins de disc, dar Radu are și durere, și slăbiciune.
 
 ? K 2 p23 R
 @ Domnul Gheorghe, 61 de ani, bucătar
-» „Brațul stâng mi-a slăbit, dar simt perfect când îl ating.”
+» „Am scăpat pe jos o oală cu douăzeci de litri de ciorbă. Brațul stâng a cedat, deși simțeam perfect toarta fierbinte în palmă.”
 ! lupa | Forța e scăzută la ridicarea brațului; atingerea, căldura și înțepătura sunt simțite normal.
-La domnul Gheorghe e afectată doar o parte a nervului spinal. Ce este adevărat despre rădăcinile nervilor spinali?
-+ rădăcina anterioară este motorie
-+ rădăcina posterioară este senzitivă și are pe traiect ganglionul spinal
-+ după unirea rădăcinilor, trunchiul nervului este mixt
-- rădăcina anterioară poartă ganglionul spinal
+La domnul Gheorghe e afectată o singură rădăcină a unui nerv spinal. Ce este adevărat despre ea?
++ este rădăcina anterioară, prin care ies fibrele motorii
+- este rădăcina posterioară, prin care intră fibrele senzitive
+- pe traiectul ei se află ganglionul spinal
++ se unește cu cealaltă rădăcină și formează un trunchi mixt
 = Fibrele motorii ies prin rădăcina anterioară, iar cele senzitive intră prin rădăcina posterioară, unde se află ganglionul spinal. O problemă doar la rădăcina anterioară dă slăbiciune fără tulburări de sensibilitate.
 
 ? S 2 p23 D
@@ -635,14 +635,14 @@ Nervul doamnei Elena are și fibre motorii, și fibre senzitive: e un nerv mixt.
 
 ? K 3 p26 D
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „Am gura uscată, ochii uscați și digestia mi s-a încetinit.”
-! intrebare | Doamna Rodica spune că bea multă apă, dar gura rămâne uscată.
-Toate aceste organe primesc comenzi parasimpatice de la nervi cranieni. Prin ce nervi cranieni circulă fibrele parasimpatice?
+» „Am luat trei pastile de rău de mare deodată, că mergeam cu vaporul. Acum am gura ca nisipul, ochii uscați și mâncarea îmi stă în stomac.”
+! intrebare | Doamna Rodica îți arată prospectul: pastila blochează efectele sistemului nervos parasimpatic.
+Prin ce nervi cranieni ar trebui să primească organele ei comenzile blocate de pastile?
 + III (oculomotor)
 + VII (facial)
 + IX (glosofaringian)
-- V (trigemen)
-= Parasimpaticul cranian folosește nervii III, VII, IX și X: facialul pentru glandele lacrimale și salivare submandibulare și sublinguale, glosofaringianul pentru parotidă, vagul pentru viscere. Trigemenul nu are fibre parasimpatice proprii.
++ X (vag)
+= Parasimpaticul cranian folosește nervii III, VII, IX și X: oculomotorul pentru ochi, facialul pentru glandele lacrimale și salivare submandibulare și sublinguale, glosofaringianul pentru parotidă, vagul pentru viscere, deci și pentru stomac.
 
 ? S 2 p27 R
 @ Domnul Ion, 72 de ani, fost miner
@@ -745,14 +745,14 @@ Ce alte reflexe au centrul tot în regiunea afectată la domnul Petre?
 ## Cerebelul
 ? K 2 p29 L
 @ Domnul Mircea, 66 de ani, pescar
-» „De când am căzut din barcă merg ca un om beat, deși nu beau.”
+» „M-a oprit poliția pe dig, fiindcă mergeam ca un om beat. Fiola a ieșit zero. Așa merg de când am căzut cu ceafa de marginea bărcii.”
 ! analize | RMN: leziune în organul așezat în spatele trunchiului cerebral, sub emisferele cerebrale.
-Ce este adevărat despre organul lezat la domnul Mircea, cerebelul?
-+ are o porțiune mediană, vermisul, și două emisfere cerebeloase
-+ pedunculii cerebeloși mijlocii conțin numai fibre aferente
-+ este separat de emisferele cerebrale prin cortul cerebelului
+Ce este adevărat despre organul lovit al domnului Mircea?
++ este cerebelul, format din vermis și două emisfere
++ pedunculii lui mijlocii conțin numai fibre aferente
++ e despărțit de emisferele cerebrale printr-o prelungire a durei mater
 - are substanța albă la exterior și scoarța cenușie în interior
-= Cerebelul are vermis și două emisfere, e separat de emisferele cerebrale prin cortul cerebelului (o prelungire a durei mater) și are scoarță cenușie la exterior și substanță albă în interior, numită arborele vieții.
+= Cerebelul are vermis și două emisfere, e separat de emisferele cerebrale prin cortul cerebelului (o prelungire a durei mater) și are scoarță cenușie la exterior și substanță albă în interior, numită arborele vieții. Când e lezat, omul merge clătinat, ca un om beat.
 
 ? S 2 p29 R
 @ Domnul Grigore, 58 de ani, șofer
@@ -841,16 +841,16 @@ Ce structură se află pe fața medială a emisferei, în zona leziunii Irinei?
 
 ? K 2 p31 I
 @ Doamna Elena, 68 de ani, pensionară
-» „După ce m-am lovit la cap, parcă mâinile mele nu mai lucrează împreună.”
+» „De când m-am lovit la cap, mâinile mi se ceartă. Dreapta îmi încheie nasturii, iar stânga vine după ea și îi desface.”
 !- microscop | Frotiul de sânge al doamnei Elena e normal.
 !+ analize | RMN: leziune în fibrele care leagă cele două emisfere între ele.
 !- stetoscop | Inima doamnei Elena are un ritm liniștit.
-Prin ce formațiuni comunică cele două emisfere ale doamnei Elena?
+Ce formațiuni ar trebui să le permită emisferelor doamnei Elena să se înțeleagă?
 + corpul calos
 + comisura albă anterioară
 - fasciculul piramidal
 - nucleul roșu
-= Fibrele comisurale leagă emisferele între ele: corpul calos, fornixul și comisura albă anterioară. Fasciculul piramidal e format din fibre de proiecție, iar nucleul roșu e substanță cenușie din mezencefal.
+= Fibrele comisurale leagă emisferele între ele: corpul calos, fornixul și comisura albă anterioară. Când legătura e ruptă, fiecare mână poate lucra pe cont propriu. Fasciculul piramidal e format din fibre de proiecție, iar nucleul roșu e substanță cenușie din mezencefal.
 
 ? S 2 p30 L
 @ Domnul Gheorghe, 61 de ani, bucătar
@@ -939,13 +939,13 @@ La domnul Costel nu mai ajung comenzile simpatice spre ochi. Ce este adevărat d
 
 ? K 3 p33 D
 @ Doamna Rodica, 50 de ani, croitoreasă
-» „Când am termene strânse la croitorie, inima o ia la goană și mi se usucă gura.”
-! intrebare | Doamna Rodica spune că se liniștește după ce termină comenzile și inima i se rărește.
-Inima doamnei Rodica e accelerată de simpatic și rărită de parasimpatic. Ce este adevărat despre mediatorii lor?
-+ majoritatea fibrelor postganglionare simpatice eliberează noradrenalină
-+ fibrele postganglionare parasimpatice eliberează acetilcolină
-+ în ganglioni, ambele sisteme folosesc acetilcolina
-- fibrele postganglionare parasimpatice eliberează noradrenalină
+» „Am ars cu fierul o rochie de mireasă, cu două ore înainte de nuntă. Inima mi-a luat-o la goană și n-aveam strop de salivă. Abia după ce am cusut un petic mi-am revenit.”
+! intrebare | Doamna Rodica spune că inima i s-a rărit singură după ce a plecat mireasa.
+Simpaticul i-a accelerat inima, iar parasimpaticul i-a rărit-o. Ce este adevărat despre mediatorii lor?
++ la inimă, simpaticul a eliberat noradrenalină
++ la inimă, parasimpaticul a eliberat acetilcolină
++ în ganglioni, ambele sisteme au folosit acetilcolina
+- în ganglioni, parasimpaticul a folosit noradrenalina
 = În ganglioni ambele sisteme folosesc acetilcolina. La organ, simpaticul eliberează de obicei noradrenalină, iar parasimpaticul acetilcolină. Sinapsele cu acetilcolină se numesc colinergice.
 
 ? S 2 p35 R

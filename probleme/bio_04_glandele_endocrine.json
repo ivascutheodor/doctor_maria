@@ -54,7 +54,7 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Doamna Elena, 68 de ani, pensionară",
-   "plangere": "„Am rinichii slăbiți de ani de zile și acum sunt și palidă, și cu tensiunea mare.”",
+   "plangere": "„Rinichii mei sunt slăbiți de ani de zile. Credeam că doar urina e treaba lor, dar acum sunt albă ca varul, tensiunea sare la 18 și mă așez după fiecare treaptă.”",
    "indicii": [
     {
      "unealta": "analize",
@@ -63,10 +63,10 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Rinichii doamnei Elena au celule endocrine. Ce este adevărat despre organele care, ca rinichiul, au celule endocrine?",
+   "enunt": "Ca rinichiul, și alte organe au celule care secretă hormoni. Ce este adevărat?",
    "afirmatii": {
-    "1": "antrul piloric secretă gastrină",
-    "2": "rinichiul secretă renină și eritropoietină",
+    "1": "rinichiul doamnei Elena secretă renină și eritropoietină",
+    "2": "antrul piloric al stomacului secretă gastrină",
     "3": "unii neuroni din hipotalamus au neurosecreție",
     "4": "ficatul secretă insulină"
    },
@@ -85,7 +85,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Multe organe au celule endocrine: antrul piloric (gastrina), duodenul, rinichiul (renina și eritropoietina), neuronii hipotalamici. Insulina e secretată de celulele beta din insulele Langerhans ale pancreasului.",
+   "explicatie_muffy": "Multe organe au celule endocrine: antrul piloric (gastrina), duodenul, rinichiul (renina și eritropoietina), neuronii hipotalamici. Fără destulă eritropoietină se fac prea puține hematii, de aceea e palidă. Insulina e secretată de celulele beta din pancreas.",
    "pagina": 54,
    "pachet": 2
   },
@@ -127,21 +127,21 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Domnul Paul, 63 de ani, grădinar",
-   "plangere": "„Mă doare capul în spatele ochilor și de o vreme nu mai văd bine în lateral.”",
+   "plangere": "„Am zgâriat mașina pe amândouă părțile într-o săptămână: nu mai văd ce e în lateral. Și mă doare capul undeva în spatele ochilor.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "RMN: o formațiune mică pe glanda așezată în șaua turcească, chiar sub încrucișarea nervilor optici."
+     "text": "RMN: o formațiune mică pe glanda așezată chiar sub încrucișarea nervilor optici."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Formațiunea domnului Paul e pe hipofiză. Ce este adevărat despre această glandă?",
+   "enunt": "Ce este adevărat despre glanda pe care a crescut formațiunea domnului Paul?",
    "afirmatii": {
-    "1": "lobul anterior și cel intermediar formează adenohipofiza",
-    "2": "lobul posterior formează neurohipofiza",
-    "3": "stă pe șaua turcească, înapoia chiasmei optice",
-    "4": "lobul intermediar este cel mai dezvoltat"
+    "1": "stă pe șaua turcească, înapoia chiasmei optice",
+    "2": "lobii ei anterior și intermediar formează adenohipofiza",
+    "3": "lobul ei posterior formează neurohipofiza",
+    "4": "lobul ei intermediar este cel mai dezvoltat"
    },
    "afirmatii_corecte": [
     1,
@@ -158,7 +158,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Hipofiza stă pe șaua turcească, înapoia chiasmei optice; de aceea o formațiune pe ea poate apăsa pe căile vederii. Lobul anterior e cel mai dezvoltat (75%), iar cel intermediar are doar 2%. Lobii anterior și intermediar formează adenohipofiza, iar cel posterior neurohipofiza.",
+   "explicatie_muffy": "Hipofiza stă pe șaua turcească, înapoia chiasmei optice; de aceea o formațiune pe ea poate apăsa pe căile vederii. Lobul anterior e cel mai dezvoltat (75%), iar cel intermediar are doar 2%.",
    "pagina": 54,
    "pachet": 1
   },
@@ -335,7 +335,7 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Luca, 12 ani, jucător de fotbal",
-   "plangere": "„Am crescut 10 centimetri vara asta și mă dor genunchii la alergare.”",
+   "plangere": "„Pantalonii cumpărați în iunie îmi vin acum ca niște bermude. Am crescut zece centimetri într-o vară, mi-e foame non-stop și mă dor genunchii când alerg.”",
    "indicii": [
     {
      "unealta": "lupa",
@@ -344,12 +344,12 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre hormonul de creștere (STH) care lucrează acum la Luca?",
+   "enunt": "Ce este adevărat despre hormonul de creștere (STH), care lucrează din plin la Luca?",
    "afirmatii": {
-    "1": "stimulează creșterea împreună cu insulina, hormonii tiroidieni și gonadici",
-    "2": "stimulează creșterea creierului",
+    "1": "lucrează împreună cu insulina, hormonii tiroidieni și gonadici",
+    "2": "îi mărește și creierul, odată cu mușchii",
     "3": "stimulează condrogeneza în cartilajele de creștere",
-    "4": "produce eliminarea compușilor de Ca, Na, K, P și N"
+    "4": "îl face să elimine calciul, sodiul, potasiul, fosforul și azotul"
    },
    "afirmatii_corecte": [
     1,
@@ -628,7 +628,7 @@
    "dificultate": 2,
    "format": "laboratorul",
    "pacient": "Cristina, 45 de ani, asistentă medicală",
-   "plangere": "„Urinez des și mult, iar noaptea mă trezesc de câteva ori însetată.”",
+   "plangere": "„Ieri am băut opt litri de apă și tot mi-e sete. Nu pot sta la un film întreg fără să ies de trei ori la toaletă, iar noaptea dorm pe bucăți.”",
    "indicii": [
     {
      "unealta": "analize",
@@ -637,12 +637,12 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "ADH-ul Cristinei e scăzut. Ce este adevărat despre acest hormon?",
+   "enunt": "Ce este adevărat despre hormonul care îi lipsește Cristinei?",
    "afirmatii": {
-    "1": "ADH crește reabsorbția apei în tubii proximali",
-    "2": "vasopresina (ADH) și oxitocina sunt secretate în hipotalamusul anterior",
-    "3": "în doze mari, ADH produce vasodilatație",
-    "4": "sunt eliberate în circulație prin neurohipofiză"
+    "1": "crește reabsorbția apei în tubii proximali",
+    "2": "este secretat în hipotalamusul anterior",
+    "3": "în doze mari, produce vasodilatație",
+    "4": "ajunge în sânge prin neurohipofiză"
    },
    "afirmatii_corecte": [
     2,
@@ -658,7 +658,7 @@
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "ADH e secretat în hipotalamusul anterior și eliberat prin neurohipofiză. El acționează pe tubii distali și colectori, unde crește absorbția facultativă a apei. În doze mari produce vasoconstricție.",
+   "explicatie_muffy": "ADH (vasopresina) e secretat în hipotalamusul anterior și eliberat prin neurohipofiză. El acționează pe tubii distali și colectori, unde crește absorbția facultativă a apei; fără el, apa se pierde prin urină. În doze mari produce vasoconstricție.",
    "pagina": 55,
    "pachet": 1
   },
@@ -741,7 +741,7 @@
    "dificultate": 3,
    "format": "laboratorul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am crize în care inima o ia la goană, transpir și tensiunea sare foarte sus.”",
+   "plangere": "„De trei ori luna asta am chemat salvarea, sigură că mor. Stau liniștită pe canapea și, din senin, inima o ia la goană, curge apa de pe mine și tensiunea sare la 22.”",
    "indicii": [
     {
      "unealta": "analize",
@@ -750,11 +750,11 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Formațiunea Anei e în medulosuprarenală. Ce este adevărat despre cele două părți ale suprarenalei?",
+   "enunt": "Formațiunea Anei e în medulosuprarenală. Ce este adevărat despre glanda ei suprarenală?",
    "afirmatii": {
-    "1": "corticala secretă mineralocorticoizi, glucocorticoizi și sexosteroizi",
+    "1": "medulara secretă adrenalină și noradrenalină",
     "2": "medulara secretă aldosteron",
-    "3": "medulara secretă adrenalină și noradrenalină",
+    "3": "corticala secretă mineralocorticoizi, glucocorticoizi și sexosteroizi",
     "4": "corticala secretă adrenalină"
    },
    "afirmatii_corecte": [
@@ -771,7 +771,7 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Corticosuprarenala produce cele trei grupe de hormoni steroizi, iar medulosuprarenala produce catecolamine: adrenalină (80%) și noradrenalină (20%). Excesul de adrenalină explică crizele Anei.",
+   "explicatie_muffy": "Corticosuprarenala produce cele trei grupe de hormoni steroizi, iar medulosuprarenala produce catecolamine: adrenalină (80%) și noradrenalină (20%). Valurile de adrenalină explică crizele Anei.",
    "pagina": 56,
    "pachet": 5
   },
@@ -959,21 +959,21 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Monica, 34 de ani, contabilă",
-   "plangere": "„M-a speriat un câine și inima mi-a luat-o la goană, m-am albit la față și respiram adânc.”",
+   "plangere": "„Am deschis ușa apartamentului și în sufragerie era un hoț. A fugit pe geam. Au trecut zece minute și inima tot îmi bubuie, iar în oglindă sunt albă ca hârtia.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Pupilele Monicăi sunt largi, pielea palidă, pulsul rapid."
+     "text": "Chiar și la lumină puternică, negrul ochilor Monicăi rămâne mare; pielea e palidă, iar pulsul rapid."
     }
    ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce au făcut hormonii medulosuprarenalei în corpul Monicăi?",
    "afirmatii": {
-    "1": "tahicardie, vasoconstricție în piele și hipertensiune",
-    "2": "dilatarea bronhiilor",
-    "3": "glicogenoliză și hiperglicemie",
-    "4": "midriază"
+    "1": "i-au strâns vasele din piele și i-au crescut tensiunea",
+    "2": "i-au dilatat bronhiile",
+    "3": "i-au crescut glicemia, prin glicogenoliză",
+    "4": "i-au dilatat pupilele"
    },
    "afirmatii_corecte": [
     1,
@@ -991,7 +991,7 @@
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Adrenalina și noradrenalina au efecte identice cu stimularea simpaticului: tahicardie, vasoconstricție în piele (de aici paloarea), bronhodilatație, hiperglicemie și midriază.",
+   "explicatie_muffy": "Adrenalina și noradrenalina au efecte identice cu stimularea simpaticului: tahicardie, vasoconstricție în piele (de aici paloarea), bronhodilatație, hiperglicemie și midriază. Tot corpul s-a pregătit de luptă sau de fugă.",
    "pagina": 57,
    "pachet": 2
   },
@@ -1126,7 +1126,7 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Mihai, 30 de ani, maratonist",
-   "plangere": "„Slăbesc deși mănânc mult, transpir întruna și inima îmi bate repede chiar și în repaus.”",
+   "plangere": "„Mănânc cât trei și am slăbit opt kilograme. Dorm cu geamul deschis în ianuarie și tot transpir, iar ceasul îmi arată că inima aleargă și când stau pe canapea.”",
    "indicii": [
     {
      "unealta": "stetoscop",
@@ -1135,11 +1135,11 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Hormonii tiroidieni ai lui Mihai sunt în exces. Ce este adevărat despre acțiunile lor?",
+   "enunt": "Hormonii tiroidieni ai lui Mihai sunt în exces. Ce fac ei în corpul lui?",
    "afirmatii": {
     "1": "cresc metabolismul bazal și consumul de energie",
     "2": "cresc forța și frecvența contracțiilor inimii",
-    "3": "au efect hipocolesterolemiant",
+    "3": "scad colesterolul din sânge",
     "4": "scad glicemia"
    },
    "afirmatii_corecte": [
@@ -1585,21 +1585,21 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Ioana, 35 de ani, profesoară de sport",
-   "plangere": "„Am alergat două ore pe nemâncate și la final îmi tremurau mâinile. Pot să mai alerg așa?”",
+   "plangere": "„M-am rătăcit la alergat prin pădure și am ieșit la șosea după patru ore, nemâncată. Îmi tremurau mâinile, dar n-am leșinat. Nu știu cu ce am mai mers.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Ioana spune că la final era foarte flămândă și tremurată, dar nu a amețit și nu a leșinat."
+     "text": "Ioana spune că nu mâncase nimic de cu seară și că n-avea la ea nici măcar o bomboană."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Glucagonul Ioanei i-a ținut glicemia cât de cât sus. Ce este adevărat despre el?",
+   "enunt": "Glucagonul Ioanei i-a ținut glicemia destul de sus ca să ajungă la șosea. Ce a făcut el?",
    "afirmatii": {
-    "1": "stimulează glicogenoliza și gluconeogeneza",
-    "2": "stimulează lipoliza",
-    "3": "stimulează secreția biliară",
-    "4": "stimulează secreția gastrică"
+    "1": "a pornit glicogenoliza și gluconeogeneza",
+    "2": "a stimulat lipoliza",
+    "3": "a stimulat secreția biliară",
+    "4": "a stimulat secreția gastrică"
    },
    "afirmatii_corecte": [
     1,
@@ -1616,7 +1616,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Glucagonul crește glicemia: stimulează glicogenoliza, gluconeogeneza și lipoliza. Stimulează secreția biliară, dar scade secreția gastrică. Rezervele de glicogen se golesc însă, de aceea e mai bine ca Ioana să mănânce ceva înainte de o alergare lungă.",
+   "explicatie_muffy": "Glucagonul crește glicemia: stimulează glicogenoliza, gluconeogeneza și lipoliza. Stimulează secreția biliară, dar scade secreția gastrică. Rezervele de glicogen se golesc însă, de aceea la alergările lungi se ia mâncare la tine.",
    "pagina": 60,
    "pachet": 5
   },
@@ -1969,21 +1969,21 @@
    "dificultate": 3,
    "format": "laboratorul",
    "pacient": "Domnul Marin, 62 de ani, brutar",
-   "plangere": "„Am glicemia mare de ani de zile, iar ecografia arată ficatul mărit.”",
+   "plangere": "„Gust din toate prăjiturile de treizeci de ani. Acum beau apă din găleată, iar ecografia arată un ficat cât o pâine de casă.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "Insulina e scăzută; ficatul e mărit."
+     "text": "Insulina e scăzută; glicemia e mare; ficatul e mărit."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce efecte are insulina, în mod normal, la nivelul ficatului domnului Dorin?",
+   "enunt": "Ce efecte ar avea insulina, în mod normal, în ficatul domnului Marin?",
    "afirmatii": {
-    "1": "crește glicogenogeneza",
-    "2": "scade gluconeogeneza",
-    "3": "crește lipogeneza",
-    "4": "scade proteoliza"
+    "1": "ar crește glicogenogeneza",
+    "2": "ar scădea gluconeogeneza",
+    "3": "ar crește lipogeneza",
+    "4": "ar scădea proteoliza"
    },
    "afirmatii_corecte": [
     1,

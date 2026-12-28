@@ -89,17 +89,17 @@
    "tip": "grupat",
    "dificultate": 2,
    "format": "proba_necunoscuta",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am două borcane cu pulbere albă, ambele cu M = 60 g/mol, dar una se transformă în cealaltă când o încălzesc.”",
+   "pacient": "Doamna Corina, 38 de ani, inginer chimist",
+   "plangere": "„Poliția mi-a adus două plicuri cu pulbere albă găsite la un suspect. Balanța spune că au aceeași masă molară. Când am încălzit primul plic, praful din el a devenit exact ca al doilea.”",
    "indicii": [
     {
      "unealta": "caiet",
-     "text": "Borcanul 1: NH4NCO (cianat de amoniu). Borcanul 2: (NH2)2CO (uree)."
+     "text": "Plicul 1: NH4NCO (cianat de amoniu). Plicul 2: (NH2)2CO (uree). Amândouă: M = 60 g/mol."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre cele două pulberi ale Anei?",
+   "enunt": "Ce este adevărat despre cele două pulberi?",
    "afirmatii": {
     "1": "au aceeași formulă moleculară, CH4N2O",
     "2": "atomii lor sunt legați diferit",
@@ -121,7 +121,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Ambele au un C, patru H, doi N și un O, deci aceeași formulă moleculară și aceeași masă molară. Atomii sunt însă legați altfel, așa că sunt substanțe diferite: izomeri. Wöhler a obținut ureea chiar din cianatul de amoniu.",
+   "explicatie_muffy": "Ambele au un C, patru H, doi N și un O, deci aceeași formulă moleculară. Atomii sunt însă legați altfel, așa că sunt substanțe diferite: izomeri. Wöhler a obținut ureea la fel, încălzind cianatul de amoniu. Suspectul avea doar îngrășământ.",
    "pagina": 5,
    "pachet": 2
   },
@@ -173,27 +173,27 @@
    "dificultate": 1,
    "format": "comanda",
    "pacient": "Domnul Radu, 42 de ani, chimist la rafinărie",
-   "plangere": "„Laboratorul de chimie organică primește tot ce vine de la rafinărie. Am pe masă cinci probe și trebuie să le trimit doar pe cele potrivite.”",
+   "plangere": "„S-a răsturnat un camion cu probe și curg cinci bidoane pe șosea. Pompierii mă întreabă care e cel organic, fiindcă pe acela îl duc primul departe de scântei, la laboratorul de chimie organică.”",
    "indicii": [
     {
      "unealta": "caiet",
-     "text": "Probele: benzină (hidrocarburi), sare de bucătărie (NaCl), apă distilată, oxid de fier, acid sulfuric."
+     "text": "Lista șoferului: benzină, soluție de sare (NaCl), apă distilată, rugină (oxid de fier) în apă, acid sulfuric."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce probă trebuie trimisă la laboratorul de chimie organică?",
+   "enunt": "Ce bidon pleacă primul la laboratorul de chimie organică?",
    "variante": {
-    "A": "oxidul de fier",
+    "A": "rugina în apă",
     "B": "acidul sulfuric",
-    "C": "sarea de bucătărie",
-    "D": "benzina, pentru că chimia organică studiază hidrocarburile și derivații lor",
+    "C": "soluția de sare",
+    "D": "benzina, pentru că e un amestec de hidrocarburi",
     "E": "apa distilată"
    },
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "Chimia organică studiază hidrocarburile, care conțin doar C și H, și derivații lor. Sarea, apa, oxidul de fier și acidul sulfuric nu conțin catene de carbon: sunt substanțe anorganice.",
+   "explicatie_muffy": "Chimia organică studiază hidrocarburile, care conțin doar C și H, și derivații lor. Benzina e un amestec de hidrocarburi și ia foc ușor. Sarea, apa, oxidul de fier și acidul sulfuric sunt substanțe anorganice.",
    "pagina": 5,
    "pachet": 1
   },
@@ -275,21 +275,21 @@
    "dificultate": 2,
    "format": "experiment_ratat",
    "pacient": "Monica, 34 de ani, profesoară",
-   "plangere": "„Elevii mei au construit o moleculă de metan în care carbonul are trei bețișoare, iar modelul nu se închide.”",
+   "plangere": "„Un vânzător ambulant mi-a dat o butelie cu «metan îmbunătățit, CH3». Zice că i-a scos un hidrogen din patru, ca să ardă mai curat. Am plătit dublu și acum mi se pare o păcăleală.”",
    "indicii": [
     {
      "unealta": "trusa",
-     "text": "Atomul de carbon din trusă are patru găuri; elevii au folosit doar trei."
+     "text": "Bila de carbon are patru găuri. În modelul din reclama vânzătorului, una a rămas goală."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre carbonul din modelul elevilor Monicăi?",
+   "enunt": "Ce este adevărat despre carbonul din metan?",
    "afirmatii": {
-    "1": "carbonul este tetravalent în compușii organici",
-    "2": "carbonul formează doar legături ionice",
-    "3": "formează legături covalente, punând în comun electroni",
-    "4": "carbonul este divalent în metan"
+    "1": "formează patru legături covalente",
+    "2": "este divalent",
+    "3": "își completează octetul punând electroni în comun",
+    "4": "se leagă de hidrogen prin legături ionice"
    },
    "afirmatii_corecte": [
     1,
@@ -305,7 +305,7 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Carbonul are 4 electroni de valență și și-i pune în comun cu alți atomi ca să-și completeze octetul. De aceea este tetravalent în toți compușii săi, cu excepția CO, iar metanul are 4 legături C–H.",
+   "explicatie_muffy": "Carbonul are 4 electroni de valență și îi pune în comun cu alți atomi, ca să-și completeze octetul. De aceea este tetravalent, iar metanul e CH4. Un gaz stabil CH3 nu se poate vinde la butelie: Monica a fost păcălită.",
    "pagina": 6,
    "pachet": 3
   },
@@ -315,22 +315,22 @@
    "tip": "grupat",
    "dificultate": 2,
    "format": "experiment_ratat",
-   "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am desenat formula Lewis a metanului pentru stagiari, dar unul zice că hidrogenii mei au opt electroni fiecare.”",
+   "pacient": "Andrei, 24 de ani, tatuator",
+   "plangere": "„I-am tatuat unui client formula Lewis a metanului pe umăr, cu puncte pentru electroni. A doua zi s-a întors furios: un profesor i-a spus că hidrogenii lui au prea multe puncte.”",
    "indicii": [
     {
-     "unealta": "caiet",
-     "text": "În desenul Anei: carbonul are 4 electroni proprii, fiecare hidrogen unul; între C și fiecare H e câte o pereche de puncte."
+     "unealta": "lupa",
+     "text": "Pe umăr: carbonul are în jur patru perechi de puncte. Fiecare hidrogen are și el patru perechi de puncte."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre metanul desenat de Ana?",
+   "enunt": "Ce este adevărat despre un tatuaj corect al metanului?",
    "afirmatii": {
-    "1": "se formează 4 perechi de electroni puse în comun, adică 4 legături covalente",
-    "2": "fiecare hidrogen își completează octetul",
-    "3": "carbonul își completează octetul",
-    "4": "carbonul are 6 electroni de valență"
+    "1": "în jurul carbonului trebuie să fie opt electroni",
+    "2": "fiecare hidrogen are opt electroni",
+    "3": "fiecare hidrogen are doar electronii din legătura cu carbonul, adică doi",
+    "4": "carbonul vine în moleculă cu șase electroni de valență"
    },
    "afirmatii_corecte": [
     1,
@@ -346,7 +346,7 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Carbonul are 4 electroni de valență, iar fiecare hidrogen câte unul. Ei se pun în comun în 4 perechi, adică 4 legături covalente C–H. Carbonul ajunge la octet, iar hidrogenii la dublet, nu la octet: stagiarul a greșit.",
+   "explicatie_muffy": "Carbonul are 4 electroni de valență, iar fiecare hidrogen câte unul. Ei formează 4 perechi puse în comun, adică 4 legături covalente. Carbonul ajunge la octet, iar hidrogenul la dublet. Partea cu carbonul e tatuată bine, hidrogenii nu.",
    "pagina": 6,
    "pachet": 3
   },
@@ -418,21 +418,21 @@
    "tip": "grupat",
    "dificultate": 2,
    "format": "experiment_ratat",
-   "pacient": "Cristina, 45 de ani, profesoară de chimie",
-   "plangere": "„Modelul meu cu legătura π «plutind» singură între doi atomi s-a desfăcut în fața elevilor.”",
+   "pacient": "Vlad, 17 ani, elev",
+   "plangere": "„Scriu un scenariu SF: o rază taie doar legăturile σ dintre atomii de carbon ai etenei, iar molecula rămâne întreagă, ținută de legătura π. Producătorul nu plătește filmul fără semnătura unui chimist.”",
    "indicii": [
     {
      "unealta": "trusa",
-     "text": "În trusă, legătura π se poate pune doar pe doi orbitali p paraleli, deasupra unei legături σ deja făcute."
+     "text": "În trusă, piesa roșie, π, nu are de ce să se prindă până nu montezi întâi bețișorul σ dintre cele două bile."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre legăturile din modelul Cristinei?",
+   "enunt": "Ce este adevărat despre legăturile din scenariul lui Vlad?",
    "afirmatii": {
-    "1": "legătura π poate exista singură, fără σ",
+    "1": "legătura π poate ține singură doi atomi de carbon, fără σ",
     "2": "legătura σ se formează prin întrepătrunderea totală a doi orbitali coaxiali",
-    "3": "legătura triplă are două legături σ",
+    "3": "legătura dublă din etenă are două legături σ",
     "4": "legătura π se formează prin întrepătrunderea parțială a doi orbitali p paraleli"
    },
    "afirmatii_corecte": [
@@ -449,7 +449,7 @@
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Legătura π nu poate exista decât alături de o legătură σ, într-un plan perpendicular pe ea. De aceea modelul s-a desfăcut. Legătura triplă are o legătură σ și două π.",
+   "explicatie_muffy": "Legătura π nu există decât alături de o legătură σ, într-un plan perpendicular pe ea. Dacă raza taie legătura σ, molecula se desface. O legătură dublă are o σ și o π, iar una triplă o σ și două π.",
    "pagina": 8,
    "pachet": 5
   },
@@ -491,7 +491,7 @@
    "dificultate": 2,
    "format": "cantarul",
    "pacient": "Elisa, 31 de ani, farmacistă",
-   "plangere": "„Fac o fișă pentru gazul propenă și am nevoie de numărul de legături, pentru un model din trusă.”",
+   "plangere": "„Mâine la opt începe târgul de știință, iar imprimanta 3D scoate foarte încet bețișoarele pentru propena mea gigantică. Cele pentru σ sunt albastre, cele pentru π roșii, și n-am timp să greșesc numărul.”",
    "indicii": [
     {
      "unealta": "trusa",
@@ -500,18 +500,18 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Câte bețișoare σ și câte π folosește Elisa?",
+   "enunt": "Câte bețișoare trebuie să printeze Elisa?",
    "variante": {
-    "A": "8 legături σ și 2 legături π",
-    "B": "6 legături σ și 1 legătură π",
-    "C": "7 legături σ și 1 legătură π",
-    "D": "8 legături σ și 1 legătură π",
-    "E": "9 legături σ și 0 legături π"
+    "A": "8 pentru σ și 2 pentru π",
+    "B": "6 pentru σ și 1 pentru π",
+    "C": "7 pentru σ și 1 pentru π",
+    "D": "8 pentru σ și 1 pentru π",
+    "E": "9 pentru σ și niciunul pentru π"
    },
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "Legătura C=C are 1σ și 1π, legătura C–C are 1σ, iar cele 6 legături C–H sunt σ. Total 8σ și 1π.",
+   "explicatie_muffy": "Legătura C=C are 1σ și 1π, legătura C–C are 1σ, iar cele 6 legături C–H sunt σ. Total: 8σ și 1π.",
    "pagina": 8,
    "pachet": 5
   },
@@ -583,28 +583,28 @@
    "tip": "simplu",
    "dificultate": 1,
    "format": "experiment_ratat",
-   "pacient": "Cristina, 45 de ani, profesoară de chimie",
-   "plangere": "„Am făcut modele cu bețișoare de aceeași lungime pentru legăturile simple, duble și triple, iar elevii zic că nu e corect.”",
+   "pacient": "Cristina, 45 de ani, chimistă la criminalistică",
+   "plangere": "„O pulbere confiscată aseară a trecut prin aparatul cu raze X. Aparatul mi-a dat trei distanțe între atomi de carbon, iar procurorul așteaptă să-i spun ce legături ascunde molecula.”",
    "indicii": [
     {
-     "unealta": "trusa",
-     "text": "În trusa adevărată, legăturile au lungimi diferite; Muffy le așază una lângă alta."
+     "unealta": "caiet",
+     "text": "Distanțele măsurate: 1,20 Å; 1,33 Å; 1,54 Å."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Cum trebuie să fie lungimile legăturilor carbon–carbon în modelele Cristinei?",
+   "enunt": "Ce legături carbon–carbon arată aparatul, în această ordine?",
    "variante": {
-    "A": "legătură simplă < legătură triplă < legătură dublă",
-    "B": "legătură triplă < legătură dublă < legătură simplă",
-    "C": "legătură dublă < legătură triplă < legătură simplă",
-    "D": "legătură simplă < legătură dublă < legătură triplă",
-    "E": "toate au aceeași lungime"
+    "A": "simplă, triplă, dublă",
+    "B": "triplă, dublă, simplă",
+    "C": "dublă, triplă, simplă",
+    "D": "simplă, dublă, triplă",
+    "E": "toate trei sunt simple, dar îndoite"
    },
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Cu cât atomii sunt legați prin mai multe perechi de electroni, cu atât forța de atracție e mai mare și distanța mai mică. Legătura triplă e cea mai scurtă, cea simplă cea mai lungă.",
+   "explicatie_muffy": "Cu cât doi atomi sunt legați prin mai multe perechi de electroni, cu atât forța de atracție e mai mare și distanța mai mică. Legătura triplă e cea mai scurtă, cea simplă cea mai lungă.",
    "pagina": 14,
    "pachet": 2
   },
@@ -614,33 +614,33 @@
    "tip": "grupat",
    "dificultate": 2,
    "format": "alege_investigatia",
-   "pacient": "Mihai, 30 de ani, inginer",
-   "plangere": "„Am două gaze în baloane, clor (Cl2) și acid clorhidric (HCl), și trebuie să trec pe fișa lor dacă legătura e polară.”",
+   "pacient": "Doamna Simona, 48 de ani",
+   "plangere": "„Am turnat clor de rufe peste un detartrant cu acid clorhidric, ca să scot petele din cadă. A ieșit un gaz verzui care m-a ars pe gât și am fugit pe balcon.”",
    "indicii": [],
    "investigatii": [
     {
-     "unealta": "flacara",
-     "text": "Niciunul dintre gaze nu arde în aer.",
+     "unealta": "lupa",
+     "text": "Cada e albă, fără zgârieturi.",
      "util": false
     },
     {
      "unealta": "caiet",
-     "text": "În Cl2 cei doi atomi sunt identici; în HCl clorul atrage electronii mai tare decât hidrogenul.",
+     "text": "În baie s-au găsit două gaze: Cl2, din doi atomi identici, și HCl, în care clorul atrage electronii mai tare decât hidrogenul.",
      "util": true
     },
     {
      "unealta": "cantar",
-     "text": "Balonul cu Cl2 e mai greu decât cel cu HCl.",
+     "text": "Sticla de detartrant e pe jumătate goală.",
      "util": false
     }
    ],
    "document": null,
-   "enunt": "Ce este adevărat despre legăturile din baloanele lui Mihai?",
+   "enunt": "Ce este adevărat despre gazele din baia doamnei Simona?",
    "afirmatii": {
-    "1": "în Cl2 legătura covalentă e nepolară, pentru că atomii atrag electronii cu forțe egale",
-    "2": "în HCl legătura e nepolară",
-    "3": "în HCl legătura covalentă e polară, iar molecula se poate comporta ca un dipol",
-    "4": "în Cl2 un atom cedează complet un electron celuilalt"
+    "1": "în Cl2 legătura covalentă este nepolară",
+    "2": "în HCl legătura covalentă este nepolară",
+    "3": "molecula de HCl se comportă ca un dipol",
+    "4": "în Cl2 un atom îi cedează complet un electron celuilalt"
    },
    "afirmatii_corecte": [
     1,
@@ -656,7 +656,7 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Dacă cele două forțe de atracție sunt egale, legătura covalentă e nepolară, ca între doi atomi identici. Dacă sunt diferite, legătura e polară. Când un atom ia complet electronul, legătura e ionică.",
+   "explicatie_muffy": "Între doi atomi identici atracția e egală, deci legătura e covalentă nepolară, ca în Cl2. În HCl atracția e diferită, deci legătura e polară și molecula e un dipol. Clorul de rufe nu se amestecă niciodată cu detartrant acid: iese clor, un gaz toxic.",
    "pagina": 14,
    "pachet": 3
   },
@@ -698,21 +698,21 @@
    "dificultate": 1,
    "format": "comanda",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Profesorul de chimie mi-a cerut din magazie trei modele: unul cu catenă liniară, unul ramificat și unul ciclic.”",
+   "plangere": "„Sunt voluntar la aeroport. Scanerul a găsit trei sticluțe într-un bagaj și mi-a desenat moleculele pe ecran. Nu lasă avionul să plece până nu trec pentru fiecare ce fel de catenă are.”",
    "indicii": [
     {
      "unealta": "trusa",
-     "text": "Pe raft sunt: I – CH3–CH2–CH3; II – CH3–CH(CH3)–CH3; III – un pentagon din grupe CH2."
+     "text": "Pe ecran: I – CH3–CH2–CH3; II – CH3–CH(CH3)–CH3; III – un pentagon din grupe CH2, doar cu legături simple."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre modelele pe care i le duce Tudor profesorului?",
+   "enunt": "Ce trece corect Tudor?",
    "afirmatii": {
-    "1": "modelul I are catenă liniară",
-    "2": "modelul II are catenă ramificată",
-    "3": "modelul III are catenă ciclică",
-    "4": "modelul III are catenă aromatică"
+    "1": "molecula I are catenă liniară",
+    "2": "molecula II are catenă ramificată",
+    "3": "molecula III are catenă ciclică",
+    "4": "molecula III are catenă aromatică"
    },
    "afirmatii_corecte": [
     1,
@@ -729,7 +729,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Modelul I e un lanț simplu (liniar, în realitate zig-zag), modelul II are o ramificație, iar modelul III e închis, ciclic. Un ciclu din grupe CH2, doar cu legături simple, nu este aromatic.",
+   "explicatie_muffy": "Molecula I e un lanț simplu (liniar pe hârtie, în realitate în zig-zag), molecula II are o ramificație, iar molecula III e închisă. Un ciclu cu legături simple este saturat, nu aromatic.",
    "pagina": 9,
    "pachet": 1
   },
@@ -740,7 +740,7 @@
    "dificultate": 1,
    "format": "experiment_ratat",
    "pacient": "Vlad, 17 ani, elev",
-   "plangere": "„Am făcut o catenă lungă din trusă, dreaptă ca o riglă, dar bețișoarele nu intră drept în bile.”",
+   "plangere": "„Am făcut pentru scena teatrului o hidrocarbură uriașă, de trei metri, dreaptă ca o bară. La repetiție bețișoarele sar singure din bile și cad în capul actorilor.”",
    "indicii": [
     {
      "unealta": "trusa",
@@ -749,18 +749,18 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce formă are, de fapt, catena lui Vlad?",
+   "enunt": "Ce formă trebuie să aibă catena ca să nu se mai desfacă?",
    "variante": {
-    "A": "întotdeauna închisă într-un ciclu",
+    "A": "închisă într-un ciclu, fiindcă altfel nu există",
     "B": "plană, cu unghiuri de 90°",
-    "C": "întotdeauna ramificată",
+    "C": "ramificată la fiecare atom",
     "D": "perfect dreaptă, cu unghiuri de 180°",
-    "E": "o linie în zig-zag; e dreaptă doar pe hârtie, pentru simplitate"
+    "E": "de zig-zag; pe hârtie o desenăm dreaptă doar ca să fie mai simplu"
    },
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Unghiul dintre valențele carbonului este de circa 109°, deci catena liniară are în realitate forma unui zig-zag. Pe hârtie o desenăm dreaptă doar ca să fie mai simplu.",
+   "explicatie_muffy": "Unghiul dintre valențele carbonului este de circa 109°, deci o catenă „liniară” are în realitate forma unui zig-zag. Bețișoarele sar pentru că Vlad le-a forțat la 180°.",
    "pagina": 9,
    "pachet": 2
   },
@@ -771,16 +771,16 @@
    "dificultate": 2,
    "format": "proba_necunoscuta",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am separat din benzină un compus și trebuie să trec pe fișă câți atomi de carbon primari are.”",
+   "plangere": "„Un depozit a ars azi-noapte și am găsit o urmă de benzină sub ușă. O singură benzinărie din oraș vinde benzină cu un anumit compus, iar baza de date îl caută după câți atomi de carbon primari are.”",
    "indicii": [
     {
      "unealta": "caiet",
-     "text": "Formula găsită: CH3–CH(CH3)–C(CH3)2–CH2–CH3."
+     "text": "Compusul din urma de sub ușă: CH3–CH(CH3)–C(CH3)2–CH2–CH3."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Câți atomi de carbon primari are compusul Anei?",
+   "enunt": "Ce număr de atomi de carbon primari introduce Ana în baza de date?",
    "variante": {
     "A": "6",
     "B": "8",
@@ -802,16 +802,16 @@
    "dificultate": 2,
    "format": "eticheta_gresita",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Colegul a completat fișa aceluiași compus, CH3–CH(CH3)–C(CH3)2–CH2–CH3, și nu sunt sigură de ea.”",
+   "plangere": "„Avocatul celui acuzat de incendiu a venit la tribunal cu o fișă proprie despre molecula mea, ca să arate că am greșit. Judecătorul îmi cere să spun pe loc ce e corect în ea.”",
    "indicii": [
     {
      "unealta": "caiet",
-     "text": "Pe fișă scrie: „C1 – primar; C2 – terțiar; C3 – cuaternar; C4 – terțiar.” (catena numerotată de la stânga)"
+     "text": "Molecula: CH3–CH(CH3)–C(CH3)2–CH2–CH3, numerotată de la stânga. Fișa avocatului: „C1 – primar; C2 – terțiar; C3 – cuaternar; C4 – terțiar.”"
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre fișa colegului Anei?",
+   "enunt": "Ce este adevărat despre atomii de carbon din fișa avocatului?",
    "afirmatii": {
     "1": "C1 este primar",
     "2": "C2 este terțiar",
@@ -833,7 +833,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "C3 este legat de patru atomi de carbon, deci e cuaternar; C2 e legat de trei, deci terțiar. C4 e grupa CH2, legată de doi atomi de C: e secundar, nu terțiar.",
+   "explicatie_muffy": "C3 este legat de patru atomi de carbon, deci e cuaternar. C2 e legat de trei, deci e terțiar. C4 e grupa CH2, legată de doi atomi de C: e secundar. Aici a greșit avocatul.",
    "pagina": 9,
    "pachet": 4
   },
@@ -844,20 +844,20 @@
    "dificultate": 3,
    "format": "eticheta_gresita",
    "pacient": "Bianca, 34 de ani, tehnician de laborator",
-   "plangere": "„Pe butelia de propenă, CH2=CH–CH3, colegul a scris că toți atomii de carbon sunt primari sau secundari.”",
+   "plangere": "„Robotul care încarcă reactorul cere tipul fiecărui atom de carbon din propenă. Cineva a scris «primar, primar, primar», iar robotul a oprit toată hala și a pornit sirena.”",
    "indicii": [
     {
      "unealta": "caiet",
-     "text": "Regula din caietul laboratorului: tipul atomului de C depinde de numărul de covalențe cu alți atomi de C; legătura dublă contează ca două covalențe."
+     "text": "Regula robotului: tipul atomului de C depinde de numărul de covalențe cu alți atomi de C, iar legătura dublă contează ca două covalențe. Propena: CH2=CH–CH3."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre atomii de carbon din propena Biancăi?",
+   "enunt": "Ce este adevărat despre atomii de carbon din propenă?",
    "afirmatii": {
     "1": "grupa CH2= este primară",
     "2": "grupa =CH– este terțiară",
-    "3": "legătura dublă contează ca o singură covalență",
+    "3": "toți cei trei atomi sunt primari",
     "4": "grupa –CH3 este primară"
    },
    "afirmatii_corecte": [
@@ -874,7 +874,7 @@
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Grupa CH2= are două covalențe cu un atom de C, deci e secundară. Grupa =CH– are trei covalențe (două spre CH2 și una spre CH3), deci e terțiară. Grupa –CH3 are una: e primară.",
+   "explicatie_muffy": "Grupa CH2= are două covalențe cu un atom de C, deci e secundară. Grupa =CH– are trei covalențe, două spre CH2 și una spre CH3, deci e terțiară. Grupa –CH3 are una singură: e primară.",
    "pagina": 9,
    "pachet": 5
   },
@@ -885,21 +885,21 @@
    "dificultate": 2,
    "format": "experiment_ratat",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Am pus etichete pe patru atomi de carbon din modelul meu, dar profesorul zice că am inversat două.”",
+   "plangere": "„Am primit o cutie cu cifru care se deschide doar dacă lipesc etichetele corecte pe atomii unei molecule. Am greșit de două ori, iar la a treia greșeală se blochează cu telefonul meu înăuntru.”",
    "indicii": [
     {
      "unealta": "trusa",
-     "text": "Atomul etichetat „terțiar” are două bețișoare spre alți atomi de C; cel etichetat „secundar” are trei."
+     "text": "Am pus „terțiar” pe atomul cu două bețișoare spre alți atomi de C și „secundar” pe cel cu trei."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre tipurile de atomi de carbon din modelul lui Tudor?",
+   "enunt": "Ce este adevărat despre etichetele lui Tudor?",
    "afirmatii": {
-    "1": "un atom de C primar are o covalență cu alți atomi de C",
-    "2": "atomul cu trei bețișoare spre alți atomi de C este secundar",
-    "3": "atomul cu două bețișoare spre alți atomi de C este secundar",
-    "4": "un atom cuaternar are două covalențe cu alți atomi de C"
+    "1": "un atom cu un singur bețișor spre alt C este primar",
+    "2": "atomul cu trei bețișoare spre alți atomi de C trebuie etichetat „cuaternar”",
+    "3": "atomul cu două bețișoare spre alți atomi de C trebuie etichetat „secundar”",
+    "4": "etichetele au fost puse corect, cutia e stricată"
    },
    "afirmatii_corecte": [
     1,
@@ -915,7 +915,7 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Primarul are o covalență cu alți atomi de C, secundarul două, terțiarul trei, iar cuaternarul patru. Tudor a inversat etichetele „secundar” și „terțiar”.",
+   "explicatie_muffy": "Primarul are o covalență cu alți atomi de C, secundarul două, terțiarul trei, iar cuaternarul patru. Tudor a inversat „secundar” și „terțiar”.",
    "pagina": 9,
    "pachet": 4
   },
@@ -926,7 +926,7 @@
    "dificultate": 1,
    "format": "proba_necunoscuta",
    "pacient": "Monica, 34 de ani, profesoară",
-   "plangere": "„Am două sticle cu C2H6O, una miroase a alcool, alta a eter. Cum pot fi diferite, dacă au aceeași formulă?”",
+   "plangere": "„Pe sticla de spirt și pe tubul de fixativ scrie aceeași formulă, C2H6O. Am crezut că pot curăța oglinda cu oricare. Din tub a țâșnit un gaz, iar lângă lumânare s-a făcut un jet de foc.”",
    "indicii": [
     {
      "unealta": "trusa",
@@ -935,18 +935,18 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce face ca cele două substanțe ale Monicăi să fie diferite?",
+   "enunt": "Ce face ca lichidul din sticlă și gazul din tub să se poarte atât de diferit?",
    "variante": {
-    "A": "structura chimică: felul în care sunt legați atomii, nu doar natura și numărul lor",
-    "B": "masa molară",
-    "C": "starea de agregare",
-    "D": "numărul de atomi din moleculă",
-    "E": "culoarea substanței"
+    "A": "structura chimică: felul în care sunt legați atomii",
+    "B": "faptul că doar una are oxigen",
+    "C": "masa molară",
+    "D": "culoarea ambalajului și presiunea din tub",
+    "E": "numărul de atomi de carbon din moleculă"
    },
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Structura chimică înseamnă ce atomi sunt, câți sunt și cum sunt legați (Butlerov). Proprietățile fizice și chimice depind de structură, deci două substanțe cu aceeași formulă pot fi diferite.",
+   "explicatie_muffy": "Structura chimică înseamnă ce atomi sunt, câți sunt și cum sunt legați (Butlerov), iar proprietățile depind de ea. Alcoolul C2H5OH este lichid, iar eterul CH3–O–CH3 este un gaz foarte inflamabil, folosit în spray-uri.",
    "pagina": 9,
    "pachet": 1
   },
@@ -957,16 +957,16 @@
    "dificultate": 2,
    "format": "experiment_ratat",
    "pacient": "Doamna Corina, 38 de ani, inginer chimist",
-   "plangere": "„Stagiarul a încercat să scrie direct formula de structură a unei substanțe necunoscute și a greșit de trei ori.”",
+   "plangere": "„Marea a adus la mal un butoi ruginit și plaja e închisă până aflăm ce e în el. Stagiarul a ghicit de trei ori formula de structură, direct, și de trei ori a dat greș.”",
    "indicii": [
     {
      "unealta": "caiet",
-     "text": "Notițele stagiarului încep cu „formula de structură”, fără nicio analiză înainte."
+     "text": "Notițele stagiarului încep cu „formula de structură”. Nu apare nicio analiză înainte."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre ordinea în care trebuia să lucreze stagiarul doamnei Corina?",
+   "enunt": "Ce este adevărat despre ordinea în care trebuie lucrat cu lichidul din butoi?",
    "afirmatii": {
     "1": "întâi se face analiza elementală calitativă și cantitativă",
     "2": "din rezultate se calculează compoziția procentuală și formula brută",
@@ -999,7 +999,7 @@
    "dificultate": 2,
    "format": "eticheta_gresita",
    "pacient": "Cristina, 45 de ani, profesoară de chimie",
-   "plangere": "„Am primit un buletin de analiză în care oxigenul apare «măsurat direct prin ardere». Mi se pare ciudat.”",
+   "plangere": "„Mi s-a oferit la ușă un praf «cu oxigen activ», care ar vindeca orice, la 300 de lei borcanul. Ca dovadă am primit un buletin de analiză cu multe procente și o ștampilă.”",
    "indicii": [
     {
      "unealta": "caiet",
@@ -1008,7 +1008,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre buletinul Cristinei?",
+   "enunt": "Ce este adevărat despre buletinul primit de Cristina?",
    "afirmatii": {
     "1": "oxigenul se determină direct, prin ardere",
     "2": "analiza elementală cantitativă a fost pusă la punct de Liebig, în 1830",
@@ -1029,7 +1029,7 @@
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Carbonul și hidrogenul se transformă la ardere în CO2 și H2O, care se cântăresc. Oxigenul nu se determină direct: procentul lui se calculează ca diferență până la 100. Mențiunea de pe buletin e greșită.",
+   "explicatie_muffy": "Carbonul și hidrogenul trec la ardere în CO2 și H2O, care se cântăresc. Oxigenul nu se măsoară direct: procentul lui e diferența până la 100. Procentele acestea sunt chiar cele ale glucozei, deci borcanul de 300 de lei poate fi zahăr obișnuit de struguri.",
    "pagina": 10,
    "pachet": 5
   },
@@ -1040,16 +1040,16 @@
    "dificultate": 2,
    "format": "proba_necunoscuta",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am o pulbere albă fără etichetă și am ars 0,90 g din ea.”",
+   "plangere": "„Vama a găsit două kilograme de pulbere albă în fundul dublu al unei valize. Călătorul jură că e zahăr de struguri, pentru prăjituri. Am ars 0,90 g ca să văd dacă spune adevărul.”",
    "indicii": [
     {
      "unealta": "cantar",
-     "text": "S-au obținut 1,32 g CO2 și 0,54 g H2O. Mase molare: CO2 = 44 g/mol, H2O = 18 g/mol."
+     "text": "Din ardere au ieșit 1,32 g CO2 și 0,54 g H2O. Mase molare: CO2 = 44 g/mol, H2O = 18 g/mol."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce procent de carbon are pulberea Anei?",
+   "enunt": "Ce procent de carbon are pulberea din valiză?",
    "variante": {
     "A": "44,00%",
     "B": "36,00%",
@@ -1060,7 +1060,7 @@
    "corecte": [
     "D"
    ],
-   "explicatie_muffy": "În 44 g CO2 sunt 12 g C, deci în 1,32 g CO2 sunt 0,36 g C. Raportat la 0,90 g de substanță: 0,36 / 0,90 × 100 = 40,00% C.",
+   "explicatie_muffy": "În 44 g CO2 sunt 12 g C, deci în 1,32 g CO2 sunt 0,36 g C. Raportat la 0,90 g: 0,36 / 0,90 × 100 = 40,00% C. Glucoza are tot 40% carbon, deci povestea călătorului poate fi adevărată. Mai trebuie aflat oxigenul.",
    "pagina": 10,
    "pachet": 4
   },
@@ -1071,16 +1071,16 @@
    "dificultate": 2,
    "format": "cantarul",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Pentru aceeași pulbere de 0,90 g, aparatul de ardere nu a putut măsura oxigenul.”",
+   "plangere": "„Vameșul nu-i dă drumul călătorului cu praful alb până nu îi spun și cât oxigen are pulberea. Aparatul meu de ardere nu poate măsura oxigenul.”",
    "indicii": [
     {
      "unealta": "cantar",
-     "text": "Din ardere: 0,36 g C și 0,54 g H2O; masa probei 0,90 g."
+     "text": "Din 0,90 g de pulbere: 0,36 g C și 0,54 g H2O."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce procent de oxigen are pulberea Anei?",
+   "enunt": "Ce procent de oxigen are pulberea?",
    "variante": {
     "A": "60,00%",
     "B": "53,33%",
@@ -1091,7 +1091,7 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Hidrogenul: 0,54 × 2 / 18 = 0,06 g. Oxigenul se calculează prin diferență: 0,90 – 0,36 – 0,06 = 0,48 g, adică 0,48 / 0,90 × 100 = 53,33%.",
+   "explicatie_muffy": "Hidrogenul: 0,54 × 2 / 18 = 0,06 g. Oxigenul se află prin diferență: 0,90 – 0,36 – 0,06 = 0,48 g, adică 0,48 / 0,90 × 100 = 53,33%. Este compoziția glucozei, deci analiza se potrivește cu ce spune călătorul.",
    "pagina": 10,
    "pachet": 2
   },
@@ -1102,16 +1102,16 @@
    "dificultate": 1,
    "format": "cantarul",
    "pacient": "Mihai, 30 de ani, inginer",
-   "plangere": "„Am ars o probă dintr-un combustibil nou și am prins tot dioxidul de carbon într-un absorbant.”",
+   "plangere": "„Racheta mea de amator a explodat pe rampă. Cred că am primit alt combustibil decât cel plătit, așa că am ars o probă din rezervor și am prins tot dioxidul de carbon într-un filtru.”",
    "indicii": [
     {
      "unealta": "cantar",
-     "text": "Absorbantul s-a îngreunat cu 8,8 g (CO2, M = 44 g/mol)."
+     "text": "Filtrul s-a îngreunat cu 8,8 g (CO2, M = 44 g/mol)."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce masă de carbon era în proba lui Mihai?",
+   "enunt": "Ce masă de carbon era în proba din rezervor?",
    "variante": {
     "A": "2,4 g",
     "B": "1,2 g",
@@ -1366,7 +1366,7 @@
    "dificultate": 1,
    "format": "cantarul",
    "pacient": "Doamna Simona, 48 de ani",
-   "plangere": "„Am o butelie de metan pentru aragazul de la țară și am adus-o să-i facem fișa de compoziție.”",
+   "plangere": "„Un vânzător îmi cere preț dublu pentru o butelie cu «metan slab, doar 50% carbon». Zice că nu-mi mai afumă oalele. Aș plăti, dar mi se pare prea frumos.”",
    "indicii": [
     {
      "unealta": "caiet",
@@ -1375,7 +1375,7 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce procent din masa metanului din butelia doamnei Simona este carbon?",
+   "enunt": "Ce procent de carbon are, de fapt, orice metan?",
    "variante": {
     "A": "50%",
     "B": "80%",
@@ -1386,7 +1386,7 @@
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Din 16 g de metan, 12 g sunt carbon: 12 / 16 × 100 = 75% C, restul de 25% fiind hidrogen.",
+   "explicatie_muffy": "Din 16 g de metan, 12 g sunt carbon: 12 / 16 × 100 = 75% C și 25% H. Compoziția unei substanțe nu se schimbă de la un vânzător la altul, deci „metanul slab” nu există.",
    "pagina": 6,
    "pachet": 3
   },
@@ -1494,21 +1494,25 @@
    "dificultate": 2,
    "format": "experiment_ratat",
    "pacient": "Vlad, 17 ani, elev",
-   "plangere": "„Am construit din trusă două molecule cu exact aceleași bile, dar au ieșit diferite și nu știu care e cea corectă.”",
+   "plangere": "„Eram la cabană, la minus 5 grade, cu două brichete pe care scrie «C4H10». Una a aprins focul din prima. Cealaltă n-a scos niciun pic de gaz, deși era plină.”",
    "indicii": [
     {
      "unealta": "trusa",
-     "text": "Ambele modele au 4 bile de C și 10 de H; în unul catena e dreaptă, în celălalt are o ramificație."
+     "text": "Modelele: în bricheta bună, un atom de carbon din mijloc ține încă un CH3 lateral; în cealaltă, carbonii sunt puși unul după altul."
+    },
+    {
+     "unealta": "caiet",
+     "text": "Puncte de fierbere: –12 °C pentru gazul din bricheta bună și –0,5 °C pentru celălalt."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre cele două modele ale lui Vlad?",
+   "enunt": "Ce este adevărat despre gazele din brichetele lui Vlad?",
    "afirmatii": {
-    "1": "au același tip și același număr de atomi, dar legați diferit",
-    "2": "sunt izomeri de constituție, mai exact de catenă",
-    "3": "au proprietăți diferite, pentru că au structuri diferite",
-    "4": "ambele molecule există în realitate"
+    "1": "au aceiași atomi, în același număr, dar legați diferit",
+    "2": "sunt izomeri de catenă",
+    "3": "sunt izomeri de constituție",
+    "4": "au proprietăți diferite, pentru că au structuri diferite"
    },
    "afirmatii_corecte": [
     1,
@@ -1526,7 +1530,7 @@
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Izomerii au aceeași formulă moleculară, dar structuri diferite, deci și proprietăți diferite. Aici, n-butanul și izobutanul diferă prin catenă. Izomerii de constituție pot fi de catenă, de poziție sau de funcțiune.",
+   "explicatie_muffy": "Izobutanul și n-butanul au aceeași formulă moleculară, C4H10, dar catene diferite, deci sunt izomeri de catenă, un tip de izomeri de constituție. La –5 °C izobutanul e încă gaz, iar n-butanul rămâne lichid în brichetă.",
    "pagina": 13,
    "pachet": 4
   },
@@ -1537,21 +1541,21 @@
    "dificultate": 2,
    "format": "comanda",
    "pacient": "Elisa, 31 de ani, farmacistă",
-   "plangere": "„Mi-au venit cinci flacoane pe care scrie doar grupa funcțională și trebuie să le pun pe rafturile corecte.”",
+   "plangere": "„După cutremur, flacoanele din depozit sunt amestecate pe jos. Acizii trebuie duși repede departe de amine, altfel reacționează între ei și se încing.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Pe flacoane: R–OH; R–O–R; R–NH2; R–COOH; R–X."
+     "text": "Pe flacoane se mai vede doar grupa funcțională: R–OH; R–O–R; R–NH2; R–COOH; R–X."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce flacoane pune Elisa pe raftul corect?",
+   "enunt": "Ce este adevărat despre flacoanele de pe jos?",
    "afirmatii": {
-    "1": "R–NH2 pe raftul aminelor",
-    "2": "R–O–R pe raftul aldehidelor",
-    "3": "R–COOH pe raftul acizilor carboxilici",
-    "4": "R–X pe raftul acizilor sulfonici"
+    "1": "R–NH2 face parte dintre amine",
+    "2": "R–O–R face parte dintre aldehide",
+    "3": "R–COOH face parte dintre acizii carboxilici",
+    "4": "R–X face parte dintre acizii sulfonici"
    },
    "afirmatii_corecte": [
     1,
@@ -1567,7 +1571,7 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "R–O–R sunt eterii, iar R–X (X = F, Cl, Br, I) sunt compușii halogenați. Acizii sulfonici au grupa –SO3H, iar aldehidele grupa –CH=O.",
+   "explicatie_muffy": "Primele de despărțit sunt R–COOH și R–NH2. R–O–R sunt eterii, iar R–X (X = F, Cl, Br, I) sunt compușii halogenați. Acizii sulfonici au grupa –SO3H, iar aldehidele grupa –CH=O.",
    "pagina": 13,
    "pachet": 2
   },
@@ -1609,27 +1613,27 @@
    "dificultate": 2,
    "format": "eticheta_gresita",
    "pacient": "Tudor, 16 ani, elev",
-   "plangere": "„Am pus o sticlă de etenă pe raftul «compuși fără grupă funcțională», iar profesorul a mutat-o.”",
+   "plangere": "„Fac practică într-un depozit. Am pus tubul de etenă la «substanțe fără nicio grupă care reacționează», chiar lângă sticla cu brom. Paznicul l-a văzut și l-a mutat alergând.”",
    "indicii": [
     {
      "unealta": "trusa",
-     "text": "Modelul etenei: CH2=CH2, cu o legătură dublă între atomii de carbon."
+     "text": "Modelul etenei: CH2=CH2, cu două bețișoare între atomii de carbon."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "De ce a mutat profesorul sticla de etenă a lui Tudor?",
+   "enunt": "Ce n-a observat Tudor la etenă?",
    "variante": {
-    "A": "legătura dublă C=C este o grupă funcțională omogenă",
+    "A": "legătura dublă C=C este și ea o grupă funcțională, unde molecula reacționează",
     "B": "etena nu are atomi de carbon",
-    "C": "etena e un ion organic",
-    "D": "etena are o grupă funcțională eterogenă, –OH",
+    "C": "etena e un ion și atrage bromul",
+    "D": "etena are o grupă –OH ascunsă",
     "E": "etena conține o grupă carbonil"
    },
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Grupele funcționale pot fi omogene (legăturile duble C=C și triple C≡C) sau eterogene (atomi ca –Cl, –Br, –I sau grupe de atomi ca –OH, –COOH).",
+   "explicatie_muffy": "Grupele funcționale pot fi omogene, cum sunt legăturile C=C și C≡C, sau eterogene, cum sunt –Cl, –OH sau –COOH. La legătura dublă etena reacționează ușor, inclusiv cu bromul.",
    "pagina": 13,
    "pachet": 4
   },
@@ -1640,19 +1644,19 @@
    "dificultate": 2,
    "format": "eticheta_gresita",
    "pacient": "Monica, 34 de ani, profesoară",
-   "plangere": "„Fac ordine în dulapul cu substanțe și vechiul inventar pune alcoolii la hidrocarburi.”",
+   "plangere": "„Pompierii vin cu spuma potrivită pentru ce scrie în inventar. Pentru alcooli folosesc altă spumă decât pentru hidrocarburi, iar inventarul liceului e făcut acum patruzeci de ani.”",
    "indicii": [
     {
      "unealta": "caiet",
-     "text": "În inventar: „Raftul 1 – hidrocarburi: metan, etenă, etanol, metanol.”"
+     "text": "În inventar: „Dulapul 1 – hidrocarburi: CH4, C2H4, C2H5–OH, CH3–OH.”"
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre inventarul Monicăi?",
+   "enunt": "Ce este adevărat despre substanțele din dulapul 1?",
    "afirmatii": {
-    "1": "alcoolii sunt hidrocarburi",
-    "2": "compușii organici se împart în hidrocarburi și derivați funcționali",
+    "1": "toate patru sunt hidrocarburi",
+    "2": "etanolul și metanolul sunt derivați funcționali",
     "3": "hidrocarburile conțin obligatoriu oxigen",
     "4": "grupa funcțională dă moleculei proprietăți fizice și chimice specifice"
    },
@@ -1670,7 +1674,7 @@
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Alcoolii conțin oxigen în grupa –OH, deci sunt derivați funcționali, nu hidrocarburi. Etanolul și metanolul trebuie mutate de pe raftul 1. Hidrocarburile conțin doar C și H.",
+   "explicatie_muffy": "Hidrocarburile conțin doar C și H. Alcoolii au grupa –OH, deci sunt derivați funcționali și se poartă altfel: etanolul se amestecă cu apa și strică spuma obișnuită. Inventarul trebuie corectat înainte de un incendiu.",
    "pagina": 13,
    "pachet": 3
   },
@@ -1681,21 +1685,21 @@
    "dificultate": 1,
    "format": "experiment_ratat",
    "pacient": "Ana, 27 de ani, laborantă",
-   "plangere": "„Am scris formulele etanului pe tablă pentru stagiari, iar unul zice că formula Lewis e cea mai scurtă.”",
+   "plangere": "„Vreau formula etanului gravată pe inelul de logodnă, că la un balon cu etan ne-am cunoscut. Bijutierul cere bani pentru fiecare punct și fiecare liniuță, așa că aleg formula cea mai scurtă.”",
    "indicii": [
     {
      "unealta": "caiet",
-     "text": "Pe tablă: formula Lewis cu toate punctele, formula cu liniuțe pentru fiecare legătură și CH3–CH3."
+     "text": "Schițele bijutierului: prima cu toți electronii puși ca puncte; a doua cu liniuță la fiecare legătură; a treia: CH3–CH3."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre formulele etanului de pe tablă?",
+   "enunt": "Ce este adevărat despre schițele pentru inelul Anei?",
    "afirmatii": {
     "1": "formula Lewis arată toți electronii de valență",
-    "2": "formula de proiecție înlocuiește fiecare pereche de electroni cu o liniuță",
-    "3": "CH3–CH3 este formula de proiecție restrânsă, cea mai scurtă",
-    "4": "formula Lewis e cea mai scurtă formulă"
+    "2": "în formula de proiecție, o liniuță ține locul unei perechi de electroni",
+    "3": "CH3–CH3 este formula de proiecție restrânsă și costă cel mai puțin",
+    "4": "formula Lewis e cea mai scurtă"
    },
    "afirmatii_corecte": [
     1,
@@ -1712,7 +1716,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Formula Lewis arată toți electronii, formula de proiecție înlocuiește fiecare pereche cu o liniuță, iar formula de proiecție restrânsă grupează atomii: CH3–CH3.",
+   "explicatie_muffy": "Formula Lewis arată toți electronii, formula de proiecție înlocuiește fiecare pereche cu o liniuță, iar formula restrânsă grupează atomii: CH3–CH3.",
    "pagina": 8,
    "pachet": 1
   },

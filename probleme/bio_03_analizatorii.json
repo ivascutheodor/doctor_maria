@@ -61,21 +61,21 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Domnul Vasile, 58 de ani, șofer de autobuz",
-   "plangere": "„După o lovitură la cap sunt somnoros toată ziua, deși simt bine unde mă atingi.”",
+   "plangere": "„Mi-a căzut în cap o valiză din plasa autobuzului. Simt bine orice atingere, dar adorm din picioare: ieri am ațipit la semafor și m-au trezit claxoanele.”",
    "indicii": [
     {
      "unealta": "lupa",
-     "text": "Domnul Vasile arată exact locul unde îl atingi, dar ațipește cât vorbiți."
+     "text": "Domnul Vasile arată exact locul unde îl atingi, dar i se închid ochii cât vorbiți."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Atingerea ajunge la scoarță pe două căi. Ce este adevărat despre ele?",
+   "enunt": "Atingerea ajunge la scoarță pe două căi, iar la domnul Vasile una nu mai lucrează bine. Ce este adevărat?",
    "afirmatii": {
-    "1": "calea indirectă conduce la fel de rapid",
-    "2": "calea directă are puține sinapse și conduce rapid",
-    "3": "calea indirectă se proiectează într-o arie specifică",
-    "4": "calea directă se proiectează într-o arie corticală specifică"
+    "1": "calea indirectă se proiectează într-o arie specifică a scoarței",
+    "2": "calea directă, cu puține sinapse, conduce rapid și lucrează bine la el",
+    "3": "calea directă se proiectează difuz pe toată scoarța",
+    "4": "calea indirectă, prin sistemul reticular activator, ține scoarța trează"
    },
    "afirmatii_corecte": [
     2,
@@ -91,7 +91,7 @@
    "corecte": [
     "C"
    ],
-   "explicatie_muffy": "Calea directă e rapidă și precisă, de aceea domnul Vasile arată exact locul atins. Calea indirectă, prin sistemul reticular activator, conduce lent și se proiectează difuz pe scoarță, menținând starea de veghe.",
+   "explicatie_muffy": "Calea directă e rapidă și ajunge într-o arie corticală specifică, de aceea domnul Vasile arată exact locul atins. Calea indirectă conduce lent și se proiectează difuz pe scoarță, menținând starea de veghe. Până nu e investigat, nu trebuie să mai conducă.",
    "pagina": 38,
    "pachet": 3
   },
@@ -247,7 +247,7 @@
    "dificultate": 2,
    "format": "consultatie_rapida",
    "pacient": "Doamna Elena, 68 de ani, pensionară",
-   "plangere": "„Nu mai simt dacă apa de la robinet e caldă sau rece pe dosul mâinii.”",
+   "plangere": "„Am spălat vasele în apă clocotită și nu mi-am dat seama. Am aflat că frige abia când mi-am văzut mâinile roșii ca racul.”",
    "indicii": [
     {
      "unealta": "lupa",
@@ -256,12 +256,12 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre receptorii pentru temperatură din pielea doamnei Elena?",
+   "enunt": "Ce este adevărat despre receptorii pentru temperatură, care nu au avertizat-o?",
    "afirmatii": {
     "1": "corpusculii Ruffini sunt considerați receptori pentru cald",
     "2": "receptorii pentru cald sunt mai numeroși decât cei pentru rece",
     "3": "corpusculii Krause sunt considerați receptori pentru rece",
-    "4": "receptorii tactili sunt mai numeroși în pielea cu păr"
+    "4": "corpusculii Meissner sunt cei care simt apa clocotită"
    },
    "afirmatii_corecte": [
     1,
@@ -277,7 +277,7 @@
    "corecte": [
     "B"
    ],
-   "explicatie_muffy": "Corpusculii Ruffini sunt considerați receptori pentru cald, iar corpusculii Krause pentru rece. Receptorii pentru rece îi depășesc numeric pe cei pentru cald, iar receptorii tactili sunt mai numeroși în pielea fără păr.",
+   "explicatie_muffy": "Corpusculii Ruffini sunt considerați receptori pentru cald, iar corpusculii Krause pentru rece. Receptorii pentru rece îi depășesc numeric pe cei pentru cald. Corpusculii Meissner sunt pentru tact, care la doamna Elena a rămas bun.",
    "pagina": 39,
    "pachet": 4
   },
@@ -516,7 +516,7 @@
    "dificultate": 3,
    "format": "consultatie_rapida",
    "pacient": "Ștefan, 17 ani, handbalist",
-   "plangere": "„După antrenamente grele, mușchii coapsei îmi rămân tari chiar și când stau.”",
+   "plangere": "„Am făcut trei sute de genuflexiuni pe un pariu. L-am câștigat, dar de două zile coapsele îmi stau tari ca lemnul și când dorm.”",
    "indicii": [
     {
      "unealta": "lupa",
@@ -525,12 +525,12 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Tonusul mușchilor lui Ștefan e menținut cu ajutorul fusurilor neuromusculare. Ce este adevărat despre ele?",
+   "enunt": "Mușchii lui sunt ținuți încordați cu ajutorul fusurilor neuromusculare. Ce este adevărat despre fibrele din interiorul fusurilor?",
    "afirmatii": {
-    "1": "fibrele intrafusale primesc comenzi de la motoneuronii alfa",
-    "2": "fibrele din interiorul lor se numesc fibre intrafusale",
-    "3": "porțiunea centrală a fibrelor intrafusale este contractilă",
-    "4": "fibrele intrafusale sunt dispuse paralel cu cele extrafusale"
+    "1": "primesc comenzi de la motoneuronii alfa",
+    "2": "sunt așezate paralel cu fibrele extrafusale",
+    "3": "partea lor din mijloc este contractilă",
+    "4": "primesc comenzi de la motoneuronii gama"
    },
    "afirmatii_corecte": [
     2,
@@ -754,7 +754,7 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Radu, 42 de ani, zidar",
-   "plangere": "„De când lucrez în praf de ciment, simt tot mai slab mirosurile.”",
+   "plangere": "„Mi-a ars cina de s-a umplut casa de fum, iar eu stăteam liniștit la doi metri de aragaz. De când lucrez în praf de ciment, nu mai simt niciun miros.”",
    "indicii": [
     {
      "unealta": "intrebare",
@@ -763,16 +763,15 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre mirosul lui Radu?",
+   "enunt": "Ce trebuia să se întâmple ca Radu să simtă mirosul de ars?",
    "afirmatii": {
-    "1": "substanța trebuie să fie volatilă, ca să ajungă în nări",
-    "2": "substanța trebuie să fie solubilă, ca să traverseze mucusul",
-    "3": "există aproximativ 50 de mirosuri primare",
-    "4": "calea olfactivă trece prin talamus"
+    "1": "particulele mirositoare să fie volatile și să-i ajungă în nări",
+    "2": "semnalul să treacă prin talamus înainte să ajungă la scoarță",
+    "3": "ele să se dizolve și să străbată mucusul, care la Radu e uscat",
+    "4": "mucoasa să simtă doar unul dintre cele cinci mirosuri care există"
    },
    "afirmatii_corecte": [
     1,
-    2,
     3
    ],
    "variante": {
@@ -783,9 +782,9 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "A"
+    "B"
    ],
-   "explicatie_muffy": "Ca să fie mirosită, o substanță trebuie să fie volatilă și solubilă, ca să traverseze mucusul. Din combinarea celor circa 50 de mirosuri primare omul deosebește până la 10 000 de mirosuri. Calea olfactivă nu are legături directe cu talamusul.",
+   "explicatie_muffy": "Ca să fie mirosită, o substanță trebuie să fie volatilă și solubilă, ca să traverseze mucusul. Calea olfactivă nu are legături directe cu talamusul. Există circa 50 de mirosuri primare, din care omul deosebește până la 10 000 de mirosuri.",
    "pagina": 42,
    "pachet": 6
   },
@@ -1284,20 +1283,20 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Domnul Costel, 55 de ani, tâmplar",
-   "plangere": "„Seara, la volan, văd tot mai prost, dar ziua văd bine culorile semafoarelor.”",
+   "plangere": "„Aseară era să calc un om pe trecere. Nu l-am văzut deloc până la doi metri de mașină. Ziua văd perfect și deosebesc orice culoare.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Domnul Costel spune că problema a apărut treptat, în ultimul an."
+     "text": "Domnul Costel spune că vederea de seară a slăbit treptat, în ultimul an."
     }
    ],
    "investigatii": null,
    "document": null,
    "enunt": "Ce este adevărat despre fotoreceptorii domnului Costel?",
    "afirmatii": {
-    "1": "celulele cu bastonașe sunt circa 125 de milioane",
-    "2": "celulele cu conuri sunt 6–7 milioane",
-    "3": "bastonașele sunt adaptate pentru vederea nocturnă",
+    "1": "bastonașele, care lucrează la lumină slabă, sunt cele afectate",
+    "2": "conurile, care lucrează ziua și văd culorile, sunt bune",
+    "3": "în mod normal, bastonașele sunt mult mai multe decât conurile",
     "4": "conurile sunt mai numeroase în pata galbenă"
    },
    "afirmatii_corecte": [
@@ -1316,7 +1315,7 @@
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Sunt circa 125 de milioane de bastonașe, pentru lumină slabă, și 6–7 milioane de conuri, pentru vederea diurnă, colorată, mai numeroase în pata galbenă. La domnul Costel lucrează bine conurile, dar nu bastonașele.",
+   "explicatie_muffy": "Sunt circa 125 de milioane de bastonașe, pentru lumină slabă, și 6–7 milioane de conuri, pentru vederea diurnă, colorată, mai numeroase în pata galbenă. Până la tratament, domnul Costel nu trebuie să conducă seara.",
    "pagina": 45,
    "pachet": 2
   },
@@ -1732,7 +1731,7 @@
    "dificultate": 3,
    "format": "dosarul_pacientului",
    "pacient": "Doamna Viorica, 59 de ani, vânzătoare",
-   "plangere": "„Seara, când se aprind felinarele, ochii mei se obișnuiesc foarte greu cu întunericul.”",
+   "plangere": "„S-a luat curentul în magazin. După câteva minute, toți clienții vedeau rafturile, numai eu am rămas ca oarba și am dărâmat un turn de conserve.”",
    "indicii": [
     {
      "unealta": "intrebare",
@@ -1741,12 +1740,12 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre pigmenții vizuali ai doamnei Viorica?",
+   "enunt": "Ca să vadă pe întuneric, ochii ei trebuie să-și refacă pigmentul din bastonașe. Ce este adevărat despre pigmenții vizuali?",
    "afirmatii": {
-    "1": "bastonașele conțin un singur pigment, rodopsina",
-    "2": "pigmentul vizual se descompune la lumină în retinen și opsină",
-    "3": "conurile conțin trei feluri de iodopsine",
-    "4": "retinenul diferă de la un pigment la altul, iar opsina e comună"
+    "1": "bastonașele au un singur pigment, rodopsina",
+    "2": "lumina îi descompune în retinen și opsină",
+    "3": "conurile au trei feluri de iodopsine",
+    "4": "opsina e aceeași la toți pigmenții, iar retinenul diferă"
    },
    "afirmatii_corecte": [
     1,
@@ -1763,7 +1762,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "Retinenul (derivat din vitamina A) e comun tuturor pigmenților, iar opsina diferă. Bastonașele au doar rodopsină și sunt mult mai sensibile decât conurile; unui bastonaș îi ajunge o singură cuantă de lumină.",
+   "explicatie_muffy": "Retinenul, care vine din vitamina A, e comun tuturor pigmenților, iar opsina diferă. La întuneric rodopsina se reface și bastonașele devin mult mai sensibile. Dacă se reface prea încet, ochiul rămâne „orb” când se stinge lumina.",
    "pagina": 46,
    "pachet": 7
   },
@@ -1905,30 +1904,30 @@
    "id": "bio03-055",
    "subtema": "Calea optică și aria vizuală",
    "tip": "simplu",
-   "dificultate": 2,
+   "dificultate": 3,
    "format": "laboratorul",
    "pacient": "Domnul Liviu, 60 de ani, profesor",
-   "plangere": "„Mă lovesc de tocurile ușilor, pe ambele părți. Nu văd ce e lângă mine, doar ce e în față.”",
+   "plangere": "„Am rupt ambele oglinzi ale mașinii în aceeași săptămână și mă lovesc de tocurile ușilor, pe ambele părți. În față văd bine.”",
    "indicii": [
     {
      "unealta": "analize",
-     "text": "RMN: o formațiune care apasă pe chiasma optică, sub creier."
+     "text": "Testul de câmp vizual: lipsesc jumătățile dinspre tâmple la ambii ochi. RMN: o tumoră hipofizară apasă pe chiasma optică."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "De ce o leziune în chiasma optică îi strică domnului Nicu vederea laterală la ambii ochi?",
+   "enunt": "De ce o leziune în chiasma optică îi strică domnului Liviu tocmai jumătățile dinspre tâmple?",
    "variante": {
-    "A": "chiasma e aria vizuală primară",
-    "B": "chiasma e în lobul frontal",
-    "C": "chiasma conține doar fibre de la un singur ochi",
-    "D": "în chiasmă se încrucișează fibrele din retina temporală",
-    "E": "în chiasmă se încrucișează fibrele din retina nazală, care primesc imaginile din câmpul lateral"
+    "A": "acolo se află conurile celor doi ochi",
+    "B": "acolo se unesc cele două câmpuri vizuale într-unul singur",
+    "C": "acolo se termină toate fibrele nervilor optici",
+    "D": "acolo se încrucișează fibrele din jumătatea temporală a fiecărei retine",
+    "E": "acolo se încrucișează fibrele din jumătatea nazală a fiecărei retine"
    },
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Nervul optic duce fibrele unui ochi la chiasmă. Acolo se încrucișează fibrele din jumătatea nazală a fiecărei retine, care primesc imaginile din partea laterală a câmpului vizual; apăsarea pe chiasmă le afectează pe amândouă.",
+   "explicatie_muffy": "În chiasmă se încrucișează numai axonii din câmpul nazal al retinei. Jumătatea nazală a retinei vede partea dinspre tâmplă, deci se pierde vederea laterală la ambii ochi. Fibrele temporale rămân pe aceeași parte.",
    "pagina": 47,
    "pachet": 3
   },
@@ -1939,7 +1938,7 @@
    "dificultate": 3,
    "format": "laboratorul",
    "pacient": "Domnul Paul, 63 de ani, grădinar",
-   "plangere": "„Nu văd nimic din partea dreaptă, cu niciun ochi.”",
+   "plangere": "„Am tuns doar jumătatea stângă a gardului viu și eram convins că am terminat. La masă las neatinsă mâncarea din dreapta farfuriei. Pur și simplu n-o văd.”",
    "indicii": [
     {
      "unealta": "analize",
@@ -1951,8 +1950,8 @@
    "enunt": "Ce este adevărat despre fibrele căii optice ale domnului Paul?",
    "afirmatii": {
     "1": "în chiasmă se încrucișează axonii din câmpul intern (nazal) al retinei",
-    "2": "axonii din câmpul temporal trec în tractul optic de aceeași parte",
-    "3": "tractul optic conține fibre de la ambii ochi",
+    "2": "axonii din câmpul temporal rămân de aceeași parte",
+    "3": "tractul lezat conține fibre de la ambii ochi",
     "4": "nervul optic conține fibre de la ambii ochi"
    },
    "afirmatii_corecte": [
@@ -1970,7 +1969,7 @@
    "corecte": [
     "A"
    ],
-   "explicatie_muffy": "În chiasmă se încrucișează fibrele nazale, cele temporale rămân de aceeași parte. Nervul optic are fibre de la un singur ochi, iar tractul optic de la ambii; de aceea leziunea tractului stâng strică aceeași jumătate de câmp la ambii ochi.",
+   "explicatie_muffy": "În chiasmă se încrucișează fibrele nazale, cele temporale rămân de aceeași parte. Nervul optic are fibre de la un singur ochi, iar tractul optic de la ambii; de aceea leziunea tractului stâng strică aceeași jumătate de câmp, cea dreaptă, la ambii ochi.",
    "pagina": 47,
    "pachet": 9
   },
@@ -2271,26 +2270,27 @@
    "dificultate": 3,
    "format": "dosarul_pacientului",
    "pacient": "Domnul Gheorghe, 61 de ani, bucătar",
-   "plangere": "„Îmi vâjâie urechea dreaptă și aud înfundat de o săptămână.”",
+   "plangere": "„De Revelion a explodat o petardă lângă capul meu. De atunci îmi țiuie urechea dreaptă ca un ceainic și aud totul ca de sub apă.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Domnul Gheorghe spune că vâjâitul se întețește noaptea."
+     "text": "Domnul Gheorghe spune că țiuitul se întețește noaptea. Timpanul a fost controlat și e întreg."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Problema domnului Gheorghe e în melcul urechii interne. Ce este adevărat despre lichidele din melc?",
+   "enunt": "Zgomotul i-a lovit melcul urechii interne. Ce este adevărat despre interiorul melcului?",
    "afirmatii": {
     "1": "rampa vestibulară conține perilimfă",
     "2": "rampa timpanică conține perilimfă",
     "3": "canalul cohlear conține endolimfă",
-    "4": "organul Corti stă pe fereastra ovală"
+    "4": "organul Corti stă pe membrana bazilară"
    },
    "afirmatii_corecte": [
     1,
     2,
-    3
+    3,
+    4
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -2300,9 +2300,9 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "A"
+    "E"
    ],
-   "explicatie_muffy": "Rampele vestibulară și timpanică conțin perilimfă, iar canalul cohlear endolimfă. Organul Corti stă pe membrana bazilară. La vârful melcului rampele comunică prin helicotremă.",
+   "explicatie_muffy": "Rampele vestibulară și timpanică conțin perilimfă, iar canalul cohlear endolimfă. Organul Corti stă pe membrana bazilară, iar celulele lui auditive pot fi distruse de un zgomot foarte puternic. La vârful melcului rampele comunică prin helicotremă.",
    "pagina": 49,
    "pachet": 8
   },
@@ -2417,26 +2417,24 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Ioana, 35 de ani, profesoară de sport",
-   "plangere": "„Am răgușit și la telefon lumea nu-mi mai recunoaște vocea, deși vorbesc la fel de tare și pe același ton.”",
+   "plangere": "„Banca mi-a blocat contul. Sistemul ei mă recunoaște după voce, iar de când am răgușit zice că nu sunt eu. Vorbesc la fel de tare și pe același ton ca înainte.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Ioana spune că vocea e „aspră”, dar nici mai groasă, nici mai încet."
+     "text": "Ioana spune că vocea e „aspră”, dar nici mai groasă, nici mai înceată."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Ce este adevărat despre ce s-a schimbat la vocea Ioanei?",
+   "enunt": "Ce nu mai recunoaște banca la vocea Ioanei?",
    "afirmatii": {
-    "1": "înălțimea sunetului e determinată de frecvența undelor",
-    "2": "intensitatea e determinată de amplitudine",
-    "3": "timbrul e dat de vibrațiile armonice superioare, care s-au schimbat la Ioana",
-    "4": "timbrul e determinat de frecvență"
+    "1": "înălțimea, care ține de amplitudinea undelor",
+    "2": "intensitatea, care ține de frecvența undelor",
+    "3": "înălțimea, care ține de vibrațiile armonice superioare",
+    "4": "timbrul, care ține de vibrațiile armonice superioare"
    },
    "afirmatii_corecte": [
-    1,
-    2,
-    3
+    4
    ],
    "variante": {
     "A": "dacă numai soluțiile 1, 2 și 3 sunt corecte",
@@ -2446,9 +2444,9 @@
     "E": "dacă toate cele patru soluții sunt corecte sau sunt false"
    },
    "corecte": [
-    "A"
+    "D"
    ],
-   "explicatie_muffy": "Înălțimea ține de frecvență, intensitatea de amplitudine, iar timbrul de vibrațiile armonice superioare care însoțesc sunetul. Ioana vorbește la fel de tare și pe același ton, dar timbrul s-a schimbat, de aceea nu e recunoscută.",
+   "explicatie_muffy": "Înălțimea ține de frecvență, intensitatea de amplitudine, iar timbrul de vibrațiile armonice superioare care însoțesc sunetul. Ioana vorbește la fel de tare și pe același ton, dar timbrul s-a schimbat.",
    "pagina": 51,
    "pachet": 3
   },
@@ -2594,21 +2592,21 @@
    "dificultate": 2,
    "format": "dosarul_pacientului",
    "pacient": "Doamna Rodica, 50 de ani, croitoreasă",
-   "plangere": "„Am amețeli când mă aplec sau mă întorc în pat, câteva secunde.”",
+   "plangere": "„M-am întors pe partea dreaptă în pat și dulapul a început să zboare prin cameră. M-am ținut cu mâinile de saltea. După câteva secunde s-a oprit.”",
    "indicii": [
     {
      "unealta": "intrebare",
-     "text": "Doamna Rodica spune că amețeala apare doar la schimbarea poziției capului."
+     "text": "Doamna Rodica spune că amețeala apare doar când schimbă poziția capului."
     }
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Amețeala doamnei Rodica vine de la otolite. Ce este adevărat despre ele?",
+   "enunt": "Problema vine de la otolitele din urechea ei internă. Ce este adevărat despre ele?",
    "afirmatii": {
     "1": "sunt granule de carbonat de calciu și magneziu",
-    "2": "informează centrii despre poziția capului față de gravitație, chiar când capul stă nemișcat",
+    "2": "în mod normal, stau în membrana otolitică a maculelor din utriculă și saculă",
     "3": "sunt mai dense decât endolimfa",
-    "4": "se află în membrana otolitică a maculelor din utriculă și saculă"
+    "4": "spun centrilor cum stă capul față de gravitație, chiar când e nemișcat"
    },
    "afirmatii_corecte": [
     1,
@@ -2626,7 +2624,7 @@
    "corecte": [
     "E"
    ],
-   "explicatie_muffy": "Otolitele se află în membrana otolitică a maculelor din utriculă și saculă. Fiind mai dense decât endolimfa, ele apasă pe cili când capul stă nemișcat și sunt împinse în sens opus la accelerațiile liniare.",
+   "explicatie_muffy": "Otolitele se află în membrana otolitică a maculelor din utriculă și saculă. Fiind mai dense decât endolimfa, ele apasă pe cili când capul stă nemișcat și sunt împinse în sens opus la accelerațiile liniare. Dacă ajung unde nu trebuie, camera „se învârte”.",
    "pagina": 52,
    "pachet": 3
   },
@@ -2637,7 +2635,7 @@
    "dificultate": 3,
    "format": "consultatie_rapida",
    "pacient": "Domnul Costel, 55 de ani, tâmplar",
-   "plangere": "„Mă ia cu amețeală, ochii parcă îmi fug singuri și nu pot sta drept.”",
+   "plangere": "„Am coborât de pe scară și podeaua s-a făcut punte de vapor. Ochii îmi fug singuri într-o parte, picioarele îmi sunt moi și nu pot sta drept.”",
    "indicii": [
     {
      "unealta": "lupa",
@@ -2646,12 +2644,12 @@
    ],
    "investigatii": null,
    "document": null,
-   "enunt": "Toate cele trei probleme vin de la căile vestibulare. Ce este adevărat despre ele?",
+   "enunt": "Toate cele trei probleme vin de la căile vestibulare. Ce legătură este corectă?",
    "afirmatii": {
-    "1": "fasciculul vestibulo-spinal controlează tonusul muscular",
-    "2": "fasciculul vestibulo-cerebelos controlează echilibrul static și dinamic",
-    "3": "fasciculul vestibulo-nuclear controlează mișcările globilor oculari",
-    "4": "fasciculul vestibulo-spinal controlează mișcările globilor oculari"
+    "1": "picioarele moi: fasciculul spre măduvă, vestibulo-spinal",
+    "2": "clătinatul: fasciculul spre cerebel, vestibulo-cerebelos",
+    "3": "ochii care fug: fasciculul spre nucleii nervilor III, IV și VI",
+    "4": "ochii care fug: fasciculul vestibulo-spinal"
    },
    "afirmatii_corecte": [
     1,

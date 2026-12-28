@@ -19,114 +19,112 @@ Ce este adevărat despre gazul din butelie?
 
 ? K 2 p55 E
 @ Ana, 27 de ani, laborantă
-» „Două flacoane cu C4H6 au venit de la furnizor cu aceeași etichetă, «butină». Le folosesc la reacții diferite și nu vreau să le încurc.”
-! trusa | Primul flacon: CH≡C–CH2–CH3. Al doilea flacon: CH3–C≡C–CH3.
-Ce este adevărat despre cele două flacoane ale Anei?
-+ prima substanță este 1-butină, o alchină marginală
-- prima substanță este 2-butină
-+ a doua substanță este 2-butină, o alchină internă
-- cele două sunt butadiene
-= Numele alchinelor se obține înlocuind sufixul „an” cu „ină”, iar de la butină se indică poziția triplei legături. În primul flacon tripla legătură e la capătul catenei, în al doilea în interiorul ei.
+» „Două butelii au venit cu aceeași etichetă, «butină». Una dintre ele poate lăsa pe țevile noastre de cupru un praf care explodează la atingere, iar la ora trei trebuie să o leg la instalație pe cealaltă.”
+! trusa | Prima butelie: CH≡C–CH2–CH3. A doua butelie: CH3–C≡C–CH3.
+Ce este adevărat despre buteliile Anei?
++ prima conține 1-butină, cea periculoasă pentru țevile de cupru
+- prima conține 2-butină
++ a doua conține 2-butină și poate fi legată la instalație
+- amândouă conțin butadienă
+= Numele alchinelor se obține înlocuind sufixul „an” cu „ină”, iar de la butină se indică poziția triplei legături. Doar 1-butina are hidrogen la carbonul triplu legat, deci doar ea poate forma acetilură de cupru, explozivă când se usucă.
 
 ? S 2 p55 E
 @ Bianca, 34 de ani, tehnician într-un laborator de sinteză
-» „Pe un flacon scrie «bromură de propargil, CH2=CH–CH2–Br». Formula nu se potrivește cu ce am comandat.”
-! apa_de_brom | Lichidul decolorează apa de brom.
-! trusa | Modelul substanței din flacon are o legătură triplă la capătul catenei de trei atomi de carbon.
-Ce formulă are, de fapt, radicalul propargil?
+» „Lucrăm la un medicament și am așteptat trei luni flaconul cu «bromură de propargil». A venit, dar formula de pe el e CH2=CH–CH2–Br. Dacă o folosesc greșit, pierdem și ultimele trei luni.”
+! trusa | Modelul substanței comandate are o legătură triplă la capătul catenei de trei atomi de carbon.
+Ce formulă are radicalul propargil din comanda Biancăi?
 + HC≡C–CH2–
 - HC≡C–
 - CH2=CH–
 - CH2=CH–CH2–
 - CH3–C≡C–
-= Radicalii alchinelor primesc sufixul „inil”. HC≡C– este etinilul, iar HC≡C–CH2– este 2-propinilul, numit și propargil. CH2=CH–CH2– este alilul, de aceea formula de pe etichetă e greșită.
+= Radicalii alchinelor primesc sufixul „inil”. HC≡C– este etinilul, iar HC≡C–CH2– este 2-propinilul, numit și propargil. CH2=CH–CH2– este alilul, deci furnizorul a trimis sau a scris altă substanță.
 
 ? S 3 p63 N
-@ Domnul Radu, 42 de ani, chimist la rafinărie
-» „Am primit o butelie cu un gaz necunoscut, fără etichetă, și trebuie să-l trec în registru.”
+@ Domnul Radu, 42 de ani, chimist la o fabrică de medicamente
+» „Facem o cremă contra ciupercii piciorului și inspectorul mi-a sigilat depozitul. Pe un recipient lipsește numele substanței de pornire și, până nu îl scriu corect, nu iese niciun tub de cremă din fabrică.”
 ! trusa | Modelul: CH≡C–C(CH3)2–CH3.
 ! caiet | Catena cea mai lungă cu tripla legătură are 4 atomi de carbon.
-Ce nume scrie domnul Radu în registru?
+Ce nume scrie domnul Radu pe recipient?
 + 3,3-dimetil-1-butină
 - 2,2-dimetil-3-butină
 - 3,3-dimetilbutan
 - 2,2-dimetil-1-butină
 - 3-metil-1-pentină
-= Catena se numerotează astfel încât tripla legătură să aibă cel mai mic număr: ea pornește de la C1, iar cele două grupe metil sunt la C3. Denumirea corectă este 3,3-dimetil-1-butină.
+= Catena se numerotează astfel încât tripla legătură să aibă cel mai mic număr: ea pornește de la C1, iar cele două grupe metil sunt la C3. Bucata aceasta de moleculă chiar se găsește într-un medicament împotriva ciupercilor, terbinafina.
 
 ? S 2 p63 E
 @ Elisa, 31 de ani, farmacistă
-» „Pe un flacon cu CH≡C–CH(CH3)–CH2–CH3 scrie «3-etil-1-butină». Clientul spune că numele e greșit.”
-! caiet | Numărând de la tripla legătură, prin grupa etil, catena are 5 atomi de carbon.
-Ce nume corect trebuie să poarte flaconul Elisei?
+» „Curierul aerian mi-a lăsat coletul pe pistă. Pe el scrie «3-etil-1-butină», iar programul lui caută numele într-o listă oficială și nu-l găsește. Avionul decolează în douăzeci de minute.”
+! trusa | Modelul substanței: CH≡C–CH(CH3)–CH2–CH3.
+Ce nume tastează Elisa ca să plece coletul?
 + 3-metil-1-pentină
 - 3-metil-4-pentină
 - 2-etil-3-butină
 - 3-etil-1-butină
 - 2-metil-4-pentină
-= Catena de bază este cea mai lungă care conține tripla legătură: 5 atomi, numerotați de la tripla legătură (C1). Grupa metil e la C3. „3-Etil-1-butină” ignoră catena mai lungă.
+= Catena de bază este cea mai lungă care conține tripla legătură: 5 atomi, numerotați de la tripla legătură (C1). Grupa metil e la C3. „3-Etil-1-butină” ignoră catena mai lungă, care trece prin grupa etil.
 
 ## Structura alchinelor
 ? K 3 p56 X
-@ Cristina, 45 de ani, profesoară de chimie
-» „Am încercat să construiesc acetilena din bile și tije și să răsucesc un capăt al moleculei față de celălalt. Nu merge.”
-! trusa | Modelul are toți cei patru atomi în linie dreaptă, cu trei tije între atomii de carbon.
-! caiet | Fișa trusei: C≡C 1,204 Å; C=C 1,33 Å; C–C 1,54 Å.
-Ce este adevărat despre legătura triplă din modelul Cristinei?
+@ Cristina, 45 de ani, inventatoare de jucării
+» „Am pus la vânzare un titirez în formă de moleculă de acetilenă. Copiii trag de un capăt ca să-l învârtă față de celălalt, nu merge și îmi vin toate înapoi. Vreau să văd dacă e defect sau dacă așa e molecula.”
+! trusa | Modelul are toți cei patru atomi în linie dreaptă, cu trei bețișoare între atomii de carbon.
+Ce este adevărat despre legătura triplă din titirez?
 + are o legătură σ și două legături π
-+ legătura C≡C măsoară 1,204 Å
++ este mai scurtă decât legătura dublă C=C
 - în jurul ei rotația este liberă
 - cele două legături π sunt în același plan
-= Cele două legături π sunt în planuri perpendiculare între ele, ceea ce face imposibilă rotația liberă în jurul legăturii triple. Cu trei perechi de electroni comune, legătura triplă e cea mai scurtă legătură carbon–carbon.
+= Cele două legături π sunt în planuri perpendiculare între ele, ceea ce face imposibilă rotația liberă. Legătura triplă măsoară 1,204 Å, față de 1,33 Å la cea dublă și 1,54 Å la cea simplă. Titirezul nu e defect: e corect.
 
 ? S 3 p56 X
 @ Domnul Petre, 55 de ani, tehnician la o stație de gaze
-» „Am trecut acetilenă printr-o soluție cu ioni de argint, ca să văd dacă e curată, și s-a depus un precipitat. Cu etena, în aceeași soluție, nu s-a întâmplat nimic.”
-! reactiv | Precipitatul conține argint și carbon; hidrogenii acetilenei au fost înlocuiți cu argint.
+» „Inspectorul mi-a închis stația pe loc. La conducta de acetilenă pusesem garnituri argintate, iar el a găsit pe ele un praf care poate exploda. La conducta de etenă, cu aceleași garnituri, n-a zis nimic.”
+! reactiv | Praful conține argint și carbon: hidrogenii gazului au fost înlocuiți cu argint.
 De ce poate fi înlocuit hidrogenul din acetilenă, dar nu și cel din etenă?
 + legătura C–H a carbonului triplu legat este polară, cu polul pozitiv la hidrogen
 - acetilena conține grupa –COOH
-- acetilena eliberează HCl în apă
+- acetilena eliberează HCl când e umedă
 - legătura C≡C este ionică
 - hidrogenii acetilenei sunt legați de oxigen
-= Cele două legături π atrag electronii spre carbon, așa că legătura ≡C–H devine polară, cu Hδ+ și Cδ-. Acești hidrogeni au caracter slab acid și pot fi înlocuiți cu ioni de metal, formând acetiluri.
+= Cele două legături π atrag electronii spre carbon, așa că legătura ≡C–H devine polară, cu Hδ+ și Cδ-. Acești hidrogeni au caracter slab acid și pot fi înlocuiți cu ioni de metal, formând acetiluri. De aceea argintul și cuprul nu se pun la conductele de acetilenă.
 
 ? S 2 p56 T
 @ Tudor, 16 ani, elev
-» „Am primit o trusă cu tije de trei lungimi pentru legăturile carbon–carbon, dar fișa cu dimensiunile s-a pierdut.”
-! trusa | Tija A: 1,54 Å. Tija B: 1,33 Å. Tija C: 1,204 Å.
-Care tijă reprezintă legătura triplă C≡C?
+» „Am câștigat cu școala un proiect: o acetilenă din oțel în fața primăriei. Atelierul mi-a trimis trei bare tăiate la scară, fără nicio notă, iar sudorul are timp pentru o singură încercare.”
+! cantar | La scara proiectului, barele ar corespunde la 1,54 Å (A), 1,33 Å (B) și 1,204 Å (C).
+Ce bară pune sudorul între cei doi atomi de carbon ai acetilenei?
 + C, cea mai scurtă, pentru că legătura triplă are cele mai multe perechi de electroni comune
 - A, cea mai lungă, pentru că legătura triplă are trei legături
-- B, de lungime mijlocie
-- toate trei, pentru că legăturile C–C au aceeași lungime
+- B, cea de mijloc, pentru că acetilena are o legătură dublă
+- oricare, pentru că legăturile carbon–carbon au aceeași lungime
 - A, pentru că legătura triplă e cea mai slabă
 = Cu cât între doi atomi de carbon sunt mai multe perechi de electroni, cu atât legătura e mai scurtă: triplă (1,204 Å) < dublă (1,33 Å) < simplă (1,54 Å).
 
 ## Izomeria și proprietățile fizice
 ? S 2 p57 O
 @ Ana, 27 de ani, laborantă
-» „Comand câte un etalon pentru fiecare alchină C5H8, ca să le pot recunoaște pe toate într-un amestec.”
-! trusa | Ana mută tripla legătură pe catena liniară de 5 atomi și pe catena ramificată de 4 atomi.
-Câte etaloane trebuie să comande Ana?
+» „O groapă de gunoi scoate un gaz care îi îmbolnăvește pe cei din jur. Printre gaze e și o alchină C5H8. Ca să aflu care, îi compar mirosul electronic cu câte o mostră din fiecare alchină posibilă.”
+! trusa | Tripla legătură se poate muta pe catena liniară de 5 atomi și pe catena ramificată de 4 atomi.
+Câte mostre îi trebuie Anei?
 + 3
 - 2
 - 4
 - 5
 - 1
-= Izomerii de poziție sunt 1-pentina și 2-pentina, iar izomerul de catenă este 3-metil-1-butina. Pe catena ramificată, tripla legătură nu poate sta lângă carbonul cu ramificație decât la capăt.
+= Sunt 1-pentina, 2-pentina și 3-metil-1-butina. Pe catena ramificată, tripla legătură poate sta doar la un capăt: carbonul care ține grupa metil nu mai are loc pentru încă două legături.
 
 ? S 2 p57 O
 @ Corina, 38 de ani, inginer chimist
-» „Am comandat «cis-2-butină» și «trans-2-butină», ca la butene. Furnizorul mi-a trimis un singur flacon.”
+» „Am plătit pentru «cis-2-butină» și «trans-2-butină», ca la butene, și am primit un singur flacon. Am reclamat furnizorul că m-a înșelat. Avocatul lui mi-a trimis înapoi doar un model de plastic.”
 ! trusa | Pe modelul 2-butinei, cele două grupe CH3 și atomii triplei legături stau pe aceeași linie dreaptă.
-De ce a trimis furnizorul Corinei un singur flacon?
-+ alchinele nu au izomeri geometrici: atomii triplei legături au câte un singur substituent, pe aceeași linie
-- 2-butina are izomeri cis-trans, dar unul e prea instabil
-- alchinele au doar izomerie geometrică
-- 2-butina nu există
-- toate alchinele au izomeri cis-trans
-= Atomii triplei legături sunt coliniari (180°) și au câte un singur substituent, deci nu există izomeri cis-trans. Alchinele au izomerie de constituție: de poziție, de catenă și de funcțiune.
+De ce are dreptate furnizorul?
++ atomii triplei legături au câte un singur substituent, pe aceeași linie, deci nu există cis și trans
+- 2-butina are izomeri cis-trans, dar unul e prea instabil pentru poștă
+- 2-butina nu există, deci flaconul e gol
+- toate alchinele au izomeri cis-trans, dar arată la fel
+- tripla legătură se rotește liber și amestecă formele cis și trans
+= Atomii triplei legături sunt coliniari (180°) și au câte un singur substituent, deci alchinele nu au izomeri geometrici. Au izomerie de constituție: de poziție, de catenă și de funcțiune.
 
 ? K 2 p57 T
 @ Domnul Petre, 55 de ani, tehnician la o stație de gaze
@@ -167,16 +165,17 @@ Ce face corect domnul Radu?
 = Acetilena lichefiată sub presiune explodează. De aceea se livrează în tuburi de oțel cu o masă poroasă îmbibată cu acetonă, în care acetilena e foarte solubilă.
 
 ? C 1 p57 X
-@ Corina, 38 de ani, inginer chimist
-» „Am barbotat acetilenă în 2 L de apă cu gheață, la 0 °C, și o parte din gaz a dispărut în apă.”
+@ Radu, 42 de ani, sudor
+» „Furtunul de acetilenă a căzut într-o găleată cu apă și gheață. Degeaba am căutat bule: o parte din gaz a intrat pur și simplu în apă, iar acum nu știu dacă pot arunca apa lângă foc.”
+! cantar | În găleată sunt 2 L de apă, la 0 °C.
 ! caiet | La 0 °C, 1 volum de apă dizolvă 1,7 volume de acetilenă.
-Ce volum de acetilenă s-a putut dizolva în apa Corinei?
+Ce volum de acetilenă poate ascunde apa din găleată?
 + 3,4 L
 - 1,7 L
 - 0,85 L
 - 2 L
 - 17 L
-= Acetilena e parțial solubilă în apă, datorită polarității legăturii C–H: 2 × 1,7 = 3,4 L.
+= Acetilena e parțial solubilă în apă, datorită polarității legăturii C–H: 2 × 1,7 = 3,4 L. Când apa se încălzește, gazul iese din nou, deci nu se aruncă lângă foc.
 
 ## Obținerea acetilenei
 ? K 1 p58 N
@@ -192,17 +191,17 @@ Ce este adevărat despre ce s-a întâmplat în lampa domnului Ion?
 = CaC2 + 2H2O → HC≡CH + Ca(OH)2. Reacția e puternic exotermă, de aceea vasul se încălzește. Lămpile cu carbid ardeau acetilenă.
 
 ? C 2 p58 T
-@ Ana, 27 de ani, laborantă
-» „Am nevoie de acetilenă pentru o reacție și am doar carbid pur. Nu sunt sigură că îmi ajunge un balon de 15 L.”
-! cantar | Carbid cântărit: 32 g; M(CaC2) = 64 g/mol.
+@ Mihai, 30 de ani, explorator de peșteri
+» „Ni s-au stins lanternele la trei sute de metri sub pământ. Mai avem carbid pentru lampa veche, dar gazul trebuie prins într-un sac de 15 L, iar dacă sacul crapă, rămânem pe întuneric.”
+! cantar | Carbid pur: 32 g; M(CaC2) = 64 g/mol.
 ! caiet | CaC2 + 2H2O → C2H2 + Ca(OH)2; volumul molar 22,4 L/mol.
-Ce volum de acetilenă (c.n.) obține Ana?
+Ce volum de acetilenă (c.n.) ajunge în sac?
 + 11,2 L
 - 22,4 L
 - 5,6 L
 - 32 L
 - 44,8 L
-= 32 g de carbid înseamnă 0,5 mol, iar un mol de carbid dă un mol de acetilenă: 0,5 × 22,4 = 11,2 L. Balonul de 15 L ajunge.
+= 32 g de carbid înseamnă 0,5 mol, iar un mol de carbid dă un mol de acetilenă: 0,5 × 22,4 = 11,2 L. Sacul de 15 L ține. Lămpile cu carbid chiar au fost folosite mult timp în peșteri.
 
 ? C 3 p63 T
 @ Domnul Ion, 72 de ani, fost miner
@@ -244,9 +243,9 @@ Ce ar trebui să scrie corect pe panou?
 ## Reacții de adiție
 ? S 2 p58 X
 @ Mihai, 30 de ani, inginer
-» „Am pus aceeași cantitate de etenă și de acetilenă în două vase cu apă de brom în exces. Acetilena a decolorat mult mai multă soluție.”
+» „Filtrul nostru cu apă de brom ține o săptămână la o scăpare de etenă. La aceeași scăpare, dar de acetilenă, s-a decolorat în jumătate din timp și alarma ne-a scos din pat.”
 ! caiet | La un mol de etenă s-a consumat un mol de Br2, la un mol de acetilenă doi moli.
-De ce a consumat acetilena de două ori mai mult brom?
+De ce termină acetilena filtrul de două ori mai repede?
 + tripla legătură are două legături π, care adiționează pe rând câte o moleculă de reactant
 - acetilena nu are legături σ
 - acetilena are mai mulți atomi de H decât etena
@@ -255,45 +254,45 @@ De ce a consumat acetilena de două ori mai mult brom?
 = Tripla legătură are o legătură σ și două π. Fiecare legătură π poate adiționa o moleculă de Br2, de aceea alchinele adiționează în două etape.
 
 ? K 2 p59 X
-@ Elisa, 31 de ani, farmacistă
-» „Am hidrogenat acetilenă ca să obțin etenă, dar a ieșit etan. Am folosit nichel și hidrogen din belșug.”
+@ Andrei, 24 de ani, vânzător de fructe
+» „Mi s-a terminat etena pentru copt bananele, în ajun de Crăciun. Laboratorul de alături a încercat să-mi facă etenă din acetilena sudorului, cu mult hidrogen și nichel. Bananele sunt tot verzi.”
 ! apa_de_brom | Gazul obținut nu decolorează apa de brom.
-Ce este adevărat despre hidrogenarea Elisei?
+Ce este adevărat despre gazul primit de Andrei?
 + cu paladiu otrăvit cu săruri de plumb (Pd/Pb2+) reacția s-ar fi oprit la etenă
-+ cu nichel și exces de hidrogen, reacția merge până la etan
-- catalizatorul potrivit pentru etenă este HgSO4 cu H2SO4
-- etanul obținut decolorează apa de brom
-= Cu Ni, Pt sau Pd și exces de H2, hidrogenarea merge până la alcan, etanul, care nu mai decolorează apa de brom. Cu Pd/Pb2+ (paladiu otrăvit) reacția se oprește la alchenă, etena, deși cu randament mic. HgSO4 se folosește la adiția apei.
++ cu nichel și exces de hidrogen, reacția a mers până la etan
+- gazul primit este etenă, dar prea rece
+- catalizatorul potrivit pentru etenă era HgSO4 cu H2SO4
+= Cu Ni, Pt sau Pd și exces de H2, hidrogenarea merge până la alcan, etanul, care nu coace fructele și nu decolorează apa de brom. Cu Pd/Pb2+ reacția se oprește la etenă. HgSO4 se folosește la adiția apei.
 
 ? C 2 p58 O
 @ Ana, 27 de ani, laborantă
-» „Mâine hidrogenez total, pe nichel, 0,2 mol de acetilenă și trebuie să comand azi hidrogenul.”
-! caiet | HC≡CH + 2H2 → CH3–CH3 (Ni); volumul molar 22,4 L/mol.
-Ce volum de H2 (c.n.) trebuie să comande Ana?
+» „Lucrez pe o insulă, iar feribotul vine o dată pe lună. Trebuie să transform complet 0,2 mol de acetilenă în etan, pentru senzorii farului, și am voie să aduc un singur recipient cu hidrogen.”
+! caiet | Reacția merge până la capăt pe nichel: HC≡CH → CH3–CH3. Volumul molar: 22,4 L/mol.
+Ce volum de H2 (c.n.) aduce Ana cu feribotul?
 + 8,96 L
 - 4,48 L
 - 2,24 L
 - 13,44 L
 - 22,4 L
-= La hidrogenarea totală, fiecare mol de acetilenă consumă 2 mol de H2, deci 0,4 mol: 0,4 × 22,4 = 8,96 L.
+= HC≡CH + 2H2 → CH3–CH3. La hidrogenarea totală, fiecare mol de acetilenă consumă 2 mol de H2, deci 0,4 mol: 0,4 × 22,4 = 8,96 L.
 
 ? K 2 p59 N
 @ Teodora, 26 de ani, chimistă
-» „Am barbotat acetilenă în soluție de brom în CCl4, în exces, și pe fundul balonului a rămas un lichid greu. Trebuie să-l etichetez înainte să-l depozitez.”
+» „Un căutător de aur m-a rugat să-i fac un lichid atât de greu, încât nisipul să plutească în el, iar aurul să cadă la fund. Am barbotat acetilenă în brom, în exces, și am strâns ce s-a adunat jos.”
 ! apa_de_brom | Soluția s-a decolorat doar în parte; bromul a rămas în exces.
 ! cantar | Produsul are masa molară 346 g/mol (C = 12, H = 1, Br = 80).
-Ce este adevărat despre lichidul din balonul Teodorei?
+Ce este adevărat despre lichidul greu al Teodorei?
 + este 1,1,2,2-tetrabromoetan, CHBr2–CHBr2
 + s-a format prin adiția a două molecule de Br2
 - este 1,2-dibromoetan
 - este 1,2-dibromoetenă
-= 24 + 2 + 320 = 346 g/mol corespunde lui C2H2Br4. Acetilena adiționează întâi o moleculă de Br2 (1,2-dibromoetenă), apoi încă una, formând CHBr2–CHBr2.
+= 24 + 2 + 320 = 346 g/mol corespunde lui C2H2Br4. Acetilena adiționează întâi o moleculă de Br2 (1,2-dibromoetenă), apoi încă una, formând CHBr2–CHBr2. Lichidul e de aproape trei ori mai dens decât apa și chiar se folosește la separarea mineralelor.
 
 ? C 2 p63 O
 @ Corina, 38 de ani, inginer chimist
-» „Vreau să bromurez complet 1,12 L de acetilenă, până la tetrabromoetan, și comand apă de brom 2%.”
-! caiet | HC≡CH + 2Br2 → CHBr2–CHBr2; M(Br2) = 160 g/mol; volumul molar 22,4 L/mol.
-Ce masă de apă de brom 2% trebuie să comande Corina?
+» „Un geolog vrea să separe granate de nisip și are nevoie de tetrabromoetan. Îl fac din ultimii 1,12 L de acetilenă, iar dacă bromul nu ajunge, produsul iese pe jumătate și e bun de aruncat.”
+! caiet | HC≡CH + 2Br2 → CHBr2–CHBr2. Apa de brom are concentrația de 2%. M(Br2) = 160 g/mol; volumul molar 22,4 L/mol.
+Ce masă de apă de brom folosește Corina?
 + 800 g
 - 400 g
 - 16 g
@@ -340,41 +339,41 @@ Ce masă de clorură de vinil trebuia să cântărească domnul Grigore?
 
 ? K 3 p59 E
 @ Bianca, 34 de ani, tehnician într-un laborator de sinteză
-» „Am adiționat HBr în exces la acetilenă și pe vas s-a scris «1,2-dibromoetan». Analiza produsului nu se potrivește cu eticheta.”
+» „Un muzeu al aviației vrea 1,2-dibromoetan pentru benzina unui avion din 1940. Am trecut HBr în exces prin acetilenă și am scris numele pe bidon. Mecanicul a făcut o analiză și mi l-a trimis înapoi.”
 ! reactiv | Cei doi atomi de brom sunt legați de același atom de carbon.
-Ce este adevărat despre produsul Biancăi?
-+ produsul este 1,1-dibromoetan
-- eticheta «1,2-dibromoetan» este corectă
-+ produsul este un derivat dihalogenat geminal
-- HBr se adiționează la acetilenă într-o singură etapă
-= Adiția hidracizilor la acetilenă are loc în două etape: întâi bromura de vinil, apoi, după regula lui Markovnikov, 1,1-dibromoetanul. Cei doi atomi de halogen ajung la același carbon, deci derivatul e geminal.
+Ce este adevărat despre lichidul din bidon?
++ este 1,1-dibromoetan
+- este 1,2-dibromoetan, cum scrie pe bidon
++ este un derivat dihalogenat geminal
+- s-a format într-o singură etapă
+= Adiția hidracizilor la acetilenă are loc în două etape: întâi bromura de vinil, apoi, după regula lui Markovnikov, 1,1-dibromoetanul. Cei doi atomi de halogen ajung la același carbon, deci derivatul e geminal. Pentru 1,2-dibromoetan trebuia pornit de la etenă și brom.
 
 ? K 2 p60 N
 @ Iulia, 29 de ani, studentă la chimie
-» „Am trecut acetilenă prin apă cu HgSO4 și H2SO4, iar în vas a apărut un lichid incolor nou, cu miros de mere verzi.”
-! reactiv | Lichidul are formula C2H4O și o grupă C=O la capătul catenei.
+» „Am trecut acetilenă prin apă cu HgSO4 și H2SO4, iar laboratorul s-a umplut de miros de mere verzi. Un coleg jură că așa miroase și el dimineața, după o petrecere.”
+! reactiv | Lichidul nou are formula C2H4O și o grupă C=O la capătul catenei.
 Ce este adevărat despre lichidul Iuliei?
 + este etanal (aldehida acetică)
 + s-a format prin alcoolul vinilic, un intermediar instabil
 - este etanol
 - alcoolul vinilic se poate păstra în flacon, fiind stabil
-= Apa se adiționează la acetilenă (reacția Kucerov) și formează alcoolul vinilic, un enol instabil, care trece prin tautomerie în etanal, CH3–CH=O.
+= Apa se adiționează la acetilenă (reacția Kucerov) și formează alcoolul vinilic, un enol instabil, care trece prin tautomerie în etanal, CH3–CH=O. Colegul are dreptate: și corpul face etanal din alcoolul băut.
 
 ? C 2 p63 T
-@ Elisa, 31 de ani, farmacistă
-» „Am un client care are nevoie de aldehidă acetică. Am făcut-o din acetilenă, dar nu știu cât ar trebui să cântărească produsul.”
-! caiet | Acetilenă folosită: 4,48 L (c.n.); HC≡CH + H2O → CH3–CHO (HgSO4, H2SO4); M(C2H4O) = 44 g/mol.
-Ce masă de etanal trebuie să obțină Elisa?
+@ Elisa, 31 de ani, creatoare de arome
+» „O fabrică de bomboane cu gust de măr verde stă de azi-dimineață, fiindcă n-are etanal. Îi trebuie cel puțin 8 g până la prânz. Am făcut etanal din toată acetilena pe care o aveam.”
+! caiet | HC≡CH + H2O → CH3–CHO (HgSO4, H2SO4). Acetilenă folosită: 4,48 L (c.n.), transformată complet; M(C2H4O) = 44 g/mol.
+Ce masă de etanal poate da Elisa fabricii?
 + 8,8 g
 - 4,4 g
 - 17,6 g
 - 2,2 g
 - 9,2 g
-= 4,48 L înseamnă 0,2 mol de acetilenă, deci 0,2 mol de etanal: 0,2 × 44 = 8,8 g.
+= 4,48 L înseamnă 0,2 mol de acetilenă, deci 0,2 mol de etanal: 0,2 × 44 = 8,8 g. Ajunge pentru lotul de bomboane.
 
 ? S 3 p64 X
 @ Iulia, 29 de ani, studentă la chimie
-» „Am repetat reacția Kucerov cu propină în loc de acetilenă, dar produsul nu mai miroase a mere verzi și nu e o aldehidă.”
+» „Trebuia să fac etanal, dar cineva mi-a pus propină în locul acetilenei. Produsul nu miroase a mere, iar când mi-a sărit un strop pe mână, mi-a șters oja de pe unghii.”
 ! reactiv | Produsul are formula C3H6O, cu grupa C=O pe atomul de carbon din mijloc.
 Ce a obținut Iulia din propină și apă?
 + propanona (acetona)
@@ -382,7 +381,7 @@ Ce a obținut Iulia din propină și apă?
 - 1-propanolul
 - 2-propanolul
 - acidul propanoic
-= Apa se adiționează după regula lui Markovnikov: grupa –OH ajunge la carbonul din mijloc, iar enolul trece în cetonă, propanona. Dintre alchine, doar acetilena dă o aldehidă.
+= Apa se adiționează după regula lui Markovnikov: grupa –OH ajunge la carbonul din mijloc, iar enolul trece în cetonă, propanona. Dintre alchine, doar acetilena dă o aldehidă. Acetona e chiar dizolvantul clasic de ojă.
 
 ## Arderea acetilenei
 ? S 2 p60 I
@@ -439,26 +438,26 @@ Câte molecule de CO2 trece domnul Radu în raport?
 ## Substituția. Acetiluri
 ? K 3 p61 N
 @ Corina, 38 de ani, inginer chimist
-» „Am un gaz combustibil fără etichetă și l-am barbotat prin reactiv Tollens, [Ag(NH3)2]OH.”
+» „În scara blocului miroase a usturoi și a gaz. Administratorul crede că e aragazul cuiva, eu bănuiesc butelia de acetilenă din atelierul de la subsol. Am tras aer din scară printr-o eprubetă cu reactiv Tollens.”
 ! reactiv | În eprubetă apare un precipitat alb-gălbui.
-Ce este adevărat despre testul Corinei, dacă gazul este acetilenă?
-+ s-a format acetilură de diargint, AgC≡CAg
-+ hidrogenii acetilenei au caracter slab acid și au fost înlocuiți de Ag+
+Ce este adevărat despre gazul din scara blocului?
++ este acetilenă, iar precipitatul este acetilura de diargint
++ hidrogenii lui au caracter slab acid și au fost înlocuiți de Ag+
 - s-a depus argint metalic, ca o oglindă
-- etena ar fi dat același rezultat
-= Acetilena are hidrogeni cu caracter slab acid, care sunt înlocuiți de Ag+. Se formează acetilura de diargint, precipitatul alb-gălbui folosit la identificarea acetilenei. Etena nu are astfel de hidrogeni și nu reacționează.
+- metanul din aragaz ar fi dat același precipitat
+= Acetilena are hidrogeni cu caracter slab acid, care sunt înlocuiți de Ag+. Se formează acetilura de diargint, AgC≡CAg, un precipitat alb-gălbui. Metanul și etena nu reacționează așa. Butelia de la subsol trebuie închisă, iar blocul aerisit, fără să aprindă nimeni lumina.
 
 ? S 3 p62 X
 @ Ana, 27 de ani, laborantă
-» „Am testat un gaz cu clorură de diaminocupru(I), [Cu(NH3)2]Cl, crezând că e etenă. A apărut un precipitat.”
-! reactiv | Precipitatul este roșu-brun și conține cupru și carbon.
-Ce gaz avea, de fapt, Ana?
-+ acetilenă, care formează acetilura de dicupru(I)
-- etenă, care formează acetilura de cupru
+» „Un depozit de banane a primit un gaz «de coacere» mult prea ieftin. După o noapte, muncitorii aveau dureri de cap, iar pe firele de cupru apăruse o crustă. Am testat gazul cu [Cu(NH3)2]Cl.”
+! reactiv | În eprubetă se depune un precipitat roșu-brun, care conține cupru și carbon.
+Ce gaz a primit, de fapt, depozitul?
++ acetilenă
+- etenă
 - etan
 - metan
 - dioxid de carbon
-= Doar alchinele cu hidrogen legat de carbonul triplu legat formează acetiluri. Acetilura de dicupru(I), CuC≡CCu, este un precipitat roșu-brun; etena nu reacționează așa.
+= Doar alchinele cu hidrogen legat de carbonul triplu legat formează acetiluri. Acetilura de dicupru(I), CuC≡CCu, este un precipitat roșu-brun, exploziv în stare uscată. Etena nu reacționează așa. Crusta de pe fire nu se atinge și nu se zgârie.
 
 ? K 3 p62 N
 @ Domnul Radu, 42 de ani, chimist la rafinărie
@@ -472,54 +471,52 @@ Ce este adevărat despre praful domnului Radu?
 = Acetilurile de Cu și Ag sunt stabile față de apă, dar explodează în stare uscată, la lovire sau încălzire. Acetilurile metalelor alcaline și carbidul (CaC2) sunt ionice și eliberează acetilena cu apa.
 
 ? K 2 p61 O
-@ Elisa, 31 de ani, farmacistă
-» „Comand reactiv Tollens pentru un test pe cinci alchine și trebuie să pregătesc din timp eprubetele care vor da precipitat.”
-! caiet | Flacoanele: acetilenă; propină; 1-butină; 2-butină; 2-pentină.
-Ce este adevărat despre testul Elisei?
-+ acetilena va da precipitat
-+ 1-butina va da precipitat
-- 2-butina va da precipitat
-- 2-pentina va da precipitat
+@ Dan, 33 de ani, pompier
+» „Am găsit cinci recipiente cu alchine într-un depozit părăsit, cu fire de cupru roase peste tot. Le evacuăm primele pe cele care pot forma cu metalul un praf exploziv.”
+! caiet | Pe recipiente scrie: acetilenă; propină; 1-butină; 2-butină; 2-pentină.
+Care recipiente pot forma acetiluri?
++ cel cu propină
++ cel cu 1-butină
+- cel cu 2-butină
+- cel cu 2-pentină
 = Acetilurile se formează doar când un atom de H e legat de un carbon al triplei legături, ca la acetilenă, propină și 1-butină. Alchinele interne, ca 2-butina și 2-pentina, nu au un astfel de hidrogen.
 
 ? S 3 p61 X
-@ Cristina, 45 de ani, profesoară de chimie
-» „Am trecut acetilenă peste sodiu la 150 °C și am oprit reacția după ce s-a eliberat jumătate din hidrogenul așteptat.”
-! reactiv | În vas e un singur produs, cu un atom de sodiu în moleculă și cu încă un hidrogen legat de carbonul triplu legat.
-Ce produs a obținut Cristina?
+@ Cristina, 45 de ani, chimistă
+» „Treceam acetilenă peste sodiu, la 150 °C, când s-a dat alarma de cutremur. Am oprit totul la jumătate: ieșise numai jumătate din hidrogenul așteptat. Acum am în vas un praf necunoscut.”
+! reactiv | E un singur produs, cu un atom de sodiu în moleculă și cu încă un hidrogen legat de carbonul triplu legat.
+Ce a rămas în vasul Cristinei?
 + acetilura monosodică, HC≡C– Na+
 - acetilura disodică, Na+ –C≡C– Na+
 - etan
 - etenă
 - hidroxid de sodiu
-= La 150 °C, sodiul înlocuiește pe rând hidrogenii acetilenei: întâi se formează acetilura monosodică, apoi, cu încă un atom de sodiu, acetilura disodică. La fiecare pas se eliberează ½ H2.
+= La 150 °C, sodiul înlocuiește pe rând hidrogenii acetilenei: întâi se formează acetilura monosodică, apoi, cu încă un atom de sodiu, acetilura disodică. La fiecare pas se eliberează ½ H2. Cutremurul a oprit reacția după primul pas.
 
 ## Calcule și aplicații
 ? C 2 p63 N
 @ Teodora, 26 de ani, chimistă
-» „Am un gaz necunoscut care decolorează apa de brom și formează acetilură cu Tollens. I-am măsurat masa molară.”
-! cantar | Masa molară: 54 g/mol.
-! caiet | Formula generală a alchinelor: CnH2n-2; C = 12, H = 1.
-Ce alchină are Teodora?
+» „Un pescar a scos din port o butelie ruginită și a dus-o acasă, lângă sobă. Gazul din ea decolorează apa de brom și dă precipitat cu reactivul Tollens. I-am zis să iasă toți din casă.”
+! cantar | Masa molară a gazului: 54 g/mol. C = 12, H = 1.
+Ce formulă are gazul din butelie?
 + C4H6
 - C3H4
 - C5H8
 - C4H8
 - C4H10
-= 14n – 2 = 54 dă n = 4, adică C4H6. Pentru că formează acetilură, are tripla legătură la capăt: 1-butina.
+= Precipitatul arată o alchină cu tripla legătură la capăt, iar alchinele au formula CnH2n-2. 14n – 2 = 54 dă n = 4, adică C4H6: 1-butina.
 
 ? C 3 p63 T
 @ Bianca, 34 de ani, tehnician într-un laborator de sinteză
-» „Am o alchină necunoscută. Am adiționat un mol de HCl la un mol din ea și am cântărit produsul.”
-! cantar | Masa a crescut cu 53,67% față de masa alchinei.
-! caiet | M(HCl) = 36,5 g/mol; alchine CnH2n-2.
-Ce alchină avea Bianca?
+» „Am cumpărat la licitație caietul unui chimist dispărut. Pe ultima pagină scrie doar atât: «Alchina mea, plus un mol de HCl, devine cu 53,67% mai grea. Cine o ghicește găsește și restul.»”
+! caiet | M(HCl) = 36,5 g/mol; C = 12, H = 1.
+Ce alchină a ascuns chimistul în caiet?
 + C5H8
 - C4H6
 - C3H4
 - C6H10
 - C2H2
-= Creșterea de masă e 36,5 / M = 0,5367, deci M ≈ 68 g/mol. 14n – 2 = 68 dă n = 5: C5H8.
+= Creșterea de masă e 36,5 / M = 0,5367, deci M ≈ 68 g/mol. Alchinele au formula CnH2n-2, iar 14n – 2 = 68 dă n = 5: C5H8.
 
 ? C 2 p64 N
 @ Domnul Ion, 72 de ani, fost miner
